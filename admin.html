@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Lara 許願審核</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Noto+Sans+TC:wght@500;700;900&display=swap">
-<link rel="stylesheet" href="app.css?v=48">
+<link rel="stylesheet" href="app.css?v=50">
 <style>
   body { background: var(--bg); }
   .wrap { max-width: 520px; margin: 0 auto; padding: 20px 16px 60px; display: flex; flex-direction: column; gap: 14px; }
@@ -34,12 +34,31 @@
   .stat div { background: var(--primary-soft); border-radius: 14px; padding: 8px 4px; }
   .stat b { display: block; font-size: 20px; font-weight: 900; color: var(--primary-ink); }
   .stat small { font-size: 11px; font-weight: 800; color: var(--muted); }
+    .sec { font-size: 14px; font-weight: 900; margin-top: 4px; }
+  .days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; text-align: center; }
+  .days div { border-radius: 12px; padding: 6px 0; background: #F6EDF1; font-size: 11px; font-weight: 800; color: var(--faint); }
+  .days div.on { background: var(--primary); color: #FFFFFF; }
+  .days div.guess { background: var(--primary-soft); color: var(--primary-ink); }
+  .days b { display: block; font-size: 15px; font-weight: 900; }
+  .u-row { display: grid; grid-template-columns: 128px 1fr 48px; gap: 8px; align-items: center; font-size: 13px; font-weight: 800; }
+  .u-row span:first-child { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .u-row small { text-align: right; color: var(--muted); font-weight: 800; }
+  .u-row.done small { color: #2E7D5B; }
+  .u-bar { height: 10px; border-radius: 999px; background: #FFFFFF; border: 1px solid var(--primary-soft); overflow: hidden; }
+  .u-bar div { height: 100%; background: var(--primary); border-radius: 999px; }
+  .u-row.done .u-bar div { background: #6CC59A; }
+  .ch-sum { font-size: 12px; color: var(--muted); font-weight: 800; }
+  .miss-row { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; padding: 6px 0; border-bottom: 1px dashed var(--primary-soft); }
+  .miss-row:last-child { border-bottom: 0; }
+  .miss-row b { font-weight: 900; }
+  .miss-row small { color: var(--muted); font-weight: 700; }
+  .miss-row em { font-style: normal; font-size: 12px; font-weight: 900; color: var(--primary-ink); white-space: nowrap; }
   #msg { font-size: 13px; font-weight: 800; color: var(--primary-ink); min-height: 18px; }
 </style>
 </head>
 <body>
 <div class="wrap" id="root"><h1>Lara 許願審核</h1><p class="sub">載入中⋯</p></div>
-<script src="firebase-config.js?v=48"></script>
+<script src="firebase-config.js?v=50"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
@@ -54,8 +73,83 @@
   firebase.initializeApp(window.FIREBASE_CONFIG);
   const auth = firebase.auth(), db = firebase.firestore();
   let data = { fam: null, reqs: [], wishes: [], backup: null }, offs = [], skipped = false;
+  let UNITS = null;
+  fetch('data/units.json?' + Date.now()).then(r => r.json()).then(u => { UNITS = u; draw(); }).catch(() => {});
+  const CH = { 1: '第 1 章 餐廳美食', 5: '第 5 章 觀光旅遊' };
+  const DAY = 864e5;
+  const ymd = t => { const x = new Date(t); return x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0') + '-' + String(x.getDate()).padStart(2, '0'); };
+
+  // 從雲端備份（Lara 手機的完整存檔）算出詳細進度
+  function progressHtml(b) {
+    let S; try { S = JSON.parse(b.data); } catch (e) { return ''; }
+    const W = S.words || {}, now = Date.now(), units = UNITS || [];
+    const wordInfo = {}; units.forEach(u => u.words.forEach(w => wordInfo[w.f] = w));
+    const total = units.reduce((n, u) => n + u.words.length, 0);
+    const known = Object.keys(W).filter(f => W[f] && W[f].known).length;
+    const st = S.streak || {}, t = ymd(now), y = ymd(now - DAY);
+    const streak = (st.last === t || st.last === y) ? st.count || 0 : 0;
+    // 最近 14 天：S.days（v50 起才有）；更早的用每個字最後練習的時間推估
+    const days = S.days || {}, guess = {};
+    Object.values(W).forEach(w => { if (w && w.last) { const d = ymd(w.last); guess[d] = (guess[d] || 0) + 1; } });
+    let dayCells = '', active = 0;
+    for (let i = 13; i >= 0; i--) {
+      const d = ymd(now - i * DAY), n = days[d], g = guess[d], dt = new Date(now - i * DAY);
+      if (n || g) active++;
+      dayCells += `<div class="${n ? 'on' : g ? 'guess' : ''}"><b>${dt.getDate()}</b>${n ? n + ' 題' : g ? '有練' : '—'}</div>`;
+    }
+    // 錯題本（跟網站同一套算法）
+    const weak = Object.keys(W).filter(f => wordInfo[f] && (W[f].miss > 0 || W[f].unsure > 0) && W[f].box < 4);
+    const due = weak.filter(f => W[f].due <= now);
+    const good = Object.keys(W).filter(f => wordInfo[f] && W[f].box >= 4);
+    const score = f => (W[f].miss || 0) + (W[f].unsure || 0);
+    const worst = Object.keys(W).filter(f => wordInfo[f] && score(f) > 0).sort((a, c) => score(c) - score(a)).slice(0, 10);
+    // 每章每單元
+    let unitHtml = '';
+    [...new Set(units.map(u => u.ch))].forEach(ch => {
+      const us = units.filter(u => u.ch === ch); let dn = 0;
+      const k = us.reduce((n, u) => n + u.words.filter(w => W[w.f] && W[w.f].known).length, 0), n = us.reduce((n, u) => n + u.words.length, 0);
+      const rows = us.map(u => {
+        const kk = u.words.filter(w => W[w.f] && W[w.f].known).length, nn = u.words.length;
+        const label = /^d/.test(u.id) ? '對話' + ('①②③④⑤⑥⑦⑧⑨'[us.filter(x => /^d/.test(x.id)).indexOf(u)] || '') : u.id;
+        if (kk >= nn) dn++;
+        return `<div class="u-row ${kk >= nn ? 'done' : ''}"><span>${esc(label)} ${esc(u.zh)}</span><div class="u-bar"><div style="width:${kk / nn * 100}%"></div></div><small>${kk >= nn ? '學完' : kk + '/' + nn}</small></div>`;
+      }).join('');
+      unitHtml += `<div class="card item"><div class="sec">${esc(CH[ch] || '第 ' + ch + ' 章')}</div><p class="ch-sum">${k} / ${n} 個字・學完 ${dn} / ${us.length} 個單元</p>${rows}</div>`;
+    });
+    const red = (S.redeemed || []).slice().reverse();
+    return `
+      <div class="card item"><div class="stat">
+        <div><b>${S.fish || 0}</b><small>小魚乾</small></div>
+        <div><b>${known}${total ? '<span style="font-size:12px">/' + total + '</span>' : ''}</b><small>學會的字</small></div>
+        <div><b>${streak}</b><small>連續天數</small></div>
+      </div><p class="sub">上次備份 ${when(b.at)}・網站版本 v${esc(b.ver || '')}</p></div>
+
+      <div class="card item"><div class="sec">最近 14 天（有練 ${active} 天）</div>
+        <div class="days">${dayCells}</div>
+        <p class="sub">深粉紅＝有練、數字是那天答了幾題；淺粉紅＝從單字紀錄推估有練（11/29 之前沒有逐日紀錄）。</p></div>
+
+      ${UNITS ? unitHtml : '<p class="empty">單元資料載入中⋯</p>'}
+
+      <div class="card item"><div class="sec">錯題本</div><div class="stat">
+        <div><b>${due.length}</b><small>現在該複習</small></div>
+        <div><b>${weak.length}</b><small>還在練習</small></div>
+        <div><b style="color:#2E7D5B">${good.length}</b><small>已經很熟</small></div>
+      </div></div>
+
+      <div class="card item"><div class="sec">最常錯的字</div>
+        ${worst.length ? worst.map(f => { const x = W[f], w = wordInfo[f]; return `<div class="miss-row"><span><b>${esc(w.en)}</b> <small>${esc(w.zh)}</small></span><em>${[x.miss ? '錯 ' + x.miss : '', x.unsure ? '還不熟 ' + x.unsure : ''].filter(Boolean).join('・')}</em></div>`; }).join('') : '<p class="empty">還沒有答錯過的字。</p>'}</div>
+
+      <div class="card item"><div class="sec">兌換過的兌換券（${red.length}）</div>
+        ${red.length ? red.map(r => `<div class="item-top"><img src="img/reward/${esc(r.img || 'wish')}.webp" alt=""><span><b>${esc(r.name)}</b><small>${esc(r.date)}・用了 ${r.cost} 隻</small></span></div>`).join('') : '<p class="empty">還沒有兌換過。</p>'}</div>`;
+  }
   const draft = {}; // 打到一半的價格和留言，重畫時保留
 
+  // 本機預覽（只在 localhost／127.0.0.1 加 ?preview）：不登入，用這台電腦瀏覽器裡的進度畫「Lara 的進度」，給自我檢查用
+  if (/[?&]preview/.test(location.search) && /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+    const show = () => { root.innerHTML = '<h1>進度預覽（本機）</h1>' + progressHtml({ data: localStorage.getItem('lara-english-v1') || '{}', at: Date.now(), ver: 'local' }); };
+    show(); fetch('data/units.json?' + Date.now()).then(r => r.json()).then(u => { UNITS = u; show(); });
+    return;
+  }
   auth.onAuthStateChanged(u => {
     offs.forEach(f => f()); offs = [];
     if (!u || u.isAnonymous) return login();
@@ -116,7 +210,7 @@
       </div>`).join('') : '<p class="empty">現在沒有新的願望。</p>'}
 
       <h2>Lara 的進度（雲端備份）</h2>
-      ${b ? `<div class="card item"><div class="stat"><div><b>${b.fish || 0}</b><small>小魚乾</small></div><div><b>${b.known || 0}</b><small>學會的字</small></div><div><b style="font-size:14px;line-height:28px">${when(b.at)}</b><small>上次備份</small></div></div></div>` : '<p class="empty">還沒有備份。Lara 的手機連上後會自動備份。</p>'}
+      ${b ? progressHtml(b) : '<p class="empty">還沒有備份。Lara 的手機連上後會自動備份。</p>'}
 
       ${done.length ? `<h2>審核過的願望</h2>
         ${done.map(w => `<div class="card item"><div class="item-top"><img src="img/reward/wish.webp" alt=""><span><b>${esc(w.name)}</b><small>${w.status === 'ok' ? w.cost + ' 隻' : ''}${w.note ? '・你說：' + esc(w.note) : ''}${w.redeemedAt ? '・' + when(w.redeemedAt) + ' 兌換了' : ''}</small></span>

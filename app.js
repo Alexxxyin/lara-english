@@ -3,7 +3,7 @@
   'use strict';
   const KEY = 'lara-english-v1';
   // 網站版本：每次更新要同時改這裡和 version.json（數字一樣），手機才會自動換新版
-  const APP_VERSION = 49;
+  const APP_VERSION = 50;
   const DAY = 86400000;
   const INTERVAL = [0, 1, 2, 4, 7, 15]; // 答對後隔幾天再出現（依熟練程度）
   const ROUND = 10;
@@ -57,7 +57,11 @@
     dayFx();
   }
   // 今天第一次練習：更新連續天數，連續 2 天以上就放特效
+  // 也記下每天練了幾題（S.days，留最近 90 天），給 Alex 的後台看「最近哪幾天有練」
   function dayFx() {
+    const t = today(); S.days = S.days || {}; S.days[t] = (S.days[t] || 0) + 1;
+    const ks = Object.keys(S.days); if (ks.length > 90) ks.sort().slice(0, ks.length - 90).forEach(k => delete S.days[k]);
+    save();
     if (touchDay()) setTimeout(() => { FX.visual('streak', null, document.querySelector('[data-streak]') || document.body, S.streak.count); if (S.settings.sound) FX.sound('complete'); }, 600);
   }
   // 練習中答對的小魚乾先記著，結算畫面再一次放進碗裡
@@ -976,7 +980,7 @@
   function redeemedHtml() {
     return `<div class="card" id="redeemedList"><b style="font-weight:900">我兌換過的</b><p class="muted" style="font-size:12px;margin-top:2px">點一張可以再打開兌換券</p>
       ${S.redeemed.length ? `<div class="list" style="margin-top:10px">${S.redeemed.map((r, k) => ({ r, k })).reverse().map(({ r, k }) => { const it = allRewards().find(x => x.name === r.name) || { img: r.img || 'wish' }; return `
-        <button class="redeemed" data-ticket="${k}"><img src="${rewardImg(it)}" alt=""><span><b>${esc(r.name)}</b><small>${esc(r.date)}・用了 ${r.cost} 隻</small></span></button>`; }).join('')}</div>`
+        <button class="redeemed" data-ticket="${k}"><img src="${rewardImg(it)}" alt=""><span><b>${esc(r.name)}</b><small>${esc(r.date)}・用了 ${r.cost} 隻</small></span><i class="mini-stamp">已兌換</i></button>`; }).join('')}</div>`
       : '<p class="muted" style="font-size:13px;margin-top:6px">還沒有兌換過，存夠小魚乾就可以換囉。</p>'}</div>`;
   }
   // 兌換券卡片：剛兌換時（fresh）有慶祝並提醒截圖給 Alex；之後在「我兌換過的」點開可以再看
@@ -992,6 +996,7 @@
         <b class="ticket-name">${esc(r.name)}</b>
         <span class="ticket-meta">No. ${String(k + 1).padStart(3, '0')}・${esc(r.date)} 兌換・用了 ${r.cost} 隻小魚乾</span>
         <p class="ticket-tip">請截圖這個畫面，然後跟 Alex 兌換喔！</p>
+        <div class="ticket-stamp${fresh ? ' late' : ''}">已兌換<small>${esc(r.date.replace(/-/g, '.'))}</small></div>
       </div>
       <div class="ticket-btns">
         <button class="btn" data-t="ok" style="min-width:140px">好</button>
@@ -1320,6 +1325,10 @@
   // ---------- 更新日誌 ----------
   // 每次更新網站，在最上面加一筆（id 要比上一筆大），用白話寫給 Lara 看
   const CHANGELOG = [
+    { id: 22, date: '11/29', items: [
+      '兌換券蓋章了！兌換成功的時候，兌換券上會「啪」一聲蓋上「已兌換」的印章和日期。',
+      '「我兌換過的」每一張右邊也都有一個小小的「已兌換」章，點開來看也看得到印章。'
+    ] },
     { id: 21, date: '11/29', items: [
       '修正：例句「Our flight leaves from…」裡的 leaves 點下去，原本顯示成「葉子」，現在會顯示正確的「出發；離開」（leave 的動詞）。',
       '修正：練完一輪的結算畫面，「單元目標」的橘色進度條原本一直沒有顯示出來，現在學了幾個字就會長到哪裡，學完會整條補滿。'

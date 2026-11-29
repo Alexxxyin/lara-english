@@ -441,6 +441,9 @@ h1, h2, h3, p { margin: 0; }
 .ticket-tip { font-size: 14px; font-weight: 900; color: var(--primary-ink); background: #FFFFFF; padding: 6px 12px; border-radius: 999px; margin-top: 2px; }
 .ticket-stamp { position: absolute; right: 10px; top: 12px; transform: rotate(-14deg); border: 3px solid #D84A7E; color: #D84A7E; border-radius: 14px; padding: 4px 12px; font-size: 22px; font-weight: 900; display: flex; flex-direction: column; align-items: center; line-height: 1.1; background: rgba(255,255,255,0.75); animation: stampIn 0.4s cubic-bezier(.2,1.6,.4,1); }
 .ticket-stamp small { font-size: 10px; font-weight: 800; }
+.ticket-stamp { top: 58px; right: 8px; z-index: 2; }
+.ticket-stamp.late { animation-delay: 0.7s; animation-fill-mode: both; }
+.mini-stamp { font-style: normal; flex-shrink: 0; transform: rotate(-12deg); border: 2px solid #D84A7E; color: #D84A7E; border-radius: 8px; padding: 1px 6px; font-size: 12px; font-weight: 900; line-height: 1.3; }
 @keyframes stampIn { from { transform: rotate(-14deg) scale(2); opacity: 0; } }
 .ticket.is-used .ticket-ico { opacity: 0.55; }
 .ticket-btns { display: flex; gap: 8px; justify-content: center; }
