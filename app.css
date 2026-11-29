@@ -252,7 +252,7 @@ h1, h2, h3, p { margin: 0; }
 .goal-top b { font-size: 15px; font-weight: 900; }
 .goal-bar { height: 12px; border-radius: 999px; background: #FFFFFF; overflow: hidden; border: 1px solid var(--primary-soft); }
 .goal-bar > div { height: 100%; border-radius: 999px; background: var(--primary); transition: width 1.2s cubic-bezier(.3,1.2,.5,1); }
-.goal-bar.unit > div { background: #F0A35E; }
+.goal-bar.unit-bar > div { background: #F0A35E; }
 .goal-foot { font-size: 12px; color: var(--muted); }
 .goal-foot b { color: var(--primary-ink); }
 .fx-heart { position: fixed; width: 16px; height: 16px; pointer-events: none; opacity: 0; animation: heartUp 1.8s ease-out forwards; }

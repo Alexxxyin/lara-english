@@ -3,7 +3,7 @@
   'use strict';
   const KEY = 'lara-english-v1';
   // 網站版本：每次更新要同時改這裡和 version.json（數字一樣），手機才會自動換新版
-  const APP_VERSION = 48;
+  const APP_VERSION = 49;
   const DAY = 86400000;
   const INTERVAL = [0, 1, 2, 4, 7, 15]; // 答對後隔幾天再出現（依熟練程度）
   const ROUND = 10;
@@ -164,19 +164,26 @@
   const TOKEN = /[A-Za-zÀ-ÿ]+(?:['’][A-Za-z]+)?(?:-[A-Za-z]+)*/g;
   function tapWords(text, f) {
     const r = f ? findKey(text, keyOf(f)) : null;
-    let out = '', last = 0, m;
+    let out = '', last = 0, m, prev = '';
     TOKEN.lastIndex = 0;
     while ((m = TOKEN.exec(text))) {
       out += esc(text.slice(last, m.index));
       const inTarget = r && m.index >= r[0] && m.index < r[1];
-      out += `<span class="tw${inTarget ? ' target' : ''}" data-w="${esc(m[0].toLowerCase().replace('’', "'"))}"${inTarget ? ` data-f="${esc(f)}"` : ''}>${esc(m[0])}</span>`;
-      last = m.index + m[0].length;
+      const w = m[0].toLowerCase().replace('’', "'");
+      const sense = senseOf(w, prev);
+      out += `<span class="tw${inTarget ? ' target' : ''}" data-w="${esc(w)}"${sense ? ` data-s="${esc(sense)}"` : ''}${inTarget ? ` data-f="${esc(f)}"` : ''}>${esc(m[0])}</span>`;
+      last = m.index + m[0].length; prev = w;
     }
     return out + esc(text.slice(last));
   }
+  // 同一個字形有兩種意思時（leaves＝葉子／出發），dict 另外放「字#意思」並寫 after：前一個字是這些時用這個意思
+  function senseOf(w, prev) {
+    for (const k in DICT) if (k.startsWith(w + '#') && (DICT[k].after || []).includes(prev)) return k;
+    return '';
+  }
   // 點單字跳出小卡：中文、英文、音標、發音、詞性
-  function wordSheet(key, f, el) {
-    const d = DICT[key] || {};
+  function wordSheet(key, f, el, sense) {
+    const d = DICT[sense] || DICT[key] || {};
     let head, kkTxt, pos, zh, note = d.note || '', speak, pic = '';
     if (f && WORDS[f]) {
       const w = WORDS[f];
@@ -204,7 +211,7 @@
     say(speak, false, true);
   }
   function bindTapWords(root) {
-    (root || view).querySelectorAll('.tw').forEach(t => t.onclick = e => { e.stopPropagation(); wordSheet(t.dataset.w, t.dataset.f, t); });
+    (root || view).querySelectorAll('.tw').forEach(t => t.onclick = e => { e.stopPropagation(); wordSheet(t.dataset.w, t.dataset.f, t, t.dataset.s); });
   }
   // ---------- 備份 ----------
   const BACKUP_DAYS = 3; // Alex 2026-11-27：每 3 天提醒一次
@@ -1056,7 +1063,7 @@
     if (u) {
       const k = knownCount(u), n = u.words.length;
       h += `<div class="goal"><div class="goal-top"><span>單元目標</span><b>學完「${esc(u.zh)}」</b></div>
-        <div class="goal-bar unit"><div style="width:${k / n * 100}%"></div></div>
+        <div class="goal-bar unit-bar"><div style="width:${k / n * 100}%"></div></div>
         <div class="goal-foot">${k} / ${n} 個字・<b>${k >= n ? '已經學完了！' : '還差 ' + (n - k) + ' 個字'}</b></div></div>`;
     }
     return h;
@@ -1313,6 +1320,10 @@
   // ---------- 更新日誌 ----------
   // 每次更新網站，在最上面加一筆（id 要比上一筆大），用白話寫給 Lara 看
   const CHANGELOG = [
+    { id: 21, date: '11/29', items: [
+      '修正：例句「Our flight leaves from…」裡的 leaves 點下去，原本顯示成「葉子」，現在會顯示正確的「出發；離開」（leave 的動詞）。',
+      '修正：練完一輪的結算畫面，「單元目標」的橘色進度條原本一直沒有顯示出來，現在學了幾個字就會長到哪裡，學完會整條補滿。'
+    ] },
     { id: 20, date: '11/28', items: [
       '新的一章來了：第 5 章「觀光旅遊」！機場、飯店、郵輪、農場、動物園、水族館、水上樂園、主題樂園、園遊會，一共 265 個字，每個字都有新的圖、例句和發音。',
       '到「單元」上面點「第 5 章」就能切換；切過去之後，首頁的「繼續學習」也會跟著換成第 5 章。想回去複習第 1 章，再點「第 1 章」就好。',
