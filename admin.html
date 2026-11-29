@@ -9,7 +9,25 @@
 <link rel="stylesheet" href="app.css?v=50">
 <style>
   body { background: var(--bg); }
-  .wrap { max-width: 520px; margin: 0 auto; padding: 20px 16px 60px; display: flex; flex-direction: column; gap: 14px; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 20px 16px 60px; display: flex; flex-direction: column; gap: 14px; }
+  .head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  .grid2 { display: grid; grid-template-columns: 1fr; gap: 14px; align-items: start; }
+  .col { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+  .col.side { order: -1; }
+  .head .btn { white-space: nowrap; flex-shrink: 0; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; align-items: start; }
+  .kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; text-align: center; }
+  .kpis div { background: var(--primary-soft); border-radius: 14px; padding: 10px 4px; }
+  .kpis b { display: block; font-size: 22px; font-weight: 900; color: var(--primary-ink); line-height: 1.2; }
+  .kpis b span { font-size: 12px; }
+  .kpis small { font-size: 11px; font-weight: 800; color: var(--muted); }
+  .kpis .good { background: #E2F5EC; } .kpis .good b { color: #2E7D5B; }
+  .link-del { background: none; border: 0; font: inherit; font-size: 12px; font-weight: 800; color: var(--muted); padding: 4px 6px; cursor: pointer; white-space: nowrap; }
+  .link-del[data-sure] { color: #C2416F; }
+  .sec-h { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  .sec-h .sub { margin: 0; }
+  @media (min-width: 760px) { .kpis { grid-template-columns: repeat(6, 1fr); } }
+  @media (min-width: 900px) { .col.side { order: 0; } .u-row { grid-template-columns: 180px 1fr 48px; } .grid2 { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); } h1 { font-size: 28px; } }
   h1 { font-size: 24px; font-weight: 900; }
   h2 { font-size: 17px; font-weight: 900; margin-top: 6px; }
   .sub { font-size: 13px; color: var(--muted); }
@@ -118,36 +136,38 @@
     });
     const red = (S.redeemed || []).slice().reverse();
     return `
-      <div class="card item"><div class="stat">
-        <div><b>${S.fish || 0}</b><small>小魚乾</small></div>
-        <div><b>${known}${total ? '<span style="font-size:12px">/' + total + '</span>' : ''}</b><small>學會的字</small></div>
-        <div><b>${streak}</b><small>連續天數</small></div>
-      </div><p class="sub">上次備份 ${when(b.at)}・網站版本 v${esc(b.ver || '')}</p></div>
-
-      <div class="card item"><div class="sec">最近 14 天（有練 ${active} 天）</div>
-        <div class="days">${dayCells}</div>
-        <p class="sub">深粉紅＝有練、數字是那天答了幾題；淺粉紅＝從單字紀錄推估有練（11/29 之前沒有逐日紀錄）。</p></div>
-
-      ${UNITS ? unitHtml : '<p class="empty">單元資料載入中⋯</p>'}
-
-      <div class="card item"><div class="sec">錯題本</div><div class="stat">
-        <div><b>${due.length}</b><small>現在該複習</small></div>
-        <div><b>${weak.length}</b><small>還在練習</small></div>
-        <div><b style="color:#2E7D5B">${good.length}</b><small>已經很熟</small></div>
-      </div></div>
-
-      <div class="card item"><div class="sec">最常錯的字</div>
-        ${worst.length ? worst.map(f => { const x = W[f], w = wordInfo[f]; return `<div class="miss-row"><span><b>${esc(w.en)}</b> <small>${esc(w.zh)}</small></span><em>${[x.miss ? '錯 ' + x.miss : '', x.unsure ? '還不熟 ' + x.unsure : ''].filter(Boolean).join('・')}</em></div>`; }).join('') : '<p class="empty">還沒有答錯過的字。</p>'}</div>
-
-      <div class="card item"><div class="sec">兌換過的兌換券（${red.length}）</div>
-        ${red.length ? red.map(r => `<div class="item-top"><img src="img/reward/${esc(r.img || 'wish')}.webp" alt=""><span><b>${esc(r.name)}</b><small>${esc(r.date)}・用了 ${r.cost} 隻</small></span></div>`).join('') : '<p class="empty">還沒有兌換過。</p>'}</div>`;
+      <div class="card item">
+        <div class="kpis">
+          <div><b>${S.fish || 0}</b><small>小魚乾</small></div>
+          <div><b>${known}${total ? '<span>/' + total + '</span>' : ''}</b><small>學會的字</small></div>
+          <div><b>${streak}</b><small>連續天數</small></div>
+          <div><b>${due.length}</b><small>現在該複習</small></div>
+          <div><b>${weak.length}</b><small>還在練習</small></div>
+          <div class="good"><b>${good.length}</b><small>已經很熟</small></div>
+        </div>
+        <p class="sub">上次備份 ${when(b.at)}・網站版本 v${esc(b.ver || '')}・「現在該複習／還在練習／已經很熟」跟 Lara 錯題本的三格一樣</p>
+      </div>
+      <div class="grid2">
+        <div class="col">${UNITS ? unitHtml : '<p class="empty">單元資料載入中⋯</p>'}</div>
+        <div class="col side">
+          <div class="card item"><div class="sec">最近 14 天（有練 ${active} 天）</div>
+            <div class="days">${dayCells}</div>
+            <p class="sub">深粉紅＝有練、數字是那天答了幾題；淺粉紅＝從單字紀錄推估有練（11/29 之前沒有逐日紀錄）。</p></div>
+          <div class="card item"><div class="sec">兌換過的兌換券（${red.length}）</div>
+            ${red.length ? red.map(r => `<div class="item-top"><img src="img/reward/${esc(r.img || 'wish')}.webp" alt=""><span><b>${esc(r.name)}</b><small>${esc(r.date)}・用了 ${r.cost} 隻</small></span></div>`).join('') : '<p class="empty">還沒有兌換過。</p>'}</div>
+          <div class="card item"><div class="sec">最常錯的字</div>
+            ${worst.length ? worst.map(f => { const x = W[f], w = wordInfo[f]; return `<div class="miss-row"><span><b>${esc(w.en)}</b> <small>${esc(w.zh)}</small></span><em>${[x.miss ? '錯 ' + x.miss : '', x.unsure ? '還不熟 ' + x.unsure : ''].filter(Boolean).join('・')}</em></div>`; }).join('') : '<p class="empty">還沒有答錯過的字。</p>'}</div>
+        </div>
+      </div>`;
   }
   const draft = {}; // 打到一半的價格和留言，重畫時保留
 
   // 本機預覽（只在 localhost／127.0.0.1 加 ?preview）：不登入，用這台電腦瀏覽器裡的進度畫「Lara 的進度」，給自我檢查用
   if (/[?&]preview/.test(location.search) && /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
-    const show = () => { root.innerHTML = '<h1>進度預覽（本機）</h1>' + progressHtml({ data: localStorage.getItem('lara-english-v1') || '{}', at: Date.now(), ver: 'local' }); };
-    show(); fetch('data/units.json?' + Date.now()).then(r => r.json()).then(u => { UNITS = u; show(); });
+    const t = Date.now();
+    data = { fam: { members: ['previewPhone01'] }, reqs: [], backup: { data: localStorage.getItem('lara-english-v1') || '{}', at: t, ver: 'local' },
+      wishes: [{ id: 'p1', name: '（預覽）想吃的甜點', cost: 300, status: 'pending', at: t }, { id: 'p2', name: '（預覽）手搖飲一杯', cost: 300, status: 'ok', note: '只能微冰', at: t }, { id: 'p3', name: '（預覽）日本五天旅遊', cost: 2000, status: 'no', note: '哈哈哈', at: t }] };
+    window.__preview = true; draw();
     return;
   }
   auth.onAuthStateChanged(u => {
@@ -190,35 +210,35 @@
     skipped = false;
     const members = data.fam.members || [];
     const reqs = data.reqs.filter(r => !members.includes(r.id));
+    if (window.__preview) document.title = '後台預覽（本機）';
     const pend = data.wishes.filter(w => w.status === 'pending'), done = data.wishes.filter(w => w.status !== 'pending');
     const b = data.backup;
     root.innerHTML = `
-      <div class="row" style="justify-content:space-between"><h1>Lara 許願審核</h1><button class="btn soft small" id="out">登出</button></div>
+      <div class="head"><h1>Lara 許願審核${window.__preview ? '（本機預覽）' : ''}</h1><button class="btn soft small" id="out">登出</button></div>
       <p id="msg"></p>
 
       ${reqs.length ? `<h2>有新的手機想連線</h2>
         <p class="sub">確定是 Lara 的手機（看時間跟她剛打開網站的時間對不對得上）再按允許。不認得的就按不允許。</p>
-        ${reqs.map(r => `<div class="card item"><div class="item-top"><span><b>${esc(r.device || '手機')}</b><small>${when(r.at)} 送出要求</small></span></div>
-          <div class="btns"><button class="btn no small" data-deny="${r.id}">不允許</button><button class="btn small" data-allow="${r.id}">允許</button></div></div>`).join('')}` : ''}
+        <div class="cards">${reqs.map(r => `<div class="card item"><div class="item-top"><span><b>${esc(r.device || '手機')}</b><small>${when(r.at)} 送出要求</small></span></div>
+          <div class="btns"><button class="btn no small" data-deny="${r.id}">不允許</button><button class="btn small" data-allow="${r.id}">允許</button></div></div>`).join('')}</div>` : ''}
 
-      <h2>等妳審核的願望（${pend.length}）</h2>
-      ${pend.length ? pend.map(w => `<div class="card item">
+      <div class="sec-h"><h2>等妳審核的願望（${pend.length}）</h2>${pend.length ? '' : '<p class="sub">現在沒有新的願望。</p>'}</div>
+      ${pend.length ? `<div class="cards">${pend.map(w => `<div class="card item">
         <div class="item-top"><img src="img/reward/wish.webp" alt=""><span><b>${esc(w.name)}</b><small>${when(w.at)}・Lara 選的價格：${w.cost} 隻</small></span><span class="tag wait">審核中</span></div>
         <div class="row"><label>價格</label><input class="field" type="number" inputmode="numeric" min="1" id="c-${w.id}" value="${esc(draft['c-' + w.id] != null ? draft['c-' + w.id] : w.cost)}"><label>隻</label></div>
         <input class="field" id="n-${w.id}" maxlength="40" placeholder="想跟 Lara 說的話（可以不填）" value="${esc(draft['n-' + w.id] || '')}">
         <div class="btns"><button class="btn no small" data-no="${w.id}">不通過</button><button class="btn small" data-ok="${w.id}">通過</button></div>
-      </div>`).join('') : '<p class="empty">現在沒有新的願望。</p>'}
+      </div>`).join('')}</div>` : ''}
 
       <h2>Lara 的進度（雲端備份）</h2>
       ${b ? progressHtml(b) : '<p class="empty">還沒有備份。Lara 的手機連上後會自動備份。</p>'}
 
-      ${done.length ? `<h2>審核過的願望</h2>
-        ${done.map(w => `<div class="card item"><div class="item-top"><img src="img/reward/wish.webp" alt=""><span><b>${esc(w.name)}</b><small>${w.status === 'ok' ? w.cost + ' 隻' : ''}${w.note ? '・你說：' + esc(w.note) : ''}${w.redeemedAt ? '・' + when(w.redeemedAt) + ' 兌換了' : ''}</small></span>
-          <span class="tag ${w.status === 'ok' ? 'ok' : 'no'}">${w.redeemedAt ? '已兌換' : w.status === 'ok' ? '通過' : '不通過'}</span></div>
-          <div class="btns"><button class="btn soft small" data-del="${w.id}">從清單刪掉</button></div></div>`).join('')}` : ''}
+      ${done.length ? `<h2>審核過的願望（${done.length}）</h2>
+        <div class="cards">${done.map(w => `<div class="card item"><div class="item-top"><img src="img/reward/wish.webp" alt=""><span><b>${esc(w.name)}</b><small>${w.status === 'ok' ? w.cost + ' 隻' : ''}${w.note ? (w.status === 'ok' ? '・' : '') + '你說：' + esc(w.note) : ''}${w.redeemedAt ? '・' + when(w.redeemedAt) + ' 兌換了' : ''}</small></span>
+          <span class="tag ${w.status === 'ok' ? 'ok' : 'no'}">${w.redeemedAt ? '已兌換' : w.status === 'ok' ? '通過' : '不通過'}</span><button class="link-del" data-del="${w.id}">刪掉</button></div></div>`).join('')}</div>` : ''}
 
       <h2>已連線的手機（${members.length}）</h2>
-      ${members.length ? members.map((m, i) => `<div class="card item"><div class="item-top"><span><b>手機 ${i + 1}</b><small>${esc(m.slice(0, 8))}⋯</small></span><button class="btn soft small" data-kick="${m}">移除</button></div></div>`).join('') : '<p class="empty">還沒有。Lara 用手機打開網站後，這裡上面會出現連線要求。</p>'}
+      ${members.length ? `<div class="cards">${members.map((m, i) => `<div class="card item"><div class="item-top"><span><b>手機 ${i + 1}</b><small>${esc(m.slice(0, 8))}⋯</small></span><button class="btn soft small" data-kick="${m}">移除</button></div></div>`).join('')}</div>` : '<p class="empty">還沒有。Lara 用手機打開網站後，這裡上面會出現連線要求。</p>'}
     `;
     bind();
   }
