@@ -2102,5 +2102,637 @@
 "5-11-20-handicrafts": {
 "kk": "[ˋhændɪˏkræfts]",
 "src": "book"
+},
+"2-1-01-hamburger": {
+"kk": "[ˋhæmˏbɝgɚ]",
+"src": "book"
+},
+"2-1-02-straw": {
+"kk": "[strɔ]",
+"src": "book"
+},
+"2-1-03-tray": {
+"kk": "[tre]",
+"src": "book"
+},
+"2-1-04-french-fries": {
+"kk": "[frɛntʃ] [fraɪz]",
+"src": "book"
+},
+"2-1-05-paper-napkin": {
+"kk": "[ˋpepɚ] [ˋnæpkɪn]",
+"src": "book"
+},
+"2-1-06-soda-fountain": {
+"kk": "[ˋsodə] [ˋfaʊntn̩]",
+"src": "book"
+},
+"2-1-07-booth": {
+"kk": "[buθ]",
+"src": "book"
+},
+"2-1-08-food-warmer": {
+"kk": "[fud] [ˋwɔrmɚ]",
+"src": "book"
+},
+"2-1-09-deep-fryer": {
+"kk": "[dip] [ˋfraɪɚ]",
+"src": "book"
+},
+"2-1-10-bacon-hamburger": {
+"kk": "[ˋbekən] [ˋhæmˏbɝgɚ]",
+"src": "book"
+},
+"2-1-11-fish-burger": {
+"kk": "[fɪʃ] [ˋbɝgɚ]",
+"src": "book"
+},
+"2-1-12-barbecue-chicken-burger": {
+"kk": "[ˋbɑrbɪˏkju] [ˋtʃɪkn̩] [ˋbɝgɚ]",
+"src": "book"
+},
+"2-1-13-sub-sandwich": {
+"kk": "[sʌb] [ˋsændˏwɪtʃ]",
+"src": "book"
+},
+"2-1-14-chicken-nuggets": {
+"kk": "[ˋtʃɪkn̩] [ˋnʌgɪts]",
+"src": "book"
+},
+"2-1-15-hot-wings": {
+"kk": "[hɑt] [wɪŋz]",
+"src": "book"
+},
+"2-1-16-grilled-chicken": {
+"kk": "[grɪld] [ˋtʃɪkn̩]",
+"src": "book"
+},
+"2-1-17-popcorn-chicken": {
+"kk": "[ˋpɑpˏkɔrn] [ˋtʃɪkn̩]",
+"src": "book"
+},
+"2-1-18-onion-rings": {
+"kk": "[ˋʌnjən] [rɪŋz]",
+"src": "book"
+},
+"2-1-19-hash-browns": {
+"kk": "[hæʃ] [braʊnz]",
+"src": "book"
+},
+"2-1-20-mashed-potatoes": {
+"kk": "[mæʃt] [pəˋtetoz]",
+"src": "book"
+},
+"2-1-21-hard-shell-taco": {
+"kk": "[ˋhɑrdˏʃɛl] [ˋtɑko]",
+"src": "book"
+},
+"2-1-22-soft-shell-taco": {
+"kk": "[ˋsɔftˏʃɛl] [ˋtɑko]",
+"src": "book"
+},
+"2-1-23-taco-bowl": {
+"kk": "[ˋtɑko] [bol]",
+"src": "book"
+},
+"2-1-24-tortilla": {
+"kk": "[tɔrˋtijə]",
+"src": "book"
+},
+"2-1-25-burrito": {
+"kk": "[bəˋrito]",
+"src": "book"
+},
+"2-1-26-quesadilla": {
+"kk": "[ˏkesəˋdiə]",
+"src": "book"
+},
+"2-1-27-guacamole": {
+"kk": "[ˏgwɑkəˋmolɪ]",
+"src": "book"
+},
+"2-1-28-sour-cream": {
+"kk": "[saʊr] [krim]",
+"src": "book"
+},
+"2-1-29-salsa": {
+"kk": "[ˋsɑlsə]",
+"src": "book"
+},
+"2-1-30-tortilla-chips": {
+"kk": "[tɔrˋtijə] [tʃɪps]",
+"src": "book"
+},
+"2-1-31-refried-beans": {
+"kk": "[riˋfraɪd] [binz]",
+"src": "book"
+},
+"2-1-32-fajitas": {
+"kk": "[fəˋhitəz]",
+"src": "book"
+},
+"2-1-33-tamale": {
+"kk": "[təˋmɑlɪ]",
+"src": "book"
+},
+"2-1-34-chimichanga": {
+"kk": "[ˏtʃɪmɪˋtʃɑŋgə]",
+"src": "book"
+},
+"2-2-01-congee": {
+"kk": "[ˋkɑndʒi]",
+"src": "book"
+},
+"2-2-02-fried-egg-with-scallion": {
+"kk": "[fraɪd] [ɛg] [wɪθ] [ˋskæljən]",
+"src": "book"
+},
+"2-2-03-dried-radish": {
+"kk": "[draɪd] [ˋrædɪʃ]",
+"src": "book"
+},
+"2-2-04-fermented-bean-curd": {
+"kk": "[fɚˋmɛntɪd] [bin] [kɝd]",
+"src": "book"
+},
+"2-2-05-seitan": {
+"kk": "[ˋseˏtæn]",
+"src": "book"
+},
+"2-2-06-salted-duck-egg": {
+"kk": "[ˋsɔltɪd] [dʌk] [ɛg]",
+"src": "book"
+},
+"2-2-07-pork-floss": {
+"kk": "[pork] [flɔs]",
+"src": "book"
+},
+"2-2-08-rice-peanut-milk": {
+"kk": "[raɪs] [ˋpiˏnʌt] [mɪlk]",
+"src": "book"
+},
+"2-2-09-soy-milk": {
+"kk": "[sɔɪ] [mɪlk]",
+"src": "book"
+},
+"2-2-10-radish-cake": {
+"kk": "[ˋrædɪʃ] [kek]",
+"src": "book"
+},
+"2-2-11-fried-leek-dumpling": {
+"kk": "[fraɪd] [lik] [ˋdʌmplɪŋ]",
+"src": "book"
+},
+"2-2-12-salty-soy-milk": {
+"kk": "[ˋsɔltɪ] [sɔɪ] [mɪlk]",
+"src": "book"
+},
+"2-2-13-clay-oven-roll": {
+"kk": "[kle] [ˋʌvən] [rol]",
+"src": "book"
+},
+"2-2-14-egg-pancake-roll": {
+"kk": "[ɛg] [ˋpænˏkek] [rol]",
+"src": "book"
+},
+"2-2-15-steamed-stuffed-bun": {
+"kk": "[stimd] [stʌft] [bʌn]",
+"src": "book"
+},
+"2-2-16-rice-roll": {
+"kk": "[raɪs] [rol]",
+"src": "book"
+},
+"2-2-17-steamed-bun": {
+"kk": "[stimd] [bʌn]",
+"src": "book"
+},
+"2-2-18-fried-breadstick": {
+"kk": "[fraɪd] [ˋbrɛdˏstɪk]",
+"src": "book"
+},
+"2-2-19-butter": {
+"kk": "[ˋbʌtɚ]",
+"src": "book"
+},
+"2-2-20-peanut-butter": {
+"kk": "[ˋpiˏnʌt] [ˋbʌtɚ]",
+"src": "book"
+},
+"2-2-21-jam": {
+"kk": "[dʒæm]",
+"src": "book"
+},
+"2-2-22-chocolate-spread": {
+"kk": "[ˋtʃɑklɪt] [sprɛd]",
+"src": "book"
+},
+"2-2-23-cream-cheese": {
+"kk": "[krim] [tʃiz]",
+"src": "book"
+},
+"2-2-24-frittata": {
+"kk": "[friˋtɑtə]",
+"src": "book"
+},
+"2-2-25-tater-tots": {
+"kk": "[ˋtetɚ ˋtɑts]",
+"src": "book"
+},
+"2-2-26-cornflakes": {
+"kk": "[ˋkɔrnˏfleks]",
+"src": "book"
+},
+"2-2-27-espresso": {
+"kk": "[ɛˋsprɛso]",
+"src": "book"
+},
+"2-2-28-whole-milk": {
+"kk": "[hol] [mɪlk]",
+"src": "book"
+},
+"2-2-29-low-fat-milk": {
+"kk": "[ˏloˋfæt]",
+"src": "book"
+},
+"2-2-30-nonfat-milk-skim-milk": {
+"kk": "[ˋnɑnˋfæt] [skɪm]",
+"src": "book"
+},
+"2-2-31-panini": {
+"kk": "[pəˋnini]",
+"src": "book"
+},
+"2-2-32-home-fries": {
+"kk": "[hom] [fraɪz]",
+"src": "book"
+},
+"2-2-33-english-breakfast": {
+"kk": "[ˋɪŋglɪʃ] [ˋbrɛkfəst]",
+"src": "book"
+},
+"2-2-34-baked-beans": {
+"kk": "[bekt] [binz]",
+"src": "book"
+},
+"2-2-35-bacon": {
+"kk": "[ˋbekən]",
+"src": "book"
+},
+"2-2-36-mushroom": {
+"kk": "[ˋmʌʃˏrum]",
+"src": "book"
+},
+"2-2-37-sausage": {
+"kk": "[ˋsɔsɪdʒ]",
+"src": "book"
+},
+"2-2-38-whole-wheat-toast": {
+"kk": "[hol] [hwit] [tost]",
+"src": "book"
+},
+"2-3-01-greek-yogurt": {
+"kk": "[grik] [ˋjogɚt]",
+"src": "book"
+},
+"2-3-02-avocado-toast-with-smoked-salmon": {
+"kk": "[ˏɑvəˋkɑdo] [tost] [wɪθ] [smokt] [ˋsæmən]",
+"src": "book"
+},
+"2-3-03-cinnamon-roll": {
+"kk": "[ˋsɪnəmən] [rol]",
+"src": "book"
+},
+"2-3-04-eggs-benedict": {
+"kk": "[ɛgz] [ˋbɛnəˏdɪkt]",
+"src": "book"
+},
+"2-3-05-blt": {
+"kk": "[ˏbiɛlˋti]",
+"src": "book"
+},
+"2-3-06-potato-pancake": {
+"kk": "[pəˋteto] [ˋpænˏkek]",
+"src": "book"
+},
+"2-3-07-muffin": {
+"kk": "[ˋmʌfɪn]",
+"src": "book"
+},
+"2-3-08-oatmeal": {
+"kk": "[ˋotˏmil]",
+"src": "book"
+},
+"2-3-09-english-muffin": {
+"kk": "[ˋɪŋglɪʃ] [ˋmʌfɪn]",
+"src": "book"
+},
+"2-3-10-cooked-breakfast": {
+"kk": "[kʊkt] [ˋbrɛkfəst]",
+"src": "book"
+},
+"2-3-11-pancake-with-maple-syrup": {
+"kk": "[ˋpænˏkek] [wɪθ] [ˋmepl̩] [ˋsɪrəp]",
+"src": "book"
+},
+"2-3-12-french-toast": {
+"kk": "[frɛntʃ] [tost]",
+"src": "book"
+},
+"2-3-13-waffle": {
+"kk": "[ˋwɑfl̩]",
+"src": "book"
+},
+"2-3-14-croissant": {
+"kk": "[krəˋsɑnt]",
+"src": "book"
+},
+"2-3-15-divorced-eggs": {
+"kk": "[dəˋvorst] [ɛgz]",
+"src": "book"
+},
+"2-3-16-hard-boiled-egg": {
+"kk": "[ˋhɑrdˋbɔɪld] [ɛg]",
+"src": "book"
+},
+"2-3-17-soft-boiled-egg": {
+"kk": "[ˋsɔftˋbɔɪld]",
+"src": "book"
+},
+"2-3-18-poached-egg": {
+"kk": "[potʃt]",
+"src": "book"
+},
+"2-3-19-sunny-side-up-egg": {
+"kk": "[ˋsʌnɪˋsaɪd] [ʌp]",
+"src": "book"
+},
+"2-3-20-over-easy-egg-runny-egg": {
+"kk": "[ˋovɚˏizɪ] [ˋrʌnɪ]",
+"src": "book"
+},
+"2-3-21-over-medium-egg": {
+"kk": "[ˋovɚˏmidɪəm]",
+"src": "book"
+},
+"2-3-22-over-hard-egg": {
+"kk": "[ˋovɚˏhɑrd]",
+"src": "book"
+},
+"2-3-23-hard-scrambled-eggs": {
+"kk": "[ˋhɑrdˋskræmbl̩d] [ɛgz]",
+"src": "book"
+},
+"2-3-24-soft-scrambled-eggs": {
+"kk": "[ˋsɔftˋskræmbl̩d]",
+"src": "book"
+},
+"2-3-25-omelet": {
+"kk": "[ˋɑmlɪt]",
+"src": "book"
+},
+"2-3-26-rye-bread": {
+"kk": "[raɪ] [brɛd]",
+"src": "book"
+},
+"2-3-27-white-bread": {
+"kk": "[hwaɪt] [brɛd]",
+"src": "book"
+},
+"2-3-28-sourdough-bread": {
+"kk": "[ˋsaʊrˏdo] [brɛd]",
+"src": "book"
+},
+"2-4-01-ham": {
+"kk": "[hæm]",
+"src": "book"
+},
+"2-4-02-lettuce": {
+"kk": "[ˋlɛtɪs]",
+"src": "book"
+},
+"2-4-03-whole-wheat-roll": {
+"kk": "[hol] [hwit] [rol]",
+"src": "book"
+},
+"2-4-04-turkey": {
+"kk": "[ˋtɝkɪ]",
+"src": "book"
+},
+"2-4-05-salami": {
+"kk": "[səˋlɑmɪ]",
+"src": "book"
+},
+"2-4-06-red-onion": {
+"kk": "[rɛd] [ˋʌnjən]",
+"src": "book"
+},
+"2-4-07-mozzarella": {
+"kk": "[ˏmɑtsəˋrɛlə]",
+"src": "book"
+},
+"2-4-08-pumpernickel": {
+"kk": "[ˋpʌmpɚˏnɪkl̩]",
+"src": "book"
+},
+"2-4-09-ciabatta": {
+"kk": "[tʃɪəˋbɑtə]",
+"src": "book"
+},
+"2-4-10-italian-white": {
+"kk": "[ɪˋtæljən] [hwaɪt]",
+"src": "book"
+},
+"2-4-11-flatbread": {
+"kk": "[ˋflætˏbrɛd]",
+"src": "book"
+},
+"2-4-12-honey-oat": {
+"kk": "[ˋhʌnɪ] [ot]",
+"src": "book"
+},
+"2-4-13-roast-beef": {
+"kk": "[rost] [bif]",
+"src": "book"
+},
+"2-4-14-barbecue-rib": {
+"kk": "[ˋbɑrbɪˏkju] [rɪb]",
+"src": "book"
+},
+"2-4-15-italian-meatballs": {
+"kk": "[ɪˋtæljən] [ˋmitˏbɔlz]",
+"src": "book"
+},
+"2-4-16-cucumber": {
+"kk": "[ˋkjuˏkʌmbɚ]",
+"src": "book"
+},
+"2-4-17-pickle": {
+"kk": "[ˋpɪkl̩]",
+"src": "book"
+},
+"2-4-18-black-olive": {
+"kk": "[blæk] [ˋɑlɪv]",
+"src": "book"
+},
+"2-4-19-green-pepper": {
+"kk": "[grin] [ˋpɛpɚ]",
+"src": "book"
+},
+"2-4-20-cheddar": {
+"kk": "[ˋtʃɛdɚ]",
+"src": "book"
+},
+"2-4-21-swiss": {
+"kk": "[swɪs]",
+"src": "book"
+},
+"2-4-22-pepper-jack": {
+"kk": "[ˋpɛpɚ] [dʒæk]",
+"src": "book"
+},
+"2-4-23-gouda": {
+"kk": "[ˋgudə]",
+"src": "book"
+},
+"2-4-24-mayonnaise": {
+"kk": "[ˋmeəˏnez]",
+"src": "book"
+},
+"2-4-25-sweet-onion": {
+"kk": "[swit] [ˋʌnjən]",
+"src": "book"
+},
+"2-4-26-mustard": {
+"kk": "[ˋmʌstɚd]",
+"src": "book"
+},
+"2-4-27-oil-and-vinegar": {
+"kk": "[ɔɪl] [ˋvɪnɪgɚ]",
+"src": "book"
+},
+"d-36-starve": {
+"kk": "[stɑrv]",
+"src": "book"
+},
+"d-37-toast": {
+"kk": "[tost]",
+"src": "book"
+},
+"d-38-side": {
+"kk": "[saɪd]",
+"src": "book"
+},
+"d-39-cashier": {
+"kk": "[kæˋʃɪr]",
+"src": "book"
+},
+"2-5-01-fruit-tart": {
+"kk": "[frut] [tɑrt]",
+"src": "book"
+},
+"2-5-02-deviled-egg": {
+"kk": "[ˋdɛvl̩d] [ɛg]",
+"src": "book"
+},
+"2-5-03-egg-salad-and-watercress-sandwich": {
+"kk": "[ɛg] [ˋsæləd] [ænd] [ˋwɔtɚˏkrɛs] [ˋsændˏwɪtʃ]",
+"src": "book"
+},
+"2-5-04-crumpet": {
+"kk": "[ˋkrʌmpɪt]",
+"src": "book"
+},
+"2-5-05-scotch-quail-egg": {
+"kk": "[skɑtʃ] [kwel] [ɛg]",
+"src": "book"
+},
+"2-5-06-cucumber-sandwich": {
+"kk": "[ˋkjuˏkʌmbɚ] [ˋsændˏwɪtʃ]",
+"src": "book"
+},
+"2-5-07-three-tier-cake-stand": {
+"kk": "[ˋθriˏtɪr] [kek] [stænd]",
+"src": "book"
+},
+"2-5-08-new-york-style-cheesecake": {
+"kk": "[ˋnuˏjɔrkˋstaɪl] [ˋtʃizˏkek]",
+"src": "book"
+},
+"2-5-09-madeleine": {
+"kk": "[ˏmædəˋlaɪn]",
+"src": "book"
+},
+"2-5-10-battenberg-cake": {
+"kk": "[ˋbætn̩ˏbɝg] [kek]",
+"src": "book"
+},
+"2-5-11-scone": {
+"kk": "[skon]",
+"src": "book"
+},
+"2-5-12-petit-four": {
+"kk": "[ˏpɛtɪˋfɔr]",
+"src": "book"
+},
+"2-5-13-cotton-cheesecake": {
+"kk": "[ˋkɑtn̩] [ˋtʃizˏkek]",
+"src": "book"
+},
+"2-5-14-cupcake": {
+"kk": "[ˋkʌpˏkek]",
+"src": "book"
+},
+"2-5-15-chocolate-mousse": {
+"kk": "[ˋtʃɑklɪt] [mus]",
+"src": "book"
+},
+"2-5-16-profiterole": {
+"kk": "[prəˋfɪtəˏrol]",
+"src": "book"
+},
+"2-5-17-raspberry-tea": {
+"kk": "[ˋræzˏbɛrɪ] [ti]",
+"src": "book"
+},
+"2-5-18-chamomile-tea": {
+"kk": "[ˋkæməˏmaɪl] [ti]",
+"src": "book"
+},
+"2-5-19-ceylon-black-tea": {
+"kk": "[sɪˋlɑn] [blæk] [ti]",
+"src": "book"
+},
+"2-5-20-tea-caddy": {
+"kk": "[ti] [ˋkædɪ]",
+"src": "book"
+},
+"2-5-21-earl-grey-tea": {
+"kk": "[ɝl] [gre] [ti]",
+"src": "book"
+},
+"2-5-22-fruit-tea": {
+"kk": "[frut] [ti]",
+"src": "book"
+},
+"2-5-23-quiche": {
+"kk": "[kiʃ]",
+"src": "book"
+},
+"2-5-24-sponge-cake": {
+"kk": "[spʌndʒ] [kek]",
+"src": "book"
+},
+"2-5-25-peppermint-tea": {
+"kk": "[ˋpɛpɚˏmɪnt] [ti]",
+"src": "book"
+},
+"2-5-26-darjeeling-tea": {
+"kk": "[dɑrˋdʒilɪŋ] [ti]",
+"src": "book"
+},
+"2-5-27-assam-milk-tea": {
+"kk": "[əˋsæm] [mɪlk] [ti]",
+"src": "book"
 }
 }

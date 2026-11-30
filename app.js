@@ -3,7 +3,7 @@
   'use strict';
   const KEY = 'lara-english-v1';
   // 網站版本：每次更新要同時改這裡和 version.json（數字一樣），手機才會自動換新版
-  const APP_VERSION = 50;
+  const APP_VERSION = 51;
   const DAY = 86400000;
   const INTERVAL = [0, 1, 2, 4, 7, 15]; // 答對後隔幾天再出現（依熟練程度）
   const ROUND = 10;
@@ -110,9 +110,10 @@
   function unitOf(id) { return UNITS.find(u => u.id === id); }
   function knownCount(u) { return u.words.filter(w => S.words[w.f] && S.words[w.f].known).length; }
   function unitDone(u) { return knownCount(u) === u.words.length; }
-  // 章節：照書本的章（第 1 章餐廳美食、第 5 章觀光旅遊）；units.json 每個單元有 ch
+  // 章節：照書本的章（第 1 章餐廳美食、第 2 章速食簡餐、第 5 章觀光旅遊）；units.json 每個單元有 ch
   const CHAPTERS = [
     { no: 1, zh: '餐廳美食', talk: '在餐廳說說看' },
+    { no: 2, zh: '速食簡餐', talk: '點餐時說說看' },
     { no: 5, zh: '觀光旅遊', talk: '旅行時說說看' }
   ];
   function chOf(u) { return u.ch || 1; }
@@ -843,9 +844,11 @@
       }
       return `<div class="line ${me(l.who) ? 'me' : ''}"><span class="line-top"><span class="who">${esc(l.who)}</span><button class="play-pill" data-line="${k}" data-own-sound>播放</button></span><span class="e">${e}</span><span class="z">${esc(l.zh)}</span></div>`;
     }
+    let shown = false;
     function show() {
       const done = cur >= blanks.length;
       const chips = shuffle(blanks.map(k => d.lines[k].blank));
+      const keepY = shown ? window.scrollY : 0; // 選完字重畫時留在原位，不要跳回最上面（Alex 2026-11-30）
       render(`
         ${topBar('情境對話', `${Math.min(cur, blanks.length)} / ${blanks.length}`, '#unit/' + u.id)}
         <div><h2 style="font-size:20px;font-weight:900">${esc(d.title)}</h2><p class="muted" style="font-size:13px">${esc(d.titleZh || '')}・點「播放」聽整句，點單字看意思</p></div>
@@ -854,6 +857,17 @@
         ${done ? `<button class="btn" id="fin" style="width:100%">完成</button>` : `<p style="font-size:13px;font-weight:800;margin-bottom:8px">第 ${cur + 1} 個空格要填哪個字？</p><div class="chips">${chips.map(c => `<button class="chip ${Object.values(filled).includes(c) ? 'used' : ''}" data-c="${esc(c)}">${esc(c)}</button>`).join('')}</div>`}
         </div>
       `, null, true);
+      if (shown) {
+        window.scrollTo(0, keepY);
+        // 下一個空格被下面的選字區擋住的話，往下捲到看得到
+        const nextLine = !done && view.querySelectorAll('.dlg .line')[blanks[cur]];
+        const bar = view.querySelector('.dlg + div');
+        if (nextLine && bar) {
+          const over = nextLine.getBoundingClientRect().bottom - bar.getBoundingClientRect().top + 12;
+          if (over > 0) window.scrollBy({ top: over, behavior: 'smooth' });
+        }
+      }
+      shown = true;
       bindBack();
       view.querySelectorAll('[data-line]').forEach(b => b.onclick = () => say(d.lines[+b.dataset.line].en, false, true));
       bindTapWords();
@@ -1325,6 +1339,15 @@
   // ---------- 更新日誌 ----------
   // 每次更新網站，在最上面加一筆（id 要比上一筆大），用白話寫給 Lara 看
   const CHANGELOG = [
+    { id: 23, date: '11/30', items: [
+      '新的一章來了：第 2 章「速食簡餐」！速食店、台式早餐、早午餐、三明治店、下午茶，一共 158 個字，每個字都有新的圖、例句和發音。',
+      '到「單元」上面點「第 2 章」就能切換，排在第 1 章和第 5 章中間。',
+      '有一段新的情境對話：在三明治店點餐，會學到 starve、toast、side、cashier。',
+      '蛋的煮法一次學齊：太陽蛋、半熟荷包蛋、全熟水煮蛋、溏心蛋、水波蛋、炒蛋……下次點早午餐就不怕看不懂菜單了。',
+      '單字圖重新整理過：之前有些圖邊邊被切掉一角，或旁邊多出一小塊別的東西，現在都修好了，每張圖都是完整的。',
+      '情境對話選完單字後，畫面不會再跳回最上面了，會停在妳正在看的地方。',
+      '發音全部換成新的聲音了！唸得更自然，像 seitan、dried radish 這些以前怪怪的字，現在都唸得清楚。'
+    ] },
     { id: 22, date: '11/29', items: [
       '兌換券蓋章了！兌換成功的時候，兌換券上會「啪」一聲蓋上「已兌換」的印章和日期。',
       '「我兌換過的」每一張右邊也都有一個小小的「已兌換」章，點開來看也看得到印章。'

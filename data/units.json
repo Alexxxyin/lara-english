@@ -1646,6 +1646,1002 @@
   "ch": 1
  },
  {
+  "id": "2-1",
+  "zh": "速食店",
+  "en": "At a Fast Food Restaurant",
+  "ch": 2,
+  "words": [
+   {
+    "f": "2-1-01-hamburger",
+    "en": "hamburger",
+    "zh": "漢堡",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-02-straw",
+    "en": "straw",
+    "zh": "吸管",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-03-tray",
+    "en": "tray",
+    "zh": "托盤",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-04-french-fries",
+    "en": "french fries",
+    "zh": "薯條",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-05-paper-napkin",
+    "en": "paper napkin",
+    "zh": "紙巾",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-06-soda-fountain",
+    "en": "soda fountain",
+    "zh": "汽水機",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-07-booth",
+    "en": "booth",
+    "zh": "（餐廳隔開的）座位、雅座",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-08-food-warmer",
+    "en": "food warmer",
+    "zh": "食物保溫櫃",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-09-deep-fryer",
+    "en": "deep fryer",
+    "zh": "油炸鍋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-10-bacon-hamburger",
+    "en": "bacon hamburger",
+    "zh": "培根堡",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-11-fish-burger",
+    "en": "fish burger",
+    "zh": "魚堡",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-12-barbecue-chicken-burger",
+    "en": "barbecue chicken burger",
+    "zh": "BBQ 烤雞起司堡",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-13-sub-sandwich",
+    "en": "sub sandwich",
+    "zh": "潛艇堡三明治（可簡稱為 submarine）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-14-chicken-nuggets",
+    "en": "chicken nuggets",
+    "zh": "雞塊",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-15-hot-wings",
+    "en": "hot wings",
+    "zh": "辣雞翅",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-16-grilled-chicken",
+    "en": "grilled chicken",
+    "zh": "烤雞",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-17-popcorn-chicken",
+    "en": "popcorn chicken",
+    "zh": "雞米花",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-18-onion-rings",
+    "en": "onion rings",
+    "zh": "洋蔥圈",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-19-hash-browns",
+    "en": "hash browns",
+    "zh": "薯餅",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-20-mashed-potatoes",
+    "en": "mashed potatoes",
+    "zh": "馬鈴薯泥",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-21-hard-shell-taco",
+    "en": "hard-shell taco",
+    "zh": "硬殼塔可",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-22-soft-shell-taco",
+    "en": "soft-shell taco",
+    "zh": "軟殼塔可",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-23-taco-bowl",
+    "en": "taco bowl",
+    "zh": "塔可沙拉",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-24-tortilla",
+    "en": "tortilla",
+    "zh": "墨西哥玉米薄餅",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-25-burrito",
+    "en": "burrito",
+    "zh": "墨西哥捲餅",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-26-quesadilla",
+    "en": "quesadilla",
+    "zh": "墨西哥餡餅",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-27-guacamole",
+    "en": "guacamole",
+    "zh": "酪梨醬",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-28-sour-cream",
+    "en": "sour cream",
+    "zh": "酸奶油",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-29-salsa",
+    "en": "salsa",
+    "zh": "莎莎醬",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-30-tortilla-chips",
+    "en": "tortilla chips",
+    "zh": "墨西哥玉米脆片",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-31-refried-beans",
+    "en": "refried beans",
+    "zh": "豆泥",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-32-fajitas",
+    "en": "fajitas",
+    "zh": "墨西哥烤肉",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-33-tamale",
+    "en": "tamale",
+    "zh": "墨西哥粽（又音譯作「塔馬利」）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-1-34-chimichanga",
+    "en": "chimichanga",
+    "zh": "墨西哥炸捲（又音譯作「恰米強克捲」）",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "2-2",
+  "zh": "早餐饗宴",
+  "en": "Breakfast Treats",
+  "ch": 2,
+  "words": [
+   {
+    "f": "2-2-01-congee",
+    "en": "congee",
+    "zh": "稀飯（亦稱為 rice porridge）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-02-fried-egg-with-scallion",
+    "en": "fried egg with scallion",
+    "zh": "蔥花蛋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-03-dried-radish",
+    "en": "dried radish",
+    "zh": "蘿蔔乾",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-04-fermented-bean-curd",
+    "en": "fermented bean curd",
+    "zh": "豆腐乳",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-05-seitan",
+    "en": "seitan",
+    "zh": "麵筋（亦稱為 wheat meat）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-06-salted-duck-egg",
+    "en": "salted duck egg",
+    "zh": "鹹鴨蛋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-07-pork-floss",
+    "en": "pork floss",
+    "zh": "肉鬆",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-08-rice-peanut-milk",
+    "en": "rice peanut milk",
+    "zh": "米漿",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-09-soy-milk",
+    "en": "soy milk",
+    "zh": "豆漿",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-10-radish-cake",
+    "en": "radish cake",
+    "zh": "蘿蔔糕",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-11-fried-leek-dumpling",
+    "en": "fried leek dumpling",
+    "zh": "韭菜盒",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-12-salty-soy-milk",
+    "en": "salty soy milk",
+    "zh": "鹹豆漿",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-13-clay-oven-roll",
+    "en": "clay oven roll",
+    "zh": "燒餅（亦稱為 sesame flatbread）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-14-egg-pancake-roll",
+    "en": "egg pancake roll",
+    "zh": "蛋餅（亦可音譯稱作 dan bing）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-15-steamed-stuffed-bun",
+    "en": "steamed stuffed bun",
+    "zh": "包子（亦可音譯稱作 baozi 或 bao）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-16-rice-roll",
+    "en": "rice roll",
+    "zh": "飯糰（亦可音譯稱作 fan tuan）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-17-steamed-bun",
+    "en": "steamed bun",
+    "zh": "饅頭",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-18-fried-breadstick",
+    "en": "fried breadstick",
+    "zh": "油條（亦可音譯稱作 you tiao）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-19-butter",
+    "en": "butter",
+    "zh": "奶油",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-20-peanut-butter",
+    "en": "peanut butter",
+    "zh": "花生醬",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-21-jam",
+    "en": "jam",
+    "zh": "果醬",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-22-chocolate-spread",
+    "en": "chocolate spread",
+    "zh": "巧克力醬",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-23-cream-cheese",
+    "en": "cream cheese",
+    "zh": "奶油乳酪",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-24-frittata",
+    "en": "frittata",
+    "zh": "義大利烘蛋、煎蛋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-25-tater-tots",
+    "en": "Tater Tots",
+    "zh": "炸薯球（源自商標名）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-26-cornflakes",
+    "en": "cornflakes",
+    "zh": "玉米片",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-27-espresso",
+    "en": "espresso",
+    "zh": "濃縮咖啡",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-28-whole-milk",
+    "en": "whole milk",
+    "zh": "全脂牛奶",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-29-low-fat-milk",
+    "en": "low-fat milk",
+    "zh": "低脂牛奶",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-30-nonfat-milk-skim-milk",
+    "en": "nonfat milk/skim milk",
+    "zh": "脫脂牛奶",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-31-panini",
+    "en": "panini",
+    "zh": "帕尼尼；義式三明治",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-32-home-fries",
+    "en": "home fries",
+    "zh": "香煎馬鈴薯（亦稱為 fried potatoes）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-33-english-breakfast",
+    "en": "English breakfast",
+    "zh": "英式早餐",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-34-baked-beans",
+    "en": "baked beans",
+    "zh": "焗豆",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-35-bacon",
+    "en": "bacon",
+    "zh": "培根",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-36-mushroom",
+    "en": "mushroom",
+    "zh": "蘑菇",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-37-sausage",
+    "en": "sausage",
+    "zh": "臘腸；香腸",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-2-38-whole-wheat-toast",
+    "en": "whole wheat toast",
+    "zh": "全麥吐司",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "2-3",
+  "zh": "美味早午餐",
+  "en": "Delicious Brunch",
+  "ch": 2,
+  "words": [
+   {
+    "f": "2-3-01-greek-yogurt",
+    "en": "Greek yogurt",
+    "zh": "希臘優格",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-3-02-avocado-toast-with-smoked-salmon",
+    "en": "avocado toast with smoked salmon",
+    "zh": "酪梨吐司佐煙燻鮭魚",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-3-03-cinnamon-roll",
+    "en": "cinnamon roll",
+    "zh": "肉桂捲",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-3-04-eggs-benedict",
+    "en": "eggs Benedict",
+    "zh": "班尼迪克蛋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-3-05-blt",
+    "en": "BLT",
+    "zh": "培根生菜番茄三明治（包含 bacon、lettuce 和 tomato）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-3-06-potato-pancake",
+    "en": "potato pancake",
+    "zh": "馬鈴薯煎餅",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-3-07-muffin",
+    "en": "muffin",
+    "zh": "（美式）馬芬",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-3-08-oatmeal",
+    "en": "oatmeal",
+    "zh": "燕麥粥",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-3-09-english-muffin",
+    "en": "English muffin",
+    "zh": "英式馬芬",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-3-10-cooked-breakfast",
+    "en": "cooked breakfast",
+    "zh": "熟食早餐",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-3-11-pancake-with-maple-syrup",
+    "en": "pancake with maple syrup",
+    "zh": "薄煎餅佐楓糖漿",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-3-12-french-toast",
+    "en": "French toast",
+    "zh": "法式吐司",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-3-13-waffle",
+    "en": "waffle",
+    "zh": "格子鬆餅",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-3-14-croissant",
+    "en": "croissant",
+    "zh": "可頌；牛角麵包",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-3-15-divorced-eggs",
+    "en": "divorced eggs",
+    "zh": "墨西哥式嗆辣離婚蛋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-3-16-hard-boiled-egg",
+    "en": "hard-boiled egg",
+    "zh": "全熟水煮蛋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-3-17-soft-boiled-egg",
+    "en": "soft-boiled egg",
+    "zh": "溏心蛋、半熟水煮蛋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-3-18-poached-egg",
+    "en": "poached egg",
+    "zh": "水波蛋（半熟水煮嫩蛋）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-3-19-sunny-side-up-egg",
+    "en": "sunny-side up egg",
+    "zh": "太陽蛋（只煎單面的荷包蛋）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-3-20-over-easy-egg-runny-egg",
+    "en": "over-easy egg/runny egg",
+    "zh": "雙面煎的半生荷包蛋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-3-21-over-medium-egg",
+    "en": "over-medium egg",
+    "zh": "半熟荷包蛋（蛋黃偏生）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-3-22-over-hard-egg",
+    "en": "over-hard egg",
+    "zh": "全熟荷包蛋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-3-23-hard-scrambled-eggs",
+    "en": "hard-scrambled eggs",
+    "zh": "全熟炒蛋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-3-24-soft-scrambled-eggs",
+    "en": "soft-scrambled eggs",
+    "zh": "半熟炒蛋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-3-25-omelet",
+    "en": "omelet",
+    "zh": "歐姆蛋、煎蛋捲",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-3-26-rye-bread",
+    "en": "rye bread",
+    "zh": "黑麥麵包、裸麥麵包",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-3-27-white-bread",
+    "en": "white bread",
+    "zh": "白麵包",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-3-28-sourdough-bread",
+    "en": "sourdough bread",
+    "zh": "酸種麵包、天然酵母麵包",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "2-4",
+  "zh": "三明治店",
+  "en": "At a Sandwich Shop",
+  "ch": 2,
+  "words": [
+   {
+    "f": "2-4-01-ham",
+    "en": "ham",
+    "zh": "火腿",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-4-02-lettuce",
+    "en": "lettuce",
+    "zh": "萵苣、生菜",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-4-03-whole-wheat-roll",
+    "en": "whole wheat roll",
+    "zh": "全麥麵包",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-4-04-turkey",
+    "en": "turkey",
+    "zh": "火雞肉",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-4-05-salami",
+    "en": "salami",
+    "zh": "義大利香腸（又音譯作「薩拉米」）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-4-06-red-onion",
+    "en": "red onion",
+    "zh": "紅洋蔥",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-4-07-mozzarella",
+    "en": "mozzarella",
+    "zh": "莫札瑞拉（起司）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-4-08-pumpernickel",
+    "en": "pumpernickel",
+    "zh": "黑麥麵包",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-4-09-ciabatta",
+    "en": "ciabatta",
+    "zh": "巧巴達麵包；拖鞋麵包",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-4-10-italian-white",
+    "en": "Italian white",
+    "zh": "白麵包",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-4-11-flatbread",
+    "en": "flatbread",
+    "zh": "薄脆餅片",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-4-12-honey-oat",
+    "en": "honey oat",
+    "zh": "蜂蜜燕麥麵包",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-4-13-roast-beef",
+    "en": "roast beef",
+    "zh": "烤牛肉",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-4-14-barbecue-rib",
+    "en": "barbecue rib",
+    "zh": "炭烤肋排",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-4-15-italian-meatballs",
+    "en": "Italian meatballs",
+    "zh": "義式肉丸",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-4-16-cucumber",
+    "en": "cucumber",
+    "zh": "黃瓜",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-4-17-pickle",
+    "en": "pickle",
+    "zh": "醃黃瓜",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-4-18-black-olive",
+    "en": "black olive",
+    "zh": "黑橄欖",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-4-19-green-pepper",
+    "en": "green pepper",
+    "zh": "青椒",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-4-20-cheddar",
+    "en": "cheddar",
+    "zh": "切達起司",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-4-21-swiss",
+    "en": "Swiss",
+    "zh": "瑞士起司",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-4-22-pepper-jack",
+    "en": "pepper jack",
+    "zh": "辣傑克起司",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-4-23-gouda",
+    "en": "Gouda",
+    "zh": "高達起司",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-4-24-mayonnaise",
+    "en": "mayonnaise",
+    "zh": "美乃滋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-4-25-sweet-onion",
+    "en": "sweet onion",
+    "zh": "甜蔥醬",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-4-26-mustard",
+    "en": "mustard",
+    "zh": "芥末醬",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-4-27-oil-and-vinegar",
+    "en": "oil and vinegar",
+    "zh": "油醋醬（亦稱作 vinaigrette）",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "d7",
+  "zh": "點三明治",
+  "en": "Ordering a Sandwich",
+  "ch": 2,
+  "words": [
+   {
+    "f": "d-36-starve",
+    "en": "starve",
+    "zh": "挨餓",
+    "pos": "v. 動詞"
+   },
+   {
+    "f": "d-37-toast",
+    "en": "toast",
+    "zh": "烤（麵包）",
+    "pos": "v. 動詞"
+   },
+   {
+    "f": "d-38-side",
+    "en": "side",
+    "zh": "副餐；搭配主餐的配菜",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "d-39-cashier",
+    "en": "cashier",
+    "zh": "收銀員；出納員",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "2-5",
+  "zh": "下午茶時間",
+  "en": "Tea Time",
+  "ch": 2,
+  "words": [
+   {
+    "f": "2-5-01-fruit-tart",
+    "en": "fruit tart",
+    "zh": "水果塔",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-5-02-deviled-egg",
+    "en": "deviled egg",
+    "zh": "惡魔蛋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-5-03-egg-salad-and-watercress-sandwich",
+    "en": "egg salad and watercress sandwich",
+    "zh": "蛋沙拉西洋菜三明治",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-5-04-crumpet",
+    "en": "crumpet",
+    "zh": "英式厚鬆餅；洞洞餅",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-5-05-scotch-quail-egg",
+    "en": "Scotch quail egg",
+    "zh": "蘇格蘭炸鵪鶉蛋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-5-06-cucumber-sandwich",
+    "en": "cucumber sandwich",
+    "zh": "黃瓜三明治",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-5-07-three-tier-cake-stand",
+    "en": "three-tier cake stand",
+    "zh": "點心三層架",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-5-08-new-york-style-cheesecake",
+    "en": "New York-style cheesecake",
+    "zh": "重乳酪蛋糕（亦稱作 New York cheesecake）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-5-09-madeleine",
+    "en": "madeleine",
+    "zh": "瑪德蓮蛋糕",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-5-10-battenberg-cake",
+    "en": "Battenberg cake",
+    "zh": "巴騰伯格蛋糕；棋盤蛋糕",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-5-11-scone",
+    "en": "scone",
+    "zh": "司康",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-5-12-petit-four",
+    "en": "petit four",
+    "zh": "方形小蛋糕；花式小甜點",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-5-13-cotton-cheesecake",
+    "en": "cotton cheesecake",
+    "zh": "輕乳酪蛋糕（亦稱為 Japanese cheesecake）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-5-14-cupcake",
+    "en": "cupcake",
+    "zh": "杯子蛋糕",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-5-15-chocolate-mousse",
+    "en": "chocolate mousse",
+    "zh": "巧克力慕斯",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-5-16-profiterole",
+    "en": "profiterole",
+    "zh": "奶油泡芙（亦稱為 cream puff）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-5-17-raspberry-tea",
+    "en": "raspberry tea",
+    "zh": "覆盆子茶",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-5-18-chamomile-tea",
+    "en": "chamomile tea",
+    "zh": "洋甘菊茶",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-5-19-ceylon-black-tea",
+    "en": "Ceylon black tea",
+    "zh": "錫蘭紅茶",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-5-20-tea-caddy",
+    "en": "tea caddy",
+    "zh": "茶葉罐",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-5-21-earl-grey-tea",
+    "en": "Earl Grey tea",
+    "zh": "伯爵茶",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-5-22-fruit-tea",
+    "en": "fruit tea",
+    "zh": "水果茶",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-5-23-quiche",
+    "en": "quiche",
+    "zh": "法式鹹派",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-5-24-sponge-cake",
+    "en": "sponge cake",
+    "zh": "海綿蛋糕",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-5-25-peppermint-tea",
+    "en": "peppermint tea",
+    "zh": "薄荷茶",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-5-26-darjeeling-tea",
+    "en": "Darjeeling tea",
+    "zh": "大吉嶺茶",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "2-5-27-assam-milk-tea",
+    "en": "Assam milk tea",
+    "zh": "阿薩姆奶茶",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
   "id": "5-1",
   "zh": "機場",
   "en": "At the Airport",
