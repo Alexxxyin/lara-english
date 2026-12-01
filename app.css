@@ -645,3 +645,4 @@ h1, h2, h3, p { margin: 0; }
 .mr-shelf { position: absolute; pointer-events: none; }
 .mr-shelf .bd { position: absolute; left: 0; right: 0; background: #E9C996; border: 2px solid #A9784E; border-radius: 4px; box-shadow: 0 3px 0 rgba(120,80,50,.18); }
 .mr-sfig { position: absolute; transform: translateX(-50%); width: auto; height: auto; pointer-events: auto; }
+.mr-shelf-img { position: absolute; height: auto; }

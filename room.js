@@ -80,6 +80,8 @@
   };
   function shelfCfg() { const m = /[?&]shelf=([abc])/.exec(location.search); return SHELF_OPT[m ? m[1] : 'a']; }
   function shelfHtml(id, t) {
+    const cm = /[?&]case=([ab])/.exec(location.search); // 測試：展示櫃造型比較（合成好的圖）
+    if (cm) return `<img class="mr-shelf-img${t}" data-it="${id}" src="img/myroom/test-case-${cm[1]}.webp" alt="" style="left:${pct(12, 900)};width:${pct(270, 900)};bottom:${pct(600 - 230, 600)}">`;
     const r = R(), c = shelfCfg(), max = c.rows.reduce((a, x) => a + x.n, 0);
     const show = (r.show && r.show.length ? r.show : r.figs).filter(f => r.figs.includes(f) && READY.has(f)).slice(0, max);
     const h = [`<div class="mr-shelf${t}" data-it="${id}" style="left:${pct(c.x0, 900)};width:${pct(c.x1 - c.x0, 900)};top:0;height:100%">`];
