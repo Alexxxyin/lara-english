@@ -494,8 +494,9 @@ h1, h2, h3, p { margin: 0; }
 /* ---------- 我的房間（room.js） ---------- */
 .room.my, .mr-room { position: relative; width: 100%; aspect-ratio: 3 / 2; border-radius: 22px; overflow: hidden; background: #FFE4EE; }
 .room.my > *, .mr-room > * { position: absolute; }
-.mr-wall { left: 0; top: 0; width: 100%; height: 55%; object-fit: cover; }
-.mr-floor { left: 0; top: 55%; width: 100%; height: 45%; background-size: 56% auto; background-position: center top; }
+.mr-wall { left: 0; top: 0; width: 100%; height: 55%; background-color: #FFE9F0; background-size: 34% auto; }
+.mr-veil { left: 0; top: 0; width: 100%; height: 55%; background: rgba(255, 255, 255, 0.38); pointer-events: none; }
+.mr-floor { left: 0; top: 55%; width: 100%; height: 45%; background-color: #F3E2D2; background-size: 56% auto; background-position: center top; }
 .mr-base { left: 0; top: 53.3%; width: 100%; height: 2.2%; background: #FAECE2; border-top: 2px solid #B0785A; border-bottom: 2px solid #B0785A; box-sizing: border-box; }
 .mr-corner { left: 0; top: 55.5%; width: 100%; height: 4%; background: rgba(120, 72, 48, 0.08); } /* 牆角下的淡影，讓地板往後退 */
 .mr-sh { transform: translateX(-50%); height: 3%; border-radius: 50%; background: rgba(120, 72, 48, 0.16); }
@@ -511,8 +512,26 @@ h1, h2, h3, p { margin: 0; }
 .mr-tip { font-size: 12px; text-align: center; margin: -4px 0 0; }
 .mr-stats { display: flex; justify-content: space-between; gap: 6px; font-size: 12px; color: var(--muted); padding: 12px 14px; flex-wrap: wrap; }
 .mr-stats b { color: var(--primary-ink); font-size: 15px; }
-.mr-links { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.mr-links button { height: 48px; border-radius: 16px; background: #FFFFFF; border: 2px solid var(--line); font-weight: 900; font-size: 15px; color: var(--primary-ink); }
+.mr-links { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 10px; }
+.mr-links button { height: 52px; border-radius: 18px; font-weight: 900; font-size: 16px; color: #5B2E45; border: 2px solid rgba(255, 255, 255, 0.7); transition: transform 0.08s; }
+.mr-links button:active { transform: translateY(3px); box-shadow: none; }
+.mr-links .c1 { background: #FFC9DB; box-shadow: 0 4px 0 #E79BB8; }
+.mr-links .c2 { background: #DCD0FA; box-shadow: 0 4px 0 #B3A3E6; }
+.mr-links .c3 { background: #FFDDBE; box-shadow: 0 4px 0 #EDB386; }
+.mr-links .c4 { background: #C9EEDD; box-shadow: 0 4px 0 #94D3B6; }
+.mr-tabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.mr-tabs button { background: #fff; border: 2px solid var(--line); border-radius: 18px; padding: 6px 2px; display: flex; flex-direction: column; align-items: center; gap: 2px; font-weight: 900; font-size: 12px; }
+.mr-tabs img { width: 44px; height: 40px; object-fit: contain; }
+.mr-tabs button.on { border-color: var(--primary); background: var(--primary-soft); color: var(--primary-ink); }
+.mr-big2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.mr-big2 button { height: 64px; border-radius: 20px; background: #fff; border: 2px solid var(--primary); color: var(--primary-ink); font-weight: 900; font-size: 16px; display: flex; align-items: center; justify-content: center; gap: 8px; }
+.mr-big2 img { width: 42px; height: 42px; object-fit: contain; }
+.mr-catgrid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+.mr-catgrid button { background: #fff; border: 2px solid var(--line); border-radius: 14px; padding: 4px 2px 5px; display: flex; flex-direction: column; align-items: center; gap: 1px; font-size: 11px; font-weight: 900; }
+.mr-catgrid .th { width: 40px; height: 34px; background-size: cover; background-position: center; border-radius: 8px; display: block; }
+.mr-catgrid img { width: 40px; height: 34px; object-fit: contain; }
+.mr-catgrid .dim { opacity: 0.35; filter: grayscale(0.6); }
+.mr-catgrid button.on { border-color: var(--primary); background: var(--primary-soft); color: var(--primary-ink); }
 .mr-inv { display: flex; flex-direction: column; gap: 12px; }
 .mr-cats { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
 .mr-cats.wrap { flex-wrap: wrap; overflow: visible; }

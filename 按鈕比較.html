@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>房間按鈕比較</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Noto+Sans+TC:wght@500;700;900&display=swap">
+<link rel="stylesheet" href="app.css">
+<style>
+body { padding: 20px; }
+.cols { display: grid; grid-template-columns: repeat(3, 380px); gap: 28px; justify-content: center; align-items: start; }
+.col { display: flex; flex-direction: column; gap: 14px; background: var(--bg); padding: 16px; border-radius: 26px; border: 2px solid var(--line); }
+.col > h2 { margin: 0; font-size: 20px; font-weight: 900; text-align: center; }
+.col > h2 small { display: block; font-size: 12px; color: var(--muted); font-weight: 700; margin-top: 2px; }
+.lbl { font-size: 12px; font-weight: 900; color: var(--faint); margin: 4px 0 -6px; }
+.temp { font-size: 9px; color: #fff; background: #B9A3AE; border-radius: 4px; padding: 0 3px; position: absolute; top: 2px; right: 2px; font-weight: 800; }
+/* ---- A＋B ---- */
+.tabs-b { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.tabs-b button { position: relative; background: #fff; border: 2px solid var(--line); border-radius: 18px; padding: 6px 2px 6px; display: flex; flex-direction: column; align-items: center; gap: 2px; font-weight: 900; font-size: 12px; }
+.tabs-b button img { width: 44px; height: 40px; object-fit: contain; }
+.tabs-b button.on { border-color: var(--primary); background: var(--primary-soft); color: var(--primary-ink); }
+.big2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.big2 button { position: relative; height: 64px; border-radius: 20px; background: #fff; border: 2px solid var(--primary); color: var(--primary-ink); font-weight: 900; font-size: 16px; display: flex; align-items: center; justify-content: center; gap: 8px; }
+.big2 button img { width: 42px; height: 42px; object-fit: contain; }
+.cats-a { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+.cats-a button { background: #fff; border: 2px solid var(--line); border-radius: 14px; padding: 4px 2px 5px; display: flex; flex-direction: column; align-items: center; gap: 1px; font-size: 11px; font-weight: 900; }
+.cats-a .th { width: 40px; height: 34px; background-size: cover; background-position: center; border-radius: 8px; }
+.cats-a img { width: 40px; height: 34px; object-fit: contain; }
+.cats-a button.on { border-color: var(--primary); background: var(--primary-soft); color: var(--primary-ink); }
+.coll { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.coll button { background: #fff; border-radius: 20px; padding: 8px 8px 10px; display: flex; flex-direction: column; gap: 6px; align-items: stretch; box-shadow: var(--shadow); border: 2px solid var(--line); }
+.coll .pv { height: 78px; border-radius: 14px; background: var(--primary-soft); display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.coll .pv img { height: 70px; object-fit: contain; }
+.coll .pv.words img { height: 52px; margin: 0 -4px; }
+.coll .pv.room { background-size: cover; background-position: center; }
+.coll b { font-size: 14px; font-weight: 900; color: var(--primary-ink); text-align: center; }
+/* ---- C 的造型 ---- */
+.c .tabs-b { gap: 0; align-items: end; border-bottom: 3px solid var(--primary); }
+.c .tabs-b button { border-radius: 16px 16px 0 0; border-bottom: none; margin: 0 2px; background: #FFF0F5; }
+.c .tabs-b button.on { background: #fff; border-color: var(--primary); padding-bottom: 10px; margin-bottom: -3px; border-width: 3px; border-bottom: none; }
+.c .big2 button { border-radius: 22px 22px 22px 6px; }
+.c .big2 button:last-child { border-radius: 22px 22px 6px 22px; }
+.c .cats-a button { border-radius: 10px 10px 14px 14px; padding-top: 10px; position: relative; }
+.c .cats-a button::before { content: ''; position: absolute; top: 3px; left: 50%; width: 6px; height: 6px; margin-left: -3px; border-radius: 50%; border: 2px solid var(--primary-line); background: #fff; }
+.c .shop-sign { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.c .shop-sign button { position: relative; background: #E6BC8A; border: 3px solid #B9875A; color: #5C3A1E; border-radius: 10px; height: 40px; font-weight: 900; font-size: 13px; box-shadow: 0 3px 0 #9C6E45; }
+.c .shop-sign button::before, .c .shop-sign button::after { content: ''; position: absolute; top: 4px; width: 4px; height: 4px; border-radius: 50%; background: #8A5A2B; }
+.c .shop-sign button::before { left: 5px; } .c .shop-sign button::after { right: 5px; }
+.c .shop-sign button.on { background: #F4D4AA; }
+.c .coll button { border: none; padding: 8px 8px 12px; box-shadow: 0 3px 10px rgba(120, 60, 80, 0.15); }
+.c .coll button:nth-child(1) { transform: rotate(-2deg); } .c .coll button:nth-child(2) { transform: rotate(1.5deg); }
+.c .coll button:nth-child(3) { transform: rotate(1deg); } .c .coll button:nth-child(4) { transform: rotate(-1.5deg); }
+.shop-pill { display: flex; gap: 6px; flex-wrap: wrap; }
+</style>
+</head>
+<body>
+<h1 style="text-align:center;font-size:24px;font-weight:900;margin:0 0 4px">房間頁的按鈕：三種比較</h1>
+<p style="text-align:center;color:var(--muted);margin:0 0 20px;font-size:13px">標「暫代」的小圖，正式版會請 ChatGPT 畫專用的小插圖（同房間畫風）</p>
+<div class="cols">
+
+  <!-- 現在 -->
+  <div class="col">
+    <h2>現在<small>全部是文字膠囊</small></h2>
+    <div class="lbl">上方分頁</div>
+    <div class="seg collect-tabs"><button class="on">我的房間</button><button>商店</button><button>盲盒</button><button>公仔櫃</button></div>
+    <div class="lbl">佈置／商店</div>
+    <div class="pair"><button class="btn ghost">佈置</button><button class="btn ghost">商店</button></div>
+    <div class="lbl">我的家具分類</div>
+    <div class="mr-cats wrap"><button>壁紙<i>2</i></button><button>地板<i>1</i></button><button>窗戶<i>2</i></button><button>窗外<i>2</i></button><button class="on">床<i>2</i></button><button>櫃子<i>1</i></button><button>燈<i>2</i></button><button>地毯<i>1</i></button><button>擺設<i>3</i></button><button>貓窩<i>2</i></button></div>
+    <div class="lbl">商店分類</div>
+    <div class="mr-cats wrap"><button class="on">房間</button><button>家具</button><button>擺設</button><button>貓咪</button></div>
+    <div class="lbl">我的收藏</div>
+    <div class="mr-links"><button>我的碗</button><button>單字圖鑑</button><button>貓咪動作</button><button>房間背景</button></div>
+  </div>
+
+  <!-- A＋B -->
+  <div class="col">
+    <h2>A＋B<small>用她自己的東西當小圖＋ChatGPT 小插圖</small></h2>
+    <div class="lbl">上方分頁（B：小插圖）</div>
+    <div class="tabs-b"><button class="on"><img src="img/myroom/cat-house.webp"><span class="temp">暫代</span>我的房間</button><button><img src="img/myroom/round-table.webp"><span class="temp">暫代</span>商店</button><button><img src="img/myroom/blind-box.webp">盲盒</button><button><img src="img/myroom/mojo-carrot.webp"><span class="temp">暫代</span>公仔櫃</button></div>
+    <div class="lbl">佈置／商店（B：小插圖）</div>
+    <div class="big2"><button><img src="img/myroom/potted-plant.webp"><span class="temp">暫代</span>佈置</button><button><img src="img/myroom/cardboard-box.webp"><span class="temp">暫代</span>商店</button></div>
+    <div class="lbl">我的家具分類（A：目前用的那件）</div>
+    <div class="cats-a">
+      <button><i class="th" style="background-image:url(img/myroom/floral-wallpaper.webp)"></i>壁紙</button>
+      <button><i class="th" style="background-image:url(img/myroom/wooden-floor.webp)"></i>地板</button>
+      <button><img src="img/myroom/arched-window.webp">窗戶</button>
+      <button><i class="th" style="background-image:url(img/myroom/cherry-blossoms.webp)"></i>窗外</button>
+      <button><img src="img/myroom/lace-curtain.webp">窗簾</button>
+      <button class="on"><img src="img/myroom/canopy-bed.webp">床</button>
+      <button><img src="img/myroom/bookshelf.webp">櫃子</button>
+      <button><img src="img/myroom/chandelier.webp">燈</button>
+      <button><img src="img/myroom/round-rug.webp">地毯</button>
+      <button><img src="img/myroom/cat-cushion.webp">貓窩</button>
+    </div>
+    <div class="lbl">商店分類（A）</div>
+    <div class="cats-a" style="grid-template-columns:repeat(4,1fr)"><button class="on"><i class="th" style="background-image:url(img/myroom/striped-wallpaper.webp)"></i>房間</button><button><img src="img/myroom/bunk-bed.webp">家具</button><button><img src="img/myroom/teddy-bear.webp">擺設</button><button><img src="img/myroom/cat-house.webp">貓咪</button></div>
+    <div class="lbl">我的收藏（A：預覽卡片）</div>
+    <div class="coll">
+      <button><div class="pv"><img src="img/bowl/lv3.webp"></div><b>我的碗</b></button>
+      <button><div class="pv words"><img src="img/words/2-5-16-profiterole.webp"><img src="img/words/1-6-01-caprese-salad.webp"><img src="img/words/5-7-16-leopard.webp"></div><b>單字圖鑑</b></button>
+      <button><div class="pv"><img src="img/cat/cat-wave.webp"></div><b>貓咪動作</b></button>
+      <button><div class="pv room" style="background-image:url(img/room/room-b.webp)"></div><b>房間背景</b></button>
+    </div>
+  </div>
+
+  <!-- A＋B＋C -->
+  <div class="col c">
+    <h2>A＋B＋C<small>再加上不一樣的按鈕造型</small></h2>
+    <div class="lbl">上方分頁（像資料夾的標籤頁）</div>
+    <div class="tabs-b"><button class="on"><img src="img/myroom/cat-house.webp"><span class="temp">暫代</span>我的房間</button><button><img src="img/myroom/round-table.webp"><span class="temp">暫代</span>商店</button><button><img src="img/myroom/blind-box.webp">盲盒</button><button><img src="img/myroom/mojo-carrot.webp"><span class="temp">暫代</span>公仔櫃</button></div>
+    <div class="lbl">佈置／商店（對話泡泡形）</div>
+    <div class="big2"><button><img src="img/myroom/potted-plant.webp"><span class="temp">暫代</span>佈置</button><button><img src="img/myroom/cardboard-box.webp"><span class="temp">暫代</span>商店</button></div>
+    <div class="lbl">我的家具分類（像小吊牌）</div>
+    <div class="cats-a">
+      <button><i class="th" style="background-image:url(img/myroom/floral-wallpaper.webp)"></i>壁紙</button>
+      <button><i class="th" style="background-image:url(img/myroom/wooden-floor.webp)"></i>地板</button>
+      <button><img src="img/myroom/arched-window.webp">窗戶</button>
+      <button><i class="th" style="background-image:url(img/myroom/cherry-blossoms.webp)"></i>窗外</button>
+      <button><img src="img/myroom/lace-curtain.webp">窗簾</button>
+      <button class="on"><img src="img/myroom/canopy-bed.webp">床</button>
+      <button><img src="img/myroom/bookshelf.webp">櫃子</button>
+      <button><img src="img/myroom/chandelier.webp">燈</button>
+      <button><img src="img/myroom/round-rug.webp">地毯</button>
+      <button><img src="img/myroom/cat-cushion.webp">貓窩</button>
+    </div>
+    <div class="lbl">商店分類（木頭小招牌）</div>
+    <div class="shop-sign"><button class="on">房間</button><button>家具</button><button>擺設</button><button>貓咪</button></div>
+    <div class="lbl">我的收藏（像拍立得，微微歪一點）</div>
+    <div class="coll">
+      <button><div class="pv"><img src="img/bowl/lv3.webp"></div><b>我的碗</b></button>
+      <button><div class="pv words"><img src="img/words/2-5-16-profiterole.webp"><img src="img/words/1-6-01-caprese-salad.webp"><img src="img/words/5-7-16-leopard.webp"></div><b>單字圖鑑</b></button>
+      <button><div class="pv"><img src="img/cat/cat-wave.webp"></div><b>貓咪動作</b></button>
+      <button><div class="pv room" style="background-image:url(img/room/room-b.webp)"></div><b>房間背景</b></button>
+    </div>
+  </div>
+</div>
+</body>
+</html>

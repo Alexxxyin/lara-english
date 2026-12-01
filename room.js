@@ -38,7 +38,7 @@
     if (!S.myroom) S.myroom = { own: [], eq: {}, figs: [] };
     const r = S.myroom;
     D.items.filter(i => i.free).forEach(i => { if (!r.own.includes(i.id)) r.own.push(i.id); });
-    Object.keys(DEFAULT).forEach(k => { if (!(k in r.eq)) r.eq[k] = DEFAULT[k]; });
+    if (!r.init) { Object.keys(DEFAULT).forEach(k => { if (!(k in r.eq)) r.eq[k] = DEFAULT[k]; }); r.init = 1; } // 只在第一次放預設家具；之後收起來的就保持空著
     return r;
   }
   const item = id => D.items.find(i => i.id === id) || D.figures.find(i => i.id === id);
@@ -59,6 +59,9 @@
     return got;
   }
   const READY = new Set(); // 有畫好圖的東西（img/myroom/list.json）
+  // 分頁和大按鈕的小插圖：ChatGPT 畫好的 ui-*.webp；還沒畫好先用家具圖代替
+  const UI_TEMP = { 'tab-room': 'cat-house', 'tab-shop': 'round-table', 'tab-box': 'blind-box', 'tab-figs': 'mojo-carrot', edit: 'potted-plant', shop: 'cardboard-box' };
+  function uiImg(k) { return IMG(READY.has('ui-' + k) ? 'ui-' + k : UI_TEMP[k]); }
 
   // ---------- 畫房間 ----------
   function geo(id, slot) { return Object.assign({}, SLOTS[slot], SIZE[id] || {}); }
@@ -71,10 +74,12 @@
   function layers(tap) {
     const r = R(), eq = r.eq, h = [];
     const t = tap ? ' tap' : '';
-    h.push(`<img class="mr-wall${t}" data-it="${eq.wall}" src="${IMG(eq.wall)}" alt="">`, `<div class="mr-floor${t}" data-it="${eq.floor}" style="background-image:url(${IMG(eq.floor)})"></div>`, '<i class="mr-base"></i><i class="mr-corner"></i>');
+    // 壁紙縮小花紋、蓋一層淡淡的白，才不會搶走前面家具的風采（Alex 2026-12-01）
+    h.push(`<div class="mr-wall${t}"${eq.wall ? ` data-it="${eq.wall}" style="background-image:url(${IMG(eq.wall)})"` : ''}></div><i class="mr-veil"></i>`,
+      `<div class="mr-floor${t}"${eq.floor ? ` data-it="${eq.floor}" style="background-image:url(${IMG(eq.floor)})"` : ''}></div>`, '<i class="mr-base"></i><i class="mr-corner"></i>');
     if (eq.window) {
-      const w = eq.window;
-      h.push(`<div class="mr-win${t}" data-it="${w}" style="${place(geo(w, 'window'))}"><img class="mr-win-frame" src="${IMG(w)}" alt=""><span class="mr-view" style="-webkit-mask-image:url(img/myroom/${w}-mask.png);mask-image:url(img/myroom/${w}-mask.png);background-image:url(${IMG(eq.view)})"></span><img class="mr-win-frame top" src="${IMG(w)}" alt=""></div>`);
+      const w = eq.window, v = eq.view ? `background-image:url(${IMG(eq.view)})` : 'background:#CFE8F6';
+      h.push(`<div class="mr-win${t}" data-it="${w}" style="${place(geo(w, 'window'))}"><img class="mr-win-frame" src="${IMG(w)}" alt=""><span class="mr-view" style="-webkit-mask-image:url(img/myroom/${w}-mask.png);mask-image:url(img/myroom/${w}-mask.png);${v}"></span><img class="mr-win-frame top" src="${IMG(w)}" alt=""></div>`);
     }
     DRAW.forEach(slot => {
       const id = eq[slot]; if (!id) return;
@@ -107,15 +112,23 @@
   }
 
   // ---------- 佈置：我的家具 ----------
+  // 分類按鈕的小圖：目前房間裡用的那件（沒放就用這類的第一件、淡淡的）
+  const SWATCH = ['wall', 'floor', 'view'];
+  function catThumb(k, forShop) {
+    const r = R(), L = D.items.filter(i => i.slot === k);
+    const id = forShop ? (L.find(i => !i.free) || L[0]).id : (r.eq[k] || L[0].id), dim = !forShop && !r.eq[k];
+    return SWATCH.includes(k) ? `<i class="th${dim ? ' dim' : ''}" style="background-image:url(${IMG(id)})"></i>` : `<img class="${dim ? 'dim' : ''}" src="${IMG(id)}" alt="">`;
+  }
+  function catsHtml(attr, cur, forShop) {
+    return `<div class="mr-catgrid">${CATS.map(([k, n]) => `<button ${attr}="${k}" class="${cur === k ? 'on' : ''}">${catThumb(k, forShop)}<span>${n}</span></button>`).join('')}</div>`;
+  }
   function inventoryHtml() {
     const r = R(), L = D.items.filter(i => i.slot === cat), mine = L.filter(i => r.own.includes(i.id)), more = L.length - mine.length;
-    const optional = !DEFAULT[cat] && cat !== 'view';
     return `<div class="mr-inv card">
-      <div class="mr-cats">${CATS.map(([k, n]) => `<button data-cat="${k}" class="${cat === k ? 'on' : ''}">${n}<i>${D.items.filter(i => i.slot === k && r.own.includes(i.id)).length}</i></button>`).join('')}</div>
+      ${catsHtml('data-cat', cat)}
+      <p class="muted" style="font-size:12px;margin:0">點一下換上，再點一次就收起來</p>
       <div class="mr-grid">
-        ${optional ? `<button class="mr-opt${!r.eq[cat] ? ' on' : ''}" data-use=""><span class="mr-none">不放</span><small>${!r.eq[cat] ? '使用中' : '&nbsp;'}</small></button>` : ''}
         ${mine.map(i => `<button class="mr-opt${r.eq[cat] === i.id ? ' on' : ''}" data-use="${i.id}"><img src="${IMG(i.id)}" alt=""><b>${esc(i.en)}</b><small>${r.eq[cat] === i.id ? '使用中' : esc(i.zh)}</small></button>`).join('')}
-        ${!mine.length && !optional ? '' : ''}
       </div>
       ${mine.length ? '' : '<p class="muted" style="font-size:13px;text-align:center">這一類還沒有東西</p>'}
       ${more ? `<button class="btn ghost" data-shop="${cat}" style="width:100%">商店還有 ${more} 件${esc(CAT_NAME[cat])}</button>` : ''}
@@ -191,15 +204,15 @@
         ${editing ? `<p class="muted mr-tip">點房間裡的東西，或在下面選分類，再點要換上的家具</p>
           <button class="btn" id="mrEdit" style="width:100%">佈置好了</button>${inventoryHtml()}` : `
         <p class="muted mr-tip">點房間裡的東西，看它的英文</p>
-        <div class="pair"><button class="btn ghost" id="mrEdit">佈置</button><button class="btn ghost" data-go="#room/shop">商店</button></div>
+        <div class="mr-big2"><button id="mrEdit"><img src="${uiImg('edit')}" alt="">佈置</button><button data-go="#room/shop"><img src="${uiImg('shop')}" alt="">商店</button></div>
         <div class="mr-stats card"><span>家具單字 <b>${r.own.filter(id => item(id) && !item(id).free).length}</b> / ${D.items.filter(i => !i.free).length}</span><span>公仔 <b>${r.figs.length}</b> / ${D.figures.length}</span><span>很熟 <b>${box4()}</b> 個字</span></div>
         ${S.room === 'my' ? '' : `<button class="btn ghost" id="mrUse" style="width:100%">把我的房間用在結算畫面</button>`}
         <div class="collect-head"><b>我的收藏</b><span>碗、單字圖鑑、貓咪動作、房間背景都在這裡</span></div>
-        <div class="mr-links"><button data-go="#collect/bowl">我的碗</button><button data-go="#collect/words">單字圖鑑</button><button data-go="#collect/cats">貓咪動作</button><button data-go="#collect/rooms">房間背景</button></div>`}`;
+        <div class="mr-links"><button class="c1" data-go="#collect/bowl">我的碗</button><button class="c2" data-go="#collect/words">單字圖鑑</button><button class="c3" data-go="#collect/cats">貓咪動作</button><button class="c4" data-go="#collect/rooms">房間背景</button></div>`}`;
     } else if (tab === 'shop') {
       const ks = CATS.map(c => c[0]);
       body = `<p class="muted" style="font-size:13px">買了會直接放進房間，每一件都是英文單字。</p>
-        <div class="mr-cats wrap">${CATS.map(([k, n]) => `<button data-scat="${k}" class="${shopCat === k ? 'on' : ''}">${n}</button>`).join('')}</div>` +
+        ${catsHtml('data-scat', shopCat, true)}` +
         (shopCat ? [shopCat] : ks).map(k => { const L = D.items.filter(i => i.slot === k && !i.free); return L.length ? `
         <div class="card" id="shop-${k}"><div class="collect-unit"><b>${CAT_NAME[k]}</b></div><div class="mr-grid">${L.map(shopCard).join('')}</div></div>` : ''; }).join('');
     } else if (tab === 'box') {
@@ -219,7 +232,7 @@
     }
     A().render(`
       <div class="hello"><h1 style="font-size:24px;font-weight:900">房間</h1><span class="pill purple fish-pill" data-fish><img src="img/fish/fish.webp" alt="">小魚乾 <span data-count="${S.fish}">${S.fish}</span></span></div>
-      <div class="seg collect-tabs">${tabs.map(([id, n]) => `<button data-mtab="${id}" class="${tab === id ? 'on' : ''}">${n}</button>`).join('')}</div>
+      <div class="mr-tabs">${tabs.map(([id, n]) => `<button data-mtab="${id}" class="${tab === id ? 'on' : ''}"><img src="${uiImg('tab-' + id)}" alt=""><span>${n}</span></button>`).join('')}</div>
       ${body}`, 'collect');
     const v = document.getElementById('view');
     v.querySelectorAll('[data-mtab]').forEach(b => b.onclick = () => { location.hash = b.dataset.mtab === 'room' ? '#room' : '#room/' + b.dataset.mtab; });
@@ -231,7 +244,8 @@
     });
     v.querySelectorAll('[data-cat]').forEach(b => b.onclick = () => { cat = b.dataset.cat; refresh(); });
     v.querySelectorAll('[data-use]').forEach(b => b.onclick = () => {
-      const id = b.dataset.use; if (id) { r.eq[cat] = id; A().say(item(id).en, false, true); } else delete r.eq[cat];
+      const id = b.dataset.use; // 點正在用的那件＝收起來
+      if (r.eq[cat] === id) delete r.eq[cat]; else { r.eq[cat] = id; A().say(item(id).en, false, true); }
       A().save(); refresh();
     });
     v.querySelectorAll('[data-shop]').forEach(b => b.onclick = () => { shopCat = b.dataset.shop; location.hash = '#room/shop'; });
