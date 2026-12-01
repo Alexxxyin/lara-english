@@ -2746,6 +2746,1068 @@
   "2-5-27-assam-milk-tea": {
    "en": "Assam milk tea is strong and goes well with milk.",
    "zh": "阿薩姆奶茶茶味很濃，很適合加牛奶。"
+  },
+  "6-1-01-deli-section": {
+   "en": "I picked up a roast chicken from the deli section for dinner.",
+   "zh": "我在熟食區買了一隻烤雞當晚餐。"
+  },
+  "6-1-02-shopping-cart": {
+   "en": "This shopping cart has a wobbly wheel, so I'll get another one.",
+   "zh": "這台購物車有一個輪子會晃，我去換一台。"
+  },
+  "6-1-03-dairy-products": {
+   "en": "The dairy products are kept in the cold section at the back.",
+   "zh": "乳製品放在後面的冷藏區。"
+  },
+  "6-1-04-beverages": {
+   "en": "Beverages are on sale this week, so let's buy some for the party.",
+   "zh": "飲料這週在特價，我們買一些去派對吧。"
+  },
+  "6-1-05-platform-cart": {
+   "en": "The staff used a platform cart to move the heavy boxes.",
+   "zh": "店員用平板推車搬那些很重的箱子。"
+  },
+  "6-1-06-wooden-pallet": {
+   "en": "The bags of rice were stacked on a wooden pallet.",
+   "zh": "一袋袋的米堆在木棧板上。"
+  },
+  "6-1-07-meat-counter": {
+   "en": "I asked the man at the meat counter to slice the pork thinly.",
+   "zh": "我請肉櫃的先生把豬肉切薄一點。"
+  },
+  "6-1-08-seafood-counter": {
+   "en": "The fish at the seafood counter looks really fresh today.",
+   "zh": "海鮮櫃的魚今天看起來很新鮮。"
+  },
+  "6-1-09-frozen-foods": {
+   "en": "Frozen foods are in aisle seven, next to the ice cream.",
+   "zh": "冷凍食品在第七走道，冰淇淋旁邊。"
+  },
+  "6-1-10-snacks": {
+   "en": "I always buy too many snacks when I'm hungry.",
+   "zh": "我肚子餓的時候總是買太多零食。"
+  },
+  "6-1-11-free-samples": {
+   "en": "Let's try the free samples before we decide.",
+   "zh": "我們先吃吃看免費試吃再決定吧。"
+  },
+  "6-1-12-canned-foods": {
+   "en": "We keep some canned foods at home in case of a typhoon.",
+   "zh": "我們家裡放了一些罐頭食品，以防颱風來。"
+  },
+  "6-1-13-shelf": {
+   "en": "The olive oil is on the top shelf, and I can't reach it.",
+   "zh": "橄欖油在最上層的貨架，我搆不到。"
+  },
+  "6-1-14-bakery": {
+   "en": "The bakery inside the supermarket sells warm bread every morning.",
+   "zh": "超市裡的麵包坊每天早上都賣熱騰騰的麵包。"
+  },
+  "6-1-15-customer-service": {
+   "en": "If you have a question, please ask at customer service.",
+   "zh": "如果妳有問題，請到服務臺詢問。"
+  },
+  "6-1-16-refund-counter": {
+   "en": "I took the broken kettle back to the refund counter.",
+   "zh": "我把壞掉的熱水壺拿回退貨櫃臺。"
+  },
+  "6-1-17-checkout-counter": {
+   "en": "There was a long line at every checkout counter.",
+   "zh": "每個結帳櫃臺都大排長龍。"
+  },
+  "6-1-18-shopping-basket": {
+   "en": "I only need a few things, so a shopping basket is enough.",
+   "zh": "我只要買幾樣東西，所以購物籃就夠了。"
+  },
+  "6-1-19-cash-register": {
+   "en": "The cashier opened the cash register to give me my change.",
+   "zh": "收銀員打開收銀機找零錢給我。"
+  },
+  "6-1-20-conveyor-conveyer": {
+   "en": "Please put your items on the conveyor.",
+   "zh": "請把妳的商品放在輸送帶上。"
+  },
+  "6-1-21-cleaning-products": {
+   "en": "Cleaning products are usually on the bottom shelves.",
+   "zh": "清潔用品通常放在貨架的最下層。"
+  },
+  "6-1-22-home-appliances": {
+   "en": "We need to buy new home appliances for the new apartment.",
+   "zh": "新公寓需要買新的家電用品。"
+  },
+  "6-1-23-pet-supplies": {
+   "en": "My cat's food is in the pet supplies section.",
+   "zh": "我家貓的飼料在寵物用品區。"
+  },
+  "6-1-24-apparel": {
+   "en": "The store's apparel section is on the second floor.",
+   "zh": "這家店的服飾區在二樓。"
+  },
+  "6-1-25-garden-section": {
+   "en": "I bought some herbs in the garden section for my balcony.",
+   "zh": "我在園藝區買了一些香草，要放在陽台。"
+  },
+  "6-1-26-outdoor-section": {
+   "en": "They're selling tents and camping chairs in the outdoor section.",
+   "zh": "戶外用品區有在賣帳篷和露營椅。"
+  },
+  "6-1-27-moving-walkway": {
+   "en": "You can take your cart up the moving walkway to the second floor.",
+   "zh": "妳可以推著購物車搭電動步道到二樓。"
+  },
+  "6-2-01-cooking-oil": {
+   "en": "We're almost out of cooking oil.",
+   "zh": "我們的食用油快用完了。"
+  },
+  "6-2-02-plain-bagel": {
+   "en": "I had a plain bagel with cream cheese for breakfast.",
+   "zh": "我早餐吃了一個原味貝果抹奶油起司。"
+  },
+  "6-2-03-canned-soup": {
+   "en": "When I'm too tired to cook, canned soup is a quick dinner.",
+   "zh": "累到不想煮飯時，罐頭湯是很快的晚餐。"
+  },
+  "6-2-04-pork-loin": {
+   "en": "Pork loin is lean, so don't cook it too long.",
+   "zh": "豬里脊肉很瘦，不要煮太久。"
+  },
+  "6-2-05-whole-wheat-flour": {
+   "en": "These muffins are made with whole wheat flour.",
+   "zh": "這些瑪芬是用全麥麵粉做的。"
+  },
+  "6-2-06-coconut-milk": {
+   "en": "Add a cup of coconut milk to make the curry creamy.",
+   "zh": "加一杯椰奶，咖哩會比較濃郁。"
+  },
+  "6-2-07-ketchup": {
+   "en": "My nephew puts ketchup on everything.",
+   "zh": "我姪子什麼都要加番茄醬。"
+  },
+  "6-2-08-cranberry-juice": {
+   "en": "I like to mix cranberry juice with sparkling water.",
+   "zh": "我喜歡把蔓越莓汁加氣泡水。"
+  },
+  "6-2-09-beef-patty": {
+   "en": "Grill the beef patty for about four minutes on each side.",
+   "zh": "牛肉漢堡排每一面煎大約四分鐘。"
+  },
+  "6-2-10-creamer": {
+   "en": "Do you take creamer in your coffee?",
+   "zh": "妳的咖啡要加奶精嗎？"
+  },
+  "6-2-11-dish-soap-dish-detergent": {
+   "en": "We ran out of dish soap, so I used hand soap instead.",
+   "zh": "洗碗精用完了，所以我改用洗手乳。"
+  },
+  "6-2-12-chicken-breast": {
+   "en": "Chicken breast is healthy, but it can be dry.",
+   "zh": "雞胸肉很健康，但可能會乾乾的。"
+  },
+  "6-2-13-salmon-fillet": {
+   "en": "I baked a salmon fillet with lemon and garlic.",
+   "zh": "我用檸檬和大蒜烤了一片鮭魚。"
+  },
+  "6-2-14-instant-coffee": {
+   "en": "Instant coffee is fine when I'm in a hurry.",
+   "zh": "趕時間的時候，即溶咖啡就可以了。"
+  },
+  "6-2-15-toilet-paper": {
+   "en": "Can you grab a pack of toilet paper on your way home?",
+   "zh": "妳回家時可以順便買一串衛生紙嗎？"
+  },
+  "6-2-16-laundry-detergent": {
+   "en": "This laundry detergent smells like flowers.",
+   "zh": "這瓶洗衣精有花香。"
+  },
+  "6-2-17-swiss-cheese": {
+   "en": "I put a slice of Swiss cheese in my sandwich.",
+   "zh": "我在三明治裡夾了一片瑞士起司。"
+  },
+  "6-2-18-cheddar-cheese": {
+   "en": "Sprinkle some cheddar cheese on top of the potatoes.",
+   "zh": "在馬鈴薯上面撒一些切達起司。"
+  },
+  "6-2-19-yogurt": {
+   "en": "I eat yogurt with fruit every morning.",
+   "zh": "我每天早上吃優格配水果。"
+  },
+  "6-2-20-yogurt-drink": {
+   "en": "This yogurt drink is good for my stomach.",
+   "zh": "這瓶優酪乳對我的腸胃很好。"
+  },
+  "6-2-21-butter-stick": {
+   "en": "The recipe needs one butter stick, softened.",
+   "zh": "這個食譜要一條軟化的奶油。"
+  },
+  "6-2-22-lint-roller": {
+   "en": "I keep a lint roller by the door because of my cat's fur.",
+   "zh": "因為我家貓會掉毛，我在門口放了一支除塵滾筒。"
+  },
+  "6-2-23-paper-towel": {
+   "en": "Wipe up the spill with a paper towel.",
+   "zh": "用廚房紙巾把灑出來的擦掉。"
+  },
+  "6-2-24-fabric-softener": {
+   "en": "Fabric softener makes towels feel soft and fluffy.",
+   "zh": "衣物柔軟精讓毛巾摸起來又軟又蓬。"
+  },
+  "6-2-25-bucket": {
+   "en": "Fill the bucket with warm water and a little soap.",
+   "zh": "在水桶裡裝溫水，再加一點肥皂。"
+  },
+  "6-2-26-scrub-sponge": {
+   "en": "Use the soft side of the scrub sponge on nonstick pans.",
+   "zh": "不沾鍋要用海綿菜瓜布軟的那一面洗。"
+  },
+  "6-2-27-mop": {
+   "en": "Don't walk on the floor yet. I just used the mop.",
+   "zh": "先不要走地板，我剛拖過。"
+  },
+  "6-2-28-food-storage-container": {
+   "en": "I put the leftovers in a food storage container.",
+   "zh": "我把剩菜放進食物保鮮盒。"
+  },
+  "6-2-29-glass-cleaner": {
+   "en": "Spray some glass cleaner on the mirror and wipe it dry.",
+   "zh": "在鏡子上噴一點玻璃清潔劑，再擦乾。"
+  },
+  "6-2-30-aluminum-foil": {
+   "en": "Wrap the sweet potatoes in aluminum foil and bake them.",
+   "zh": "把地瓜用鋁箔紙包起來烤。"
+  },
+  "6-2-31-rubber-gloves": {
+   "en": "I always wear rubber gloves when I clean the bathroom.",
+   "zh": "我洗浴室的時候都會戴橡膠手套。"
+  },
+  "6-2-32-laundry-bag": {
+   "en": "Put your sweater in a laundry bag before you wash it.",
+   "zh": "毛衣洗之前先放進洗衣網袋。"
+  },
+  "6-2-33-plastic-wrap": {
+   "en": "Cover the bowl with plastic wrap and put it in the fridge.",
+   "zh": "用保鮮膜把碗蓋起來，放進冰箱。"
+  },
+  "d-40-purchase": {
+   "en": "You can purchase tickets online or at the door.",
+   "zh": "妳可以在網路上或在門口買票。"
+  },
+  "d-41-grocery": {
+   "en": "I usually do my grocery shopping on Saturday morning.",
+   "zh": "我通常星期六早上去買食品雜貨。"
+  },
+  "d-42-loyalty": {
+   "en": "I got a free coffee with my loyalty card points.",
+   "zh": "我用會員卡點數換了一杯免費咖啡。"
+  },
+  "d-43-accumulate": {
+   "en": "If you shop here often, you'll accumulate points quickly.",
+   "zh": "如果妳常在這裡買東西，點數會累積得很快。"
+  },
+  "d-44-prompt": {
+   "en": "The machine will prompt you to enter your PIN.",
+   "zh": "機器會提示妳輸入密碼。"
+  },
+  "d-45-instruction": {
+   "en": "Please read the instructions before you use the machine.",
+   "zh": "使用機器前請先看說明。"
+  },
+  "d-46-receipt": {
+   "en": "Keep the receipt in case you want to return it.",
+   "zh": "收據留著，以防妳想退貨。"
+  },
+  "6-3-01-tax-refund": {
+   "en": "Tourists can get a tax refund if they spend over a certain amount.",
+   "zh": "觀光客消費超過一定金額可以退稅。"
+  },
+  "6-3-02-electronic-appliances": {
+   "en": "The electronic appliances are on the seventh floor.",
+   "zh": "電子家電在七樓。"
+  },
+  "6-3-03-bedding": {
+   "en": "I changed all the bedding for the new season.",
+   "zh": "我換季的時候把寢具全部換了。"
+  },
+  "6-3-04-sporting-goods": {
+   "en": "You can find running shoes in sporting goods.",
+   "zh": "運動用品區可以找到跑鞋。"
+  },
+  "6-3-05-baby-essentials": {
+   "en": "My friend just had a baby, so I'm buying her some baby essentials.",
+   "zh": "我朋友剛生寶寶，我要買一些嬰兒用品送她。"
+  },
+  "6-3-06-lingerie": {
+   "en": "The lingerie department is next to women's apparel.",
+   "zh": "女性內衣部門在女裝旁邊。"
+  },
+  "6-3-07-women-s-apparel": {
+   "en": "The women's apparel is having a big sale this weekend.",
+   "zh": "女裝這個週末有大特價。"
+  },
+  "6-3-08-men-s-apparel": {
+   "en": "My husband needs a new suit, so we're going to men's apparel.",
+   "zh": "我先生需要一套新西裝，所以我們要去男裝區。"
+  },
+  "6-3-09-boutique": {
+   "en": "She owns a small boutique that sells handmade bags.",
+   "zh": "她開了一家賣手工包的小精品店。"
+  },
+  "6-3-10-beauty-and-cosmetics": {
+   "en": "The beauty and cosmetics counters are on the first floor.",
+   "zh": "美容與化妝品專櫃在一樓。"
+  },
+  "6-3-11-jewelry": {
+   "en": "She doesn't wear much jewelry, just a simple ring.",
+   "zh": "她不太戴珠寶，只戴一枚簡單的戒指。"
+  },
+  "6-3-12-promotion": {
+   "en": "There's a promotion this week: buy one, get one free.",
+   "zh": "這週有促銷活動：買一送一。"
+  },
+  "6-3-13-currency-exchange": {
+   "en": "I changed some money at the currency exchange before my trip.",
+   "zh": "出國前我在外幣兌換處換了一些錢。"
+  },
+  "6-3-14-information": {
+   "en": "If you get lost, go to the information desk on the first floor.",
+   "zh": "如果迷路了，就去一樓的詢問處。"
+  },
+  "6-3-15-escalator": {
+   "en": "Take the escalator up to the third floor.",
+   "zh": "搭手扶梯上三樓。"
+  },
+  "6-3-16-baby-stroller-loans": {
+   "en": "The department store offers baby stroller loans for free.",
+   "zh": "百貨公司提供免費的嬰兒推車出借。"
+  },
+  "6-3-17-street-performer": {
+   "en": "A street performer was singing in front of the mall.",
+   "zh": "有個街頭藝人在商場前面唱歌。"
+  },
+  "6-3-18-open-air-cafe": {
+   "en": "Let's have lunch at the open-air café.",
+   "zh": "我們去露天咖啡座吃午餐吧。"
+  },
+  "6-3-19-home-decor": {
+   "en": "I love looking at home decor, even if I don't buy anything.",
+   "zh": "我很喜歡逛家飾，就算什麼都沒買。"
+  },
+  "6-4-01-beverage-fridge": {
+   "en": "Cold drinks are in the beverage fridge at the back.",
+   "zh": "冷飲在後面的飲料冰櫃裡。"
+  },
+  "6-4-02-price-placard": {
+   "en": "The price placard says it's on sale, but the price at the counter is different.",
+   "zh": "價格標示牌寫著特價，但結帳的價錢不一樣。"
+  },
+  "6-4-03-snack-rack": {
+   "en": "The chips are on the snack rack near the door.",
+   "zh": "洋芋片在門口附近的零食架上。"
+  },
+  "6-4-04-discount-bin": {
+   "en": "I found some cheap socks in the discount bin.",
+   "zh": "我在折扣箱裡找到一些便宜的襪子。"
+  },
+  "6-4-05-bread-stand": {
+   "en": "The bread stand is almost empty in the evening.",
+   "zh": "麵包架到了晚上幾乎都空了。"
+  },
+  "6-4-06-surveillance-camera": {
+   "en": "There's a surveillance camera above the counter.",
+   "zh": "櫃臺上方有一台監視錄影器。"
+  },
+  "6-4-07-atm": {
+   "en": "Is there an ATM near here? I need some cash.",
+   "zh": "這附近有提款機嗎？我需要一些現金。"
+  },
+  "6-4-08-ticket-kiosk": {
+   "en": "You can print your concert tickets at the ticket kiosk.",
+   "zh": "妳可以在售票機印演唱會的票。"
+  },
+  "6-4-09-microwave-oven": {
+   "en": "The clerk heated my lunch in the microwave oven.",
+   "zh": "店員用微波爐幫我加熱午餐。"
+  },
+  "6-4-10-ice-cream-machine": {
+   "en": "The ice-cream machine is broken again.",
+   "zh": "冰淇淋機又壞了。"
+  },
+  "6-4-11-copy-machine": {
+   "en": "I made a copy of my passport on the copy machine.",
+   "zh": "我用影印機印了一份護照影本。"
+  },
+  "6-4-12-coffee-machine": {
+   "en": "The coffee machine makes a latte in one minute.",
+   "zh": "咖啡機一分鐘就能做好一杯拿鐵。"
+  },
+  "6-4-13-tea-egg": {
+   "en": "Tea eggs are a popular snack at convenience stores in Taiwan.",
+   "zh": "茶葉蛋是台灣便利商店很受歡迎的點心。"
+  },
+  "6-4-14-bento-box": {
+   "en": "I grabbed a bento box for lunch at the convenience store.",
+   "zh": "我在便利商店買了一個便當當午餐。"
+  },
+  "6-4-15-oden": {
+   "en": "In winter, I love a warm bowl of oden.",
+   "zh": "冬天我很喜歡吃一碗熱熱的關東煮。"
+  },
+  "6-4-16-cold-noodles": {
+   "en": "Cold noodles are perfect on a hot summer day.",
+   "zh": "涼麵很適合炎熱的夏天。"
+  },
+  "6-4-17-instant-noodles": {
+   "en": "Try not to eat instant noodles every day.",
+   "zh": "盡量不要每天吃泡麵。"
+  },
+  "6-4-18-onigiri": {
+   "en": "I'll have a tuna onigiri and a cup of green tea.",
+   "zh": "我要一個鮪魚飯糰和一杯綠茶。"
+  },
+  "6-4-19-mineral-water": {
+   "en": "Always bring a bottle of mineral water when you go hiking.",
+   "zh": "去爬山時一定要帶一瓶礦泉水。"
+  },
+  "6-4-20-fresh-cut-fruit": {
+   "en": "The fresh-cut fruit at this store is sweet and cheap.",
+   "zh": "這家店的鮮切水果又甜又便宜。"
+  },
+  "6-4-21-potato-chips": {
+   "en": "Potato chips are hard to stop eating once you start.",
+   "zh": "洋芋片一開始吃就很難停下來。"
+  },
+  "6-4-22-roasted-sweet-potato": {
+   "en": "A roasted sweet potato is a healthy snack.",
+   "zh": "烤地瓜是很健康的點心。"
+  },
+  "6-4-23-energy-drink": {
+   "en": "Too many energy drinks can keep you awake all night.",
+   "zh": "喝太多能量飲料會讓妳整晚睡不著。"
+  },
+  "6-4-24-takeaway-coffee": {
+   "en": "I'll get a takeaway coffee on my way to work.",
+   "zh": "我上班途中會買一杯外帶咖啡。"
+  },
+  "6-5-01-hand-sanitizer": {
+   "en": "I always keep a little hand sanitizer in my bag.",
+   "zh": "我包包裡總是放一小瓶乾洗手。"
+  },
+  "6-5-02-lint-remover-lint-shaver": {
+   "en": "This lint remover makes my old sweater look new again.",
+   "zh": "這台除毛球機讓我的舊毛衣看起來像新的。"
+  },
+  "6-5-03-pore-strip": {
+   "en": "Don't use a pore strip more than once a week.",
+   "zh": "毛孔清潔鼻貼一週不要用超過一次。"
+  },
+  "6-5-04-pimple-patch-acne-patch": {
+   "en": "I put a pimple patch on before going to bed.",
+   "zh": "我睡前貼了一片痘痘貼。"
+  },
+  "6-5-05-gel-nail-polish": {
+   "en": "Gel nail polish lasts about two weeks.",
+   "zh": "凝膠指甲油大約可以維持兩週。"
+  },
+  "6-5-06-handheld-electric-fan": {
+   "en": "Everyone carries a handheld electric fan in the summer here.",
+   "zh": "這裡的夏天每個人都帶著手持電扇。"
+  },
+  "6-5-07-stainless-steel-straw": {
+   "en": "I bring my own stainless steel straw to the tea shop.",
+   "zh": "我去飲料店都帶自己的不鏽鋼吸管。"
+  },
+  "6-5-08-mesh-bath-sponge": {
+   "en": "A mesh bath sponge makes a lot of bubbles.",
+   "zh": "沐浴球可以搓出很多泡泡。"
+  },
+  "6-5-09-reed-diffuser": {
+   "en": "The reed diffuser makes the whole room smell like lavender.",
+   "zh": "擴香讓整個房間都有薰衣草香。"
+  },
+  "6-5-10-yoga-mat": {
+   "en": "I roll out my yoga mat every morning to stretch.",
+   "zh": "我每天早上鋪開瑜珈墊做伸展。"
+  },
+  "6-5-11-unsalted-mixed-nuts": {
+   "en": "A handful of unsalted mixed nuts is a good afternoon snack.",
+   "zh": "一把無鹽綜合堅果是很好的下午點心。"
+  },
+  "6-5-12-hand-warmer": {
+   "en": "Put a hand warmer in your pocket. It's freezing outside.",
+   "zh": "口袋放一個暖暖包吧，外面冷死了。"
+  },
+  "6-5-13-cardboard-box": {
+   "en": "My package arrived in a huge cardboard box.",
+   "zh": "我的包裹裝在一個超大的紙箱裡送來。"
+  },
+  "6-5-14-insulated-cooler-bag": {
+   "en": "Keep the frozen food in an insulated cooler bag on the way home.",
+   "zh": "回家路上把冷凍食品放在保冷袋裡。"
+  },
+  "6-5-15-packing-peanut": {
+   "en": "There were packing peanuts all over the floor after I opened the box.",
+   "zh": "拆完箱子後，地上都是緩衝粒。"
+  },
+  "6-5-16-frozen-dumplings": {
+   "en": "I always have a bag of frozen dumplings in the freezer.",
+   "zh": "我的冷凍庫裡總有一包冷凍水餃。"
+  },
+  "6-5-17-frozen-cauliflower-rice": {
+   "en": "Frozen cauliflower rice is a low-carb choice.",
+   "zh": "冷凍花椰菜米是低碳水的選擇。"
+  },
+  "6-5-18-styrofoam-box": {
+   "en": "The seafood was shipped in a Styrofoam box with ice.",
+   "zh": "海鮮是裝在有冰塊的保麗龍箱裡寄來的。"
+  },
+  "6-5-19-frozen-scallops": {
+   "en": "Thaw the frozen scallops in the fridge overnight.",
+   "zh": "冷凍干貝要放冰箱解凍一個晚上。"
+  },
+  "6-5-20-frozen-mixed-vegetables": {
+   "en": "I add frozen mixed vegetables to my fried rice.",
+   "zh": "我在炒飯裡加冷凍綜合蔬菜。"
+  },
+  "6-5-21-frozen-mackerel-fillets": {
+   "en": "Frozen mackerel fillets are easy to cook in the oven.",
+   "zh": "冷凍鯖魚片用烤箱烤很方便。"
+  },
+  "6-5-22-beanie": {
+   "en": "He wore a beanie because his ears were cold.",
+   "zh": "他耳朵冷，所以戴了一頂毛帽。"
+  },
+  "6-5-23-power-strip": {
+   "en": "Don't plug too many things into one power strip.",
+   "zh": "一條延長線不要插太多東西。"
+  },
+  "6-5-24-travel-pillow": {
+   "en": "A travel pillow helps me sleep on long flights.",
+   "zh": "旅行枕讓我在長途飛行時睡得著。"
+  },
+  "6-5-25-webcam": {
+   "en": "My webcam isn't working, so they can't see me in the meeting.",
+   "zh": "我的網路攝影機壞了，開會時大家看不到我。"
+  },
+  "6-5-26-bucket-hat": {
+   "en": "A bucket hat keeps the sun out of my eyes.",
+   "zh": "漁夫帽可以幫我遮太陽。"
+  },
+  "6-5-27-bluetooth-speaker": {
+   "en": "We played music on a Bluetooth speaker at the beach.",
+   "zh": "我們在海邊用藍牙喇叭放音樂。"
+  },
+  "6-5-28-bluetooth-earbuds": {
+   "en": "I lost one of my Bluetooth earbuds on the MRT.",
+   "zh": "我在捷運上掉了一隻藍牙耳機。"
+  },
+  "6-5-29-bubble-wrap": {
+   "en": "I love popping the bubbles on Bubble Wrap.",
+   "zh": "我很喜歡捏氣泡紙上的泡泡。"
+  },
+  "6-5-30-full-face-helmet": {
+   "en": "A full-face helmet protects your chin too.",
+   "zh": "全罩式安全帽連下巴都能保護。"
+  },
+  "6-5-31-travel-mug": {
+   "en": "My travel mug keeps coffee hot for hours.",
+   "zh": "我的隨行杯可以讓咖啡熱好幾個小時。"
+  },
+  "d-47-browse": {
+   "en": "I like to browse online shops before I go to sleep.",
+   "zh": "我喜歡睡前逛逛網路商店。"
+  },
+  "d-48-bargain": {
+   "en": "This coat was a real bargain: only half price!",
+   "zh": "這件大衣真的很划算：只要半價！"
+  },
+  "d-49-qualify": {
+   "en": "Orders over NT$500 qualify for free delivery.",
+   "zh": "訂單超過新台幣 500 元就可以免運。"
+  },
+  "d-50-shipping": {
+   "en": "Shipping takes about five days to Taiwan.",
+   "zh": "寄到台灣大約要五天。"
+  },
+  "d-51-domestic": {
+   "en": "Domestic flights are faster than taking the train.",
+   "zh": "搭國內航班比坐火車快。"
+  },
+  "d-52-reasonable": {
+   "en": "The prices at this restaurant are very reasonable.",
+   "zh": "這家餐廳的價格很合理。"
+  },
+  "d-53-import": {
+   "en": "Many of the fruits in this store are imports from Japan.",
+   "zh": "這家店很多水果是從日本進口的。"
+  },
+  "6-6-01-flash-drive": {
+   "en": "I saved the photos on a flash drive.",
+   "zh": "我把照片存在隨身碟裡。"
+  },
+  "6-6-02-external-hard-disk-external-hard-drive": {
+   "en": "Back up your files on an external hard drive.",
+   "zh": "把檔案備份在外接式硬碟裡。",
+   "key": "external hard drive"
+  },
+  "6-6-03-desktop-computer": {
+   "en": "My desktop computer is faster than my laptop.",
+   "zh": "我的桌上型電腦比筆電快。"
+  },
+  "6-6-04-computer-monitor": {
+   "en": "A bigger computer monitor is easier on my eyes.",
+   "zh": "大一點的電腦螢幕對眼睛比較好。"
+  },
+  "6-6-05-digital-drawing-tablet": {
+   "en": "She draws cute cats on a digital drawing tablet.",
+   "zh": "她用數位繪圖板畫可愛的貓。"
+  },
+  "6-6-06-computer-tower": {
+   "en": "The computer tower is under my desk.",
+   "zh": "主機放在我的桌子底下。"
+  },
+  "6-6-07-keyboard": {
+   "en": "The \"A\" key on my keyboard is stuck.",
+   "zh": "我鍵盤上的 A 鍵卡住了。"
+  },
+  "6-6-08-wireless-mouse": {
+   "en": "My wireless mouse needs a new battery.",
+   "zh": "我的無線滑鼠需要換電池。"
+  },
+  "6-6-09-bluetooth": {
+   "en": "Turn on Bluetooth to connect your earbuds.",
+   "zh": "打開藍芽才能連接妳的耳機。"
+  },
+  "6-6-10-fifth-generation-mobile-networks": {
+   "en": "Fifth generation mobile networks make video calls much smoother.",
+   "zh": "第五代行動通訊讓視訊通話順暢很多。"
+  },
+  "6-6-11-wi-fi": {
+   "en": "Does this café have free Wi-Fi?",
+   "zh": "這家咖啡店有免費無線網路嗎？"
+  },
+  "6-6-12-wi-fi-router": {
+   "en": "Try turning the Wi-Fi router off and on again.",
+   "zh": "試試看把無線網路路由器關掉再打開。"
+  },
+  "6-6-13-screen-protector": {
+   "en": "I cracked my screen protector, but the phone is fine.",
+   "zh": "我的螢幕保護貼裂了，但手機沒事。"
+  },
+  "6-6-14-charging-cable-usb-cable": {
+   "en": "Can I borrow your charging cable? My phone is dying.",
+   "zh": "可以借我充電線嗎？我手機快沒電了。"
+  },
+  "6-6-15-smartphone-case": {
+   "en": "I bought a cute smartphone case with a cat on it.",
+   "zh": "我買了一個上面有貓咪的可愛手機殼。"
+  },
+  "6-6-16-action-camera": {
+   "en": "He filmed his scuba dive with an action camera.",
+   "zh": "他用運動攝影機拍他潛水的過程。"
+  },
+  "6-6-17-zoom-lens": {
+   "en": "You need a zoom lens to take photos of birds.",
+   "zh": "拍鳥需要變焦鏡頭。"
+  },
+  "6-6-18-memory-card": {
+   "en": "My memory card is full, so I can't take more photos.",
+   "zh": "我的記憶卡滿了，不能再拍照了。"
+  },
+  "6-6-19-digital-single-lens-reflex-camera": {
+   "en": "My dad still uses his old digital single-lens reflex camera.",
+   "zh": "我爸還在用他的舊數位單眼相機。"
+  },
+  "6-6-20-smartwatch": {
+   "en": "My smartwatch counts my steps every day.",
+   "zh": "我的智慧型手錶每天都會算我的步數。"
+  },
+  "6-6-21-camera-drone": {
+   "en": "They used a camera drone to film the wedding.",
+   "zh": "他們用空拍機拍婚禮。"
+  },
+  "6-6-22-gaming-headset": {
+   "en": "My brother wears a gaming headset to talk to his friends while playing.",
+   "zh": "我弟玩遊戲時戴電競耳機跟朋友講話。"
+  },
+  "6-6-23-wireless-charging-pad": {
+   "en": "Just put your phone on the wireless charging pad.",
+   "zh": "只要把手機放在無線充電盤上就好。"
+  },
+  "6-6-24-e-reader": {
+   "en": "I can carry hundreds of books on my e-reader.",
+   "zh": "我的電子書閱讀器可以裝好幾百本書。"
+  },
+  "6-6-25-game-console": {
+   "en": "We bought a new game console for the kids.",
+   "zh": "我們幫孩子買了一台新遊戲機。"
+  },
+  "6-6-26-gamepad-controller": {
+   "en": "Pass me the other gamepad so we can play together.",
+   "zh": "把另一個遊戲手把給我，我們一起玩。"
+  },
+  "6-6-27-handheld-game-console": {
+   "en": "I play games on my handheld game console on the train.",
+   "zh": "我在火車上用掌上遊戲機玩遊戲。"
+  },
+  "6-6-28-virtual-reality-headset": {
+   "en": "With a virtual reality headset, you feel like you're really in the game.",
+   "zh": "戴上虛擬實境頭戴裝置，會覺得自己真的在遊戲裡。"
+  },
+  "6-7-01-cotton-ball": {
+   "en": "I use a cotton ball to put on toner.",
+   "zh": "我用棉球擦化妝水。"
+  },
+  "6-7-02-gauze-bandage": {
+   "en": "The nurse wrapped a gauze bandage around my ankle.",
+   "zh": "護理師用繃帶把我的腳踝包起來。"
+  },
+  "6-7-03-ointment": {
+   "en": "Put some ointment on the cut twice a day.",
+   "zh": "傷口一天擦兩次藥膏。"
+  },
+  "6-7-04-iodine-solution": {
+   "en": "Clean the wound with iodine solution first.",
+   "zh": "先用碘酒清潔傷口。"
+  },
+  "6-7-05-micropore-tape": {
+   "en": "Hold the gauze in place with some micropore tape.",
+   "zh": "用透氣膠帶把紗布固定。"
+  },
+  "6-7-06-band-aid": {
+   "en": "I got a blister, so I put a Band-Aid on my heel.",
+   "zh": "我起水泡了，所以在腳跟貼了一片 OK 繃。"
+  },
+  "6-7-07-eye-drops": {
+   "en": "My eyes are dry from the computer, so I use eye drops.",
+   "zh": "我的眼睛看電腦看到很乾，所以點眼藥水。"
+  },
+  "6-7-08-gauze-square-gauze-pad": {
+   "en": "Press a gauze pad on the cut to stop the bleeding.",
+   "zh": "用紗布墊壓住傷口止血。",
+   "key": "gauze pad"
+  },
+  "6-7-09-cotton-swab": {
+   "en": "I clean my earrings with a cotton swab.",
+   "zh": "我用棉花棒清耳環。"
+  },
+  "6-7-10-thermometer": {
+   "en": "Use the thermometer to check if you have a fever.",
+   "zh": "用體溫計量量看妳有沒有發燒。"
+  },
+  "6-7-11-surgical-mask": {
+   "en": "Please wear a surgical mask if you have a cold.",
+   "zh": "如果感冒了請戴醫療口罩。"
+  },
+  "6-7-12-pills": {
+   "en": "Take these pills after meals.",
+   "zh": "這些藥丸飯後吃。"
+  },
+  "6-7-13-capsule": {
+   "en": "It's easier for me to swallow a capsule than a big tablet.",
+   "zh": "對我來說吞膠囊比吞大顆錠劑容易。"
+  },
+  "6-7-14-gelcap": {
+   "en": "Fish oil usually comes in gelcaps.",
+   "zh": "魚油通常是軟膠囊。"
+  },
+  "6-7-15-cough-syrup": {
+   "en": "This cough syrup tastes like cherries.",
+   "zh": "這瓶咳嗽糖漿是櫻桃口味的。"
+  },
+  "6-7-16-painkiller": {
+   "en": "I took a painkiller for my headache.",
+   "zh": "我頭痛，吃了一顆止痛藥。"
+  },
+  "6-7-17-cold-medicine": {
+   "en": "Cold medicine sometimes makes me sleepy.",
+   "zh": "感冒藥有時候會讓我想睡。"
+  },
+  "6-7-18-aspirin": {
+   "en": "Aspirin can help with pain and fever.",
+   "zh": "阿斯匹靈可以止痛和退燒。"
+  },
+  "6-7-19-vitamin": {
+   "en": "I take a vitamin every morning.",
+   "zh": "我每天早上吃一顆維他命。"
+  },
+  "6-7-20-mouthwash": {
+   "en": "Rinse with mouthwash for thirty seconds.",
+   "zh": "用漱口水漱三十秒。"
+  },
+  "6-7-21-toothpaste": {
+   "en": "We're almost out of toothpaste.",
+   "zh": "牙膏快用完了。"
+  },
+  "6-7-22-toothbrush": {
+   "en": "Change your toothbrush every three months.",
+   "zh": "牙刷每三個月換一次。"
+  },
+  "6-7-23-saline-solution": {
+   "en": "I rinse my contact lenses with saline solution.",
+   "zh": "我用生理食鹽水沖洗隱形眼鏡。"
+  },
+  "6-7-24-dental-floss": {
+   "en": "My dentist told me to use dental floss every night.",
+   "zh": "牙醫叫我每天晚上用牙線。"
+  },
+  "6-7-25-oil-blotting-paper": {
+   "en": "I keep oil blotting paper in my purse for hot days.",
+   "zh": "我包包裡放吸油面紙，天氣熱的時候用。"
+  },
+  "6-7-26-wet-wipe": {
+   "en": "Clean your hands with a wet wipe before you eat.",
+   "zh": "吃東西前用濕紙巾擦擦手。"
+  },
+  "6-7-27-contact-lens": {
+   "en": "I lost a contact lens this morning.",
+   "zh": "我今天早上弄丟了一片隱形眼鏡。"
+  },
+  "6-7-28-floss-pick": {
+   "en": "A floss pick is easier to use than dental floss.",
+   "zh": "牙線棒比牙線好用。"
+  },
+  "6-7-29-toe-separator": {
+   "en": "Use a toe separator when you paint your toenails.",
+   "zh": "擦腳指甲油時用分趾器。"
+  },
+  "6-7-30-cuticle-pusher": {
+   "en": "Gently push back your cuticles with a cuticle pusher.",
+   "zh": "用指緣推棒輕輕把甘皮往後推。"
+  },
+  "6-7-31-nail-file": {
+   "en": "Shape your nails with a nail file after you cut them.",
+   "zh": "剪完指甲後用指甲銼刀修形。"
+  },
+  "6-7-32-cuticle-nipper": {
+   "en": "Be careful with the cuticle nipper. It's very sharp.",
+   "zh": "用甘皮剪要小心，它很利。"
+  },
+  "6-7-33-nail-polish-remover": {
+   "en": "I need some nail polish remover to take off this old color.",
+   "zh": "我需要去光水把這個舊顏色卸掉。"
+  },
+  "6-7-34-nail-polish": {
+   "en": "This nail polish dries in one minute.",
+   "zh": "這瓶指甲油一分鐘就乾。"
+  },
+  "6-7-35-cuticle-oil": {
+   "en": "Put cuticle oil on your nails before bed.",
+   "zh": "睡前在指甲上擦指緣油。"
+  },
+  "6-7-36-nail-clippers": {
+   "en": "Do you have nail clippers? I broke a nail.",
+   "zh": "妳有指甲剪嗎？我指甲斷了。"
+  },
+  "6-7-37-press-on-nails": {
+   "en": "Press-on nails are quick and look like a salon manicure.",
+   "zh": "指甲貼片很快，看起來像在美甲店做的。"
+  },
+  "6-7-38-stainless-steel-nail-scissors": {
+   "en": "Stainless steel nail scissors are good for cutting thin nails.",
+   "zh": "不鏽鋼指甲剪刀很適合剪薄指甲。"
+  },
+  "6-7-39-nail-buffer": {
+   "en": "Use a nail buffer to make your nails shiny.",
+   "zh": "用指甲拋光條讓指甲亮亮的。"
+  },
+  "6-7-40-pumice-stone": {
+   "en": "I use a pumice stone on my feet in the shower.",
+   "zh": "我洗澡時用浮石磨腳。"
+  },
+  "6-7-41-foot-rasp": {
+   "en": "A foot rasp helps remove hard skin on your heels.",
+   "zh": "腳皮銼可以幫忙去掉腳跟的硬皮。"
+  },
+  "6-8-01-best-sellers": {
+   "en": "This novel has been on the best sellers list for months.",
+   "zh": "這本小說在暢銷書排行榜上好幾個月了。"
+  },
+  "6-8-02-fiction": {
+   "en": "I prefer fiction because I like getting lost in a story.",
+   "zh": "我比較喜歡小說，因為我喜歡沉浸在故事裡。"
+  },
+  "6-8-03-cookbooks": {
+   "en": "I have lots of cookbooks, but I always cook the same things.",
+   "zh": "我有很多食譜，但我總是煮一樣的東西。"
+  },
+  "6-8-04-business-and-finance-books": {
+   "en": "He reads business and finance books on the train.",
+   "zh": "他在火車上看商業財經書籍。"
+  },
+  "6-8-05-self-help-books": {
+   "en": "Some self-help books are really useful.",
+   "zh": "有些自我成長書籍真的很有用。"
+  },
+  "6-8-06-biographies": {
+   "en": "I like reading biographies of famous artists.",
+   "zh": "我喜歡看有名藝術家的傳記。"
+  },
+  "6-8-07-arts-and-design-books": {
+   "en": "She found some beautiful arts and design books for her studio.",
+   "zh": "她幫她的工作室找到一些很美的藝術設計書。"
+  },
+  "6-8-08-cashier-s-counter": {
+   "en": "Please pay at the cashier's counter near the door.",
+   "zh": "請到門口附近的結帳櫃臺付錢。"
+  },
+  "6-8-09-new-arrivals": {
+   "en": "I always check the new arrivals first.",
+   "zh": "我總是先看新書。"
+  },
+  "6-8-10-magazines": {
+   "en": "I flipped through some magazines while I waited.",
+   "zh": "我等的時候翻了幾本雜誌。"
+  },
+  "6-8-11-children-s-books": {
+   "en": "My niece loves children's books with animals in them.",
+   "zh": "我姪女很喜歡有動物的童書。"
+  },
+  "6-8-12-picture-books": {
+   "en": "These picture books have beautiful drawings.",
+   "zh": "這些繪本的插畫很美。"
+  },
+  "6-8-13-cafe": {
+   "en": "There's a little café on the top floor of the bookstore.",
+   "zh": "書店頂樓有一間小咖啡簡餐店。"
+  },
+  "6-8-14-stationery": {
+   "en": "I can never walk past a stationery shop without going in.",
+   "zh": "我每次經過文具店都忍不住走進去。"
+  },
+  "6-8-15-postcards": {
+   "en": "I always send postcards to my friends when I travel.",
+   "zh": "我旅行時都會寄明信片給朋友。"
+  },
+  "6-8-16-gifts": {
+   "en": "I'm looking for some small gifts for my coworkers.",
+   "zh": "我在找一些送同事的小禮物。"
+  },
+  "d-54-mystery": {
+   "en": "I stayed up all night reading a mystery.",
+   "zh": "我熬夜看一本推理小說。"
+  },
+  "d-55-suppose": {
+   "en": "I suppose we could take a taxi if it rains.",
+   "zh": "我想如果下雨，我們可以搭計程車。"
+  },
+  "d-56-mention": {
+   "en": "She mentioned that she wants to learn to cook.",
+   "zh": "她提到她想學做菜。"
+  },
+  "d-57-section": {
+   "en": "The travel section is next to the magazines.",
+   "zh": "旅遊區在雜誌旁邊。"
+  },
+  "6-7-15-tablet": {
+   "en": "Take one tablet with a glass of water.",
+   "zh": "配一杯水吃一顆錠劑。"
+  },
+  "6-7-16-cough-syrup": {
+   "en": "This cough syrup tastes like cherries.",
+   "zh": "這瓶咳嗽糖漿是櫻桃口味的。"
+  },
+  "6-7-17-painkiller": {
+   "en": "I took a painkiller for my headache.",
+   "zh": "我頭痛，吃了一顆止痛藥。"
+  },
+  "6-7-18-cold-medicine": {
+   "en": "Cold medicine sometimes makes me sleepy.",
+   "zh": "感冒藥有時候會讓我想睡。"
+  },
+  "6-7-19-aspirin": {
+   "en": "Aspirin can help with pain and fever.",
+   "zh": "阿斯匹靈可以止痛和退燒。"
+  },
+  "6-7-20-vitamin": {
+   "en": "I take a vitamin every morning.",
+   "zh": "我每天早上吃一顆維他命。"
+  },
+  "6-7-21-mouthwash": {
+   "en": "Rinse with mouthwash for thirty seconds.",
+   "zh": "用漱口水漱三十秒。"
+  },
+  "6-7-22-toothpaste": {
+   "en": "We're almost out of toothpaste.",
+   "zh": "牙膏快用完了。"
+  },
+  "6-7-23-toothbrush": {
+   "en": "Change your toothbrush every three months.",
+   "zh": "牙刷每三個月換一次。"
+  },
+  "6-7-24-saline-solution": {
+   "en": "I rinse my contact lenses with saline solution.",
+   "zh": "我用生理食鹽水沖洗隱形眼鏡。"
+  },
+  "6-7-25-dental-floss": {
+   "en": "My dentist told me to use dental floss every night.",
+   "zh": "牙醫叫我每天晚上用牙線。"
+  },
+  "6-7-26-oil-blotting-paper": {
+   "en": "I keep oil blotting paper in my purse for hot days.",
+   "zh": "我包包裡放吸油面紙，天氣熱的時候用。"
+  },
+  "6-7-27-wet-wipe": {
+   "en": "Clean your hands with a wet wipe before you eat.",
+   "zh": "吃東西前用濕紙巾擦擦手。"
+  },
+  "6-7-28-contact-lens": {
+   "en": "I lost a contact lens this morning.",
+   "zh": "我今天早上弄丟了一片隱形眼鏡。"
+  },
+  "6-7-29-floss-pick": {
+   "en": "A floss pick is easier to use than dental floss.",
+   "zh": "牙線棒比牙線好用。"
+  },
+  "6-7-30-toe-separator": {
+   "en": "Use a toe separator when you paint your toenails.",
+   "zh": "擦腳指甲油時用分趾器。"
+  },
+  "6-7-31-cuticle-pusher": {
+   "en": "Gently push back your cuticles with a cuticle pusher.",
+   "zh": "用指緣推棒輕輕把甘皮往後推。"
+  },
+  "6-7-32-nail-file": {
+   "en": "Shape your nails with a nail file after you cut them.",
+   "zh": "剪完指甲後用指甲銼刀修形。"
+  },
+  "6-7-33-cuticle-nipper": {
+   "en": "Be careful with the cuticle nipper. It's very sharp.",
+   "zh": "用甘皮剪要小心，它很利。"
+  },
+  "6-7-34-nail-polish-remover": {
+   "en": "I need some nail polish remover to take off this old color.",
+   "zh": "我需要去光水把這個舊顏色卸掉。"
+  },
+  "6-7-35-nail-polish": {
+   "en": "This nail polish dries in one minute.",
+   "zh": "這瓶指甲油一分鐘就乾。"
+  },
+  "6-7-36-cuticle-oil": {
+   "en": "Put cuticle oil on your nails before bed.",
+   "zh": "睡前在指甲上擦指緣油。"
+  },
+  "6-7-37-nail-clippers": {
+   "en": "Do you have nail clippers? I broke a nail.",
+   "zh": "妳有指甲剪嗎？我指甲斷了。"
+  },
+  "6-7-38-press-on-nails": {
+   "en": "Press-on nails are quick and look like a salon manicure.",
+   "zh": "指甲貼片很快，看起來像在美甲店做的。"
+  },
+  "6-7-39-stainless-steel-nail-scissors": {
+   "en": "Stainless steel nail scissors are good for cutting thin nails.",
+   "zh": "不鏽鋼指甲剪刀很適合剪薄指甲。"
+  },
+  "6-7-40-nail-buffer": {
+   "en": "Use a nail buffer to make your nails shiny.",
+   "zh": "用指甲拋光條讓指甲亮亮的。"
+  },
+  "6-7-41-pumice-stone": {
+   "en": "I use a pumice stone on my feet in the shower.",
+   "zh": "我洗澡時用浮石磨腳。"
+  },
+  "6-7-42-foot-rasp": {
+   "en": "A foot rasp helps remove hard skin on your heels.",
+   "zh": "腳皮銼可以幫忙去掉腳跟的硬皮。"
   }
  },
  "dialogues": [
@@ -3196,6 +4258,213 @@
      "who": "Lara",
      "en": "Thank you! Mia, I'll find us a table.",
      "zh": "謝謝！Mia，我去找位子。",
+     "blank": null
+    }
+   ]
+  },
+  {
+   "unit": "d8",
+   "title": "At the Supermarket Checkout",
+   "titleZh": "在超市結帳",
+   "lines": [
+    {
+     "who": "Cashier",
+     "en": "Hi! Did you find everything you were looking for?",
+     "zh": "嗨！要買的東西都找到了嗎？",
+     "blank": null
+    },
+    {
+     "who": "Lara",
+     "en": "Yes, thanks. Just my grocery shopping for the week.",
+     "zh": "有，謝謝。就是這週要買的食品雜貨。",
+     "blank": "grocery"
+    },
+    {
+     "who": "Cashier",
+     "en": "Would you like to purchase a bag? It's two dollars.",
+     "zh": "妳要買袋子嗎？一個兩塊錢。",
+     "blank": "purchase"
+    },
+    {
+     "who": "Lara",
+     "en": "No, thanks. I brought my own.",
+     "zh": "不用，謝謝。我有自己帶。",
+     "blank": null
+    },
+    {
+     "who": "Cashier",
+     "en": "Do you have a loyalty card with us?",
+     "zh": "妳有我們的會員卡嗎？",
+     "blank": "loyalty"
+    },
+    {
+     "who": "Lara",
+     "en": "No, I don't. Is it free?",
+     "zh": "沒有耶。辦卡要錢嗎？",
+     "blank": null
+    },
+    {
+     "who": "Cashier",
+     "en": "Yes! You can accumulate points and get coupons every month.",
+     "zh": "免費喔！可以累積點數，每個月還會拿到折價券。",
+     "blank": "accumulate"
+    },
+    {
+     "who": "Lara",
+     "en": "Maybe next time. I'm in a bit of a hurry today.",
+     "zh": "下次吧，我今天有點趕。",
+     "blank": null
+    },
+    {
+     "who": "Cashier",
+     "en": "No problem. Your total is NT$860. Please tap your card on the reader.",
+     "zh": "沒問題。一共是新台幣 860 元。請把卡片靠在讀卡機上。",
+     "blank": null
+    },
+    {
+     "who": "Lara",
+     "en": "It's asking for something. What should I do?",
+     "zh": "它要我做什麼，我該怎麼辦？",
+     "blank": null
+    },
+    {
+     "who": "Cashier",
+     "en": "When it prompts you, just press the green button.",
+     "zh": "等它出現提示的時候，按綠色的按鈕就好。",
+     "blank": "prompt"
+    },
+    {
+     "who": "Lara",
+     "en": "OK, I followed the instructions on the screen. Did it work?",
+     "zh": "好，我照螢幕上的指示做了。這樣可以了嗎？",
+     "blank": "instruction"
+    },
+    {
+     "who": "Cashier",
+     "en": "Yes, it went through. Here's your receipt. Have a nice day!",
+     "zh": "可以，付款成功。這是妳的收據，祝妳有美好的一天！",
+     "blank": "receipt"
+    }
+   ]
+  },
+  {
+   "unit": "d9",
+   "title": "Shopping from Overseas",
+   "titleZh": "跨國網購",
+   "lines": [
+    {
+     "who": "Jenny",
+     "en": "What are you looking at? You've been on your phone all evening.",
+     "zh": "妳在看什麼？妳整晚都在滑手機。",
+     "blank": null
+    },
+    {
+     "who": "Lara",
+     "en": "Just a Japanese website. I could browse it for hours. They sell such cute bags.",
+     "zh": "只是一個日本網站。我可以逛它好幾個小時，他們賣的包包好可愛。",
+     "blank": "browse"
+    },
+    {
+     "who": "Jenny",
+     "en": "Ooh, that one is only half price. What a bargain!",
+     "zh": "哇，那個只要半價。好划算！",
+     "blank": "bargain"
+    },
+    {
+     "who": "Lara",
+     "en": "I know! And if I spend a little more, my order will qualify for a discount.",
+     "zh": "對啊！而且如果我再多買一點，訂單就能享有折扣。",
+     "blank": "qualify"
+    },
+    {
+     "who": "Jenny",
+     "en": "What about shipping? Do they send to Taiwan?",
+     "zh": "那運費呢？他們有寄台灣嗎？",
+     "blank": "shipping"
+    },
+    {
+     "who": "Lara",
+     "en": "Yes, but free delivery is only for domestic orders inside Japan.",
+     "zh": "有，但免運只限日本國內的訂單。",
+     "blank": "domestic"
+    },
+    {
+     "who": "Jenny",
+     "en": "How much is the delivery fee, then?",
+     "zh": "那運費要多少？",
+     "blank": null
+    },
+    {
+     "who": "Lara",
+     "en": "About three hundred dollars. I think that's reasonable.",
+     "zh": "大概三百塊。我覺得還算合理。",
+     "blank": "reasonable"
+    },
+    {
+     "who": "Jenny",
+     "en": "Don't forget you might have to pay import tax, too.",
+     "zh": "別忘了妳可能還要付進口稅喔。",
+     "blank": "import"
+    },
+    {
+     "who": "Lara",
+     "en": "Only if it's over two thousand. I'll stay under that!",
+     "zh": "超過兩千才要。我會控制在那之下！",
+     "blank": null
+    }
+   ]
+  },
+  {
+   "unit": "d10",
+   "title": "A Rainy Afternoon at the Bookstore",
+   "titleZh": "下雨天逛書店",
+   "lines": [
+    {
+     "who": "Lara",
+     "en": "It's starting to rain. Let's go into the bookstore for a while.",
+     "zh": "開始下雨了。我們進書店待一下吧。",
+     "blank": null
+    },
+    {
+     "who": "Sam",
+     "en": "Good idea. I want to find a new mystery novel.",
+     "zh": "好主意。我想找一本新的推理小說。",
+     "blank": "mystery"
+    },
+    {
+     "who": "Lara",
+     "en": "I suppose you've already read everything by your favorite writer?",
+     "zh": "我猜妳最喜歡的作家的書妳都看完了吧？",
+     "blank": "suppose"
+    },
+    {
+     "who": "Sam",
+     "en": "Almost! What about you? Are you looking for anything?",
+     "zh": "差不多！那妳呢？妳有要找什麼嗎？",
+     "blank": null
+    },
+    {
+     "who": "Lara",
+     "en": "A cookbook. You mentioned a good one last week, but I forgot the name.",
+     "zh": "一本食譜。妳上週提到一本不錯的，但我忘了書名。",
+     "blank": "mention"
+    },
+    {
+     "who": "Sam",
+     "en": "Oh, it's the one with easy Japanese recipes. The cooking section is upstairs.",
+     "zh": "喔，就是那本簡單日式料理的。料理書區在樓上。",
+     "blank": "section"
+    },
+    {
+     "who": "Lara",
+     "en": "Great. Let's meet at the café when we're done.",
+     "zh": "太好了。我們看完在咖啡簡餐店碰面吧。",
+     "blank": null
+    },
+    {
+     "who": "Sam",
+     "en": "Sounds good to me. I'll get us two hot chocolates.",
+     "zh": "好啊。我來買兩杯熱可可。",
      "blank": null
     }
    ]

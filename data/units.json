@@ -4350,5 +4350,1521 @@
     "pos": "n. 名詞"
    }
   ]
+ },
+ {
+  "id": "6-1",
+  "zh": "大賣場",
+  "en": "At a Superstore",
+  "ch": 6,
+  "words": [
+   {
+    "f": "6-1-01-deli-section",
+    "en": "deli section",
+    "zh": "熟食區",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-1-02-shopping-cart",
+    "en": "shopping cart",
+    "zh": "購物車",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-1-03-dairy-products",
+    "en": "dairy products",
+    "zh": "乳製品區",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-1-04-beverages",
+    "en": "beverages",
+    "zh": "飲料區；飲料",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-1-05-platform-cart",
+    "en": "platform cart",
+    "zh": "平板推車",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-1-06-wooden-pallet",
+    "en": "wooden pallet",
+    "zh": "（運送貨物的）木棧板",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-1-07-meat-counter",
+    "en": "meat counter",
+    "zh": "肉櫃",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-1-08-seafood-counter",
+    "en": "seafood counter",
+    "zh": "海鮮櫃",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-1-09-frozen-foods",
+    "en": "frozen foods",
+    "zh": "冷凍食品區",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-1-10-snacks",
+    "en": "snacks",
+    "zh": "零食區",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-1-11-free-samples",
+    "en": "free samples",
+    "zh": "免費試吃",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-1-12-canned-foods",
+    "en": "canned foods",
+    "zh": "罐裝食品區",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-1-13-shelf",
+    "en": "shelf",
+    "zh": "貨架",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-1-14-bakery",
+    "en": "bakery",
+    "zh": "麵包坊",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-1-15-customer-service",
+    "en": "customer service",
+    "zh": "服務臺",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-1-16-refund-counter",
+    "en": "refund counter",
+    "zh": "退貨櫃臺",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-1-17-checkout-counter",
+    "en": "checkout counter",
+    "zh": "結帳櫃臺",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-1-18-shopping-basket",
+    "en": "shopping basket",
+    "zh": "購物籃",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-1-19-cash-register",
+    "en": "cash register",
+    "zh": "收銀機",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-1-20-conveyor-conveyer",
+    "en": "conveyor/conveyer",
+    "zh": "輸送帶",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-1-21-cleaning-products",
+    "en": "cleaning products",
+    "zh": "清潔用品區",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-1-22-home-appliances",
+    "en": "home appliances",
+    "zh": "家電用品區",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-1-23-pet-supplies",
+    "en": "pet supplies",
+    "zh": "寵物用品區",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-1-24-apparel",
+    "en": "apparel",
+    "zh": "服飾區",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-1-25-garden-section",
+    "en": "garden section",
+    "zh": "園藝區",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-1-26-outdoor-section",
+    "en": "outdoor section",
+    "zh": "戶外用品區",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-1-27-moving-walkway",
+    "en": "moving walkway",
+    "zh": "電動步道",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "6-2",
+  "zh": "超市",
+  "en": "At a Supermarket",
+  "ch": 6,
+  "words": [
+   {
+    "f": "6-2-01-cooking-oil",
+    "en": "cooking oil",
+    "zh": "食用油",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-02-plain-bagel",
+    "en": "plain bagel",
+    "zh": "原味貝果",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-03-canned-soup",
+    "en": "canned soup",
+    "zh": "罐頭湯品",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-04-pork-loin",
+    "en": "pork loin",
+    "zh": "豬里脊肉",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-05-whole-wheat-flour",
+    "en": "whole wheat flour",
+    "zh": "全麥麵粉",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-06-coconut-milk",
+    "en": "coconut milk",
+    "zh": "椰奶",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-07-ketchup",
+    "en": "ketchup",
+    "zh": "番茄醬",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-08-cranberry-juice",
+    "en": "cranberry juice",
+    "zh": "蔓越莓汁",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-09-beef-patty",
+    "en": "beef patty",
+    "zh": "牛肉漢堡排",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-10-creamer",
+    "en": "creamer",
+    "zh": "奶精",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-11-dish-soap-dish-detergent",
+    "en": "dish soap/dish detergent",
+    "zh": "洗碗精",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-12-chicken-breast",
+    "en": "chicken breast",
+    "zh": "雞胸肉",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-13-salmon-fillet",
+    "en": "salmon fillet",
+    "zh": "鮭魚片",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-14-instant-coffee",
+    "en": "instant coffee",
+    "zh": "即溶咖啡",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-15-toilet-paper",
+    "en": "toilet paper",
+    "zh": "衛生紙",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-16-laundry-detergent",
+    "en": "laundry detergent",
+    "zh": "洗衣精",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-17-swiss-cheese",
+    "en": "Swiss cheese",
+    "zh": "瑞士起司",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-18-cheddar-cheese",
+    "en": "cheddar cheese",
+    "zh": "切達起司",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-19-yogurt",
+    "en": "yogurt",
+    "zh": "優格",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-20-yogurt-drink",
+    "en": "yogurt drink",
+    "zh": "優酪乳",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-21-butter-stick",
+    "en": "butter stick",
+    "zh": "奶油條",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-22-lint-roller",
+    "en": "lint roller",
+    "zh": "除塵滾筒",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-23-paper-towel",
+    "en": "paper towel",
+    "zh": "（廚房）紙巾",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-24-fabric-softener",
+    "en": "fabric softener",
+    "zh": "衣物柔軟精",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-25-bucket",
+    "en": "bucket",
+    "zh": "水桶",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-26-scrub-sponge",
+    "en": "scrub sponge",
+    "zh": "海綿菜瓜布",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-27-mop",
+    "en": "mop",
+    "zh": "拖把",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-28-food-storage-container",
+    "en": "food storage container",
+    "zh": "食物保鮮盒",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-29-glass-cleaner",
+    "en": "glass cleaner",
+    "zh": "玻璃清潔劑",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-30-aluminum-foil",
+    "en": "aluminum foil",
+    "zh": "鋁箔紙",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-31-rubber-gloves",
+    "en": "rubber gloves",
+    "zh": "橡膠手套",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-32-laundry-bag",
+    "en": "laundry bag",
+    "zh": "洗衣網袋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-2-33-plastic-wrap",
+    "en": "plastic wrap",
+    "zh": "保鮮膜",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "d8",
+  "zh": "結帳",
+  "en": "Checking Out",
+  "ch": 6,
+  "words": [
+   {
+    "f": "d-40-purchase",
+    "en": "purchase",
+    "zh": "購買；購買行為、購買物",
+    "pos": "v. 動詞"
+   },
+   {
+    "f": "d-41-grocery",
+    "en": "grocery",
+    "zh": "食品雜貨；食品雜貨店",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "d-42-loyalty",
+    "en": "loyalty",
+    "zh": "忠誠；忠心（loyalty card 會員卡）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "d-43-accumulate",
+    "en": "accumulate",
+    "zh": "累積、積聚",
+    "pos": "v. 動詞"
+   },
+   {
+    "f": "d-44-prompt",
+    "en": "prompt",
+    "zh": "顯示訊息；提示",
+    "pos": "v. 動詞"
+   },
+   {
+    "f": "d-45-instruction",
+    "en": "instruction",
+    "zh": "指示；命令",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "d-46-receipt",
+    "en": "receipt",
+    "zh": "收據",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "6-3",
+  "zh": "百貨公司",
+  "en": "At a Department Store",
+  "ch": 6,
+  "words": [
+   {
+    "f": "6-3-01-tax-refund",
+    "en": "tax refund",
+    "zh": "退稅",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-3-02-electronic-appliances",
+    "en": "electronic appliances",
+    "zh": "電子家電",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-3-03-bedding",
+    "en": "bedding",
+    "zh": "寢具",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-3-04-sporting-goods",
+    "en": "sporting goods",
+    "zh": "運動用品",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-3-05-baby-essentials",
+    "en": "baby essentials",
+    "zh": "嬰兒用品",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-3-06-lingerie",
+    "en": "lingerie",
+    "zh": "女性內衣",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-3-07-women-s-apparel",
+    "en": "women's apparel",
+    "zh": "女裝",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-3-08-men-s-apparel",
+    "en": "men's apparel",
+    "zh": "男裝",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-3-09-boutique",
+    "en": "boutique",
+    "zh": "精品店",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-3-10-beauty-and-cosmetics",
+    "en": "beauty and cosmetics",
+    "zh": "美容與化妝品",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-3-11-jewelry",
+    "en": "jewelry",
+    "zh": "珠寶",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-3-12-promotion",
+    "en": "promotion",
+    "zh": "促銷活動",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-3-13-currency-exchange",
+    "en": "currency exchange",
+    "zh": "外幣兌換",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-3-14-information",
+    "en": "information",
+    "zh": "詢問處",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-3-15-escalator",
+    "en": "escalator",
+    "zh": "手扶梯",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-3-16-baby-stroller-loans",
+    "en": "baby stroller loans",
+    "zh": "嬰兒推車出借",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-3-17-street-performer",
+    "en": "street performer",
+    "zh": "街頭藝人",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-3-18-open-air-cafe",
+    "en": "open-air café",
+    "zh": "露天咖啡座",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-3-19-home-decor",
+    "en": "home decor",
+    "zh": "家飾",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "6-4",
+  "zh": "便利商店",
+  "en": "At a Convenience Store",
+  "ch": 6,
+  "words": [
+   {
+    "f": "6-4-01-beverage-fridge",
+    "en": "beverage fridge",
+    "zh": "飲料冰櫃",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-4-02-price-placard",
+    "en": "price placard",
+    "zh": "價格標示牌",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-4-03-snack-rack",
+    "en": "snack rack",
+    "zh": "零食架",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-4-04-discount-bin",
+    "en": "discount bin",
+    "zh": "折扣箱",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-4-05-bread-stand",
+    "en": "bread stand",
+    "zh": "麵包架",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-4-06-surveillance-camera",
+    "en": "surveillance camera",
+    "zh": "監視錄影器",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-4-07-atm",
+    "en": "ATM",
+    "zh": "自動櫃員機（automated teller machine 的縮寫）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-4-08-ticket-kiosk",
+    "en": "ticket kiosk",
+    "zh": "售票機",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-4-09-microwave-oven",
+    "en": "microwave oven",
+    "zh": "微波爐",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-4-10-ice-cream-machine",
+    "en": "ice-cream machine",
+    "zh": "冰淇淋機",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-4-11-copy-machine",
+    "en": "copy machine",
+    "zh": "影印機（亦稱為 photocopier）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-4-12-coffee-machine",
+    "en": "coffee machine",
+    "zh": "咖啡機",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-4-13-tea-egg",
+    "en": "tea egg",
+    "zh": "茶葉蛋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-4-14-bento-box",
+    "en": "bento box",
+    "zh": "便當",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-4-15-oden",
+    "en": "oden",
+    "zh": "關東煮",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-4-16-cold-noodles",
+    "en": "cold noodles",
+    "zh": "涼麵",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-4-17-instant-noodles",
+    "en": "instant noodles",
+    "zh": "泡麵",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-4-18-onigiri",
+    "en": "onigiri",
+    "zh": "飯糰（亦稱為 rice ball）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-4-19-mineral-water",
+    "en": "mineral water",
+    "zh": "礦泉水",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-4-20-fresh-cut-fruit",
+    "en": "fresh-cut fruit",
+    "zh": "鮮切水果",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-4-21-potato-chips",
+    "en": "potato chips",
+    "zh": "洋芋片、薯片",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-4-22-roasted-sweet-potato",
+    "en": "roasted sweet potato",
+    "zh": "烤地瓜",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-4-23-energy-drink",
+    "en": "energy drink",
+    "zh": "能量飲料",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-4-24-takeaway-coffee",
+    "en": "takeaway coffee",
+    "zh": "外帶咖啡",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "6-5",
+  "zh": "網購商品",
+  "en": "Online Shopping Products",
+  "ch": 6,
+  "words": [
+   {
+    "f": "6-5-01-hand-sanitizer",
+    "en": "hand sanitizer",
+    "zh": "乾洗手",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-5-02-lint-remover-lint-shaver",
+    "en": "lint remover/lint shaver",
+    "zh": "除毛球機",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-5-03-pore-strip",
+    "en": "pore strip",
+    "zh": "毛孔清潔鼻貼",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-5-04-pimple-patch-acne-patch",
+    "en": "pimple patch/acne patch",
+    "zh": "痘痘貼",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-5-05-gel-nail-polish",
+    "en": "gel nail polish",
+    "zh": "凝膠指甲油",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-5-06-handheld-electric-fan",
+    "en": "handheld electric fan",
+    "zh": "手持電扇",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-5-07-stainless-steel-straw",
+    "en": "stainless steel straw",
+    "zh": "不鏽鋼吸管",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-5-08-mesh-bath-sponge",
+    "en": "mesh bath sponge",
+    "zh": "沐浴球",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-5-09-reed-diffuser",
+    "en": "reed diffuser",
+    "zh": "擴香器",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-5-10-yoga-mat",
+    "en": "yoga mat",
+    "zh": "瑜珈墊",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-5-11-unsalted-mixed-nuts",
+    "en": "unsalted mixed nuts",
+    "zh": "無鹽綜合堅果",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-5-12-hand-warmer",
+    "en": "hand warmer",
+    "zh": "暖暖包",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-5-13-cardboard-box",
+    "en": "cardboard box",
+    "zh": "硬紙板箱",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-5-14-insulated-cooler-bag",
+    "en": "insulated cooler bag",
+    "zh": "保冷袋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-5-15-packing-peanut",
+    "en": "packing peanut",
+    "zh": "緩衝粒、泡泡粒",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-5-16-frozen-dumplings",
+    "en": "frozen dumplings",
+    "zh": "冷凍水餃",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-5-17-frozen-cauliflower-rice",
+    "en": "frozen cauliflower rice",
+    "zh": "冷凍花椰菜米",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-5-18-styrofoam-box",
+    "en": "Styrofoam box",
+    "zh": "保麗龍箱",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-5-19-frozen-scallops",
+    "en": "frozen scallops",
+    "zh": "冷凍干貝",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-5-20-frozen-mixed-vegetables",
+    "en": "frozen mixed vegetables",
+    "zh": "冷凍綜合蔬菜",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-5-21-frozen-mackerel-fillets",
+    "en": "frozen mackerel fillets",
+    "zh": "冷凍鯖魚片",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-5-22-beanie",
+    "en": "beanie",
+    "zh": "毛帽、針織帽",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-5-23-power-strip",
+    "en": "power strip",
+    "zh": "延長線（含插座）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-5-24-travel-pillow",
+    "en": "travel pillow",
+    "zh": "旅行枕",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-5-25-webcam",
+    "en": "webcam",
+    "zh": "網路攝影機",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-5-26-bucket-hat",
+    "en": "bucket hat",
+    "zh": "漁夫帽",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-5-27-bluetooth-speaker",
+    "en": "Bluetooth speaker",
+    "zh": "藍牙喇叭",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-5-28-bluetooth-earbuds",
+    "en": "Bluetooth earbuds",
+    "zh": "藍牙耳機",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-5-29-bubble-wrap",
+    "en": "Bubble Wrap",
+    "zh": "氣泡紙（源自商標名）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-5-30-full-face-helmet",
+    "en": "full-face helmet",
+    "zh": "全罩式安全帽",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-5-31-travel-mug",
+    "en": "travel mug",
+    "zh": "隨行馬克杯",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "d9",
+  "zh": "跨國購物",
+  "en": "International Shopping",
+  "ch": 6,
+  "words": [
+   {
+    "f": "d-47-browse",
+    "en": "browse",
+    "zh": "瀏覽",
+    "pos": "v. 動詞"
+   },
+   {
+    "f": "d-48-bargain",
+    "en": "bargain",
+    "zh": "特賣商品；便宜貨",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "d-49-qualify",
+    "en": "qualify",
+    "zh": "具有資格；（使）合格",
+    "pos": "v. 動詞"
+   },
+   {
+    "f": "d-50-shipping",
+    "en": "shipping",
+    "zh": "（貨物的）運送；運輸",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "d-51-domestic",
+    "en": "domestic",
+    "zh": "國內的；家庭的",
+    "pos": "adj. 形容詞"
+   },
+   {
+    "f": "d-52-reasonable",
+    "en": "reasonable",
+    "zh": "合理的；適宜的",
+    "pos": "adj. 形容詞"
+   },
+   {
+    "f": "d-53-import",
+    "en": "import",
+    "zh": "進口（商品）；進口",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "6-6",
+  "zh": "常見電子產品",
+  "en": "Common Electronic Devices",
+  "ch": 6,
+  "words": [
+   {
+    "f": "6-6-01-flash-drive",
+    "en": "flash drive",
+    "zh": "隨身碟",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-6-02-external-hard-disk-external-hard-drive",
+    "en": "external hard disk/external hard drive",
+    "zh": "外接式硬碟",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-6-03-desktop-computer",
+    "en": "desktop computer",
+    "zh": "桌上型電腦",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-6-04-computer-monitor",
+    "en": "computer monitor",
+    "zh": "電腦螢幕",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-6-05-digital-drawing-tablet",
+    "en": "digital drawing tablet",
+    "zh": "數位繪圖板",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-6-06-computer-tower",
+    "en": "computer tower",
+    "zh": "主機",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-6-07-keyboard",
+    "en": "keyboard",
+    "zh": "鍵盤",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-6-08-wireless-mouse",
+    "en": "wireless mouse",
+    "zh": "無線滑鼠",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-6-09-bluetooth",
+    "en": "Bluetooth",
+    "zh": "藍芽",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-6-10-fifth-generation-mobile-networks",
+    "en": "fifth generation mobile networks",
+    "zh": "第五代行動通訊技術（5G）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-6-11-wi-fi",
+    "en": "Wi-Fi",
+    "zh": "無線網路",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-6-12-wi-fi-router",
+    "en": "Wi-Fi router",
+    "zh": "無線網路路由器",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-6-13-screen-protector",
+    "en": "screen protector",
+    "zh": "螢幕保護貼",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-6-14-charging-cable-usb-cable",
+    "en": "charging cable/USB cable",
+    "zh": "充電線",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-6-15-smartphone-case",
+    "en": "smartphone case",
+    "zh": "手機保護殼",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-6-16-action-camera",
+    "en": "action camera",
+    "zh": "運動攝影機",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-6-17-zoom-lens",
+    "en": "zoom lens",
+    "zh": "變焦鏡頭",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-6-18-memory-card",
+    "en": "memory card",
+    "zh": "記憶卡",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-6-19-digital-single-lens-reflex-camera",
+    "en": "digital single-lens reflex camera",
+    "zh": "數位單眼相機（DSLR）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-6-20-smartwatch",
+    "en": "smartwatch",
+    "zh": "智慧型手錶",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-6-21-camera-drone",
+    "en": "camera drone",
+    "zh": "空拍機",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-6-22-gaming-headset",
+    "en": "gaming headset",
+    "zh": "電競耳機",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-6-23-wireless-charging-pad",
+    "en": "wireless charging pad",
+    "zh": "無線充電盤",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-6-24-e-reader",
+    "en": "e-reader",
+    "zh": "電子書閱讀器",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-6-25-game-console",
+    "en": "game console",
+    "zh": "遊戲機",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-6-26-gamepad-controller",
+    "en": "gamepad/controller",
+    "zh": "遊戲手把；遊戲控制器",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-6-27-handheld-game-console",
+    "en": "handheld game console",
+    "zh": "掌上（型）遊戲機",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-6-28-virtual-reality-headset",
+    "en": "virtual reality headset",
+    "zh": "虛擬實境頭戴式裝置（書上是 headset & controller）",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "6-7",
+  "zh": "藥妝店商品",
+  "en": "Drugstore Items",
+  "ch": 6,
+  "words": [
+   {
+    "f": "6-7-01-cotton-ball",
+    "en": "cotton ball",
+    "zh": "棉球",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-02-gauze-bandage",
+    "en": "gauze bandage",
+    "zh": "繃帶",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-03-ointment",
+    "en": "ointment",
+    "zh": "藥膏",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-04-iodine-solution",
+    "en": "iodine solution",
+    "zh": "碘酒",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-05-micropore-tape",
+    "en": "micropore tape",
+    "zh": "透氣膠帶",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-06-band-aid",
+    "en": "Band-Aid",
+    "zh": "OK 繃（源自商標名，亦稱為 adhesive bandage）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-07-eye-drops",
+    "en": "eye drops",
+    "zh": "眼藥水",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-08-gauze-square-gauze-pad",
+    "en": "gauze square/gauze pad",
+    "zh": "紗布塊；紗布墊",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-09-cotton-swab",
+    "en": "cotton swab",
+    "zh": "棉花棒（亦可用商標名 Q-tip）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-10-thermometer",
+    "en": "thermometer",
+    "zh": "體溫計",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-11-surgical-mask",
+    "en": "surgical mask",
+    "zh": "醫療口罩；外科口罩",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-12-pills",
+    "en": "pills",
+    "zh": "藥丸",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-13-capsule",
+    "en": "capsule",
+    "zh": "膠囊",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-14-gelcap",
+    "en": "gelcap",
+    "zh": "軟膠囊",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-15-tablet",
+    "en": "tablet",
+    "zh": "錠劑（跟 6-6 平板同字不同意思，收）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-16-cough-syrup",
+    "en": "cough syrup",
+    "zh": "咳嗽糖漿",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-17-painkiller",
+    "en": "painkiller",
+    "zh": "止痛藥（亦稱為 pain reliever）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-18-cold-medicine",
+    "en": "cold medicine",
+    "zh": "感冒藥",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-19-aspirin",
+    "en": "aspirin",
+    "zh": "阿斯匹靈（常作止痛藥用）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-20-vitamin",
+    "en": "vitamin",
+    "zh": "維他命",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-21-mouthwash",
+    "en": "mouthwash",
+    "zh": "漱口水",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-22-toothpaste",
+    "en": "toothpaste",
+    "zh": "牙膏",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-23-toothbrush",
+    "en": "toothbrush",
+    "zh": "牙刷",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-24-saline-solution",
+    "en": "saline solution",
+    "zh": "生理食鹽水",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-25-dental-floss",
+    "en": "dental floss",
+    "zh": "牙線",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-26-oil-blotting-paper",
+    "en": "oil blotting paper",
+    "zh": "吸油面紙",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-27-wet-wipe",
+    "en": "wet wipe",
+    "zh": "濕紙巾",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-28-contact-lens",
+    "en": "contact lens",
+    "zh": "隱形眼鏡",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-29-floss-pick",
+    "en": "floss pick",
+    "zh": "牙線棒",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-30-toe-separator",
+    "en": "toe separator",
+    "zh": "（美甲）分趾器",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-31-cuticle-pusher",
+    "en": "cuticle pusher",
+    "zh": "指緣推棒",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-32-nail-file",
+    "en": "nail file",
+    "zh": "指甲銼刀",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-33-cuticle-nipper",
+    "en": "cuticle nipper",
+    "zh": "甘皮剪",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-34-nail-polish-remover",
+    "en": "nail polish remover",
+    "zh": "去光水",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-35-nail-polish",
+    "en": "nail polish",
+    "zh": "指甲油",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-36-cuticle-oil",
+    "en": "cuticle oil",
+    "zh": "指緣油",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-37-nail-clippers",
+    "en": "nail clippers",
+    "zh": "指甲剪",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-38-press-on-nails",
+    "en": "press-on nails",
+    "zh": "指甲貼片",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-39-stainless-steel-nail-scissors",
+    "en": "stainless steel nail scissors",
+    "zh": "不鏽鋼指甲剪刀",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-40-nail-buffer",
+    "en": "nail buffer",
+    "zh": "指甲拋光條",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-41-pumice-stone",
+    "en": "pumice stone",
+    "zh": "浮石",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-7-42-foot-rasp",
+    "en": "foot rasp",
+    "zh": "腳皮銼",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "6-8",
+  "zh": "書店",
+  "en": "At a Bookstore",
+  "ch": 6,
+  "words": [
+   {
+    "f": "6-8-01-best-sellers",
+    "en": "best sellers",
+    "zh": "暢銷書",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-8-02-fiction",
+    "en": "fiction",
+    "zh": "小說",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-8-03-cookbooks",
+    "en": "cookbooks",
+    "zh": "食譜",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-8-04-business-and-finance-books",
+    "en": "business and finance books",
+    "zh": "商業財經書籍",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-8-05-self-help-books",
+    "en": "self-help books",
+    "zh": "自我成長書籍",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-8-06-biographies",
+    "en": "biographies",
+    "zh": "傳記",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-8-07-arts-and-design-books",
+    "en": "arts and design books",
+    "zh": "藝術設計書籍",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-8-08-cashier-s-counter",
+    "en": "cashier's counter",
+    "zh": "結帳櫃臺",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-8-09-new-arrivals",
+    "en": "new arrivals",
+    "zh": "新書",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-8-10-magazines",
+    "en": "magazines",
+    "zh": "雜誌",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-8-11-children-s-books",
+    "en": "children's books",
+    "zh": "童書",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-8-12-picture-books",
+    "en": "picture books",
+    "zh": "繪本",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-8-13-cafe",
+    "en": "café",
+    "zh": "咖啡簡餐店",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-8-14-stationery",
+    "en": "stationery",
+    "zh": "文具",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-8-15-postcards",
+    "en": "postcards",
+    "zh": "明信片",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "6-8-16-gifts",
+    "en": "gifts",
+    "zh": "禮品",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "d10",
+  "zh": "一起逛書店",
+  "en": "The Bookstore: An Old Forgotten Friend",
+  "ch": 6,
+  "words": [
+   {
+    "f": "d-54-mystery",
+    "en": "mystery",
+    "zh": "懸疑小說、推理劇；謎、神祕的事物",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "d-55-suppose",
+    "en": "suppose",
+    "zh": "認為、推斷；猜想",
+    "pos": "v. 動詞"
+   },
+   {
+    "f": "d-56-mention",
+    "en": "mention",
+    "zh": "談到；提及（not to mention 更不用說）",
+    "pos": "v. 動詞"
+   },
+   {
+    "f": "d-57-section",
+    "en": "section",
+    "zh": "部分、區",
+    "pos": "n. 名詞"
+   }
+  ]
  }
 ]

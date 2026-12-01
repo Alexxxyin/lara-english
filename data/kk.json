@@ -2734,5 +2734,1065 @@
 "2-5-27-assam-milk-tea": {
 "kk": "[əˋsæm] [mɪlk] [ti]",
 "src": "book"
+},
+"6-1-01-deli-section": {
+"kk": "[ˋdɛlɪ] [ˋsɛkʃən]",
+"src": "book"
+},
+"6-1-02-shopping-cart": {
+"kk": "[ˋʃɑpɪŋ] [kɑrt]",
+"src": "book"
+},
+"6-1-03-dairy-products": {
+"kk": "[ˋdɛrɪ] [ˋprɑdəkts]",
+"src": "book"
+},
+"6-1-04-beverages": {
+"kk": "[ˋbɛvrɪdʒɪz]",
+"src": "book"
+},
+"6-1-05-platform-cart": {
+"kk": "[ˋplætˏfɔrm] [kɑrt]",
+"src": "book"
+},
+"6-1-06-wooden-pallet": {
+"kk": "[ˋwʊdn̩] [ˋpælət]",
+"src": "book"
+},
+"6-1-07-meat-counter": {
+"kk": "[mit] [ˋkaʊntɚ]",
+"src": "book"
+},
+"6-1-08-seafood-counter": {
+"kk": "[ˋsiˏfud] [ˋkaʊntɚ]",
+"src": "book"
+},
+"6-1-09-frozen-foods": {
+"kk": "[ˋfrozn̩] [fudz]",
+"src": "book"
+},
+"6-1-10-snacks": {
+"kk": "[snæks]",
+"src": "book"
+},
+"6-1-11-free-samples": {
+"kk": "[fri] [ˋsæmpḷz]",
+"src": "book"
+},
+"6-1-12-canned-foods": {
+"kk": "[kænd] [fudz]",
+"src": "book"
+},
+"6-1-13-shelf": {
+"kk": "[ʃɛlf]",
+"src": "book"
+},
+"6-1-14-bakery": {
+"kk": "[ˋbekərɪ]",
+"src": "book"
+},
+"6-1-15-customer-service": {
+"kk": "[ˋkʌstəmɚ] [ˋsɝvɪs]",
+"src": "book"
+},
+"6-1-16-refund-counter": {
+"kk": "[ˋriˏfʌnd] [ˋkaʊntɚ]",
+"src": "book"
+},
+"6-1-17-checkout-counter": {
+"kk": "[ˋtʃɛkˏaʊt] [ˋkaʊntɚ]",
+"src": "book"
+},
+"6-1-18-shopping-basket": {
+"kk": "[ˋʃɑpɪŋ] [ˋbæskɪt]",
+"src": "book"
+},
+"6-1-19-cash-register": {
+"kk": "[kæʃ] [ˋrɛdʒɪstɚ]",
+"src": "book"
+},
+"6-1-20-conveyor-conveyer": {
+"kk": "[kənˋveɚ]",
+"src": "book"
+},
+"6-1-21-cleaning-products": {
+"kk": "[ˋklinɪŋ] [ˋprɑdəkts]",
+"src": "book"
+},
+"6-1-22-home-appliances": {
+"kk": "[hom] [əˋplaɪənsɪz]",
+"src": "book"
+},
+"6-1-23-pet-supplies": {
+"kk": "[pɛt] [səˋplaɪz]",
+"src": "book"
+},
+"6-1-24-apparel": {
+"kk": "[əˋpærəl]",
+"src": "book"
+},
+"6-1-25-garden-section": {
+"kk": "[ˋgɑrdn̩] [ˋsɛkʃən]",
+"src": "book"
+},
+"6-1-26-outdoor-section": {
+"kk": "[ˋaʊtˏdor] [ˋsɛkʃən]",
+"src": "book"
+},
+"6-1-27-moving-walkway": {
+"kk": "[ˋmuvɪŋ] [ˋwɔkˏwe]",
+"src": "book"
+},
+"6-2-01-cooking-oil": {
+"kk": "[ˋkʊkɪŋ] [ɔɪl]",
+"src": "book"
+},
+"6-2-02-plain-bagel": {
+"kk": "[plen] [ˋbegḷ]",
+"src": "book"
+},
+"6-2-03-canned-soup": {
+"kk": "[kænd] [sup]",
+"src": "book"
+},
+"6-2-04-pork-loin": {
+"kk": "[pork] [lɔɪn]",
+"src": "book"
+},
+"6-2-05-whole-wheat-flour": {
+"kk": "[hol] [hwit] [flaʊr]",
+"src": "book"
+},
+"6-2-06-coconut-milk": {
+"kk": "[ˋkokəˏnət] [mɪlk]",
+"src": "book"
+},
+"6-2-07-ketchup": {
+"kk": "[ˋkɛtʃəp]",
+"src": "book"
+},
+"6-2-08-cranberry-juice": {
+"kk": "[ˋkrænˏbɛrɪ] [dʒus]",
+"src": "book"
+},
+"6-2-09-beef-patty": {
+"kk": "[bif] [ˋpætɪ]",
+"src": "book"
+},
+"6-2-10-creamer": {
+"kk": "[ˋkrimɚ]",
+"src": "book"
+},
+"6-2-11-dish-soap-dish-detergent": {
+"kk": "[dɪʃ] [sop] [dɪˋtɝdʒənt]",
+"src": "book"
+},
+"6-2-12-chicken-breast": {
+"kk": "[ˋtʃɪkɪn] [brɛst]",
+"src": "book"
+},
+"6-2-13-salmon-fillet": {
+"kk": "[ˋsæmən] [ˋfɪlɪt]",
+"src": "book"
+},
+"6-2-14-instant-coffee": {
+"kk": "[ˋɪnstənt] [ˋkɔfɪ]",
+"src": "book"
+},
+"6-2-15-toilet-paper": {
+"kk": "[ˋtɔɪlɪt] [ˋpepɚ]",
+"src": "book"
+},
+"6-2-16-laundry-detergent": {
+"kk": "[ˋlɔndrɪ] [dɪˋtɝdʒənt]",
+"src": "book"
+},
+"6-2-17-swiss-cheese": {
+"kk": "[swɪs] [tʃiz]",
+"src": "book"
+},
+"6-2-18-cheddar-cheese": {
+"kk": "[ˋtʃɛdɚ]",
+"src": "book"
+},
+"6-2-19-yogurt": {
+"kk": "[ˋjogɚt]",
+"src": "book"
+},
+"6-2-20-yogurt-drink": {
+"kk": "[ˋjogɚt] [drɪŋk]",
+"src": "book"
+},
+"6-2-21-butter-stick": {
+"kk": "[ˋbʌtɚ] [stɪk]",
+"src": "book"
+},
+"6-2-22-lint-roller": {
+"kk": "[lɪnt] [ˋrolɚ]",
+"src": "book"
+},
+"6-2-23-paper-towel": {
+"kk": "[ˋpepɚ] [ˋtaʊəl]",
+"src": "book"
+},
+"6-2-24-fabric-softener": {
+"kk": "[ˋfæbrɪk] [ˋsɔfənɚ]",
+"src": "book"
+},
+"6-2-25-bucket": {
+"kk": "[ˋbʌkɪt]",
+"src": "book"
+},
+"6-2-26-scrub-sponge": {
+"kk": "[skrʌb] [spʌndʒ]",
+"src": "book"
+},
+"6-2-27-mop": {
+"kk": "[mɑp]",
+"src": "book"
+},
+"6-2-28-food-storage-container": {
+"kk": "[fud] [ˋstorɪdʒ] [kənˋtenɚ]",
+"src": "book"
+},
+"6-2-29-glass-cleaner": {
+"kk": "[glæs] [ˋklinɚ]",
+"src": "book"
+},
+"6-2-30-aluminum-foil": {
+"kk": "[əˋlumənəm] [fɔɪl]",
+"src": "book"
+},
+"6-2-31-rubber-gloves": {
+"kk": "[ˋrʌbɚ] [glʌvz]",
+"src": "book"
+},
+"6-2-32-laundry-bag": {
+"kk": "[ˋlɔndrɪ] [bæg]",
+"src": "book"
+},
+"6-2-33-plastic-wrap": {
+"kk": "[ˋplæstɪk] [ræp]",
+"src": "book"
+},
+"d-40-purchase": {
+"kk": "[ˋpɝtʃəs]",
+"src": "book"
+},
+"d-41-grocery": {
+"kk": "[ˋgrosərɪ]",
+"src": "book"
+},
+"d-42-loyalty": {
+"kk": "[ˋlɔɪəltɪ]",
+"src": "book"
+},
+"d-43-accumulate": {
+"kk": "[əˋkjumjəˏlet]",
+"src": "book"
+},
+"d-44-prompt": {
+"kk": "[prɑmpt]",
+"src": "book"
+},
+"d-45-instruction": {
+"kk": "[ɪnˋstrʌkʃən]",
+"src": "book"
+},
+"d-46-receipt": {
+"kk": "[rɪˋsit]",
+"src": "book"
+},
+"6-3-01-tax-refund": {
+"kk": "[tæks] [ˋriˏfʌnd]",
+"src": "book"
+},
+"6-3-02-electronic-appliances": {
+"kk": "[ɪˏlɛkˋtrɑnɪk] [əˋplaɪənsɪz]",
+"src": "book"
+},
+"6-3-03-bedding": {
+"kk": "[ˋbɛdɪŋ]",
+"src": "book"
+},
+"6-3-04-sporting-goods": {
+"kk": "[ˋsportɪŋ] [gʊdz]",
+"src": "book"
+},
+"6-3-05-baby-essentials": {
+"kk": "[ˋbebɪ] [ɪˋsɛnʃəlz]",
+"src": "book"
+},
+"6-3-06-lingerie": {
+"kk": "[ˏlɑndʒəˋre]",
+"src": "book"
+},
+"6-3-07-women-s-apparel": {
+"kk": "[ˋwɪmɪnz] [əˋpærəl]",
+"src": "book"
+},
+"6-3-08-men-s-apparel": {
+"kk": "[mɛnz] [əˋpærəl]",
+"src": "book"
+},
+"6-3-09-boutique": {
+"kk": "[buˋtik]",
+"src": "book"
+},
+"6-3-10-beauty-and-cosmetics": {
+"kk": "[ˋbjutɪ] [kɑzˋmɛtɪks]",
+"src": "book"
+},
+"6-3-11-jewelry": {
+"kk": "[ˋdʒuəlrɪ]",
+"src": "book"
+},
+"6-3-12-promotion": {
+"kk": "[prəˋmoʃən]",
+"src": "book"
+},
+"6-3-13-currency-exchange": {
+"kk": "[ˋkɝənsɪ] [ɪksˋtʃendʒ]",
+"src": "book"
+},
+"6-3-14-information": {
+"kk": "[ˏɪnfɚˋmeʃən]",
+"src": "book"
+},
+"6-3-15-escalator": {
+"kk": "[ˋɛskəˏletɚ]",
+"src": "book"
+},
+"6-3-16-baby-stroller-loans": {
+"kk": "[ˋbebɪ] [ˋstrolɚ] [lonz]",
+"src": "book"
+},
+"6-3-17-street-performer": {
+"kk": "[strit] [pɚˋfɔrmɚ]",
+"src": "book"
+},
+"6-3-18-open-air-cafe": {
+"kk": "[ˋopənˋɛr] [kæˋfe]",
+"src": "book"
+},
+"6-3-19-home-decor": {
+"kk": "[hom] [deˋkɔr]",
+"src": "book"
+},
+"6-4-01-beverage-fridge": {
+"kk": "[ˋbɛvrɪdʒ] [frɪdʒ]",
+"src": "book"
+},
+"6-4-02-price-placard": {
+"kk": "[praɪs] [ˋplækɑrd]",
+"src": "book"
+},
+"6-4-03-snack-rack": {
+"kk": "[snæk] [ræk]",
+"src": "book"
+},
+"6-4-04-discount-bin": {
+"kk": "[ˋdɪsˏkaʊnt] [bɪn]",
+"src": "book"
+},
+"6-4-05-bread-stand": {
+"kk": "[brɛd] [stænd]",
+"src": "book"
+},
+"6-4-06-surveillance-camera": {
+"kk": "[sɚˋveləns] [ˋkæmərə]",
+"src": "book"
+},
+"6-4-07-atm": {
+"kk": "[ˏeˏtiˋɛm]",
+"src": "book"
+},
+"6-4-08-ticket-kiosk": {
+"kk": "[ˋtɪkɪt] [ˋkiˏɑsk]",
+"src": "book"
+},
+"6-4-09-microwave-oven": {
+"kk": "[ˋmaɪkroˏwev] [ˋʌvən]",
+"src": "book"
+},
+"6-4-10-ice-cream-machine": {
+"kk": "[ˋaɪsˏkrim] [məˋʃin]",
+"src": "book"
+},
+"6-4-11-copy-machine": {
+"kk": "[ˋkɑpɪ] [məˋʃin]",
+"src": "book"
+},
+"6-4-12-coffee-machine": {
+"kk": "[ˋkɔfɪ] [məˋʃin]",
+"src": "book"
+},
+"6-4-13-tea-egg": {
+"kk": "[ti] [ɛg]",
+"src": "book"
+},
+"6-4-14-bento-box": {
+"kk": "[ˋbɛnto] [bɑks]",
+"src": "book"
+},
+"6-4-15-oden": {
+"kk": "[ˋodən]",
+"src": "book"
+},
+"6-4-16-cold-noodles": {
+"kk": "[kold] [ˋnudḷz]",
+"src": "book"
+},
+"6-4-17-instant-noodles": {
+"kk": "[ˋɪnstənt] [ˋnudḷz]",
+"src": "book"
+},
+"6-4-18-onigiri": {
+"kk": "[ˏoniˋgiri]",
+"src": "book"
+},
+"6-4-19-mineral-water": {
+"kk": "[ˋmɪnərəl] [ˋwɔtɚ]",
+"src": "book"
+},
+"6-4-20-fresh-cut-fruit": {
+"kk": "[ˋfrɛʃˏkʌt] [frut]",
+"src": "book"
+},
+"6-4-21-potato-chips": {
+"kk": "[pəˋteto] [tʃɪps]",
+"src": "book"
+},
+"6-4-22-roasted-sweet-potato": {
+"kk": "[ˋrostɪd] [swit] [pəˋteto]",
+"src": "book"
+},
+"6-4-23-energy-drink": {
+"kk": "[ˋɛnɚdʒɪ] [drɪŋk]",
+"src": "book"
+},
+"6-4-24-takeaway-coffee": {
+"kk": "[ˋtekəˏwe] [ˋkɔfɪ]",
+"src": "book"
+},
+"6-5-01-hand-sanitizer": {
+"kk": "[hænd] [ˋsænəˏtaɪzɚ]",
+"src": "book"
+},
+"6-5-02-lint-remover-lint-shaver": {
+"kk": "[lɪnt] [rɪˋmuvɚ] [ˋʃevɚ]",
+"src": "book"
+},
+"6-5-03-pore-strip": {
+"kk": "[por] [strɪp]",
+"src": "book"
+},
+"6-5-04-pimple-patch-acne-patch": {
+"kk": "[ˋpɪmpḷ] [ˋæknɪ] [pætʃ]",
+"src": "book"
+},
+"6-5-05-gel-nail-polish": {
+"kk": "[dʒɛl] [nel] [ˋpɑlɪʃ]",
+"src": "book"
+},
+"6-5-06-handheld-electric-fan": {
+"kk": "[ˋhændˏhɛld] [ɪˋlɛktrɪk] [fæn]",
+"src": "book"
+},
+"6-5-07-stainless-steel-straw": {
+"kk": "[ˋstenlɪs] [stil] [strɔ]",
+"src": "book"
+},
+"6-5-08-mesh-bath-sponge": {
+"kk": "[mɛʃ] [bæθ] [spʌndʒ]",
+"src": "book"
+},
+"6-5-09-reed-diffuser": {
+"kk": "[rid] [dɪˋfjuzɚ]",
+"src": "book"
+},
+"6-5-10-yoga-mat": {
+"kk": "[ˋjogə] [mæt]",
+"src": "book"
+},
+"6-5-11-unsalted-mixed-nuts": {
+"kk": "[ʌnˋsɔltɪd] [mɪkst] [nʌts]",
+"src": "book"
+},
+"6-5-12-hand-warmer": {
+"kk": "[hænd] [ˋwɔrmɚ]",
+"src": "book"
+},
+"6-5-13-cardboard-box": {
+"kk": "[ˋkɑrdˏbord] [bɑks]",
+"src": "book"
+},
+"6-5-14-insulated-cooler-bag": {
+"kk": "[ˋɪnsəˏletɪd] [ˋkulɚ] [bæg]",
+"src": "book"
+},
+"6-5-15-packing-peanut": {
+"kk": "[ˋpækɪŋ] [ˋpiˏnʌt]",
+"src": "book"
+},
+"6-5-16-frozen-dumplings": {
+"kk": "[ˋfrozn̩] [ˋdʌmplɪŋz]",
+"src": "book"
+},
+"6-5-17-frozen-cauliflower-rice": {
+"kk": "[ˋfrozn̩] [ˋkɔləˏflaʊɚ] [raɪs]",
+"src": "book"
+},
+"6-5-18-styrofoam-box": {
+"kk": "[ˋstaɪrəˏfom] [bɑks]",
+"src": "book"
+},
+"6-5-19-frozen-scallops": {
+"kk": "[ˋfrozn̩] [ˋskæləps]",
+"src": "book"
+},
+"6-5-20-frozen-mixed-vegetables": {
+"kk": "[ˋfrozn̩] [mɪkst] [ˋvɛdʒtəbḷz]",
+"src": "book"
+},
+"6-5-21-frozen-mackerel-fillets": {
+"kk": "[ˋfrozn̩] [ˋmækərəl] [fɪˋlez]",
+"src": "book"
+},
+"6-5-22-beanie": {
+"kk": "[ˋbinɪ]",
+"src": "book"
+},
+"6-5-23-power-strip": {
+"kk": "[ˋpaʊɚ] [strɪp]",
+"src": "book"
+},
+"6-5-24-travel-pillow": {
+"kk": "[ˋtrævḷ] [ˋpɪlo]",
+"src": "book"
+},
+"6-5-25-webcam": {
+"kk": "[ˋwɛbˏkæm]",
+"src": "book"
+},
+"6-5-26-bucket-hat": {
+"kk": "[ˋbʌkɪt] [hæt]",
+"src": "book"
+},
+"6-5-27-bluetooth-speaker": {
+"kk": "[ˋbluˏtuθ] [ˋspikɚ]",
+"src": "book"
+},
+"6-5-28-bluetooth-earbuds": {
+"kk": "[ˋbluˏtuθ] [ˋɪrˏbʌdz]",
+"src": "book"
+},
+"6-5-29-bubble-wrap": {
+"kk": "[ˋbʌbḷ] [ræp]",
+"src": "book"
+},
+"6-5-30-full-face-helmet": {
+"kk": "[ˋfʊlˋfes] [ˋhɛlmɪt]",
+"src": "book"
+},
+"6-5-31-travel-mug": {
+"kk": "[ˋtrævḷ] [mʌg]",
+"src": "book"
+},
+"d-47-browse": {
+"kk": "[braʊz]",
+"src": "book"
+},
+"d-48-bargain": {
+"kk": "[ˋbɑrgɪn]",
+"src": "book"
+},
+"d-49-qualify": {
+"kk": "[ˋkwɑləˏfaɪ]",
+"src": "book"
+},
+"d-50-shipping": {
+"kk": "[ˋʃɪpɪŋ]",
+"src": "book"
+},
+"d-51-domestic": {
+"kk": "[dəˋmɛstɪk]",
+"src": "book"
+},
+"d-52-reasonable": {
+"kk": "[ˋriznəbḷ]",
+"src": "book"
+},
+"d-53-import": {
+"kk": "[ˋɪmˏport]",
+"src": "book"
+},
+"6-6-01-flash-drive": {
+"kk": "[flæʃ] [draɪv]",
+"src": "book"
+},
+"6-6-02-external-hard-disk-external-hard-drive": {
+"kk": "[ɛkˋstɝnḷ] [hɑrd] [dɪsk] [draɪv]",
+"src": "book"
+},
+"6-6-03-desktop-computer": {
+"kk": "[ˋdɛskˏtɑp] [kəmˋpjutɚ]",
+"src": "book"
+},
+"6-6-04-computer-monitor": {
+"kk": "[kəmˋpjutɚ] [ˋmɑnətɚ]",
+"src": "book"
+},
+"6-6-05-digital-drawing-tablet": {
+"kk": "[ˋdɪdʒɪtḷ] [ˋdrɔɪŋ] [ˋtæblɪt]",
+"src": "book"
+},
+"6-6-06-computer-tower": {
+"kk": "[kəmˋpjutɚ] [ˋtaʊɚ]",
+"src": "book"
+},
+"6-6-07-keyboard": {
+"kk": "[ˋkiˏbord]",
+"src": "book"
+},
+"6-6-08-wireless-mouse": {
+"kk": "[ˋwaɪrlɪs] [maʊs]",
+"src": "book"
+},
+"6-6-09-bluetooth": {
+"kk": "[ˋbluˏtuθ]",
+"src": "book"
+},
+"6-6-10-fifth-generation-mobile-networks": {
+"kk": "[fɪfθ] [ˏdʒɛnəˋreʃən] [ˋmobḷ] [ˋnɛtˏwɝks]",
+"src": "book"
+},
+"6-6-11-wi-fi": {
+"kk": "[ˋwaɪˋfaɪ]",
+"src": "book"
+},
+"6-6-12-wi-fi-router": {
+"kk": "[ˋwaɪˋfaɪ] [ˋraʊtɚ]",
+"src": "book"
+},
+"6-6-13-screen-protector": {
+"kk": "[skrin] [prəˋtɛktɚ]",
+"src": "book"
+},
+"6-6-14-charging-cable-usb-cable": {
+"kk": "[ˋtʃɑrdʒɪŋ] [ˏjuˏɛsˋbi] [ˋkebḷ]",
+"src": "book"
+},
+"6-6-15-smartphone-case": {
+"kk": "[ˋsmɑrtˏfon] [kes]",
+"src": "book"
+},
+"6-6-16-action-camera": {
+"kk": "[ˋækʃən] [ˋkæmərə]",
+"src": "book"
+},
+"6-6-17-zoom-lens": {
+"kk": "[zum] [lɛnz]",
+"src": "book"
+},
+"6-6-18-memory-card": {
+"kk": "[ˋmɛmərɪ] [kɑrd]",
+"src": "book"
+},
+"6-6-19-digital-single-lens-reflex-camera": {
+"kk": "[ˋdɪdʒɪtḷ] [ˋsɪŋgḷˋlɛnz] [ˋriˏflɛks] [ˋkæmərə]",
+"src": "book"
+},
+"6-6-20-smartwatch": {
+"kk": "[ˋsmɑrtˏwɑtʃ]",
+"src": "book"
+},
+"6-6-21-camera-drone": {
+"kk": "[dron] [ˋkæmərə]",
+"src": "book"
+},
+"6-6-22-gaming-headset": {
+"kk": "[ˋgemɪŋ] [ˋhɛdˏsɛt]",
+"src": "book"
+},
+"6-6-23-wireless-charging-pad": {
+"kk": "[ˋwaɪrlɪs] [ˋtʃɑrdʒɪŋ] [pæd]",
+"src": "book"
+},
+"6-6-24-e-reader": {
+"kk": "[ˋiˏridɚ]",
+"src": "book"
+},
+"6-6-25-game-console": {
+"kk": "[gem] [ˋkɑnˏsol]",
+"src": "book"
+},
+"6-6-26-gamepad-controller": {
+"kk": "[ˋgemˏpæd] [kənˋtrolɚ]",
+"src": "book"
+},
+"6-6-27-handheld-game-console": {
+"kk": "[ˋhændˏhɛld] [gem] [ˋkɑnˏsol]",
+"src": "book"
+},
+"6-6-28-virtual-reality-headset": {
+"kk": "[ˋvɝtʃʊəl] [rɪˋælətɪ] [ˋhɛdˏsɛt]",
+"src": "book"
+},
+"6-7-01-cotton-ball": {
+"kk": "[ˋkɑtn̩] [bɔl]",
+"src": "book"
+},
+"6-7-02-gauze-bandage": {
+"kk": "[gɔz] [ˋbændɪdʒ]",
+"src": "book"
+},
+"6-7-03-ointment": {
+"kk": "[ˋɔɪntmənt]",
+"src": "book"
+},
+"6-7-04-iodine-solution": {
+"kk": "[ˋaɪəˏdaɪn] [səˋluʃən]",
+"src": "book"
+},
+"6-7-05-micropore-tape": {
+"kk": "[ˋmaɪkrəˏpor] [tep]",
+"src": "book"
+},
+"6-7-06-band-aid": {
+"kk": "[ˋbænˋded]",
+"src": "book"
+},
+"6-7-07-eye-drops": {
+"kk": "[aɪ] [drɑps]",
+"src": "book"
+},
+"6-7-08-gauze-square-gauze-pad": {
+"kk": "[gɔz] [skwɛr] [pæd]",
+"src": "book"
+},
+"6-7-09-cotton-swab": {
+"kk": "[ˋkɑtn̩] [swɑb]",
+"src": "book"
+},
+"6-7-10-thermometer": {
+"kk": "[θɚˋmɑmətɚ]",
+"src": "book"
+},
+"6-7-11-surgical-mask": {
+"kk": "[ˋsɝdʒɪkḷ] [mæsk]",
+"src": "book"
+},
+"6-7-12-pills": {
+"kk": "[pɪlz]",
+"src": "book"
+},
+"6-7-13-capsule": {
+"kk": "[ˋkæpsḷ]",
+"src": "book"
+},
+"6-7-14-gelcap": {
+"kk": "[ˋdʒɛlˏkæp]",
+"src": "book"
+},
+"6-7-15-cough-syrup": {
+"kk": "[kɔf] [ˋsɪrəp]",
+"src": "book"
+},
+"6-7-16-painkiller": {
+"kk": "[ˋpenˏkɪlɚ]",
+"src": "book"
+},
+"6-7-17-cold-medicine": {
+"kk": "[kold] [ˋmɛdəsn̩]",
+"src": "book"
+},
+"6-7-18-aspirin": {
+"kk": "[ˋæspərɪn]",
+"src": "book"
+},
+"6-7-19-vitamin": {
+"kk": "[ˋvaɪtəmɪn]",
+"src": "book"
+},
+"6-7-20-mouthwash": {
+"kk": "[ˋmaʊθˏwɑʃ]",
+"src": "book"
+},
+"6-7-21-toothpaste": {
+"kk": "[ˋtuθˏpest]",
+"src": "book"
+},
+"6-7-22-toothbrush": {
+"kk": "[ˋtuθˏbrʌʃ]",
+"src": "book"
+},
+"6-7-23-saline-solution": {
+"kk": "[ˋseˏlin] [səˋluʃən]",
+"src": "book"
+},
+"6-7-24-dental-floss": {
+"kk": "[ˋdɛntḷ] [flɑs]",
+"src": "book"
+},
+"6-7-25-oil-blotting-paper": {
+"kk": "[ɔɪl] [ˋblɑtɪŋ] [ˋpepɚ]",
+"src": "book"
+},
+"6-7-26-wet-wipe": {
+"kk": "[wɛt] [waɪp]",
+"src": "book"
+},
+"6-7-27-contact-lens": {
+"kk": "[ˋkɑnˏtækt] [lɛnz]",
+"src": "book"
+},
+"6-7-28-floss-pick": {
+"kk": "[flɑs] [pɪk]",
+"src": "book"
+},
+"6-7-29-toe-separator": {
+"kk": "[to] [ˋsɛpəˏretɚ]",
+"src": "book"
+},
+"6-7-30-cuticle-pusher": {
+"kk": "[ˋkjutɪkḷ] [ˋpʊʃɚ]",
+"src": "book"
+},
+"6-7-31-nail-file": {
+"kk": "[nel] [faɪl]",
+"src": "book"
+},
+"6-7-32-cuticle-nipper": {
+"kk": "[ˋkjutɪkḷ] [ˋnɪpɚ]",
+"src": "book"
+},
+"6-7-33-nail-polish-remover": {
+"kk": "[nel] [ˋpɑlɪʃ] [rɪˋmuvɚ]",
+"src": "book"
+},
+"6-7-34-nail-polish": {
+"kk": "[nel] [ˋpɑlɪʃ]",
+"src": "book"
+},
+"6-7-35-cuticle-oil": {
+"kk": "[ˋkjutɪkḷ] [ɔɪl]",
+"src": "book"
+},
+"6-7-36-nail-clippers": {
+"kk": "[nel] [ˋklɪpɚz]",
+"src": "book"
+},
+"6-7-37-press-on-nails": {
+"kk": "[ˋprɛsˏɑn] [nelz]",
+"src": "book"
+},
+"6-7-38-stainless-steel-nail-scissors": {
+"kk": "[ˋstenlɪs] [stil] [nel] [ˋsɪzɚz]",
+"src": "book"
+},
+"6-7-39-nail-buffer": {
+"kk": "[nel] [ˋbʌfɚ]",
+"src": "book"
+},
+"6-7-40-pumice-stone": {
+"kk": "[ˋpʌmɪs] [ston]",
+"src": "book"
+},
+"6-7-41-foot-rasp": {
+"kk": "[fʊt] [ræsp]",
+"src": "book"
+},
+"6-8-01-best-sellers": {
+"kk": "[bɛst] [ˋsɛlɚz]",
+"src": "book"
+},
+"6-8-02-fiction": {
+"kk": "[ˋfɪkʃən]",
+"src": "book"
+},
+"6-8-03-cookbooks": {
+"kk": "[ˋkʊkˏbʊks]",
+"src": "book"
+},
+"6-8-04-business-and-finance-books": {
+"kk": "[ˋbɪznɪs] [ənd] [ˋfaɪˏnæns] [bʊks]",
+"src": "book"
+},
+"6-8-05-self-help-books": {
+"kk": "[ˋsɛlfˋhɛlp] [bʊks]",
+"src": "book"
+},
+"6-8-06-biographies": {
+"kk": "[baɪˋɑgrəfɪz]",
+"src": "book"
+},
+"6-8-07-arts-and-design-books": {
+"kk": "[ɑrts] [ənd] [dɪˋzaɪn] [bʊks]",
+"src": "book"
+},
+"6-8-08-cashier-s-counter": {
+"kk": "[kæˋʃɪrz] [ˋkaʊntɚ]",
+"src": "book"
+},
+"6-8-09-new-arrivals": {
+"kk": "[nu] [əˋraɪvḷz]",
+"src": "book"
+},
+"6-8-10-magazines": {
+"kk": "[ˏmægəˋzinz]",
+"src": "book"
+},
+"6-8-11-children-s-books": {
+"kk": "[ˋtʃɪldrənz] [bʊks]",
+"src": "book"
+},
+"6-8-12-picture-books": {
+"kk": "[ˋpɪktʃɚ] [bʊks]",
+"src": "book"
+},
+"6-8-13-cafe": {
+"kk": "[kæˋfe]",
+"src": "book"
+},
+"6-8-14-stationery": {
+"kk": "[ˋsteʃənˏɛrɪ]",
+"src": "book"
+},
+"6-8-15-postcards": {
+"kk": "[ˋpostˏkɑrdz]",
+"src": "book"
+},
+"6-8-16-gifts": {
+"kk": "[gɪfts]",
+"src": "book"
+},
+"d-54-mystery": {
+"kk": "[ˋmɪstərɪ]",
+"src": "book"
+},
+"d-55-suppose": {
+"kk": "[səˋpoz]",
+"src": "book"
+},
+"d-56-mention": {
+"kk": "[ˋmɛnʃən]",
+"src": "book"
+},
+"d-57-section": {
+"kk": "[ˋsɛkʃən]",
+"src": "book"
+},
+"6-7-15-tablet": {
+"kk": "[ˋtæblɪt]",
+"src": "book"
+},
+"6-7-16-cough-syrup": {
+"kk": "[kɔf] [ˋsɪrəp]",
+"src": "book"
+},
+"6-7-17-painkiller": {
+"kk": "[ˋpenˏkɪlɚ]",
+"src": "book"
+},
+"6-7-18-cold-medicine": {
+"kk": "[kold] [ˋmɛdəsn̩]",
+"src": "book"
+},
+"6-7-19-aspirin": {
+"kk": "[ˋæspərɪn]",
+"src": "book"
+},
+"6-7-20-vitamin": {
+"kk": "[ˋvaɪtəmɪn]",
+"src": "book"
+},
+"6-7-21-mouthwash": {
+"kk": "[ˋmaʊθˏwɑʃ]",
+"src": "book"
+},
+"6-7-22-toothpaste": {
+"kk": "[ˋtuθˏpest]",
+"src": "book"
+},
+"6-7-23-toothbrush": {
+"kk": "[ˋtuθˏbrʌʃ]",
+"src": "book"
+},
+"6-7-24-saline-solution": {
+"kk": "[ˋseˏlin] [səˋluʃən]",
+"src": "book"
+},
+"6-7-25-dental-floss": {
+"kk": "[ˋdɛntḷ] [flɑs]",
+"src": "book"
+},
+"6-7-26-oil-blotting-paper": {
+"kk": "[ɔɪl] [ˋblɑtɪŋ] [ˋpepɚ]",
+"src": "book"
+},
+"6-7-27-wet-wipe": {
+"kk": "[wɛt] [waɪp]",
+"src": "book"
+},
+"6-7-28-contact-lens": {
+"kk": "[ˋkɑnˏtækt] [lɛnz]",
+"src": "book"
+},
+"6-7-29-floss-pick": {
+"kk": "[flɑs] [pɪk]",
+"src": "book"
+},
+"6-7-30-toe-separator": {
+"kk": "[to] [ˋsɛpəˏretɚ]",
+"src": "book"
+},
+"6-7-31-cuticle-pusher": {
+"kk": "[ˋkjutɪkḷ] [ˋpʊʃɚ]",
+"src": "book"
+},
+"6-7-32-nail-file": {
+"kk": "[nel] [faɪl]",
+"src": "book"
+},
+"6-7-33-cuticle-nipper": {
+"kk": "[ˋkjutɪkḷ] [ˋnɪpɚ]",
+"src": "book"
+},
+"6-7-34-nail-polish-remover": {
+"kk": "[nel] [ˋpɑlɪʃ] [rɪˋmuvɚ]",
+"src": "book"
+},
+"6-7-35-nail-polish": {
+"kk": "[nel] [ˋpɑlɪʃ]",
+"src": "book"
+},
+"6-7-36-cuticle-oil": {
+"kk": "[ˋkjutɪkḷ] [ɔɪl]",
+"src": "book"
+},
+"6-7-37-nail-clippers": {
+"kk": "[nel] [ˋklɪpɚz]",
+"src": "book"
+},
+"6-7-38-press-on-nails": {
+"kk": "[ˋprɛsˏɑn] [nelz]",
+"src": "book"
+},
+"6-7-39-stainless-steel-nail-scissors": {
+"kk": "[ˋstenlɪs] [stil] [nel] [ˋsɪzɚz]",
+"src": "book"
+},
+"6-7-40-nail-buffer": {
+"kk": "[nel] [ˋbʌfɚ]",
+"src": "book"
+},
+"6-7-41-pumice-stone": {
+"kk": "[ˋpʌmɪs] [ston]",
+"src": "book"
+},
+"6-7-42-foot-rasp": {
+"kk": "[fʊt] [ræsp]",
+"src": "book"
 }
 }
