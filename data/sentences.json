@@ -3808,666 +3808,1688 @@
   "6-7-42-foot-rasp": {
    "en": "A foot rasp helps remove hard skin on your heels.",
    "zh": "腳皮銼可以幫忙去掉腳跟的硬皮。"
+  },
+  "d-58-luggage": {
+   "en": "Please don't leave your luggage alone at the airport.",
+   "zh": "在機場請不要把行李留著不管。"
+  },
+  "d-59-baggage": {
+   "en": "Our baggage came out first at the baggage claim.",
+   "zh": "我們的行李在行李提領處最先出來。"
+  },
+  "d-60-reserve": {
+   "en": "I'd like to reserve a table for two at seven.",
+   "zh": "我想預訂七點兩個人的位子。"
+  },
+  "d-61-europa": {
+   "en": "Europa is one of Jupiter's moons, and it is covered with ice.",
+   "zh": "木衛二是木星的衛星之一，表面覆蓋著冰。"
   }
  },
  "dialogues": [
   {
    "unit": "d1",
-   "title": "A Table for Two",
-   "titleZh": "兩位用餐",
+   "title": "Restaurant English: From Seating to Serving",
+   "titleZh": "餐廳英語：從帶位到上菜",
    "lines": [
     {
-     "who": "Waiter",
-     "en": "Good evening, welcome to Rosa's! Do you have a reservation?",
-     "zh": "晚安，歡迎光臨 Rosa's！請問有訂位嗎？",
-     "blank": "reservation"
+     "section": "Seating a Customer and Taking an Order",
+     "zh": "帶位及點餐"
     },
     {
-     "who": "Lara",
-     "en": "Yes, a table for two under Lara, at seven.",
-     "zh": "有，Lara，七點兩位。",
+     "en": "Lara enters a restaurant.",
+     "zh": "Lara 走進一間餐廳。",
+     "narr": true,
      "blank": null
     },
     {
+     "en": "Hi, welcome to Annie's Diner. Do you have a reservation?",
+     "zh": "嗨，歡迎光臨「安妮小館」。您有訂位嗎？",
      "who": "Waiter",
-     "en": "Right this way. Here are your menus.",
-     "zh": "這邊請。這是您的菜單。",
+     "blank": [
+      {
+       "t": "Diner",
+       "k": "w"
+      },
+      {
+       "t": "reservation",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "No, I'm afraid not. Are there any tables available?",
+     "zh": "沒有耶。還有空位嗎？",
+     "who": "Lara",
      "blank": null
     },
     {
-     "who": "Lara",
-     "en": "Thanks. It's my first time here. What do you recommend?",
-     "zh": "謝謝。我第一次來，你推薦什麼？",
-     "blank": "recommend"
-    },
-    {
+     "en": "We have a few left. How many people are in your party?",
+     "zh": "我們還有些空位。你們有幾位要用餐？",
      "who": "Waiter",
-     "en": "Our specialty is the slow-roasted chicken with lemon and herbs.",
-     "zh": "我們的招牌菜是檸檬香草慢烤雞。",
-     "blank": "specialty"
+     "blank": null
     },
     {
+     "en": "It's just me.",
+     "zh": "只有我。",
      "who": "Lara",
-     "en": "Sounds great. A friend also gave me a recommendation for the mushroom soup.",
-     "zh": "聽起來很棒。我朋友也推薦我喝蘑菇濃湯。",
-     "blank": "recommendation"
+     "blank": null
     },
     {
+     "en": "OK, follow me, please. (Takes Lara to her table) Here's a menu for you.",
+     "zh": "好，請跟我來。(帶 Lara 到她的桌子)這是給您的菜單。",
      "who": "Waiter",
-     "en": "Good choice! Almost every diner who tries it comes back for more.",
-     "zh": "好選擇！幾乎每位喝過的客人都會再回來點。",
-     "blank": "diner"
+     "blank": null
     },
     {
+     "en": "Everything looks so good! Do you have any recommendations?",
+     "zh": "每道菜看起來都很好吃！你有什麼推薦的嗎？",
      "who": "Lara",
-     "en": "Then I'll have both. Oh, could I get a refill of water, too?",
-     "zh": "那我兩個都要。喔，還有水可以幫我再加滿嗎？",
-     "blank": "refill"
+     "blank": [
+      {
+       "t": "recommendations",
+       "k": "w"
+      }
+     ]
     },
     {
+     "en": "The club sandwich is our specialty. Our customers really like it.",
+     "zh": "總匯三明治是我們的招牌菜。我們的客人都很喜歡。",
      "who": "Waiter",
-     "en": "Of course. I'll be right back with your water.",
-     "zh": "當然，我馬上幫您把水送來。",
+     "blank": [
+      {
+       "t": "specialty",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Sounds great. One club sandwich, please!",
+     "zh": "聽起來很棒。一份總匯三明治，麻煩你！",
+     "who": "Lara",
+     "blank": null
+    },
+    {
+     "section": "Serving the Food",
+     "zh": "上菜"
+    },
+    {
+     "en": "Lara is waiting for her food. The waiter is refilling Lara's water.",
+     "zh": "Lara 正在等餐點。服務生正在替她加水。",
+     "narr": true,
+     "blank": [
+      {
+       "t": "refilling",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Do you know how much longer it will be? I've been waiting for a while now.",
+     "zh": "你知道還要多久嗎？我已經等了好一陣子了。",
+     "who": "Lara",
+     "blank": null
+    },
+    {
+     "en": "I'm really sorry about that. Let me check with the kitchen.",
+     "zh": "真的很抱歉。我去跟廚房確認一下。",
+     "who": "Waiter",
+     "blank": null
+    },
+    {
+     "en": "I'd appreciate that.",
+     "zh": "謝謝。",
+     "who": "Lara",
+     "blank": null
+    },
+    {
+     "en": "After some time, the waiter comes back from the kitchen and serves the club sandwich to Lara.",
+     "zh": "過了一會兒，服務生從廚房走回來並端總匯三明治給 Lara。",
+     "narr": true,
+     "blank": null
+    },
+    {
+     "en": "Here you go. I'm really sorry for the delay.",
+     "zh": "請用。對於出菜晚了我真的很抱歉。",
+     "who": "Waiter",
+     "blank": null
+    },
+    {
+     "en": "That's OK.",
+     "zh": "沒關係。",
+     "who": "Lara",
      "blank": null
     }
-   ]
+   ],
+   "phrases": [],
+   "must": {
+    "id": "mk-d1",
+    "en": "That's OK.",
+    "zh": "沒關係。",
+    "note": "其他常用來表示「沒關係、別在意」的短句還有",
+    "q": "服務生跟妳道歉，說餐點出得太慢了。妳想跟他說「沒關係」。",
+    "alts": [
+     {
+      "en": "Don't worry about it.",
+      "zh": ""
+     },
+     {
+      "en": "That's fine.",
+      "zh": ""
+     },
+     {
+      "en": "No big deal.",
+      "zh": ""
+     },
+     {
+      "en": "No worries.",
+      "zh": ""
+     },
+     {
+      "en": "Forget about it.",
+      "zh": ""
+     }
+    ],
+    "not": [
+     "d2"
+    ]
+   }
   },
   {
    "unit": "d2",
-   "title": "Fancy Dinner Tips",
-   "titleZh": "高級晚餐小撇步",
+   "title": "Learning Formal Dining Etiquette",
+   "titleZh": "學習正式的用餐禮儀",
    "lines": [
     {
-     "who": "Lara",
-     "en": "Amy, I'm going to an elegant restaurant next week, and I'm nervous.",
-     "zh": "Amy，我下週要去一間很高級的餐廳，好緊張。",
-     "blank": "elegant"
-    },
-    {
-     "who": "Amy",
-     "en": "Don't worry. Good etiquette is mostly about staying calm and polite.",
-     "zh": "別擔心，好的用餐禮儀重點就是保持冷靜、有禮貌。",
-     "blank": "etiquette"
-    },
-    {
-     "who": "Lara",
-     "en": "But there are so many forks! I don't want to embarrass myself.",
-     "zh": "可是叉子好多支！我不想讓自己出糗。",
-     "blank": "embarrass"
-    },
-    {
-     "who": "Amy",
-     "en": "Easy. Use each utensil from the outside in, one for each course.",
-     "zh": "很簡單，餐具從最外側往內用，一道菜用一副。",
-     "blank": "utensil"
-    },
-    {
-     "who": "Lara",
-     "en": "And how do I know which bread plate and glass are mine?",
-     "zh": "那我怎麼知道哪個麵包盤和杯子是我的？",
+     "narr": true,
+     "en": "Lara and Owen are chatting in the office break room.",
+     "zh": "Lara 和歐文在辦公室的休息室聊天。",
      "blank": null
     },
     {
-     "who": "Amy",
-     "en": "Just remember the placement: bread on your left, drinks on your right.",
-     "zh": "記住擺放位置就好：麵包在左邊，飲料在右邊。",
-     "blank": "placement"
+     "en": "I'm really worried about this dinner with my boyfriend and his parents. It's at a very elegant restaurant, and I don't know much about formal dining etiquette.",
+     "zh": "我真的很擔心要跟我男友和他父母吃晚餐。是在一間非常優雅的餐廳，而我不太了解正式的用餐禮儀。",
+     "who": "Lara",
+     "blank": [
+      {
+       "t": "elegant",
+       "k": "w"
+      },
+      {
+       "t": "etiquette",
+       "k": "w"
+      }
+     ]
     },
     {
-     "who": "Lara",
-     "en": "What if I don't want any wine?",
-     "zh": "如果我不想喝酒呢？",
+     "en": "Don't sweat it. I can give you some tips. What are you most worried about?",
+     "zh": "別擔心。我可以給妳一些指點。妳最擔心的是什麼？",
+     "who": "Owen",
      "blank": null
     },
     {
-     "who": "Amy",
-     "en": "Just say \"No, thank you.\" Don't invert your glass; it looks rude.",
-     "zh": "說聲「不用了，謝謝」就好。別把杯子倒扣，那樣看起來很沒禮貌。",
-     "blank": "invert"
+     "en": "Basically, I just don't want to embarrass myself. But I'm not even sure which utensils to use or when to use them.",
+     "zh": "基本上，我只是不想讓自己丟臉。但我連該用什麼餐具或什麼時候使用都不知道。",
+     "who": "Lara",
+     "blank": [
+      {
+       "t": "embarrass",
+       "k": "w"
+      },
+      {
+       "t": "utensils",
+       "k": "w"
+      }
+     ]
     },
     {
-     "who": "Lara",
-     "en": "Got it. And what do I do when I'm done eating?",
-     "zh": "了解。那吃完的時候要怎麼做？",
+     "en": "Ah, I see. Well, the general rule is to use the utensils from the outside in. So, you'll use the one farthest from your plate for the first course, the one next farthest for the second course, and so on.",
+     "zh": "啊，我懂了。嗯，一般規則是由外到內使用餐具。因此，第一道菜妳要用離妳盤子最遠的那一支，第二道菜則用次遠的那一支，以此類推。",
+     "who": "Owen",
      "blank": null
     },
     {
-     "who": "Amy",
-     "en": "Place your knife and fork parallel on your plate. That's the signal.",
-     "zh": "把刀叉平行放在盤子上，這就是吃完的暗號。",
-     "blank": "parallel"
+     "en": "Also, when you're eating, be sure to cut your food into one or a few bite-size pieces at a time.",
+     "zh": "還有，妳吃東西時，一定要將食物切成一次一塊或幾塊一口的大小。",
+     "who": "Owen",
+     "blank": null
+    },
+    {
+     "en": "Got it. How about the placement of utensils on your plate? I heard that certain positions indicate specific meanings.",
+     "zh": "了解。那餐具在盤子上要如何擺放呢？我聽說某些方位表示特定的意思。",
+     "who": "Lara",
+     "blank": [
+      {
+       "t": "placement",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "That's right. For example, when taking a break during your dinner, you should place your fork and knife on the plate so that they form an inverted V.",
+     "zh": "沒錯。例如，在用餐期間休息時，妳應該將刀叉放在盤子上，讓它們呈倒 V 形狀。",
+     "who": "Owen",
+     "blank": [
+      {
+       "t": "inverted",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "And when you finish eating and are ready for the plate to be cleared, you can place them together in a parallel position with the handles at the four o'clock position on your plate.",
+     "zh": "而當妳用完餐，並準備清理盤子時，妳可以把它們平行放在一起，握柄朝四點鐘方向置於餐盤上。",
+     "who": "Owen",
+     "blank": [
+      {
+       "t": "parallel",
+       "k": "w"
+      }
+     ]
     }
-   ]
+   ],
+   "phrases": [],
+   "must": {
+    "id": "mk-d2",
+    "en": "Don't sweat it.",
+    "zh": "別擔心。",
+    "note": "sweat 在此作動詞，表示「擔心、煩惱」，為口語用法。其他可用來安撫人的句子還有",
+    "q": "同事很擔心明天要跟男友家人吃正式晚餐。妳想安慰他「別擔心」。",
+    "alts": [
+     {
+      "en": "Don't worry about it.",
+      "zh": "別擔心。"
+     },
+     {
+      "en": "Take a chill pill.",
+      "zh": "冷靜一下。"
+     },
+     {
+      "en": "No need to fret.",
+      "zh": "無需擔心。"
+     },
+     {
+      "en": "Take it easy.",
+      "zh": "放輕鬆。"
+     }
+    ],
+    "not": [
+     "d1"
+    ]
+   }
+  },
+  {
+   "unit": "d7",
+   "title": "Ordering a Sandwich",
+   "titleZh": "點三明治",
+   "lines": [
+    {
+     "narr": true,
+     "en": "After a busy morning of shopping at the mall, Lara and Carmen head to the food court for lunch.",
+     "zh": "在商場馬不停蹄地逛了一個早上後，Lara 和卡門前往美食廣場吃午餐。",
+     "blank": null
+    },
+    {
+     "en": "Let's hurry up and pick a place, I'm starving!",
+     "zh": "我們快點挑個地方吧，我好餓！",
+     "who": "Lara",
+     "blank": [
+      {
+       "t": "starving",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Me too. Where do you want to go?",
+     "zh": "我也是。妳想去哪裡吃？",
+     "who": "Carmen",
+     "blank": null
+    },
+    {
+     "en": "Shane's Sandwich Shop has the shortest line—I'm sold.",
+     "zh": "尚恩三明治店排隊的人最少，就是它了。",
+     "who": "Lara",
+     "blank": null
+    },
+    {
+     "en": "Sure, let's go.",
+     "zh": "好，我們走吧。",
+     "who": "Carmen",
+     "blank": null
+    },
+    {
+     "en": "Hello! What can I get for you today?",
+     "zh": "哈囉！今天想吃什麼呢？",
+     "who": "Server",
+     "blank": null
+    },
+    {
+     "en": "Can I get a 12-inch roast beef on whole wheat bread, please?",
+     "zh": "請給我一份十二吋的烤牛肉配全麥麵包。",
+     "who": "Lara",
+     "blank": null
+    },
+    {
+     "en": "Coming right up! Do you want any cheese?",
+     "zh": "馬上來！妳要加起司嗎？",
+     "who": "Server",
+     "blank": [
+      {
+       "t": "Coming right up",
+       "k": "p",
+       "id": "ph-d7-1"
+      }
+     ]
+    },
+    {
+     "en": "Yes, I'd like Swiss cheese please.",
+     "zh": "要，我要瑞士起司，麻煩你。",
+     "who": "Lara",
+     "blank": null
+    },
+    {
+     "en": "Can I toast that for you?",
+     "zh": "要幫妳烤一下嗎？",
+     "who": "Server",
+     "blank": [
+      {
+       "t": "toast",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "No thanks, untoasted is fine.",
+     "zh": "不用了，謝謝，不用烤就可以了。",
+     "who": "Lara",
+     "blank": null
+    },
+    {
+     "en": "OK. What else can I add for you?",
+     "zh": "好的。還要加什麼配料嗎？",
+     "who": "Server",
+     "blank": null
+    },
+    {
+     "en": "Can I get tomato and lettuce, please?",
+     "zh": "我可以加番茄和萵苣嗎？",
+     "who": "Lara",
+     "blank": null
+    },
+    {
+     "en": "Of course! Any dressing?",
+     "zh": "沒問題！醬料呢？",
+     "who": "Server",
+     "blank": null
+    },
+    {
+     "en": "I'll take some ranch dressing.",
+     "zh": "我要一些田園沙拉醬。",
+     "who": "Lara",
+     "blank": null
+    },
+    {
+     "en": "Do you want to make this a meal, with a drink and side?",
+     "zh": "妳這份餐點要加附飲料和副餐嗎？",
+     "who": "Server",
+     "blank": [
+      {
+       "t": "side",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Just the sandwich is fine, thanks.",
+     "zh": "只要三明治就好，謝謝。",
+     "who": "Lara",
+     "blank": null
+    },
+    {
+     "en": "Alright, just step over here and the cashier will take care of you. Have a nice day!",
+     "zh": "好的，請到這裡，收銀員會幫妳結帳。祝妳有美好的一天！",
+     "who": "Server",
+     "blank": [
+      {
+       "t": "cashier",
+       "k": "w"
+      }
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "id": "ph-d7-1",
+     "en": "Coming right up!",
+     "say": "Coming right up!",
+     "zh": "馬上來！",
+     "note": "此為口語說法，前面省略了 It's。",
+     "hit": "Coming right up",
+     "ex": "Coming right up! Do you want any cheese?",
+     "exZh": "馬上來！妳要加起司嗎？"
+    }
+   ],
+   "must": {
+    "id": "mk-d7",
+    "en": "I'm sold.",
+    "zh": "就是它了。你說服我了。",
+    "note": "I'm sold 常表示一個人完全贊同或同意某事，並且願意參與或支持，常用於表示接受或肯定某個提案、產品、觀點或建議等，相當於「你說服我了、就是它了」的意思。",
+    "q": "朋友說那家三明治店排隊最短。妳覺得很好，想說「就是它了」。",
+    "alts": [
+     {
+      "en": "You sold me!",
+      "zh": ""
+     },
+     {
+      "en": "Sign me up.",
+      "zh": ""
+     },
+     {
+      "en": "I'm convinced/persuaded.",
+      "zh": "",
+      "say": "I'm convinced."
+     },
+     {
+      "en": "I'm on board.",
+      "zh": ""
+     },
+     {
+      "en": "I'm game/down.",
+      "zh": "",
+      "say": "I'm game."
+     },
+     {
+      "en": "Let's do it.",
+      "zh": ""
+     }
+    ],
+    "not": [
+     "d10"
+    ]
+   }
   },
   {
    "unit": "d3",
-   "title": "Bags and a Boarding Pass",
-   "titleZh": "行李和登機證",
+   "title": "Checking In at the Airport",
+   "titleZh": "在機場報到",
    "lines": [
     {
-     "who": "Agent",
-     "en": "Good morning! Can I see your passport, please?",
-     "zh": "早安！可以看一下您的護照嗎？",
+     "narr": true,
+     "en": "Lara is ready to check in.",
+     "zh": "Lara 準備要辦理登機手續。",
+     "blank": [
+      {
+       "t": "check in",
+       "k": "p",
+       "id": "ph-d3-1"
+      }
+     ]
+    },
+    {
+     "en": "Hello, may I see your ticket and passport please?",
+     "zh": "您好，可以出示您的機票和護照嗎？",
+     "who": "Ticket Agent",
      "blank": null
     },
     {
+     "en": "Here you go. I was rebooked to this flight yesterday.",
+     "zh": "在這裡。我昨天重新訂了這班飛機。",
      "who": "Lara",
-     "en": "Sure, here you go. I have one suitcase to check.",
-     "zh": "好的，給你。我有一個行李箱要託運。",
      "blank": null
     },
     {
-     "who": "Agent",
-     "en": "Thanks. Is there anything in it from this list? We prohibit these items in checked bags.",
-     "zh": "謝謝。裡面有這張清單上的東西嗎？這些物品禁止放在託運行李裡。",
-     "blank": "prohibit"
+     "en": "No problem. How many bags are you checking today?",
+     "zh": "沒問題。您今天有幾件行李要託運呢？",
+     "who": "Ticket Agent",
+     "blank": null
     },
     {
+     "en": "I just have one suitcase to check.",
+     "zh": "我只有一個行李箱要託運。",
      "who": "Lara",
-     "en": "Oh, I have a spare battery for my camera.",
-     "zh": "喔，我有一顆相機的備用電池。",
-     "blank": "spare"
+     "blank": [
+      {
+       "t": "suitcase",
+       "k": "w"
+      }
+     ]
     },
     {
-     "who": "Agent",
-     "en": "Please keep that in your carry-on. Now, let's weigh your suitcase.",
-     "zh": "那個請放在隨身行李裡。現在來秤一下您的行李箱。",
-     "blank": null
+     "en": "OK. Does your suitcase contain any of the prohibited items on this list, such as mobile power banks or spare batteries?",
+     "zh": "好的。您的行李箱中是否有任何清單上的禁止物品，像是行動電源或備用電池？",
+     "who": "Ticket Agent",
+     "blank": [
+      {
+       "t": "prohibited",
+       "k": "w"
+      },
+      {
+       "t": "spare",
+       "k": "w"
+      }
+     ]
     },
     {
-     "who": "Agent",
-     "en": "Hmm, the maximum is 23 kilograms, and yours is 25.",
-     "zh": "嗯，最大重量是二十三公斤，您的是二十五公斤。",
-     "blank": "maximum"
-    },
-    {
+     "en": "No, none of those are in my check-in luggage.",
+     "zh": "沒有，我的託運行李裡沒有那些。",
      "who": "Lara",
-     "en": "Oh no! How much is the fee for an overweight bag?",
-     "zh": "糟了！行李超重要付多少錢？",
-     "blank": "overweight"
+     "blank": [
+      {
+       "t": "luggage",
+       "k": "w"
+      }
+     ]
     },
     {
-     "who": "Agent",
-     "en": "It's fifteen dollars. Or you can move a few things to your carry-on.",
-     "zh": "十五元。或者您可以把一些東西移到隨身行李。",
+     "en": "Alright, then can you place your luggage onto the scale?",
+     "zh": "好的，那麼請您將行李放到磅秤上。",
+     "who": "Ticket Agent",
      "blank": null
     },
     {
+     "en": "Lara puts her luggage onto the scale.",
+     "zh": "Lara 將她的行李放在磅秤上。",
+     "narr": true,
+     "blank": null
+    },
+    {
+     "en": "Uh-oh. It looks like it's a bit over the maximum weight of 23 kilograms, so an overweight fee of $15 will be applied to the credit card you booked with.",
+     "zh": "哎呀，看樣子有點超過二十三公斤的重量上限，因此十五美元的超重費將記在您用來訂位的信用卡上。",
+     "who": "Ticket Agent",
+     "blank": [
+      {
+       "t": "maximum",
+       "k": "w"
+      },
+      {
+       "t": "overweight",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Oh man. I guess I went a little crazy with the souvenir shopping.",
+     "zh": "天啊，我想我買伴手禮買得太瘋狂了。",
      "who": "Lara",
-     "en": "I'll move these. I bought too many souvenirs for my family!",
-     "zh": "我把這些拿出來。我幫家人買了太多紀念品了！",
-     "blank": "souvenir"
+     "blank": [
+      {
+       "t": "souvenir",
+       "k": "w"
+      }
+     ]
     },
     {
-     "who": "Agent",
-     "en": "Perfect. Here's your boarding pass. Have a nice flight!",
-     "zh": "好了。這是您的登機證，祝您旅途愉快！",
+     "en": "Here's your boarding pass. You can continue to the security check and then head to boarding gate 65. Have a nice flight!",
+     "zh": "這是您的登機證。您可以前往安全檢查，然後六十五號登機門。祝您旅途愉快！",
+     "who": "Ticket Agent",
      "blank": null
+    }
+   ],
+   "phrases": [
+    {
+     "id": "ph-d3-1",
+     "en": "check in",
+     "say": "check in",
+     "zh": "在（機場、飯店）辦理報到、入住手續",
+     "note": "check in 作不及物用，加上連字號的 check-in 則作名詞用。",
+     "hit": "check in",
+     "ex": "Lara is ready to check in.",
+     "exZh": "Lara 準備要辦理登機手續。"
     }
    ]
   },
   {
    "unit": "d4",
-   "title": "One More Night",
-   "titleZh": "再多住一晚",
+   "title": "Checking Into a Hotel",
+   "titleZh": "辦理入住飯店手續",
    "lines": [
     {
+     "narr": true,
+     "en": "Lara checks into the hotel where she initially had planned to stay for two nights.",
+     "zh": "Lara 在她原本計畫住兩晚的飯店辦理入住。",
+     "blank": [
+      {
+       "t": "checks into",
+       "k": "p",
+       "id": "ph-d4-1"
+      },
+      {
+       "t": "initially",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Welcome to our hotel. How may I help you today, ma'am?",
+     "zh": "歡迎蒞臨我們飯店。小姐，今天有什麼我能為您服務的嗎？",
      "who": "Clerk",
-     "en": "Welcome! How can I help you today?",
-     "zh": "歡迎光臨！今天有什麼需要幫忙的嗎？",
      "blank": null
     },
     {
+     "en": "Hello. I've made a reservation, and I'd like to check in.",
+     "zh": "你好。我有訂房，我想辦理入住。",
      "who": "Lara",
-     "en": "Hi, I have a room under Lara. I'd like to check in.",
-     "zh": "你好，我用 Lara 的名字訂了房，我想辦理入住。",
+     "blank": [
+      {
+       "t": "reservation",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Certainly, ma'am. May I have your name, please?",
+     "zh": "小姐，沒問題。請問尊姓大名？",
+     "who": "Clerk",
      "blank": null
     },
     {
-     "who": "Clerk",
-     "en": "Let me see. You initially booked two nights, right?",
-     "zh": "我看一下。您一開始訂的是兩晚，對嗎？",
-     "blank": "initially"
-    },
-    {
+     "en": "Lara Smith.",
+     "zh": "Lara・史密斯。",
      "who": "Lara",
-     "en": "Yes, but I love this city. Can I extend my stay by one night?",
-     "zh": "對，但我很喜歡這座城市。可以多住一晚嗎？",
-     "blank": "extend"
+     "blank": null
     },
     {
+     "en": "Yes. I see your reservation details. Ms. Smith, you've reserved a Deluxe Suite for two nights.",
+     "zh": "好的。我看到您的訂房細節了。史密斯小姐，您預訂了一間豪華套房，要住兩個晚上。",
      "who": "Clerk",
-     "en": "Please hold on a second. Yes, we have a vacancy on Friday.",
-     "zh": "請稍候。有的，我們星期五有空房。",
-     "blank": "vacancy"
+     "blank": [
+      {
+       "t": "reserved",
+       "k": "w"
+      }
+     ]
     },
     {
+     "en": "That's right. But there are some changes to my schedule, and I'd like to extend my stay for one more night. Please help me check if there are any vacancies.",
+     "zh": "沒錯。但我的行程有些變動，我想再多住一個晚上。請幫我確認還有沒有空房。",
      "who": "Lara",
-     "en": "Great! And what time is checkout?",
-     "zh": "太好了！那退房時間是幾點？",
-     "blank": "checkout"
+     "blank": [
+      {
+       "t": "extend",
+       "k": "w"
+      },
+      {
+       "t": "vacancies",
+       "k": "w"
+      }
+     ]
     },
     {
+     "en": "Sure. Please hold on a second. Yes, we do have a room available. Would you like to pay by cash or credit card?",
+     "zh": "沒問題。請稍候。有，我們的確有一間空房。請問您要付現還是刷卡呢？",
      "who": "Clerk",
-     "en": "It's at eleven. Here is your key card. Enjoy your stay!",
-     "zh": "十一點。這是您的房卡，祝您住得愉快！",
+     "blank": null
+    },
+    {
+     "en": "That's great. Thank you. I'd like to use this card.",
+     "zh": "太好了。謝謝你。我想刷這張卡。",
+     "who": "Lara",
+     "blank": null
+    },
+    {
+     "en": "After the clerk finishes processing Lara's credit card information, he presents Lara with a key card to his room.",
+     "zh": "櫃臺接待員處理完 Lara 的信用卡資料後，給了 Lara 房間的房卡。",
+     "narr": true,
+     "blank": null
+    },
+    {
+     "en": "Here is your key card. Breakfast is served from 6:30 to 10:00 a.m.",
+     "zh": "這是您的房卡。早餐供應時間是從早上六點半到十點。",
+     "who": "Clerk",
+     "blank": null
+    },
+    {
+     "en": "Oh, I have one more question. What is the checkout time?",
+     "zh": "喔，我還有一個問題。退房的時間是幾點？",
+     "who": "Lara",
+     "blank": [
+      {
+       "t": "checkout",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Checkout time is at 11:00 a.m.",
+     "zh": "退房時間是上午十一點。",
+     "who": "Clerk",
+     "blank": null
+    },
+    {
+     "en": "OK. Thanks.",
+     "zh": "好的。謝謝。",
+     "who": "Lara",
      "blank": null
     }
-   ]
+   ],
+   "phrases": [
+    {
+     "id": "ph-d4-1",
+     "en": "check into + N.",
+     "say": "check into",
+     "zh": "登記入住……",
+     "note": "check into 後面須接地點，或用 check in 來表示「登記入住」。",
+     "hit": "checks into",
+     "ex": "Lara checks into the hotel where she initially had planned to stay for two nights.",
+     "exZh": "Lara 在她原本計畫住兩晚的飯店辦理入住。"
+    }
+   ],
+   "must": {
+    "id": "mk-d4",
+    "en": "Please hold on a second.",
+    "zh": "請稍候。",
+    "note": "這句話常用來請人稍候片刻，其他說法還有",
+    "q": "客人問妳問題，妳要先查一下資料，想請他「稍等一下」。",
+    "alts": [
+     {
+      "en": "Wait a moment/minute/second, please.",
+      "zh": "",
+      "say": "Wait a moment, please."
+     },
+     {
+      "en": "Just a moment/minute/second, please.",
+      "zh": "",
+      "say": "Just a moment, please."
+     },
+     {
+      "en": "Hold on, please.",
+      "zh": ""
+     },
+     {
+      "en": "It'll be just a moment.",
+      "zh": ""
+     }
+    ],
+    "not": []
+   }
   },
   {
    "unit": "d5",
-   "title": "A Weekend on the Farm",
-   "titleZh": "農場週末",
+   "title": "Making a Reservation at a B and B Farm",
+   "titleZh": "農場民宿訂房",
    "lines": [
     {
-     "who": "Owner",
-     "en": "Hello, Green Hill Leisure Farm. How can I help you?",
-     "zh": "您好，綠丘休閒農場。有什麼可以幫您的嗎？",
-     "blank": "leisure"
-    },
-    {
-     "who": "Lara",
-     "en": "Hi! Do you have a room for two people this weekend?",
-     "zh": "你好！這個週末有兩個人住的房間嗎？",
+     "narr": true,
+     "en": "Lara is planning to spend a weekend with her friend at a B and B farm.",
+     "zh": "Lara 正計畫要和朋友在一間農場民宿度過週末。",
      "blank": null
     },
     {
-     "who": "Owner",
-     "en": "Yes, we do. Would you like one big bed or two small beds?",
-     "zh": "有的。您想要一張大床還是兩張小床？",
+     "section": "Making a Reservation",
+     "zh": "訂房"
+    },
+    {
+     "en": "Hello. Back-to-Nature B and B and Leisure Farm.",
+     "zh": "「回歸自然民宿及休閒農場」，您好。",
+     "who": "Owner of the B and B Farm",
+     "blank": [
+      {
+       "t": "Leisure",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Hi. I'm calling to see if you have any rooms available.",
+     "zh": "你好。我打來看看你們有沒有空房。",
+     "who": "Lara",
      "blank": null
     },
     {
+     "en": "Sure. What will the dates of your visit be?",
+     "zh": "好的。您入住的日期會是什麼時候？",
+     "who": "Owner of the B and B Farm",
+     "blank": null
+    },
+    {
+     "en": "From the 29th to the 31st of this month.",
+     "zh": "這個月的二十九日到三十一日。",
      "who": "Lara",
-     "en": "Two beds would be preferable. I'm going with my friend.",
-     "zh": "兩張床比較好，我要跟朋友一起去。",
-     "blank": "preferable"
+     "blank": null
     },
     {
-     "who": "Owner",
-     "en": "No problem. The room comes with a complimentary breakfast.",
-     "zh": "沒問題。房間有附免費早餐。",
-     "blank": "complimentary"
+     "en": "We do have some vacancies then. What kind of room would you like?",
+     "zh": "我們那時的確有空房。您想要哪種房型？",
+     "who": "Owner of the B and B Farm",
+     "blank": null
     },
     {
+     "en": "A double room with two beds would be preferable.",
+     "zh": "有兩張床的雙人房較合適。",
      "who": "Lara",
-     "en": "Nice! Do we have access to the pool, too?",
-     "zh": "真好！我們也可以使用游泳池嗎？",
-     "blank": "access"
+     "blank": [
+      {
+       "t": "preferable",
+       "k": "w"
+      }
+     ]
     },
     {
-     "who": "Owner",
-     "en": "Of course. You can also help us pick vegetables on our organic farm.",
-     "zh": "當然。您也可以來我們的有機農場幫忙採蔬菜。",
-     "blank": "organic"
+     "en": "You're in luck. There's one available for your dates.",
+     "zh": "您運氣不錯喔。您要的日期有一間空房。",
+     "who": "Owner of the B and B Farm",
+     "blank": null
     },
     {
+     "section": "Asking about Facilities and Activities",
+     "zh": "詢問設備與活動"
+    },
+    {
+     "en": "May I ask what's included with our room?",
+     "zh": "我可以問我們房間有附什麼嗎？",
      "who": "Lara",
-     "en": "That sounds fun. I want to feel in harmony with nature.",
-     "zh": "聽起來好好玩。我想感受和大自然和諧共處的感覺。",
-     "blank": "harmony"
+     "blank": null
     },
     {
-     "who": "Owner",
-     "en": "You're in luck. The weather will be sunny all weekend!",
-     "zh": "您運氣真好，整個週末都會是晴天喔！",
+     "en": "It comes with complimentary breakfast each morning and access to our swimming pool and spa.",
+     "zh": "每天早上有附贈早餐，還可以使用我們的游泳池和水療池。",
+     "who": "Owner of the B and B Farm",
+     "blank": [
+      {
+       "t": "complimentary",
+       "k": "w"
+      },
+      {
+       "t": "access",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "I remember reading somewhere that you offered guided hikes.",
+     "zh": "我記得在某個地方看到你們有提供步道導覽。",
+     "who": "Lara",
+     "blank": null
+    },
+    {
+     "en": "Yes, we do have guided hikes each morning. Guests can also help out on our organic farm. These activities allow our guests to feel in harmony with nature once again.",
+     "zh": "是的，我們確實每天早上都有步道導覽。客人也可以在我們的有機農場幫忙。這些活動讓我們的客人再次感受到與自然和諧共存。",
+     "who": "Owner of the B and B Farm",
+     "blank": [
+      {
+       "t": "help out",
+       "k": "p",
+       "id": "ph-d5-1"
+      },
+      {
+       "t": "organic",
+       "k": "w"
+      },
+      {
+       "t": "harmony",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Sounds exactly like the kind of holiday we need!",
+     "zh": "聽起來正是我們需要的假期！",
+     "who": "Lara",
      "blank": null
     }
-   ]
+   ],
+   "phrases": [
+    {
+     "id": "ph-d5-1",
+     "en": "help out",
+     "say": "help out",
+     "zh": "幫助",
+     "note": "help out 在此為不及物用法，之後可接 with + N. 來表示「協助處理……」；help out 也可作及物用，寫作 help out sb with N.。",
+     "hit": "help out",
+     "ex": "Yes, we do have guided hikes each morning. Guests can also help out on our organic farm. These activities allow our guests to feel in harmony with nature once again.",
+     "exZh": "是的，我們確實每天早上都有步道導覽。客人也可以在我們的有機農場幫忙。這些活動讓我們的客人再次感受到與自然和諧共存。"
+    }
+   ],
+   "must": {
+    "id": "mk-d5",
+    "en": "You're in luck.",
+    "zh": "您運氣不錯喔。",
+    "note": "in luck 指「運氣好；走運」，意思相同的說法還有",
+    "q": "朋友想訂的房間剛好還剩最後一間。妳想說「妳運氣真好」。",
+    "alts": [
+     {
+      "en": "You lucked out.",
+      "zh": ""
+     },
+     {
+      "en": "You got lucky.",
+      "zh": ""
+     },
+     {
+      "en": "You've struck gold.",
+      "zh": ""
+     },
+     {
+      "en": "You caught a (lucky) break.",
+      "zh": "",
+      "say": "You caught a lucky break."
+     }
+    ],
+    "not": []
+   }
   },
   {
    "unit": "d6",
-   "title": "A Day at the Theme Park",
-   "titleZh": "主題樂園的一天",
+   "title": "A Trip to the Theme Park",
+   "titleZh": "主題樂園之旅",
    "lines": [
     {
-     "who": "Staff",
-     "en": "Welcome to Star Land! Is this your first time here?",
-     "zh": "歡迎來到星星樂園！這是您第一次來嗎？",
+     "section": "Future Fun",
+     "zh": "未來樂園趣"
+    },
+    {
+     "en": "Charlie is at the ticket window of Wild Journeys Theme Park.",
+     "zh": "查理在狂野旅程主題樂園的購票窗口。",
+     "narr": true,
      "blank": null
     },
     {
-     "who": "Lara",
-     "en": "Yes! Which areas do you have?",
-     "zh": "對！你們有哪些園區？",
+     "en": "Welcome to Wild Journeys. Is this your first visit?",
+     "zh": "歡迎來到狂野旅程。這是您第一次來玩嗎？",
+     "who": "Employee",
      "blank": null
     },
     {
-     "who": "Staff",
-     "en": "We have Safari World, Movie Studio, and Space Town.",
-     "zh": "我們有野生動物世界、電影工作室和太空小鎮。",
-     "blank": "safari"
-    },
-    {
-     "who": "Lara",
-     "en": "I love movies. Let's start at the studio!",
-     "zh": "我喜歡電影，我們從電影工作室開始吧！",
-     "blank": "studio"
-    },
-    {
-     "who": "Staff",
-     "en": "Good idea. Space Town gets busy, and we have a limited capacity.",
-     "zh": "好主意。太空小鎮人很多，我們有人數限制。",
-     "blank": "capacity"
-    },
-    {
-     "who": "Lara",
-     "en": "Got it. How do we get to the rocket launchpad?",
-     "zh": "了解。火箭發射台要怎麼走？",
-     "blank": "launchpad"
-    },
-    {
-     "who": "Staff",
-     "en": "Go straight and make a right at the big Jupiter statue.",
-     "zh": "直走，到大木星雕像那裡右轉。",
-     "blank": "Jupiter"
-    },
-    {
-     "who": "Lara",
-     "en": "Is there a place to stop for a bite to eat?",
-     "zh": "有地方可以停下來吃點東西嗎？",
+     "en": "Yes. I'm not sure which ticket to buy. Maybe you could help me decide?",
+     "zh": "是的。我不確定要買什麼票。也許你可以幫我決定？",
+     "who": "Charlie",
      "blank": null
     },
     {
-     "who": "Staff",
-     "en": "Try the cafe on the second floor of the Crystal Palace.",
-     "zh": "可以去水晶宮二樓的咖啡廳。",
-     "blank": "crystal"
+     "en": "Sure! We have four parks to choose from: Adventure Land, Safari Zone, Magic Studio, and Future World. However, because of park capacity, you are limited to one park per day. There are one-day, two-day, three-day, and four-day tickets available.",
+     "zh": "當然！我們有四個園區可以選擇：冒險樂園、野生動物園區、魔法工作室以及未來世界。不過，因為園區有容納人數管制，您每天只能去一個園區。有一日票、二日票、三日票和四日票可以選擇。",
+     "who": "Employee",
+     "blank": [
+      {
+       "t": "Safari",
+       "k": "w"
+      },
+      {
+       "t": "Studio",
+       "k": "w"
+      },
+      {
+       "t": "capacity",
+       "k": "w"
+      }
+     ]
     },
     {
+     "en": "Is the ticket price the same for all of the parks? I mean for a one-day ticket.",
+     "zh": "所有園區的票價都一樣嗎？我是說一日票。",
+     "who": "Charlie",
+     "blank": null
+    },
+    {
+     "en": "Yes. And each one-day ticket costs $150.",
+     "zh": "是的，一日票的票價是一百五十美元。",
+     "who": "Employee",
+     "blank": null
+    },
+    {
+     "en": "OK, I'll take two one-day tickets for Future World. Thanks.",
+     "zh": "好，我要兩張未來世界的一日票。謝謝。",
+     "who": "Charlie",
+     "blank": null
+    },
+    {
+     "section": "Lost in Future World",
+     "zh": "在未來世界迷路"
+    },
+    {
+     "en": "Charlie and Lara are lost. They flag down a park employee.",
+     "zh": "查理和 Lara 迷路了。他們揮手攔下一名園區員工。",
+     "narr": true,
+     "blank": [
+      {
+       "t": "flag down",
+       "k": "p",
+       "id": "ph-d6-1"
+      }
+     ]
+    },
+    {
+     "en": "Excuse me. We're trying to get to the Launchpad. Which way is it?",
+     "zh": "不好意思，我們正設法要去發射台。是往哪個方向呢？",
+     "who": "Charlie",
+     "blank": [
+      {
+       "t": "Launchpad",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "The Launchpad is on the east side of Future World. Head back toward the entrance and make a right at the Test Track. From there, follow the signs to the Launchpad.",
+     "zh": "發射台在未來世界東邊。回到入口處然後在測試軌道右轉。從那裡，跟著指標就可以到發射台。",
+     "who": "Employee",
+     "blank": [
+      {
+       "t": "make a right",
+       "k": "p",
+       "id": "ph-d6-2"
+      }
+     ]
+    },
+    {
+     "en": "Is there somewhere on the way where we could stop for a bite to eat?",
+     "zh": "路上有什麼地方可以停下來吃點東西嗎？",
      "who": "Lara",
-     "en": "A palace with a cafe? That sounds amazing. Thank you!",
-     "zh": "有咖啡廳的宮殿？聽起來好棒，謝謝你！",
-     "blank": "palace"
+     "blank": [
+      {
+       "t": "stop for a bite to eat",
+       "k": "p",
+       "id": "ph-d6-3"
+      }
+     ]
+    },
+    {
+     "en": "You should see several food stands on the way. If you're looking for a restaurant, Cloud Jupiter is on the second floor of the Crystal Palace. I recommend the Europa burger with potato stars.",
+     "zh": "您應該會在路上看到好幾個小吃攤。如果您要找餐廳，木星雲就在水晶宮二樓。我推薦木衛二漢堡搭配薯星星。",
+     "who": "Employee",
+     "blank": [
+      {
+       "t": "Jupiter",
+       "k": "w"
+      },
+      {
+       "t": "Crystal",
+       "k": "w"
+      },
+      {
+       "t": "Palace",
+       "k": "w"
+      },
+      {
+       "t": "recommend",
+       "k": "w"
+      },
+      {
+       "t": "Europa",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Great! Thank you!",
+     "zh": "太好了！謝謝你！",
+     "who": "Lara",
+     "blank": null
     }
-   ]
-  },
-  {
-   "unit": "d7",
-   "title": "Lunch at the Sandwich Shop",
-   "titleZh": "在三明治店吃午餐",
-   "lines": [
+   ],
+   "phrases": [
     {
-     "who": "Mia",
-     "en": "It's almost two o'clock. If we don't eat soon, I'm going to starve!",
-     "zh": "快兩點了。再不吃東西，我要餓扁了！",
-     "blank": "starve"
+     "id": "ph-d6-1",
+     "en": "flag down + N.",
+     "say": "flag down",
+     "zh": "揮手示意……停下",
+     "note": "",
+     "hit": "flag down",
+     "ex": "Charlie and Lara are lost. They flag down a park employee.",
+     "exZh": "查理和 Lara 迷路了。他們揮手攔下一名園區員工。"
     },
     {
-     "who": "Lara",
-     "en": "Me too. How about the sandwich shop? The line isn't long.",
-     "zh": "我也是。去三明治店怎麼樣？排隊的人不多。",
-     "blank": null
+     "id": "ph-d6-2",
+     "en": "make a right",
+     "say": "make a right",
+     "zh": "右轉",
+     "note": "make a right 為 make a right turn 的簡略說法。",
+     "hit": "make a right",
+     "ex": "The Launchpad is on the east side of Future World. Head back toward the entrance and make a right at the Test Track. From there, follow the signs to the Launchpad.",
+     "exZh": "發射台在未來世界東邊。回到入口處然後在測試軌道右轉。從那裡，跟著指標就可以到發射台。"
     },
     {
-     "who": "Staff",
-     "en": "Hi there! What can I make for you?",
-     "zh": "嗨！要幫妳做什麼呢？",
-     "blank": null
-    },
-    {
-     "who": "Lara",
-     "en": "A turkey sandwich on honey oat bread, please, with cheddar.",
-     "zh": "請給我一份火雞肉三明治，用蜂蜜燕麥麵包，加切達起司。",
-     "blank": null
-    },
-    {
-     "who": "Staff",
-     "en": "Sure. Would you like me to toast it?",
-     "zh": "好的。要幫妳烤一下嗎？",
-     "blank": "toast"
-    },
-    {
-     "who": "Lara",
-     "en": "Yes, please. And lots of lettuce and cucumber.",
-     "zh": "好，麻煩了。還有多一點生菜和小黃瓜。",
-     "blank": null
-    },
-    {
-     "who": "Staff",
-     "en": "Any sauce? We have mayonnaise, mustard and sweet onion.",
-     "zh": "要什麼醬嗎？我們有美乃滋、芥末醬和甜洋蔥醬。",
-     "blank": null
-    },
-    {
-     "who": "Lara",
-     "en": "A little mustard, thanks.",
-     "zh": "一點點芥末醬，謝謝。",
-     "blank": null
-    },
-    {
-     "who": "Staff",
-     "en": "Do you want a side with that? Chips or a cookie?",
-     "zh": "要加副餐嗎？洋芋片或餅乾？",
-     "blank": "side"
-    },
-    {
-     "who": "Lara",
-     "en": "No, just the sandwich is fine.",
-     "zh": "不用，只要三明治就好。",
-     "blank": null
-    },
-    {
-     "who": "Staff",
-     "en": "All done! Please pay the cashier at the end of the counter.",
-     "zh": "好了！請到櫃檯最後面的收銀員那裡結帳。",
-     "blank": "cashier"
-    },
-    {
-     "who": "Lara",
-     "en": "Thank you! Mia, I'll find us a table.",
-     "zh": "謝謝！Mia，我去找位子。",
-     "blank": null
+     "id": "ph-d6-3",
+     "en": "stop for a bite to eat",
+     "say": "stop for a bite to eat",
+     "zh": "停下來吃點東西",
+     "note": "a bite 在此指「少量食物」。",
+     "hit": "stop for a bite to eat",
+     "ex": "Is there somewhere on the way where we could stop for a bite to eat?",
+     "exZh": "路上有什麼地方可以停下來吃點東西嗎？"
     }
    ]
   },
   {
    "unit": "d8",
-   "title": "At the Supermarket Checkout",
-   "titleZh": "在超市結帳",
+   "title": "Checking Out",
+   "titleZh": "結帳",
    "lines": [
     {
-     "who": "Cashier",
-     "en": "Hi! Did you find everything you were looking for?",
-     "zh": "嗨！要買的東西都找到了嗎？",
+     "narr": true,
+     "en": "David and Lara have finished shopping and are now at the checkout counter.",
+     "zh": "大衛和 Lara 完成購物，現在在結帳櫃臺。",
      "blank": null
     },
     {
-     "who": "Lara",
-     "en": "Yes, thanks. Just my grocery shopping for the week.",
-     "zh": "有，謝謝。就是這週要買的食品雜貨。",
-     "blank": "grocery"
-    },
-    {
+     "en": "Good afternoon. How are you?",
+     "zh": "午安。你們好嗎？",
      "who": "Cashier",
-     "en": "Would you like to purchase a bag? It's two dollars.",
-     "zh": "妳要買袋子嗎？一個兩塊錢。",
-     "blank": "purchase"
-    },
-    {
-     "who": "Lara",
-     "en": "No, thanks. I brought my own.",
-     "zh": "不用，謝謝。我有自己帶。",
      "blank": null
     },
     {
-     "who": "Cashier",
-     "en": "Do you have a loyalty card with us?",
-     "zh": "妳有我們的會員卡嗎？",
-     "blank": "loyalty"
-    },
-    {
+     "en": "We're fine, thanks.",
+     "zh": "我們很好，謝謝。",
      "who": "Lara",
-     "en": "No, I don't. Is it free?",
-     "zh": "沒有耶。辦卡要錢嗎？",
      "blank": null
     },
     {
+     "en": "Would you like to purchase a bag for your groceries?",
+     "zh": "你們要買袋子裝食品雜貨嗎？",
      "who": "Cashier",
-     "en": "Yes! You can accumulate points and get coupons every month.",
-     "zh": "免費喔！可以累積點數，每個月還會拿到折價券。",
-     "blank": "accumulate"
+     "blank": [
+      {
+       "t": "purchase",
+       "k": "w"
+      },
+      {
+       "t": "groceries",
+       "k": "w"
+      }
+     ]
     },
     {
-     "who": "Lara",
-     "en": "Maybe next time. I'm in a bit of a hurry today.",
-     "zh": "下次吧，我今天有點趕。",
+     "en": "That's OK. We've brought our own shopping bag.",
+     "zh": "沒關係。我們有帶自己的購物袋。",
+     "who": "David",
      "blank": null
     },
     {
-     "who": "Cashier",
-     "en": "No problem. Your total is NT$860. Please tap your card on the reader.",
-     "zh": "沒問題。一共是新台幣 860 元。請把卡片靠在讀卡機上。",
+     "en": "Cashier scans the items.",
+     "zh": "收銀員掃描商品。",
+     "narr": true,
      "blank": null
     },
     {
+     "en": "Your total comes to NT$645. How would you like to pay?",
+     "zh": "金額一共是新台幣六百四十五元。你想要怎麼付款呢？",
+     "who": "Cashier",
+     "blank": [
+      {
+       "t": "comes to",
+       "k": "p",
+       "id": "ph-d8-1"
+      }
+     ]
+    },
+    {
+     "en": "By credit card, please.",
+     "zh": "用信用卡，謝謝。",
      "who": "Lara",
-     "en": "It's asking for something. What should I do?",
-     "zh": "它要我做什麼，我該怎麼辦？",
      "blank": null
     },
     {
+     "en": "OK. May I have your loyalty card number?",
+     "zh": "好的。可以給我你的會員卡卡號嗎？",
      "who": "Cashier",
-     "en": "When it prompts you, just press the green button.",
-     "zh": "等它出現提示的時候，按綠色的按鈕就好。",
-     "blank": "prompt"
+     "blank": [
+      {
+       "t": "loyalty",
+       "k": "w"
+      }
+     ]
     },
     {
+     "en": "Oh, we don't have a loyalty card at this supermarket.",
+     "zh": "噢，我們沒有這家超市的會員卡。",
+     "who": "David",
+     "blank": null
+    },
+    {
+     "en": "Would you like to apply for one now? You could begin accumulating points with this purchase.",
+     "zh": "你現在想要申辦一張嗎？你可以從這次消費開始累積點數。",
+     "who": "Cashier",
+     "blank": [
+      {
+       "t": "accumulating",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Maybe next time. We're in a hurry now.",
+     "zh": "或許下次吧。我們現在趕時間。",
      "who": "Lara",
-     "en": "OK, I followed the instructions on the screen. Did it work?",
-     "zh": "好，我照螢幕上的指示做了。這樣可以了嗎？",
-     "blank": "instruction"
+     "blank": [
+      {
+       "t": "in a hurry",
+       "k": "p",
+       "id": "ph-d8-2"
+      }
+     ]
     },
     {
+     "en": "No problem. Please place your card on the card reader and press the \"Accept\" button when prompted.",
+     "zh": "沒問題。請把卡片放在讀卡機上，在收到機器顯示訊息時按下「接受」按鈕。",
      "who": "Cashier",
-     "en": "Yes, it went through. Here's your receipt. Have a nice day!",
-     "zh": "可以，付款成功。這是妳的收據，祝妳有美好的一天！",
-     "blank": "receipt"
+     "blank": [
+      {
+       "t": "prompted",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Lara follows the cashier's instructions.",
+     "zh": "Lara 按照收銀員的指示。",
+     "narr": true,
+     "blank": [
+      {
+       "t": "instructions",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Here is your receipt. Have a nice day.",
+     "zh": "這是妳的收據。祝妳有美好的一天。",
+     "who": "Cashier",
+     "blank": [
+      {
+       "t": "receipt",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Thanks. You too.",
+     "zh": "謝謝。你也是。",
+     "who": "Lara",
+     "blank": null
     }
-   ]
+   ],
+   "phrases": [
+    {
+     "id": "ph-d8-1",
+     "en": "come to + N.",
+     "say": "come to",
+     "zh": "共計……",
+     "note": "",
+     "hit": "comes to",
+     "ex": "Your total comes to NT$645. How would you like to pay?",
+     "exZh": "金額一共是新台幣六百四十五元。你想要怎麼付款呢？"
+    },
+    {
+     "id": "ph-d8-2",
+     "en": "be in a hurry",
+     "say": "be in a hurry",
+     "zh": "趕時間、匆忙",
+     "note": "",
+     "hit": "in a hurry",
+     "ex": "Maybe next time. We're in a hurry now.",
+     "exZh": "或許下次吧。我們現在趕時間。"
+    }
+   ],
+   "must": {
+    "id": "mk-d8",
+    "en": "Maybe next time.",
+    "zh": "或許下次吧。",
+    "note": "這句話常用來婉拒對方的提議或邀約，類似說法還有",
+    "q": "店員問妳要不要現在辦會員卡，妳今天趕時間，想婉拒。",
+    "alts": [
+     {
+      "en": "Another time (maybe).",
+      "zh": "",
+      "say": "Another time, maybe."
+     },
+     {
+      "en": "Maybe some other time.",
+      "zh": ""
+     },
+     {
+      "en": "Maybe later.",
+      "zh": ""
+     },
+     {
+      "en": "I will do it another time.",
+      "zh": ""
+     },
+     {
+      "en": "Perhaps next time.",
+      "zh": ""
+     }
+    ],
+    "not": []
+   }
   },
   {
    "unit": "d9",
-   "title": "Shopping from Overseas",
-   "titleZh": "跨國網購",
+   "title": "International Shopping",
+   "titleZh": "跨國購物",
    "lines": [
     {
-     "who": "Jenny",
-     "en": "What are you looking at? You've been on your phone all evening.",
-     "zh": "妳在看什麼？妳整晚都在滑手機。",
+     "narr": true,
+     "en": "Lara is browsing the Internet for clothes when Nick enters the room.",
+     "zh": "Lara 正在瀏覽網路找衣服，這時尼克走進房間。",
+     "blank": [
+      {
+       "t": "browsing",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Come and look at this website. The company is having a sale, and there are some real bargains to be had.",
+     "zh": "過來看看這個網站。這家公司正在特賣，有一些真的很划算的商品。",
+     "who": "Lara",
+     "blank": [
+      {
+       "t": "bargains",
+       "k": "w"
+      },
+      {
+       "t": "to be had",
+       "k": "p",
+       "id": "ph-d9-1"
+      }
+     ]
+    },
+    {
+     "en": "(Looking at the computer screen) You're right. Have you bought anything yet?",
+     "zh": "（看著電腦螢幕）妳說的沒錯。妳買什麼了嗎？",
+     "who": "Nick",
      "blank": null
     },
     {
+     "en": "Yep! I only need to spend another US$30 to qualify for free shipping. Do you want to add anything to the order?",
+     "zh": "有啊！我只需要再花三十美元就符合免運資格。你想要下單買什麼東西嗎？",
      "who": "Lara",
-     "en": "Just a Japanese website. I could browse it for hours. They sell such cute bags.",
-     "zh": "只是一個日本網站。我可以逛它好幾個小時，他們賣的包包好可愛。",
-     "blank": "browse"
+     "blank": [
+      {
+       "t": "qualify",
+       "k": "w"
+      },
+      {
+       "t": "shipping",
+       "k": "w"
+      }
+     ]
     },
     {
-     "who": "Jenny",
-     "en": "Ooh, that one is only half price. What a bargain!",
-     "zh": "哇，那個只要半價。好划算！",
-     "blank": "bargain"
-    },
-    {
-     "who": "Lara",
-     "en": "I know! And if I spend a little more, my order will qualify for a discount.",
-     "zh": "對啊！而且如果我再多買一點，訂單就能享有折扣。",
-     "blank": "qualify"
-    },
-    {
-     "who": "Jenny",
-     "en": "What about shipping? Do they send to Taiwan?",
-     "zh": "那運費呢？他們有寄台灣嗎？",
-     "blank": "shipping"
-    },
-    {
-     "who": "Lara",
-     "en": "Yes, but free delivery is only for domestic orders inside Japan.",
-     "zh": "有，但免運只限日本國內的訂單。",
-     "blank": "domestic"
-    },
-    {
-     "who": "Jenny",
-     "en": "How much is the delivery fee, then?",
-     "zh": "那運費要多少？",
+     "en": "Sure, I'll get a pair of jeans.",
+     "zh": "好啊，我來買一條牛仔褲。",
+     "who": "Nick",
      "blank": null
     },
     {
-     "who": "Lara",
-     "en": "About three hundred dollars. I think that's reasonable.",
-     "zh": "大概三百塊。我覺得還算合理。",
-     "blank": "reasonable"
-    },
-    {
-     "who": "Jenny",
-     "en": "Don't forget you might have to pay import tax, too.",
-     "zh": "別忘了妳可能還要付進口稅喔。",
-     "blank": "import"
-    },
-    {
-     "who": "Lara",
-     "en": "Only if it's over two thousand. I'll stay under that!",
-     "zh": "超過兩千才要。我會控制在那之下！",
+     "en": "They go to pay for the order and notice there's a shipping fee.",
+     "zh": "他們要付款時發現有運費。",
+     "narr": true,
      "blank": null
+    },
+    {
+     "en": "Why is the website charging us for shipping? It should be free.",
+     "zh": "網站為什麼收我們運費？應該是免費啊。",
+     "who": "Lara",
+     "blank": null
+    },
+    {
+     "en": "Oh, look. It says domestic shipping is free for orders over US$100. We still have to pay for international shipping.",
+     "zh": "喔，妳看。它說訂單超過一百美元「國內」免運費。我們還是要付國際運費。",
+     "who": "Nick",
+     "blank": [
+      {
+       "t": "domestic",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Bummer. But at least the delivery fee is reasonable.",
+     "zh": "討厭。但至少運費還算合理。",
+     "who": "Lara",
+     "blank": [
+      {
+       "t": "reasonable",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Don't forget about the import tax. That'll increase the total cost.",
+     "zh": "別忘了進口稅。總費用還會增加。",
+     "who": "Nick",
+     "blank": [
+      {
+       "t": "import",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Yes, but not by much. OK, let me just select the payment method, and we'll be good to go!",
+     "zh": "是沒錯，但不會多太多。好了，我來選擇付款方式，然後就完成了！",
+     "who": "Lara",
+     "blank": [
+      {
+       "t": "good to go",
+       "k": "p",
+       "id": "ph-d9-2"
+      }
+     ]
     }
-   ]
+   ],
+   "phrases": [
+    {
+     "id": "ph-d9-1",
+     "en": "to be had",
+     "say": "to be had",
+     "zh": "可得到的；可買到的",
+     "note": "",
+     "hit": "to be had",
+     "ex": "Come and look at this website. The company is having a sale, and there are some real bargains to be had.",
+     "exZh": "過來看看這個網站。這家公司正在特賣，有一些真的很划算的商品。"
+    },
+    {
+     "id": "ph-d9-2",
+     "en": "be good to go",
+     "say": "be good to go",
+     "zh": "準備好了",
+     "note": "be good to go 表示「準備好（可以出發或開始做某事）」的意思。",
+     "hit": "good to go",
+     "ex": "Yes, but not by much. OK, let me just select the payment method, and we'll be good to go!",
+     "exZh": "是沒錯，但不會多太多。好了，我來選擇付款方式，然後就完成了！"
+    }
+   ],
+   "must": {
+    "id": "mk-d9",
+    "en": "Bummer.",
+    "zh": "討厭。",
+    "note": "名詞 bummer 可指「令人失望或不快的事情」，加強語氣時可說 What a bummer!，意思相近的說法還有",
+    "q": "結帳時才發現要付運費，妳覺得很掃興。",
+    "alts": [
+     {
+      "en": "How disappointing!",
+      "zh": "多麼令人失望啊！"
+     },
+     {
+      "en": "What a letdown!",
+      "zh": "真令人失望！"
+     },
+     {
+      "en": "That's a shame!",
+      "zh": "太可惜了！"
+     },
+     {
+      "en": "What a pity!",
+      "zh": "真可惜！"
+     }
+    ],
+    "not": []
+   }
   },
   {
    "unit": "d10",
-   "title": "A Rainy Afternoon at the Bookstore",
-   "titleZh": "下雨天逛書店",
+   "title": "The Bookstore: An Old Forgotten Friend",
+   "titleZh": "一起逛書店",
    "lines": [
     {
-     "who": "Lara",
-     "en": "It's starting to rain. Let's go into the bookstore for a while.",
-     "zh": "開始下雨了。我們進書店待一下吧。",
+     "narr": true,
+     "en": "Lara and Bill are walking down the street when Lara suddenly stops.",
+     "zh": "Lara 和比爾沿著街往下走時，Lara 突然停下來。",
      "blank": null
     },
     {
-     "who": "Sam",
-     "en": "Good idea. I want to find a new mystery novel.",
-     "zh": "好主意。我想找一本新的推理小說。",
-     "blank": "mystery"
-    },
-    {
+     "en": "Look! It's a new bookstore. Let's go in and have a look around.",
+     "zh": "你看！是一家新的書店。我們進去看看吧！",
      "who": "Lara",
-     "en": "I suppose you've already read everything by your favorite writer?",
-     "zh": "我猜妳最喜歡的作家的書妳都看完了吧？",
-     "blank": "suppose"
-    },
-    {
-     "who": "Sam",
-     "en": "Almost! What about you? Are you looking for anything?",
-     "zh": "差不多！那妳呢？妳有要找什麼嗎？",
      "blank": null
     },
     {
-     "who": "Lara",
-     "en": "A cookbook. You mentioned a good one last week, but I forgot the name.",
-     "zh": "一本食譜。妳上週提到一本不錯的，但我忘了書名。",
-     "blank": "mention"
+     "en": "All right. But I'm surprised that bookstores are still opening up. So many people do their reading on tablets these days.",
+     "zh": "好吧，但我很驚訝還有新的書店開張。現在很多人都用平板電腦來閱讀了。",
+     "who": "Bill",
+     "blank": [
+      {
+       "t": "opening up",
+       "k": "p",
+       "id": "ph-d10-1"
+      }
+     ]
     },
     {
-     "who": "Sam",
-     "en": "Oh, it's the one with easy Japanese recipes. The cooking section is upstairs.",
-     "zh": "喔，就是那本簡單日式料理的。料理書區在樓上。",
-     "blank": "section"
-    },
-    {
+     "en": "Well, some people like the smell—and the feel—of paper.",
+     "zh": "嗯，有些人喜歡紙張的味道——還有觸感。",
      "who": "Lara",
-     "en": "Great. Let's meet at the café when we're done.",
-     "zh": "太好了。我們看完在咖啡簡餐店碰面吧。",
      "blank": null
     },
     {
-     "who": "Sam",
-     "en": "Sounds good to me. I'll get us two hot chocolates.",
-     "zh": "好啊。我來買兩杯熱可可。",
+     "en": "That's true, but it's much more convenient to buy books online.",
+     "zh": "那是真的，不過在網路上買書方便多了。",
+     "who": "Bill",
+     "blank": null
+    },
+    {
+     "en": "You can't really browse for books online. In a bookstore, you can flip through books and see if you like them.",
+     "zh": "說真的，你無法在網路上瀏覽書籍。在書店，你可以翻閱書本看看你是否喜歡它們。",
+     "who": "Lara",
+     "blank": [
+      {
+       "t": "flip through",
+       "k": "p",
+       "id": "ph-d10-2"
+      }
+     ]
+    },
+    {
+     "en": "Hmm . . . I am looking for a good mystery novel.",
+     "zh": "唔……我在找一本好看的懸疑小說。",
+     "who": "Bill",
+     "blank": [
+      {
+       "t": "mystery",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Didn't you say that you needed some new pens and stationery items, too?",
+     "zh": "你不是說你也需要一些新的筆和文具嗎？",
+     "who": "Lara",
+     "blank": [
+      {
+       "t": "stationery",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Yes. I suppose bookstores are good for those.",
+     "zh": "是啊。我認為書店是可以買到這些東西的好地方。",
+     "who": "Bill",
+     "blank": [
+      {
+       "t": "suppose",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Not to mention magazines and postcards.",
+     "zh": "更不用說雜誌和明信片了。",
+     "who": "Lara",
+     "blank": [
+      {
+       "t": "mention",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Hey, this bookstore even has a small café.",
+     "zh": "欸，這間書店甚至有間小的咖啡簡餐店呢。",
+     "who": "Bill",
+     "blank": null
+    },
+    {
+     "en": "Tell you what: You go to the fiction section to look for your mystery novel. I'm going to see if the store has any interesting biographies and self-help books. Then, we'll get a cup of coffee at the café.",
+     "zh": "這樣吧：你去小說區找你的懸疑小說。我要去看這間店是否有有趣的傳記和自我成長的書。然後我們去咖啡簡餐店喝杯咖啡。",
+     "who": "Lara",
+     "blank": [
+      {
+       "t": "section",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Sounds good to me. Let's go in.",
+     "zh": "聽起來不錯。我們進去吧。",
+     "who": "Bill",
      "blank": null
     }
-   ]
+   ],
+   "phrases": [
+    {
+     "id": "ph-d10-1",
+     "en": "open up",
+     "say": "open up",
+     "zh": "開（店）",
+     "note": "",
+     "hit": "opening up",
+     "ex": "All right. But I'm surprised that bookstores are still opening up. So many people do their reading on tablets these days.",
+     "exZh": "好吧，但我很驚訝還有新的書店開張。現在很多人都用平板電腦來閱讀了。"
+    },
+    {
+     "id": "ph-d10-2",
+     "en": "flip through…",
+     "say": "flip through",
+     "zh": "快速瀏覽、草草翻閱……",
+     "note": "動詞 [flɪp] 指「快速地翻轉」。",
+     "hit": "flip through",
+     "ex": "You can't really browse for books online. In a bookstore, you can flip through books and see if you like them.",
+     "exZh": "說真的，你無法在網路上瀏覽書籍。在書店，你可以翻閱書本看看你是否喜歡它們。"
+    }
+   ],
+   "must": {
+    "id": "mk-d10",
+    "en": "Sounds good to me.",
+    "zh": "聽起來不錯。",
+    "note": "此為表示同意對方邀約或提議的短句，類似說法還有",
+    "q": "朋友提議逛完書店一起去喝咖啡。妳想說「聽起來不錯」。",
+    "alts": [
+     {
+      "en": "Sounds like a lovely idea!",
+      "zh": "聽起來是個好主意！"
+     },
+     {
+      "en": "Count me in.",
+      "zh": "算我一份。"
+     },
+     {
+      "en": "That's a great idea.",
+      "zh": "這個主意很好。"
+     },
+     {
+      "en": "Absolutely, I'm in.",
+      "zh": "當然，我參加。"
+     }
+    ],
+    "not": [
+     "d7"
+    ]
+   }
   }
  ]
 }
