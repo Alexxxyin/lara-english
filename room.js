@@ -186,36 +186,46 @@
 
   // ---------- 盲盒 ----------
   function seriesOf(no) { return D.figures.filter(f => f.series === no); }
-  function currentSeries() { const r = R(); return D.series.find(s => s.ready && seriesOf(s.no).some(f => !r.figs.includes(f.id))) || null; }
+  // 盲盒：6 彈混在一起抽（Alex 2026-12-01），抽到的一定是還沒有的；特別款（series 0）不用抽
+  function poolLeft() { const r = R(), ok = new Set(D.series.filter(s => s.ready).map(s => s.no)); return D.figures.filter(f => ok.has(f.series) && !r.figs.includes(f.id)); }
   // 開盲盒（Alex 2026-12-01 選 A）：從小貨架挑一盒 → 點盒子搖 3 下 → 盒蓋彈開、公仔跳出來
   // → 英文單字卡、三花貓開心、這一彈收集進度、放進展示櫃。小魚乾一按「抽一個」就扣，挑哪一盒結果都一樣。
   // 盒子各部分在原圖上的大小（關著的盒子 288x298 當基準）：盒身往下 34、盒蓋在最上面
   const UB = { body: 'left:1.56%;top:11.41%;width:96.88%;height:88.59%', lid: 'left:0.17%;top:0;width:99.65%;height:35.91%' };
-  // 彩帶從盒子噴出來（簡單的小色塊，往上噴再落下）
-  function party(layer, from) {
+  // 彩帶：打開時從盒子噴出來（飄久一點），之後在框裡一直慢慢飄下來，直到關掉（Alex 2026-12-01）
+  const CONF = ['#F48FB1', '#CE93D8', '#FFCC80', '#A5D6A7', '#90CAF9', '#FFF59D'];
+  function confPiece(i) { const d = document.createElement('i'); d.className = 'mr-conf'; d.style.background = CONF[i % CONF.length]; if (i % 3 === 0) d.style.borderRadius = '50%'; return d; }
+  function party(m, from) {
     const b = from.getBoundingClientRect(), cx = b.left + b.width / 2, cy = b.top + b.height * 0.25;
-    const C = ['#F48FB1', '#CE93D8', '#FFCC80', '#A5D6A7', '#90CAF9', '#FFF59D'];
-    for (let i = 0; i < 34; i++) {
-      const d = document.createElement('i'); d.className = 'mr-conf';
-      d.style.left = cx + 'px'; d.style.top = cy + 'px'; d.style.background = C[i % C.length];
-      if (i % 3 === 0) d.style.borderRadius = '50%';
-      layer.appendChild(d);
-      const ang = -Math.PI / 2 + (Math.random() - 0.5) * 2.2, v = 110 + Math.random() * 120;
-      const dx = Math.cos(ang) * v, dy = Math.sin(ang) * v, rot = (Math.random() - 0.5) * 720;
+    for (let i = 0; i < 46; i++) {
+      const d = confPiece(i); d.style.left = cx + 'px'; d.style.top = cy + 'px'; m.appendChild(d);
+      const ang = -Math.PI / 2 + (Math.random() - 0.5) * 2.4, v = 120 + Math.random() * 150;
+      const dx = Math.cos(ang) * v, dy = Math.sin(ang) * v, rot = (Math.random() - 0.5) * 900, t = 2600 + Math.random() * 1200;
       d.animate([
         { transform: 'translate(-50%,-50%) rotate(0) scale(0.6)', opacity: 1 },
-        { transform: `translate(calc(-50% + ${dx}px), calc(-50% + ${dy}px)) rotate(${rot / 2}deg) scale(1)`, opacity: 1, offset: 0.45 },
-        { transform: `translate(calc(-50% + ${dx * 1.3}px), calc(-50% + ${dy + 180}px)) rotate(${rot}deg) scale(1)`, opacity: 0 }
-      ], { duration: 1400 + Math.random() * 500, delay: Math.random() * 120, easing: 'cubic-bezier(.2,.7,.4,1)', fill: 'forwards' });
-      setTimeout(() => d.remove(), 2200);
+        { transform: `translate(calc(-50% + ${dx}px), calc(-50% + ${dy}px)) rotate(${rot / 3}deg) scale(1)`, opacity: 1, offset: 0.3 },
+        { transform: `translate(calc(-50% + ${dx * 1.4}px), calc(-50% + ${dy + 260}px)) rotate(${rot}deg) scale(1)`, opacity: 1, offset: 0.85 },
+        { transform: `translate(calc(-50% + ${dx * 1.5}px), calc(-50% + ${dy + 300}px)) rotate(${rot}deg) scale(1)`, opacity: 0 }
+      ], { duration: t, delay: Math.random() * 150, easing: 'cubic-bezier(.2,.6,.5,1)', fill: 'forwards' });
+      setTimeout(() => d.remove(), t + 300);
     }
+    // 之後一直飄的彩帶（在框的後面，不會擋到字）
+    const st = m.querySelector('.mr-stage'), rain = document.createElement('div'); rain.className = 'mr-rain'; st.prepend(rain);
+    let k = 0;
+    const tick = setInterval(() => {
+      if (!m.isConnected) return clearInterval(tick);
+      const d = confPiece(k++), H = st.offsetHeight, sway = (Math.random() - 0.5) * 60, t = 3200 + Math.random() * 1800;
+      d.style.left = (Math.random() * 100) + '%'; d.style.top = '-14px'; rain.appendChild(d);
+      d.animate([{ transform: 'translate(0,0) rotate(0)' }, { transform: `translate(${sway}px, ${H / 2}px) rotate(${180 + Math.random() * 180}deg)`, offset: 0.5 }, { transform: `translate(${-sway / 2}px, ${H + 30}px) rotate(${360 + Math.random() * 360}deg)` }],
+        { duration: t, easing: 'linear', fill: 'forwards' });
+      setTimeout(() => d.remove(), t + 100);
+    }, 170);
   }
   function draw() {
-    const S = A().S, r = R(), s = currentSeries();
-    if (!s) return A().toast('下一彈還在準備中，敬請期待');
+    const S = A().S, r = R(), left = poolLeft();
+    if (!left.length) return A().toast('全部的公仔都收集完了！');
     if (S.fish < D.price) return A().toast(`小魚乾不夠，還差 ${D.price - S.fish} 隻`);
-    const left = seriesOf(s.no).filter(f => !r.figs.includes(f.id));
-    const f = left[Math.floor(Math.random() * left.length)];
+    const f = left[Math.floor(Math.random() * left.length)], s = D.series.find(x => x.no === f.series);
     S.fish -= D.price; r.figs.push(f.id);
     const autoShow = showList().length < SHOW_N;
     if (autoShow) r.show = showList().concat(f.id); // 展示櫃還有空位就直接放進去
@@ -223,11 +233,10 @@
     const m = document.createElement('div'); m.className = 'mr-open';
     const boxes = [0, 1, 2, 3, 4, 5].map(i => `<button class="mr-pbox" data-pick="${i}" style="left:${[22, 50, 78][i % 3]}%;top:${i < 3 ? 42 : 79}%"><img src="${IMG('box-closed')}" alt=""></button>`).join('');
     m.innerHTML = `<div class="mr-stage">
-      <div class="mr-stage-top">第 ${s.no} 彈「${esc(s.name)}」</div>
+      <div class="mr-stage-top">MOJO 盲盒</div>
       <div class="mr-pick"><b>挑一盒吧</b><div class="mr-shelfbox"><img src="${IMG('box-shelf')}" alt="">${boxes}</div></div>
       <div class="mr-unbox" hidden>
         <div class="mr-ub"><img class="ub-closed" src="${IMG('box-closed')}" alt=""><img class="ub-open" src="${IMG('box-open')}" alt="" style="${UB.body}"><div class="ub-figwrap"><img class="ub-fig" src="${IMG(f.id)}" alt=""></div><img class="ub-lid" src="${IMG('box-lid')}" alt="" style="${UB.lid}"></div>
-        <div class="mr-ubcat"></div>
         <p class="mr-hint">點盒子把它打開</p>
       </div>
       <div class="mr-after"></div>
@@ -261,13 +270,12 @@
       m.querySelector('.mr-hint').textContent = '';
       ub.classList.add('opened'); A().snd('complete');
       setTimeout(() => { party(m, ub); A().hearts && A().hearts(ub, m); }, 120);
-      setTimeout(() => { A().snd('meow'); A().say(f.en, false, true); }, 700);
-      const cat = m.querySelector('.mr-ubcat'); cat.classList.add('in'); A().addCat(cat, { actions: ['pawsup', 'roll', 'belly', 'wave'] });
+      setTimeout(() => { A().say(f.en, false, true); m.querySelector('.mr-stage-top').textContent = `第 ${s.no} 彈「${s.name}」`; }, 700);
       setTimeout(after, 650);
     }
     // ③ 開完：單字卡、收集進度、展示櫃、按鈕
     function after() {
-      const L = seriesOf(s.no), n = L.filter(x => r.figs.includes(x.id)).length, again = currentSeries() && S.fish >= D.price;
+      const L = seriesOf(s.no), n = L.filter(x => r.figs.includes(x.id)).length, again = poolLeft().length && S.fish >= D.price;
       const box = m.querySelector('.mr-after');
       box.innerHTML = `
         <div class="mr-ucard"><div class="ribbon"><span>${esc(f.zh)}</span></div><b>${esc(f.en)}</b><span class="kk">${esc(f.kk || '')}<span class="pos-tag">${esc(f.pos || '')}</span></span>
@@ -395,10 +403,10 @@
         (shopCat ? [shopCat] : ks).map(k => { const L = D.items.filter(i => i.slot === k && !i.free); return L.length ? `
         <div class="card" id="shop-${k}"><div class="collect-unit"><b>${CAT_NAME[k]}</b></div><div class="mr-grid">${L.map(shopCard).join('')}</div></div>` : ''; }).join('');
     } else if (tab === 'box') {
-      const s = currentSeries();
+      const s = poolLeft().length;
       body = `
-        <div class="card mr-boxcard"><img src="${IMG('blind-box')}" alt=""><div><b>${s ? `第 ${s.no} 彈「${esc(s.name)}」` : '目前的盲盒都抽完了'}</b><span class="muted">${s ? `一次 ${D.price} 隻小魚乾，抽到的一定是還沒有的` : '下一彈還在準備中'}</span></div></div>
-        <button class="btn" id="mrDraw" style="width:100%" ${s && S.fish >= D.price ? '' : 'disabled'}>${s ? (S.fish >= D.price ? `抽一個（${D.price} 隻）` : `還差 ${D.price - S.fish} 隻`) : '敬請期待'}</button>
+        <div class="card mr-boxcard"><img src="${IMG('blind-box')}" alt=""><div><b>${s ? `MOJO 盲盒（還有 ${s} 隻沒抽到）` : '全部的公仔都收集完了'}</b><span class="muted">${s ? `${D.series.length} 彈混在一起，一次 ${D.price} 隻小魚乾，抽到的一定是還沒有的` : '好厲害！'}</span></div></div>
+        <button class="btn" id="mrDraw" style="width:100%" ${s && S.fish >= D.price ? '' : 'disabled'}>${s ? (S.fish >= D.price ? `抽一個（${D.price} 隻）` : `還差 ${D.price - S.fish} 隻`) : '收集完成'}</button>
         ${D.series.map(se => { const L = seriesOf(se.no), n = L.filter(f => r.figs.includes(f.id)).length; return `
           <div class="card"><div class="collect-unit"><b>第 ${se.no} 彈 ${esc(se.name)}</b><span>${se.ready ? `${n} / ${L.length}` : '即將推出'}</span></div>
           <div class="mr-figgrid">${L.map(f => figCell(f)).join('')}</div></div>`; }).join('')}

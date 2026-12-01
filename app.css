@@ -616,8 +616,6 @@ h1, h2, h3, p { margin: 0; }
 .mr-ub.opened .ub-lid { animation: ubLid .7s ease-out forwards; }
 .mr-ub.opened .ub-fig { animation: ubFig .8s cubic-bezier(.2, 1.4, .4, 1) .15s forwards, ubBob .5s ease-in-out 1.1s 2; }
 .mr-open.done .mr-hint { display: none; }
-.mr-ubcat { position: absolute; right: 0; bottom: 0; width: 78px; height: 78px; opacity: 0; }
-.mr-ubcat.in { animation: mrIn .3s ease .5s forwards; }
 .mr-hint { font-size: 14px; font-weight: 900; color: var(--primary-ink); min-height: 20px; margin: 8px 0 0; }
 .mr-after { width: 100%; display: flex; flex-direction: column; gap: 8px; opacity: 0; }
 .mr-open.done .mr-after { animation: mrIn .3s ease forwards; }
@@ -684,3 +682,7 @@ h1, h2, h3, p { margin: 0; }
 @keyframes pboxWig { 0%, 100% { transform: translate(-50%, -100%) rotate(0); } 20% { transform: translate(-50%, -104%) rotate(-9deg); } 50% { transform: translate(-50%, -104%) rotate(9deg); } 80% { transform: translate(-50%, -102%) rotate(-5deg); } }
 .mr-conf { position: fixed; width: 8px; height: 12px; border-radius: 2px; pointer-events: none; z-index: 2; }
 .mr-open .fx-heart { z-index: 2; }
+.mr-open .mr-stage { position: relative; overflow: hidden; }
+.mr-rain { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
+.mr-rain .mr-conf { position: absolute; }
+.mr-stage > *:not(.mr-rain) { position: relative; z-index: 1; }
