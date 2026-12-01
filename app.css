@@ -601,11 +601,12 @@ h1, h2, h3, p { margin: 0; }
 .mr-open.picked .mr-pbox { opacity: 0.15; }
 .mr-open.picked .mr-pbox.chosen { opacity: 1; transform: translate(-50%, -110%) scale(1.35); z-index: 2; }
 .mr-unbox { position: relative; width: 100%; height: 280px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; animation: mrIn .3s ease; }
-.mr-ub { position: relative; width: 136px; aspect-ratio: 440 / 420; cursor: pointer; transform-origin: 50% 100%; }
+.mr-ub { position: relative; width: 136px; aspect-ratio: 440 / 415; cursor: pointer; transform-origin: 50% 100%; }
 .mr-ub img { position: absolute; }
 .mr-ub .ub-f { inset: 0; width: 100%; height: 100%; }
 .mr-ub .ub-torn, .mr-ub .ub-open { visibility: hidden; }
-.mr-ub .ub-strip { height: auto; }
+.mr-ub .ub-strip { object-fit: contain; transform-origin: 50% 100%; visibility: hidden; }
+.mr-ub.torn .ub-strip { visibility: visible; }
 /* 第一下：撕開 */
 .mr-ub.torn .ub-closed { visibility: hidden; }
 .mr-ub.torn .ub-torn { visibility: visible; }
@@ -640,7 +641,7 @@ h1, h2, h3, p { margin: 0; }
 .mr-prog img.new { filter: none; animation: mrBounce 0.6s ease .5s 2; }
 .mr-prog small { font-size: 12px; font-weight: 800; color: var(--primary-ink); }
 @keyframes ubTear { 0%, 100% { transform: rotate(0); } 20% { transform: rotate(-6deg) scaleX(1.04); } 45% { transform: rotate(5deg); } 70% { transform: rotate(-3deg); } }
-@keyframes ubStrip { 0% { transform: translate(0, 0) rotate(0); opacity: 1; } 35% { transform: translate(18%, -60%) rotate(-8deg); opacity: 1; } 100% { transform: translate(70%, -420%) rotate(-40deg); opacity: 0; } }
+@keyframes ubStrip { 0% { transform: translate(0, 0) rotate(0); opacity: 1; } 30% { transform: translate(10%, -35%) rotate(12deg); opacity: 1; } 100% { transform: translate(160%, -230%) rotate(70deg); opacity: 0; } }
 @keyframes ubPop { 0% { transform: scale(1, 1); } 35% { transform: scale(1.08, 0.92); } 70% { transform: scale(0.97, 1.04); } 100% { transform: scale(1, 1); } }
 @keyframes ubFig { to { transform: translate(-50%, 0); } }
 @keyframes ubBob { 0%, 100% { transform: translate(-50%, 0); } 50% { transform: translate(-50%, -6%); } }

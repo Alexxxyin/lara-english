@@ -192,7 +192,7 @@
   // → 英文單字卡、三花貓開心、這一彈收集進度、放進展示櫃。小魚乾一按「抽一個」就扣，挑哪一盒結果都一樣。
   // 盒子各部分在原圖上的大小（關著的盒子 288x298 當基準）：盒身往下 34、盒蓋在最上面
   // 紫色星星盲盒（Alex 2026-12-01 選第 4 款）：三個對齊的畫格 關著／撕開／打開，加一條撕下來的紙條。STRIP＝紙條在畫格上的位置（比例）
-  const STRIP = 'left:11.36%;width:76.59%;top:62.62%;height:8.81%';
+  const STRIP = 'left:42.05%;width:15.91%;top:10.12%;height:30.12%'; // 封條在盒頂中間的接縫上（Alex 2026-12-01：真的盲盒是撕上面）
   // 彩帶：打開時從盒子噴出來（飄久一點），之後在框裡一直慢慢飄下來，直到關掉（Alex 2026-12-01）
   const CONF = ['#F48FB1', '#CE93D8', '#FFCC80', '#A5D6A7', '#90CAF9', '#FFF59D'];
   function confPiece(i) { const d = document.createElement('i'); d.className = 'mr-conf'; d.style.background = CONF[i % CONF.length]; if (i % 3 === 0) d.style.borderRadius = '50%'; return d; }
@@ -238,7 +238,7 @@
       <div class="mr-pick"><b>挑一盒吧</b><div class="mr-shelfbox"><img src="${IMG('box-shelf')}" alt="">${boxes}</div></div>
       <div class="mr-unbox" hidden>
         <div class="mr-ub"><img class="ub-f ub-closed" src="${IMG('ub-closed')}" alt=""><img class="ub-f ub-torn" src="${IMG('ub-torn')}" alt=""><img class="ub-f ub-open" src="${IMG('ub-open')}" alt=""><img class="ub-strip" src="${IMG('ub-strip')}" alt="" style="${STRIP}"><div class="ub-figwrap"><img class="ub-fig" src="${IMG(f.id)}" alt=""></div></div>
-        <p class="mr-hint">點盒子，把中間的紙條撕開</p>
+        <p class="mr-hint">點盒子，把上面的封條撕掉</p>
       </div>
       <div class="mr-after"></div>
     </div>`;
