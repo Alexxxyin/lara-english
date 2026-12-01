@@ -640,3 +640,8 @@ h1, h2, h3, p { margin: 0; }
 .chip.used, .btn:disabled, .btn[disabled] { box-shadow: none; }
 :is(.seg button, .unit, .opt, .img-opt, .chip, .play-pill, .dex-card, .cat-cell, .word, .review-row, .redeemed, .wish-size, .log-entry, .ch-tab, .review-tabs button, .mr-tabs button, .mr-big2 button, .mr-catgrid button, .mr-opt, .mr-fc, .btn, .tile, .chip-btn, .mr-links button, .next-btn, .big-play, .fx-modal-card button):active:not(:disabled) { transform: translateY(2px); box-shadow: 0 1px 0 #F3DCE5; }
 .btn.warm { background: var(--warm-bg); color: var(--warm); border: 2px solid #F6D2A8; box-shadow: 0 3px 0 #EFC28F; }
+
+/* 公仔層架（床上方的牆，2026-12-01）。木板先用簡單色塊，之後換 ChatGPT 畫的層架 */
+.mr-shelf { position: absolute; pointer-events: none; }
+.mr-shelf .bd { position: absolute; left: 0; right: 0; background: #E9C996; border: 2px solid #A9784E; border-radius: 4px; box-shadow: 0 3px 0 rgba(120,80,50,.18); }
+.mr-sfig { position: absolute; transform: translateX(-50%); width: auto; height: auto; pointer-events: auto; }

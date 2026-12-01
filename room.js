@@ -15,7 +15,7 @@
     window: { cx: 400, top: 48, h: 185 },
     curtain: { cx: 400, top: 34, h: 212 },
     lamp: { cx: 668, top: 0, h: 86 },
-    walldeco: { cx: 165, top: 72, h: 92 },
+    walldeco: { cx: 585, top: 108, h: 84 }, // 床上方的牆讓給公仔層架（Alex 2026-12-01），牆上裝飾移到窗戶右邊
     bed: { cx: 185, bottom: 482, h: 205, sh: 330 },
     cabinet: { cx: 800, bottom: 362, h: 262, sh: 170 },
     table: { cx: 652, bottom: 368, h: 96, sh: 120 },
@@ -27,9 +27,9 @@
   // 個別東西的大小微調（有些東西天生比較扁或比較高）
   const SIZE = { 'string-lights': { cx: 400, top: 6, h: 48 }, chandelier: { h: 100 }, blinds: { top: 48, h: 140 }, futon: { h: 112, sh: 300 }, 'bunk-bed': { h: 262 }, 'canopy-bed': { h: 250 }, 'cloud-bed': { h: 160 },
     'round-table': { h: 108 }, painting: { h: 80 }, poster: { h: 100 }, wreath: { h: 96 }, 'wall-clock': { h: 84 }, 'striped-rug': { h: 64 }, 'cardboard-box': { h: 74 }, 'cat-house': { h: 108 }, 'cat-cushion': { h: 64 }, cactus: { h: 84 }, dresser: { h: 230 } };
-  const DRAW = ['rug', 'curtain', 'lamp', 'walldeco', 'cabinet', 'plant', 'table', 'deco', 'bed', 'catbed']; // 由後往前畫
+  const DRAW = ['rug', 'curtain', 'lamp', 'walldeco', 'figshelf', 'cabinet', 'plant', 'table', 'deco', 'bed', 'catbed']; // 由後往前畫
   // 「我的家具」的分類（slot＝放在哪個位置）
-  const CATS = [['wall', '壁紙'], ['floor', '地板'], ['window', '窗戶'], ['view', '窗外'], ['curtain', '窗簾'], ['lamp', '燈'], ['bed', '床'], ['cabinet', '櫃子'], ['table', '桌子'], ['deco', '桌上擺設'], ['walldeco', '牆上裝飾'], ['rug', '地毯'], ['plant', '盆栽'], ['catbed', '貓窩']];
+  const CATS = [['wall', '壁紙'], ['floor', '地板'], ['window', '窗戶'], ['view', '窗外'], ['curtain', '窗簾'], ['lamp', '燈'], ['bed', '床'], ['cabinet', '櫃子'], ['table', '桌子'], ['deco', '桌上擺設'], ['walldeco', '牆上裝飾'], ['figshelf', '公仔層架'], ['rug', '地毯'], ['plant', '盆栽'], ['catbed', '貓窩']];
   const CAT_NAME = Object.fromEntries(CATS);
   const DEFAULT = { wall: 'plain-wallpaper', floor: 'wooden-floor', window: 'square-window', view: 'garden-view', curtain: 'white-curtain', lamp: 'pendant-lamp', bed: 'single-bed', cabinet: 'wardrobe', table: 'bedside-table', catbed: 'cardboard-box' };
 
@@ -38,6 +38,7 @@
     if (!S.myroom) S.myroom = { own: [], eq: {}, figs: [] };
     const r = S.myroom;
     D.items.filter(i => i.free).forEach(i => { if (!r.own.includes(i.id)) r.own.push(i.id); });
+    if (!r.shelfInit) { if (!r.own.includes('display-shelf')) r.own.push('display-shelf'); if (!('figshelf' in r.eq)) r.eq.figshelf = 'display-shelf'; r.shelfInit = 1; } // 公仔層架（2026-12-01 加）：舊存檔也直接放上
     if (!r.init) { Object.keys(DEFAULT).forEach(k => { if (!(k in r.eq)) r.eq[k] = DEFAULT[k]; }); r.init = 1; } // 只在第一次放預設家具；之後收起來的就保持空著
     return r;
   }
@@ -71,6 +72,29 @@
     return st.join(';');
   }
   // 房間的圖層（房間頁、結算畫面、收藏頁共用）。tap：每件東西都能點
+  // 公仔層架（床上方的牆）：比較用的三種大小，?shelf=a|b|c（測試）。base＝木板上緣、n＝這一層放幾隻、fh＝公仔最高多高
+  const SHELF_OPT = {
+    a: { x0: 12, x1: 282, fh: 140, rows: [{ base: 212, n: 2 }] },
+    b: { x0: 12, x1: 282, fh: 112, rows: [{ base: 212, n: 3 }] },
+    c: { x0: 12, x1: 282, fh: 96, rows: [{ base: 108, n: 2 }, { base: 214, n: 2 }] }
+  };
+  function shelfCfg() { const m = /[?&]shelf=([abc])/.exec(location.search); return SHELF_OPT[m ? m[1] : 'a']; }
+  function shelfHtml(id, t) {
+    const r = R(), c = shelfCfg(), max = c.rows.reduce((a, x) => a + x.n, 0);
+    const show = (r.show && r.show.length ? r.show : r.figs).filter(f => r.figs.includes(f) && READY.has(f)).slice(0, max);
+    const h = [`<div class="mr-shelf${t}" data-it="${id}" style="left:${pct(c.x0, 900)};width:${pct(c.x1 - c.x0, 900)};top:0;height:100%">`];
+    let k = 0;
+    c.rows.forEach(row => {
+      const sw = (c.x1 - c.x0) / row.n;
+      h.push(`<i class="bd" style="top:${pct(row.base, 600)};height:${pct(14, 600)}"></i>`);
+      for (let i = 0; i < row.n; i++) {
+        const f = show[k++];
+        if (f) h.push(`<img class="mr-sfig${t}" data-it="${f}" src="${IMG(f)}" alt="" style="left:${pct(sw * (i + 0.5), c.x1 - c.x0)};bottom:${pct(600 - row.base - 2, 600)};max-height:${pct(c.fh, 600)};max-width:${pct(sw - 12, c.x1 - c.x0)}">`);
+      }
+    });
+    h.push('</div>');
+    return h.join('');
+  }
   function layers(tap) {
     const r = R(), eq = r.eq, h = [];
     const t = tap ? ' tap' : '';
@@ -83,6 +107,7 @@
     }
     DRAW.forEach(slot => {
       const id = eq[slot]; if (!id) return;
+      if (slot === 'figshelf') return h.push(shelfHtml(id, t));
       const g = geo(id, slot);
       if (g.sh && g.bottom != null) h.push(`<i class="mr-sh" style="left:${pct(g.cx, 900)};top:${pct(g.bottom - 9, 600)};width:${pct(g.sh, 900)}"></i>`);
       h.push(`<img class="mr-it${t}" data-it="${id}" data-slot="${slot}" style="${place(g)}" src="${IMG(id)}" alt="">`);

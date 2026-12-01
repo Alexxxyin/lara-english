@@ -413,6 +413,15 @@
 }
 },
 {
+"id": "display-shelf",
+"slot": "figshelf",
+"en": "display shelf",
+"zh": "展示層架",
+"pos": "n. 名詞",
+"kk": "[dɪˋsple] [ʃɛlf]",
+"free": true
+},
+{
 "id": "poster",
 "slot": "walldeco",
 "en": "poster",
