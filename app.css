@@ -690,3 +690,7 @@ h1, h2, h3, p { margin: 0; }
 .mr-rain { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
 .mr-rain .mr-conf { position: absolute; }
 .mr-stage > *:not(.mr-rain) { position: relative; z-index: 1; }
+/* 貓咪坐在貓窩裡：貓窩前片蓋在貓咪前面，玩具在最前面（2026-12-02） */
+.mr-room .mr-cat { z-index: 3; }
+.mr-room .mr-front { z-index: 4; }
+.mr-room .mr-toy { z-index: 5; }
