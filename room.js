@@ -187,6 +187,10 @@
   // ---------- 盲盒 ----------
   function seriesOf(no) { return D.figures.filter(f => f.series === no); }
   function currentSeries() { const r = R(); return D.series.find(s => s.ready && seriesOf(s.no).some(f => !r.figs.includes(f.id))) || null; }
+  // 開盲盒（Alex 2026-12-01 選 A）：從小貨架挑一盒 → 點盒子搖 3 下 → 盒蓋彈開、公仔跳出來
+  // → 英文單字卡、三花貓開心、這一彈收集進度、放進展示櫃。小魚乾一按「抽一個」就扣，挑哪一盒結果都一樣。
+  // 盒子各部分在原圖上的大小（關著的盒子 288x298 當基準）：盒身往下 34、盒蓋在最上面
+  const UB = { body: 'left:1.56%;top:11.41%;width:96.88%;height:88.59%', lid: 'left:0.17%;top:0;width:99.65%;height:35.91%' };
   function draw() {
     const S = A().S, r = R(), s = currentSeries();
     if (!s) return A().toast('下一彈還在準備中，敬請期待');
@@ -194,22 +198,70 @@
     const left = seriesOf(s.no).filter(f => !r.figs.includes(f.id));
     const f = left[Math.floor(Math.random() * left.length)];
     S.fish -= D.price; r.figs.push(f.id);
-    if (showList().length < SHOW_N) r.show = showList().concat(f.id); // 展示櫃還有空位就直接放進去
+    const autoShow = showList().length < SHOW_N;
+    if (autoShow) r.show = showList().concat(f.id); // 展示櫃還有空位就直接放進去
     A().save();
-    const L = seriesOf(s.no), n = L.filter(x => r.figs.includes(x.id)).length, again = currentSeries() && S.fish >= D.price;
     const m = document.createElement('div'); m.className = 'mr-open';
+    const boxes = [0, 1, 2, 3, 4, 5].map(i => `<button class="mr-pbox" data-pick="${i}" style="left:${[22, 50, 78][i % 3]}%;top:${i < 3 ? 42 : 79}%"><img src="${IMG('box-closed')}" alt=""></button>`).join('');
     m.innerHTML = `<div class="mr-stage">
       <div class="mr-stage-top">第 ${s.no} 彈「${esc(s.name)}」</div>
-      <div class="mr-box-anim"><i class="mr-glow"></i><img class="mr-bx" src="${IMG('blind-box')}" alt=""><img class="mr-fig" src="${IMG(f.id)}" alt=""></div>
-      <div class="mr-open-txt"><div class="ribbon"><span>${esc(f.zh)}</span></div><b>${esc(f.en)}</b><span>${esc(f.kk)}</span></div>
-      <div class="mr-prog"><div>${L.map(x => `<img class="${x.id === f.id ? 'new' : r.figs.includes(x.id) ? 'on' : ''}" src="${IMG(x.id)}" alt="">`).join('')}</div><small>收集 ${n} / ${L.length}${n === L.length ? '，這一彈收集完成了！' : ''}</small></div>
-      <div class="pair mr-open-btn"><button class="btn ghost" data-ok>好</button><button class="btn" data-again ${again ? '' : 'disabled'}>${again ? `再抽一個` : '小魚乾不夠'}</button></div>
+      <div class="mr-pick"><b>挑一盒吧</b><div class="mr-shelfbox"><img src="${IMG('box-shelf')}" alt="">${boxes}</div></div>
+      <div class="mr-unbox" hidden>
+        <div class="mr-ub"><img class="ub-closed" src="${IMG('box-closed')}" alt=""><img class="ub-open" src="${IMG('box-open')}" alt="" style="${UB.body}"><div class="ub-figwrap"><img class="ub-fig" src="${IMG(f.id)}" alt=""></div><img class="ub-lid" src="${IMG('box-lid')}" alt="" style="${UB.lid}"></div>
+        <div class="mr-ubcat"></div>
+        <p class="mr-hint">點盒子把它打開</p>
+      </div>
+      <div class="mr-after"></div>
     </div>`;
     document.body.appendChild(m);
-    A().snd('correct');
-    setTimeout(() => { m.classList.add('opened'); A().snd('complete'); setTimeout(() => A().snd('fish'), 500); A().say(f.en, false, true); }, 1300);
-    m.querySelector('[data-ok]').onclick = () => { m.remove(); refresh(); };
-    m.querySelector('[data-again]').onclick = () => { m.remove(); refresh(); draw(); };
+    const ub = m.querySelector('.mr-ub');
+    // ① 挑一盒：其他的淡掉，選的那盒放大移到中間
+    m.querySelectorAll('[data-pick]').forEach(b => b.onclick = () => {
+      if (m.classList.contains('picked')) return;
+      m.classList.add('picked'); b.classList.add('chosen'); window.FX && FX.pop(2);
+      setTimeout(() => { m.querySelector('.mr-pick').hidden = true; m.querySelector('.mr-unbox').hidden = false; }, 450);
+    });
+    // ② 搖一搖：點 3 下，一次比一次大力，第 3 下打開
+    let taps = 0;
+    ub.onclick = () => {
+      if (taps >= 3) return;
+      taps++;
+      ub.classList.remove('s1', 's2'); void ub.offsetWidth;
+      if (taps < 3) { ub.classList.add('s' + taps); window.FX && FX.pop(taps * 3); m.querySelector('.mr-hint').textContent = taps === 1 ? '再點一下' : '最後一下！'; return; }
+      openIt();
+    };
+    function openIt() {
+      m.querySelector('.mr-hint').textContent = '';
+      ub.classList.add('opened'); A().snd('complete');
+      setTimeout(() => { A().snd('meow'); A().say(f.en, false, true); }, 700);
+      const cat = m.querySelector('.mr-ubcat'); cat.classList.add('in'); A().addCat(cat, { actions: ['pawsup', 'roll', 'belly', 'wave'] });
+      setTimeout(after, 650);
+    }
+    // ③ 開完：單字卡、收集進度、展示櫃、按鈕
+    function after() {
+      const L = seriesOf(s.no), n = L.filter(x => r.figs.includes(x.id)).length, again = currentSeries() && S.fish >= D.price;
+      const box = m.querySelector('.mr-after');
+      box.innerHTML = `
+        <div class="mr-ucard"><div class="ribbon"><span>${esc(f.zh)}</span></div><b>${esc(f.en)}</b><span class="kk">${esc(f.kk || '')}<span class="pos-tag">${esc(f.pos || '')}</span></span>
+          <div class="pair"><button class="btn small" data-play>播放</button><button class="btn small ghost" data-slow>慢速</button></div></div>
+        <div class="mr-prog"><div>${L.map(x => `<img class="${x.id === f.id ? 'new' : r.figs.includes(x.id) ? 'on' : ''}" src="${IMG(x.id)}" alt="">`).join('')}</div><small>第 ${s.no} 彈收集 ${n} / ${L.length}${n === L.length ? '，這一彈收集完成了！' : ''}</small></div>
+        <div class="mr-showline">${autoShow ? '已經放進牆上的展示櫃了' : `<button class="btn small warm" data-toshow>放進展示櫃</button>`}</div>
+        <div class="pair mr-open-btn"><button class="btn ghost" data-ok>好</button><button class="btn" data-again ${again ? '' : 'disabled'}>${again ? '再抽一個' : '小魚乾不夠'}</button></div>`;
+      m.classList.add('done');
+      box.querySelector('[data-play]').onclick = () => A().say(f.en, false, true);
+      box.querySelector('[data-slow]').onclick = () => A().say(f.en, true, true);
+      const ts = box.querySelector('[data-toshow]');
+      if (ts) ts.onclick = () => { // 展示櫃滿了：選一隻換下來
+        const cur = showList();
+        box.querySelector('.mr-showline').innerHTML = `<small>換掉哪一隻？</small><div class="mr-swap">${cur.map(id => `<button data-swap="${id}"><img src="${IMG(id)}" alt=""><b>${esc(item(id).zh)}</b></button>`).join('')}</div>`;
+        box.querySelectorAll('[data-swap]').forEach(b => b.onclick = () => {
+          r.show = showList().map(id => id === b.dataset.swap ? f.id : id); A().save();
+          box.querySelector('.mr-showline').textContent = `換好了，${f.zh}放進展示櫃了`;
+        });
+      };
+      box.querySelector('[data-ok]').onclick = () => { m.remove(); refresh(); };
+      box.querySelector('[data-again]').onclick = () => { m.remove(); refresh(); draw(); };
+    }
   }
 
   // ---------- 頁面 ----------

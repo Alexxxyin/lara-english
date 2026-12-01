@@ -590,33 +590,59 @@ h1, h2, h3, p { margin: 0; }
 .mr-open { position: fixed; inset: 0; z-index: 75; background: rgba(31, 27, 58, 0.45); display: flex; align-items: center; justify-content: center; padding: 20px; animation: fxFade 0.2s ease; }
 .mr-stage { width: 100%; max-width: 360px; background-color: var(--hero); background-image: radial-gradient(var(--hero-dot) 18%, transparent 19%); background-size: 22px 22px; border: 4px solid #FFFFFF; border-radius: 30px; padding: 16px 16px 18px; display: flex; flex-direction: column; gap: 10px; align-items: center; text-align: center; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18); }
 .mr-stage-top { background: #FFFFFF; color: var(--primary-ink); font-weight: 900; font-size: 14px; padding: 5px 14px; border-radius: 999px; }
-.mr-box-anim { position: relative; width: 230px; height: 210px; }
-.mr-box-anim img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: contain; }
-.mr-glow { position: absolute; left: 50%; top: 50%; width: 190px; height: 190px; margin: -95px 0 0 -95px; border-radius: 50%; background: #FFFFFF; transform: scale(0); }
-.mr-bx { animation: mrShake 0.42s ease-in-out 3; }
-.mr-fig { opacity: 0; transform: scale(0.3); }
-.mr-open.opened .mr-glow { animation: mrPop 0.4s ease forwards; }
-.mr-open.opened .mr-bx { animation: mrBoxGone 0.35s ease forwards; }
-.mr-open.opened .mr-fig { animation: mrPop 0.55s cubic-bezier(.2, 1.6, .4, 1) 0.15s forwards; }
-.mr-open-txt, .mr-prog, .mr-open-btn { opacity: 0; }
-.mr-open.opened .mr-open-txt { animation: mrIn 0.3s ease 0.5s forwards; }
-.mr-open.opened .mr-prog { animation: mrIn 0.3s ease 0.7s forwards; }
-.mr-open.opened .mr-open-btn { animation: mrIn 0.3s ease 0.9s forwards; }
-.mr-open-btn { width: 100%; pointer-events: none; }
-.mr-open.opened .mr-open-btn { pointer-events: auto; }
-.mr-open-txt { display: flex; flex-direction: column; gap: 2px; align-items: center; margin-top: -8px; }
-.mr-open-txt .ribbon span { font-size: 20px; }
-.mr-open-txt b { font-size: 20px; font-weight: 900; margin-top: 6px; }
-.mr-open-txt > span { color: var(--muted); font-size: 13px; }
+/* 開盲盒（2026-12-01 重做）：挑一盒 → 搖 3 下 → 盒蓋彈開、公仔跳出來 */
+.mr-pick { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.mr-pick > b { font-size: 16px; font-weight: 900; color: var(--primary-ink); }
+.mr-shelfbox { position: relative; width: 270px; }
+.mr-shelfbox > img { display: block; width: 100%; height: auto; }
+.mr-pbox { position: absolute; width: 21%; transform: translate(-50%, -100%); background: none; border: 0; padding: 0; transition: opacity .3s, transform .35s; }
+.mr-pbox img { display: block; width: 100%; height: auto; }
+.mr-pbox:active { transform: translate(-50%, -100%) scale(0.92); }
+.mr-open.picked .mr-pbox { opacity: 0.15; }
+.mr-open.picked .mr-pbox.chosen { opacity: 1; transform: translate(-50%, -110%) scale(1.35); z-index: 2; }
+.mr-unbox { position: relative; width: 100%; height: 262px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; animation: mrIn .3s ease; }
+.mr-ub { position: relative; width: 124px; aspect-ratio: 288 / 298; cursor: pointer; transform-origin: 50% 100%; }
+.mr-ub img { position: absolute; }
+.mr-ub .ub-closed { inset: 0; width: 100%; height: 100%; }
+.mr-ub .ub-open, .mr-ub .ub-lid { display: none; }
+.mr-ub .ub-figwrap { position: absolute; left: -30%; width: 160%; bottom: 66%; height: 112%; overflow: hidden; pointer-events: none; display: none; }
+.mr-ub.opened .ub-figwrap { display: block; }
+.mr-ub .ub-fig { left: 50%; bottom: 0; width: 62%; height: auto; max-height: 96%; object-fit: contain; transform: translate(-50%, 105%); }
+.mr-ub.s1 { animation: ubShake1 .4s ease-in-out; }
+.mr-ub.s2 { animation: ubShake2 .5s ease-in-out; }
+.mr-ub.opened { cursor: default; }
+.mr-ub.opened .ub-closed { display: none; }
+.mr-ub.opened .ub-open, .mr-ub.opened .ub-lid { display: block; }
+.mr-ub.opened .ub-lid { animation: ubLid .7s ease-out forwards; }
+.mr-ub.opened .ub-fig { animation: ubFig .8s cubic-bezier(.2, 1.4, .4, 1) .15s forwards, ubBob .5s ease-in-out 1.1s 2; }
+.mr-open.done .mr-hint { display: none; }
+.mr-ubcat { position: absolute; right: 0; bottom: 0; width: 78px; height: 78px; opacity: 0; }
+.mr-ubcat.in { animation: mrIn .3s ease .5s forwards; }
+.mr-hint { font-size: 14px; font-weight: 900; color: var(--primary-ink); min-height: 20px; margin: 8px 0 0; }
+.mr-after { width: 100%; display: flex; flex-direction: column; gap: 8px; opacity: 0; }
+.mr-open.done .mr-after { animation: mrIn .3s ease forwards; }
+.mr-ucard { background: #FFFFFF; border-radius: 18px; padding: 10px 10px 10px; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.mr-ucard .ribbon span { font-size: 18px; }
+.mr-ucard > b { font-size: 22px; font-weight: 900; margin-top: 4px; }
+.mr-ucard .kk { color: var(--muted); font-size: 13px; }
+.mr-ucard .pair { width: 100%; margin-top: 6px; }
+.mr-showline { font-size: 13px; font-weight: 800; color: var(--primary-ink); display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.mr-swap { display: flex; gap: 8px; justify-content: center; }
+.mr-swap button { background: #FFFFFF; border: 2px solid var(--line); box-shadow: 0 3px 0 #F3DCE5; border-radius: 14px; padding: 4px 6px; display: flex; flex-direction: column; align-items: center; width: 74px; }
+.mr-swap img { width: 44px; height: 44px; object-fit: contain; }
+.mr-swap b { font-size: 11px; }
 .mr-prog { width: 100%; background: #FFFFFF; border-radius: 18px; padding: 8px 8px 6px; display: flex; flex-direction: column; gap: 4px; }
 .mr-prog div { display: flex; justify-content: center; gap: 4px; }
-.mr-prog img { width: 34px; height: 34px; object-fit: contain; filter: brightness(0) opacity(0.15); }
+.mr-prog img { width: 30px; height: 30px; object-fit: contain; filter: brightness(0) opacity(0.15); }
 .mr-prog img.on { filter: none; }
-.mr-prog img.new { filter: none; animation: mrBounce 0.6s ease 1.1s 2; }
+.mr-prog img.new { filter: none; animation: mrBounce 0.6s ease .5s 2; }
 .mr-prog small { font-size: 12px; font-weight: 800; color: var(--primary-ink); }
-@keyframes mrShake { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(-8deg); } 75% { transform: rotate(8deg); } }
-@keyframes mrBoxGone { to { transform: scale(1.3); opacity: 0; } }
-@keyframes mrPop { to { opacity: 1; transform: scale(1); } }
+@keyframes ubShake1 { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(-5deg); } 75% { transform: rotate(5deg); } }
+@keyframes ubShake2 { 0%, 100% { transform: rotate(0) scale(1); } 20% { transform: rotate(-10deg) scale(1.04); } 50% { transform: rotate(10deg) scale(1.06); } 80% { transform: rotate(-6deg) scale(1.03); } }
+@keyframes ubLid { 0% { transform: translate(0, 0) rotate(0); opacity: 1; } 60% { opacity: 1; } 100% { transform: translate(-60%, -170%) rotate(-35deg); opacity: 0; } }
+@keyframes ubFig { to { transform: translate(-50%, 0); } }
+@keyframes ubBob { 0%, 100% { transform: translate(-50%, 0); } 50% { transform: translate(-50%, -6%); } }
+@keyframes ubShrink { to { transform: scale(0.82); } }
 @keyframes mrIn { to { opacity: 1; } }
 @keyframes mrBounce { 50% { transform: translateY(-6px) scale(1.15); } }
 .room-thumb.my { background: #FFE4EE; }
@@ -648,3 +674,7 @@ h1, h2, h3, p { margin: 0; }
 /* 挑展示櫃公仔：都是已經有的，全部顯示原色；放進去的用粉紅框 */
 .mr-fc.pick img { filter: none; }
 .mr-fc.pick.sel { border-color: var(--primary); box-shadow: 0 3px 0 var(--primary-line); }
+.mr-unbox[hidden], .mr-pick[hidden] { display: none; }
+/* 開盒框在矮的手機上放不下時可以捲動（auto margin：放得下置中，放不下從頂端開始） */
+.mr-open { overflow-y: auto; align-items: flex-start; }
+.mr-open > .mr-stage { margin: auto 0; }
