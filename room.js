@@ -191,6 +191,25 @@
   // → 英文單字卡、三花貓開心、這一彈收集進度、放進展示櫃。小魚乾一按「抽一個」就扣，挑哪一盒結果都一樣。
   // 盒子各部分在原圖上的大小（關著的盒子 288x298 當基準）：盒身往下 34、盒蓋在最上面
   const UB = { body: 'left:1.56%;top:11.41%;width:96.88%;height:88.59%', lid: 'left:0.17%;top:0;width:99.65%;height:35.91%' };
+  // 彩帶從盒子噴出來（簡單的小色塊，往上噴再落下）
+  function party(layer, from) {
+    const b = from.getBoundingClientRect(), cx = b.left + b.width / 2, cy = b.top + b.height * 0.25;
+    const C = ['#F48FB1', '#CE93D8', '#FFCC80', '#A5D6A7', '#90CAF9', '#FFF59D'];
+    for (let i = 0; i < 34; i++) {
+      const d = document.createElement('i'); d.className = 'mr-conf';
+      d.style.left = cx + 'px'; d.style.top = cy + 'px'; d.style.background = C[i % C.length];
+      if (i % 3 === 0) d.style.borderRadius = '50%';
+      layer.appendChild(d);
+      const ang = -Math.PI / 2 + (Math.random() - 0.5) * 2.2, v = 110 + Math.random() * 120;
+      const dx = Math.cos(ang) * v, dy = Math.sin(ang) * v, rot = (Math.random() - 0.5) * 720;
+      d.animate([
+        { transform: 'translate(-50%,-50%) rotate(0) scale(0.6)', opacity: 1 },
+        { transform: `translate(calc(-50% + ${dx}px), calc(-50% + ${dy}px)) rotate(${rot / 2}deg) scale(1)`, opacity: 1, offset: 0.45 },
+        { transform: `translate(calc(-50% + ${dx * 1.3}px), calc(-50% + ${dy + 180}px)) rotate(${rot}deg) scale(1)`, opacity: 0 }
+      ], { duration: 1400 + Math.random() * 500, delay: Math.random() * 120, easing: 'cubic-bezier(.2,.7,.4,1)', fill: 'forwards' });
+      setTimeout(() => d.remove(), 2200);
+    }
+  }
   function draw() {
     const S = A().S, r = R(), s = currentSeries();
     if (!s) return A().toast('下一彈還在準備中，敬請期待');
@@ -216,23 +235,32 @@
     document.body.appendChild(m);
     const ub = m.querySelector('.mr-ub');
     // ① 挑一盒：其他的淡掉，選的那盒放大移到中間
+    // 第一下：那一盒晃一晃（選它）；再點同一盒：拿下來。點別盒就換選那一盒（Alex 2026-12-01）
+    let sel = null;
     m.querySelectorAll('[data-pick]').forEach(b => b.onclick = () => {
       if (m.classList.contains('picked')) return;
-      m.classList.add('picked'); b.classList.add('chosen'); window.FX && FX.pop(2);
+      if (sel !== b) {
+        if (sel) sel.classList.remove('sel', 'wig');
+        sel = b; b.classList.add('sel'); b.classList.remove('wig'); void b.offsetWidth; b.classList.add('wig');
+        window.FX && FX.pop(1); m.querySelector('.mr-pick > b').textContent = '再點一次，就拿這一盒';
+        return;
+      }
+      m.classList.add('picked'); b.classList.add('chosen'); window.FX && FX.pop(4);
       setTimeout(() => { m.querySelector('.mr-pick').hidden = true; m.querySelector('.mr-unbox').hidden = false; }, 450);
     });
-    // ② 搖一搖：點 3 下，一次比一次大力，第 3 下打開
+    // ② 點兩下打開：第 1 下用力搖，第 2 下打開（Alex 2026-12-01）
     let taps = 0;
     ub.onclick = () => {
-      if (taps >= 3) return;
+      if (taps >= 2) return;
       taps++;
-      ub.classList.remove('s1', 's2'); void ub.offsetWidth;
-      if (taps < 3) { ub.classList.add('s' + taps); window.FX && FX.pop(taps * 3); m.querySelector('.mr-hint').textContent = taps === 1 ? '再點一下' : '最後一下！'; return; }
+      ub.classList.remove('s2'); void ub.offsetWidth;
+      if (taps < 2) { ub.classList.add('s2'); window.FX && FX.pop(5); m.querySelector('.mr-hint').textContent = '再點一下就打開了！'; return; }
       openIt();
     };
     function openIt() {
       m.querySelector('.mr-hint').textContent = '';
       ub.classList.add('opened'); A().snd('complete');
+      setTimeout(() => { party(m, ub); A().hearts && A().hearts(ub, m); }, 120);
       setTimeout(() => { A().snd('meow'); A().say(f.en, false, true); }, 700);
       const cat = m.querySelector('.mr-ubcat'); cat.classList.add('in'); A().addCat(cat, { actions: ['pawsup', 'roll', 'belly', 'wave'] });
       setTimeout(after, 650);

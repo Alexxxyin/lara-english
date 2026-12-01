@@ -678,3 +678,9 @@ h1, h2, h3, p { margin: 0; }
 /* 開盒框在矮的手機上放不下時可以捲動（auto margin：放得下置中，放不下從頂端開始） */
 .mr-open { overflow-y: auto; align-items: flex-start; }
 .mr-open > .mr-stage { margin: auto 0; }
+/* 開盲盒：選中的盒子晃一晃、彩帶 */
+.mr-pbox.sel img { filter: drop-shadow(0 0 0 #fff) drop-shadow(0 3px 0 var(--primary-line)); }
+.mr-pbox.wig { animation: pboxWig .5s ease-in-out; }
+@keyframes pboxWig { 0%, 100% { transform: translate(-50%, -100%) rotate(0); } 20% { transform: translate(-50%, -104%) rotate(-9deg); } 50% { transform: translate(-50%, -104%) rotate(9deg); } 80% { transform: translate(-50%, -102%) rotate(-5deg); } }
+.mr-conf { position: fixed; width: 8px; height: 12px; border-radius: 2px; pointer-events: none; z-index: 2; }
+.mr-open .fx-heart { z-index: 2; }

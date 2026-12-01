@@ -3,7 +3,7 @@
   'use strict';
   const KEY = 'lara-english-v1';
   // 網站版本：每次更新要同時改這裡和 version.json（數字一樣），手機才會自動換新版
-  const APP_VERSION = 52.94; // 測試版，合併時改 54 以上
+  const APP_VERSION = 52.95; // 測試版，合併時改 54 以上
   const DAY = 86400000;
   const INTERVAL = [0, 1, 2, 4, 7, 15]; // 答對後隔幾天再出現（依熟練程度）
   const ROUND = 10;
@@ -1193,7 +1193,7 @@
     }
   }
   // 從碗冒出幾顆粉紅愛心（簡單圖形）
-  function hearts(from) {
+  function hearts(from, into) {
     if (!from) return;
     const b = from.getBoundingClientRect();
     for (let k = 0; k < 7; k++) {
@@ -1202,7 +1202,7 @@
       h.style.top = (b.top + b.height * 0.2) + 'px';
       h.style.setProperty('--dx', (Math.random() * 60 - 30).toFixed(0) + 'px');
       h.style.animationDelay = (k * 0.12) + 's';
-      (document.getElementById('fx-layer') || document.body).appendChild(h);
+      (into || document.getElementById('fx-layer') || document.body).appendChild(h);
       setTimeout(() => h.remove(), 2200);
     }
   }
@@ -1675,7 +1675,7 @@
       const s = await fetch('data/sentences.json?v=' + APP_VERSION).then(r => r.ok ? r.json() : null);
       if (s) { SENT = s.sentences || {}; DIALOGUES = s.dialogues || []; }
     } catch (e) {}
-    window.LaraApp = { get S() { return S; }, get WORDS() { return WORDS; }, APP_VERSION, save, render, toast, snd, say, esc, myGoal, chUnits, addCat: el => addCat(el) };
+    window.LaraApp = { get S() { return S; }, get WORDS() { return WORDS; }, APP_VERSION, save, render, toast, snd, say, esc, myGoal, chUnits, addCat: (el, o) => addCat(el, o), hearts };
     try { if (window.LaraRoom) await LaraRoom.load(); } catch (e) {}
     window.addEventListener('hashchange', route);
     window.addEventListener('hashchange', () => setTimeout(tryNews, 400));
