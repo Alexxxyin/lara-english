@@ -37,6 +37,7 @@
     const S = A().S;
     if (!S.myroom) S.myroom = { own: [], eq: {}, figs: [] };
     const r = S.myroom;
+    r.own = [...new Set(r.own)]; // 不重複（曾經出現同一件買兩次）
     D.items.filter(i => i.free).forEach(i => { if (!r.own.includes(i.id)) r.own.push(i.id); });
     if (!r.shelfInit) { if (!r.own.includes('display-shelf')) r.own.push('display-shelf'); if (!('figshelf' in r.eq)) r.eq.figshelf = 'display-shelf'; r.shelfInit = 1; } // 公仔層架（2026-12-01 加）：舊存檔也直接放上
     if (!r.init) { Object.keys(DEFAULT).forEach(k => { if (!(k in r.eq)) r.eq[k] = DEFAULT[k]; }); r.init = 1; } // 只在第一次放預設家具；之後收起來的就保持空著
@@ -175,7 +176,7 @@
     m.querySelector('[data-no]').onclick = () => m.remove();
     m.querySelector('[data-yes]').onclick = () => {
       if (!ok) return;
-      const r = R(); S.fish -= it.price; r.own.push(it.id); (r.bought = r.bought || []).push({ id: it.id, t: Date.now() });
+      const r = R(); S.fish -= it.price; if (!r.own.includes(it.id)) r.own.push(it.id); (r.bought = r.bought || []).push({ id: it.id, t: Date.now() });
       r.eq[it.slot] = it.id; A().save();
       m.remove(); A().snd('complete'); setTimeout(() => A().snd('fish'), 600);
       A().toast(`買好了！${it.zh}放進房間了`);
