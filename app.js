@@ -3,7 +3,7 @@
   'use strict';
   const KEY = 'lara-english-v1';
   // 網站版本：每次更新要同時改這裡和 version.json（數字一樣），手機才會自動換新版
-  const APP_VERSION = 55.2; // 測試版（第二批），上線時改主線下一版
+  const APP_VERSION = 55.3; // 測試版（第二批），上線時改主線下一版
   const DAY = 86400000;
   const INTERVAL = [0, 1, 2, 4, 7, 15]; // 答對後隔幾天再出現（依熟練程度）
   const ROUND = 10;
@@ -425,7 +425,7 @@
     nav.querySelectorAll('a').forEach(a => a.classList.toggle('on', a.dataset.tab === on));
   }
   let cats = [];
-  function addCat(el, opts) { if (el && window.CatPlayer) cats.push(CatPlayer(el, opts)); }
+  function addCat(el, opts) { if (el && window.CatPlayer) { const c = CatPlayer(el, opts); cats.push(c); return c; } }
   function render(html, tab, full) {
     cats.forEach(c => c.stop()); cats = [];
     syncCats();

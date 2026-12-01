@@ -34,6 +34,82 @@
 ],
 "items": [
 {
+"id": "toy-yarn",
+"slot": "toy",
+"en": "yarn ball",
+"zh": "毛線球",
+"pos": "n. 名詞",
+"kk": "[jɑrn] [bɔl]",
+"price": 100,
+"act": "yarn"
+},
+{
+"id": "toy-wand",
+"slot": "toy",
+"en": "cat teaser",
+"zh": "逗貓棒",
+"pos": "n. 名詞",
+"kk": "[kæt] [ˋtizɚ]",
+"price": 120,
+"act": "butterfly"
+},
+{
+"id": "toy-fish",
+"slot": "toy",
+"en": "fish treats",
+"zh": "小魚乾零食",
+"pos": "n. 名詞",
+"kk": "[fɪʃ] [trits]",
+"price": 120,
+"act": "fish"
+},
+{
+"id": "toy-blanket",
+"slot": "toy",
+"en": "blanket",
+"zh": "小毯子",
+"pos": "n. 名詞",
+"kk": "[ˋblæŋkɪt]",
+"price": 150,
+"act": "knead"
+},
+{
+"id": "acc-bow",
+"slot": "acc",
+"en": "bow",
+"zh": "蝴蝶結",
+"pos": "n. 名詞",
+"kk": "[bo]",
+"price": 150
+},
+{
+"id": "acc-crown",
+"slot": "acc",
+"en": "crown",
+"zh": "小皇冠",
+"pos": "n. 名詞",
+"kk": "[kraʊn]",
+"price": 200
+},
+{
+"id": "acc-strawberry",
+"slot": "acc",
+"en": "strawberry hat",
+"zh": "草莓帽",
+"pos": "n. 名詞",
+"kk": "[ˋstrɔ͵bɛrɪ] [hæt]",
+"price": 200
+},
+{
+"id": "acc-party",
+"slot": "acc",
+"en": "party hat",
+"zh": "生日帽",
+"pos": "n. 名詞",
+"kk": "[ˋpɑrtɪ] [hæt]",
+"price": 150
+},
+{
 "id": "plain-wallpaper",
 "slot": "wall",
 "en": "plain wallpaper",

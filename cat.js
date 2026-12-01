@@ -20,6 +20,13 @@
   ];
   const FPS = 6;
   const sheets = {};
+  // 頭上配件（2026-12-02）：window.CAT_ACC = 'acc-bow' 之類，所有貓咪都戴。
+  // heads.json＝每個動作每一格兩隻耳朵中間的位置 x,y、兩耳距離 w、頭歪的角度 a（格子座標），沒有的動作（翻滾、翻肚、四腳朝天）戴配件時不做。
+  // k＝配件寬度是兩耳距離的幾倍，dy＝配件底部往下放多少（兩耳距離的倍數）
+  const ACC = { 'acc-bow': { k: 0.9, dy: 0.2 }, 'acc-crown': { k: 0.85, dy: 0.22 }, 'acc-strawberry': { k: 1.08, dy: 0.24 }, 'acc-party': { k: 0.7, dy: 0.22 } };
+  let HEADS = null; const accImg = {};
+  fetch('img/cat/anim/heads.json').then(r => r.json()).then(j => { HEADS = j; }).catch(() => {});
+  function accOn() { const id = window.CAT_ACC; if (!id || !ACC[id] || !HEADS) return null; if (!accImg[id]) { accImg[id] = new Image(); accImg[id].src = `img/myroom/${id}.webp`; } return accImg[id].complete && accImg[id].naturalWidth ? id : null; }
 
   // 讀取畫格，找出每格裡貓咪的範圍，之後把每格對齊（底部、左右置中），播放時才不會跳動
   function loadSheet(id) {
@@ -81,16 +88,25 @@
       let T, B;
       if (cur.keepY) { T = Math.min(...rel.map(q => q.y)); B = Math.max(...rel.map(q => q.y + q.h)); }
       else { T = 0; B = Math.max(...rel.map(q => q.h)); }
-      const s = Math.min(W * 0.94 / (R - L), H * 0.94 / (B - T));
+      const room = accOn() ? 0.78 : 0.94; // 戴配件時上面留空間，配件才不會被切掉
+      const s = Math.min(W * 0.94 / (R - L), H * room / (B - T));
       const ox = (W - (R - L) * s) / 2, oy = H * 0.97 - (B - T) * s;
       const r = rel[frame];
       const dx = ox + (r.x - L) * s;
       const dy = cur.keepY ? oy + (r.y - T) * s : oy + (B - r.h) * s;
       ctx.clearRect(0, 0, W, H);
       ctx.drawImage(sheet.img, f.x, f.y, f.w, f.h, dx, dy, f.w * s, f.h * s);
+      const acc = accOn(), hd = acc && HEADS[cur.id] && HEADS[cur.id].f[frame];
+      if (hd) {
+        const hx = (frame % 3) * cell + hd.x, hy = Math.floor(frame / 3) * cell + hd.y, A = ACC[acc], im = accImg[acc];
+        const aw = hd.w * A.k * s, ah = aw * im.naturalHeight / im.naturalWidth;
+        ctx.save(); ctx.translate(dx + (hx - f.x) * s, dy + (hy - f.y) * s); ctx.rotate(hd.a * Math.PI / 180);
+        ctx.drawImage(im, -aw / 2, hd.w * A.dy * s - ah, aw, ah); ctx.restore();
+      }
     }
     async function play(i) {
       idx = (i + list.length) % list.length; cur = list[idx];
+      if (accOn() && !HEADS[cur.id]) { const ok = list.filter(a => HEADS[a.id]); if (ok.length) { cur = ok[Math.floor(Math.random() * ok.length)]; idx = list.indexOf(cur); } } // 戴配件時不做翻滾、翻肚、四腳朝天
       sheet = await loadSheet(cur.id); frame = 0;
       switchAt = performance.now() + 3000 + Math.random() * 1000;
       draw();

@@ -22,14 +22,15 @@
     deco: { cx: 652, bottom: 280, h: 58 },
     plant: { cx: 548, bottom: 358, h: 96, sh: 66 },
     rug: { cx: 455, bottom: 588, h: 76 },
-    catbed: { cx: 712, bottom: 586, h: 80, sh: 120 }
+    catbed: { cx: 712, bottom: 586, h: 80, sh: 120 },
+    toy: { cx: 300, bottom: 590, h: 54, sh: 70 } // 貓咪玩具（2026-12-02）：地板上一個位置，一次放一個
   };
   // 個別東西的大小微調（有些東西天生比較扁或比較高）
   const SIZE = { 'string-lights': { cx: 400, top: 6, h: 48 }, chandelier: { h: 100 }, blinds: { top: 48, h: 140 }, futon: { h: 112, sh: 300 }, 'bunk-bed': { h: 262 }, 'canopy-bed': { h: 250 }, 'cloud-bed': { h: 160 },
     'round-table': { h: 108 }, painting: { h: 80 }, poster: { h: 100 }, wreath: { h: 96 }, 'wall-clock': { h: 84 }, 'striped-rug': { h: 64 }, 'cardboard-box': { h: 74 }, 'cat-house': { h: 108 }, 'cat-cushion': { h: 64 }, cactus: { h: 84 }, dresser: { h: 230 } };
-  const DRAW = ['rug', 'curtain', 'lamp', 'walldeco', 'figshelf', 'cabinet', 'plant', 'table', 'deco', 'bed', 'catbed']; // 由後往前畫
+  const DRAW = ['rug', 'curtain', 'lamp', 'walldeco', 'figshelf', 'cabinet', 'plant', 'table', 'deco', 'bed', 'catbed', 'toy']; // 由後往前畫
   // 「我的家具」的分類（slot＝放在哪個位置）
-  const CATS = [['wall', '壁紙'], ['floor', '地板'], ['window', '窗戶'], ['view', '窗外'], ['curtain', '窗簾'], ['lamp', '燈'], ['bed', '床'], ['cabinet', '櫃子'], ['table', '桌子'], ['deco', '桌上擺設'], ['walldeco', '牆上裝飾'], ['figshelf', '展示櫃'], ['rug', '地毯'], ['plant', '盆栽'], ['catbed', '貓窩']];
+  const CATS = [['wall', '壁紙'], ['floor', '地板'], ['window', '窗戶'], ['view', '窗外'], ['curtain', '窗簾'], ['lamp', '燈'], ['bed', '床'], ['cabinet', '櫃子'], ['table', '桌子'], ['deco', '桌上擺設'], ['walldeco', '牆上裝飾'], ['figshelf', '展示櫃'], ['rug', '地毯'], ['plant', '盆栽'], ['catbed', '貓窩'], ['toy', '貓咪玩具'], ['acc', '頭上配件']]; // acc 不畫在房間，是三花貓戴在頭上的
   const CAT_NAME = Object.fromEntries(CATS);
   const DEFAULT = { wall: 'plain-wallpaper', floor: 'wooden-floor', window: 'square-window', view: 'garden-view', curtain: 'white-curtain', lamp: 'pendant-lamp', bed: 'single-bed', cabinet: 'wardrobe', table: 'bedside-table', catbed: 'cardboard-box' };
 
@@ -102,6 +103,14 @@
       h.push(`<img class="mr-it${t}" data-k="it-${slot}" data-it="${id}" data-slot="${slot}" style="${place(g)}" src="${IMG(id)}" alt="">`);
     });
     return h.join('');
+  }
+
+  // ---------- 貓咪玩具：點了三花貓做對應的動作，順便唸玩具的英文 ----------
+  let roomCat = null;
+  function playToy(it) {
+    if (roomCat) roomCat.play(it.act);
+    A().say(it.en, false, true);
+    A().toast(`${it.en}　${it.zh}`);
   }
 
   // ---------- 單字小卡 ----------
@@ -348,7 +357,7 @@
     v.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { location.hash = b.dataset.go; });
     v.querySelectorAll('#mrRoom .tap[data-it]').forEach(b => b.onclick = e => {
       e.stopPropagation();
-      if (!editing) return wordCard(b.dataset.it);
+      if (!editing) { const it = item(b.dataset.it); if (it && it.act) return playToy(it); return wordCard(b.dataset.it); }
       if (b.classList.contains('mr-sfig')) { cat = 'figshelf'; refresh(); return; }
       const it = item(b.dataset.it); cat = it.slot === 'wall' && false ? 'wall' : it.slot; refresh();
       setTimeout(() => { const p = document.querySelector('.mr-inv'); if (p) p.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }, 50);
@@ -357,6 +366,7 @@
     v.querySelectorAll('[data-use]').forEach(b => b.onclick = () => {
       const id = b.dataset.use; // 點正在用的那件＝收起來
       if (r.eq[cat] === id) delete r.eq[cat]; else { r.eq[cat] = id; A().say(item(id).en, false, true); }
+      if (cat === 'acc') window.CAT_ACC = r.eq.acc || ''; // 換上／拿下頭上配件，所有貓咪馬上跟著換
       A().save(); refresh();
     });
     v.querySelectorAll('[data-show]').forEach(b => b.onclick = () => {
@@ -370,7 +380,7 @@
     v.querySelectorAll('[data-scat]').forEach(b => b.onclick = () => { shopCat = shopCat === b.dataset.scat ? null : b.dataset.scat; refresh(); });
     const e = v.querySelector('#mrEdit'); if (e) e.onclick = () => { editing = !editing; refresh(); };
     const u = v.querySelector('#mrUse'); if (u) u.onclick = () => { S.room = 'my'; A().save(); A().toast('結算畫面會用妳的房間'); refresh(); };
-    const c = v.querySelector('#mrCat'); if (c) A().addCat(c);
+    const c = v.querySelector('#mrCat'); roomCat = c ? A().addCat(c) : null;
     v.querySelectorAll('[data-buy]').forEach(b => b.onclick = () => {
       const it = item(b.dataset.buy);
       if (R().own.includes(it.id)) { R().eq[it.slot] = it.id; A().save(); A().toast('換上了'); return refresh(); }
@@ -439,7 +449,7 @@
     return fetch('data/room.json?v=' + A().APP_VERSION).then(r => r.json()).then(j => {
       D = j;
       return fetch('img/myroom/list.json?v=' + A().APP_VERSION).then(r => r.json()).then(L => { L.forEach(x => READY.add(x)); }).catch(() => {});
-    }).then(testAll);
+    }).then(testAll).then(() => { window.CAT_ACC = (A().S.myroom && A().S.myroom.eq && A().S.myroom.eq.acc) || ''; });
   }
   // 測試用（Alex 2026-12-01）：本機測試網址加 ?testall → 小魚乾 9999、商店每件家具都放進「我的家具」。
   // 只在 localhost／127.0.0.1／192.168.x 有用，正式網站（github.io）不會觸發。
