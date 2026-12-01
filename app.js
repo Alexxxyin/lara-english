@@ -3,7 +3,7 @@
   'use strict';
   const KEY = 'lara-english-v1';
   // 網站版本：每次更新要同時改這裡和 version.json（數字一樣），手機才會自動換新版
-  const APP_VERSION = 53;
+  const APP_VERSION = 54;
   const DAY = 86400000;
   const INTERVAL = [0, 1, 2, 4, 7, 15]; // 答對後隔幾天再出現（依熟練程度）
   const ROUND = 10;
@@ -1340,6 +1340,11 @@
   // ---------- 更新日誌 ----------
   // 每次更新網站，在最上面加一筆（id 要比上一筆大），用白話寫給 Lara 看
   const CHANGELOG = [
+    { id: 26, date: '12/1', items: [
+      '發音再修一次：l 開頭的字（像 leopard、lizard、lemon）開頭多一個「e」的聲音，現在修好了。',
+      '上一版有幾個 f、th 開頭的字（像 first-aid station、frozen、French toast）開頭被剪掉一點，現在補回來了。',
+      'Alex 一個字一個字聽過，31 個怪怪的字重新錄了：像 bagel、bacon、grill、ranch、leisure、Bluetooth，開頭不會再多一個聲音；grill 尾巴不會被吃掉；bruschetta、ratatouille 改成正確的唸法。'
+    ] },
     { id: 25, date: '12/1', items: [
       '發音修好了：s、sh、f、ch 開頭的字（像 suppose、section、shelf、cheap），以前開頭會多一個「e」的聲音，現在唸得乾淨了。所有章節的單字、例句和對話都一起修好了。'
     ] },
