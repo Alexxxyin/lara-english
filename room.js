@@ -409,7 +409,7 @@
         <div class="card mr-boxcard"><img src="${IMG('ub-closed')}" alt=""><div><b>${s ? `MOJO 盲盒（還有 ${s} 隻沒抽到）` : '全部的公仔都收集完了'}</b><span class="muted">${s ? `${D.series.length} 彈混在一起，一次 ${D.price} 隻小魚乾，抽到的一定是還沒有的` : '好厲害！'}</span></div></div>
         <button class="btn" id="mrDraw" style="width:100%" ${s && S.fish >= D.price ? '' : 'disabled'}>${s ? (S.fish >= D.price ? `抽一個（${D.price} 隻）` : `還差 ${D.price - S.fish} 隻`) : '收集完成'}</button>
         ${D.series.map(se => { const L = seriesOf(se.no), n = L.filter(f => r.figs.includes(f.id)).length; return `
-          <div class="card"><div class="collect-unit"><b>第 ${se.no} 彈 ${esc(se.name)}</b><span>${se.ready ? `${n} / ${L.length}` : '即將推出'}</span></div>
+          <div class="card"><div class="collect-unit"><b>第 ${se.no} 彈 ${n ? esc(se.name) : "？？？"}</b><span>${se.ready ? `${n} / ${L.length}` : '即將推出'}</span></div>
           <div class="mr-figgrid">${L.map(f => figCell(f)).join('')}</div></div>`; }).join('')}
         <div class="card"><div class="collect-unit"><b>特別款（學習解鎖，不用抽）</b></div><div class="mr-figgrid">${seriesOf(0).map(f => figCell(f, true)).join('')}</div></div>`;
     } else {
