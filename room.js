@@ -190,7 +190,14 @@
 
   // ---------- 頁面 ----------
   let tab = 'room', editing = false, cat = 'wall', shopCat = null;
-  function refresh() { page(tab); }
+  // 在同一頁裡換東西時，畫面停在原本的位置，不跳回最上面（Alex 2026-12-01）
+  function refresh() {
+    const v = document.getElementById('view'), y = window.scrollY;
+    const h = Math.max(v.offsetHeight, parseFloat(v.style.minHeight) || 0);
+    page(tab);
+    v.style.minHeight = h + 'px'; // 內容變短時先撐住高度，畫面才不會被往上拉
+    window.scrollTo(0, y);
+  }
   function page(t) {
     if (!D) return load().then(() => page(t));
     if (t !== tab) editing = false;

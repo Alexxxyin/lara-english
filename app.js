@@ -429,6 +429,7 @@
   function render(html, tab, full) {
     cats.forEach(c => c.stop()); cats = [];
     syncCats();
+    view.style.minHeight = '';
     view.innerHTML = `<div class="page${full ? ' full' : ''}">${html}</div>`;
     setNav(tab);
     window.scrollTo(0, 0);
