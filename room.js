@@ -191,7 +191,8 @@
   // 開盲盒（Alex 2026-12-01 選 A）：從小貨架挑一盒 → 點盒子搖 3 下 → 盒蓋彈開、公仔跳出來
   // → 英文單字卡、三花貓開心、這一彈收集進度、放進展示櫃。小魚乾一按「抽一個」就扣，挑哪一盒結果都一樣。
   // 盒子各部分在原圖上的大小（關著的盒子 288x298 當基準）：盒身往下 34、盒蓋在最上面
-  const UB = { body: 'left:1.56%;top:11.41%;width:96.88%;height:88.59%', lid: 'left:0.17%;top:0;width:99.65%;height:35.91%' };
+  // 紫色星星盲盒（Alex 2026-12-01 選第 4 款）：三個對齊的畫格 關著／撕開／打開，加一條撕下來的紙條。STRIP＝紙條在畫格上的位置（比例）
+  const STRIP = 'left:11.36%;width:76.59%;top:62.62%;height:8.81%';
   // 彩帶：打開時從盒子噴出來（飄久一點），之後在框裡一直慢慢飄下來，直到關掉（Alex 2026-12-01）
   const CONF = ['#F48FB1', '#CE93D8', '#FFCC80', '#A5D6A7', '#90CAF9', '#FFF59D'];
   function confPiece(i) { const d = document.createElement('i'); d.className = 'mr-conf'; d.style.background = CONF[i % CONF.length]; if (i % 3 === 0) d.style.borderRadius = '50%'; return d; }
@@ -231,13 +232,13 @@
     if (autoShow) r.show = showList().concat(f.id); // 展示櫃還有空位就直接放進去
     A().save();
     const m = document.createElement('div'); m.className = 'mr-open';
-    const boxes = [0, 1, 2, 3, 4, 5].map(i => `<button class="mr-pbox" data-pick="${i}" style="left:${[22, 50, 78][i % 3]}%;top:${i < 3 ? 42 : 79}%"><img src="${IMG('box-closed')}" alt=""></button>`).join('');
+    const boxes = [0, 1, 2, 3, 4, 5].map(i => `<button class="mr-pbox" data-pick="${i}" style="left:${[22, 50, 78][i % 3]}%;top:${i < 3 ? 42 : 79}%"><img src="${IMG('ub-closed')}" alt=""></button>`).join('');
     m.innerHTML = `<div class="mr-stage">
       <div class="mr-stage-top">MOJO 盲盒</div>
       <div class="mr-pick"><b>挑一盒吧</b><div class="mr-shelfbox"><img src="${IMG('box-shelf')}" alt="">${boxes}</div></div>
       <div class="mr-unbox" hidden>
-        <div class="mr-ub"><img class="ub-closed" src="${IMG('box-closed')}" alt=""><img class="ub-open" src="${IMG('box-open')}" alt="" style="${UB.body}"><div class="ub-figwrap"><img class="ub-fig" src="${IMG(f.id)}" alt=""></div><img class="ub-lid" src="${IMG('box-lid')}" alt="" style="${UB.lid}"></div>
-        <p class="mr-hint">點盒子把它打開</p>
+        <div class="mr-ub"><img class="ub-f ub-closed" src="${IMG('ub-closed')}" alt=""><img class="ub-f ub-torn" src="${IMG('ub-torn')}" alt=""><img class="ub-f ub-open" src="${IMG('ub-open')}" alt=""><img class="ub-strip" src="${IMG('ub-strip')}" alt="" style="${STRIP}"><div class="ub-figwrap"><img class="ub-fig" src="${IMG(f.id)}" alt=""></div></div>
+        <p class="mr-hint">點盒子，把中間的紙條撕開</p>
       </div>
       <div class="mr-after"></div>
     </div>`;
@@ -262,8 +263,8 @@
     ub.onclick = () => {
       if (taps >= 2) return;
       taps++;
-      ub.classList.remove('s2'); void ub.offsetWidth;
-      if (taps < 2) { ub.classList.add('s2'); window.FX && FX.pop(5); m.querySelector('.mr-hint').textContent = '再點一下就打開了！'; return; }
+      // 第一下：從中間撕開，紙條飛走、盒子抖一下；第二下：上面兩片蓋子打開（Alex 2026-12-01）
+      if (taps < 2) { ub.classList.add('torn'); window.FX && FX.pop(5); m.querySelector('.mr-hint').textContent = '再點一下，打開盒蓋！'; return; }
       openIt();
     };
     function openIt() {
@@ -405,7 +406,7 @@
     } else if (tab === 'box') {
       const s = poolLeft().length;
       body = `
-        <div class="card mr-boxcard"><img src="${IMG('blind-box')}" alt=""><div><b>${s ? `MOJO 盲盒（還有 ${s} 隻沒抽到）` : '全部的公仔都收集完了'}</b><span class="muted">${s ? `${D.series.length} 彈混在一起，一次 ${D.price} 隻小魚乾，抽到的一定是還沒有的` : '好厲害！'}</span></div></div>
+        <div class="card mr-boxcard"><img src="${IMG('ub-closed')}" alt=""><div><b>${s ? `MOJO 盲盒（還有 ${s} 隻沒抽到）` : '全部的公仔都收集完了'}</b><span class="muted">${s ? `${D.series.length} 彈混在一起，一次 ${D.price} 隻小魚乾，抽到的一定是還沒有的` : '好厲害！'}</span></div></div>
         <button class="btn" id="mrDraw" style="width:100%" ${s && S.fish >= D.price ? '' : 'disabled'}>${s ? (S.fish >= D.price ? `抽一個（${D.price} 隻）` : `還差 ${D.price - S.fish} 隻`) : '收集完成'}</button>
         ${D.series.map(se => { const L = seriesOf(se.no), n = L.filter(f => r.figs.includes(f.id)).length; return `
           <div class="card"><div class="collect-unit"><b>第 ${se.no} 彈 ${esc(se.name)}</b><span>${se.ready ? `${n} / ${L.length}` : '即將推出'}</span></div>
