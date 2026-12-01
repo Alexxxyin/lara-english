@@ -330,7 +330,17 @@
     return fetch('data/room.json?v=' + A().APP_VERSION).then(r => r.json()).then(j => {
       D = j;
       return fetch('img/myroom/list.json?v=' + A().APP_VERSION).then(r => r.json()).then(L => { L.forEach(x => READY.add(x)); }).catch(() => {});
-    });
+    }).then(testAll);
+  }
+  // 測試用（Alex 2026-12-01）：本機測試網址加 ?testall → 小魚乾 9999、商店每件家具都放進「我的家具」。
+  // 只在 localhost／127.0.0.1／192.168.x 有用，正式網站（github.io）不會觸發。
+  function testAll() {
+    const h = location.hostname, local = h === 'localhost' || h === '127.0.0.1' || h.startsWith('192.168.');
+    if (!local || !/[?&]testall\b/.test(location.search)) return;
+    const S = A().S, r = R();
+    S.fish = Math.max(S.fish || 0, 9999);
+    D.items.forEach(i => { if (!r.own.includes(i.id)) r.own.push(i.id); });
+    A().save();
   }
   window.LaraRoom = { page, layers: () => (D ? layers(false) : ''), load, ready: () => !!D };
 })();
