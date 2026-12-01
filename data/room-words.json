@@ -1,0 +1,2244 @@
+{
+ "units": [
+  {
+   "id": "R-1",
+   "ch": 100,
+   "zh": "牆壁和地板",
+   "en": "Walls and Floors",
+   "words": [
+    {
+     "f": "R-1-01-plain-wallpaper",
+     "en": "plain wallpaper",
+     "zh": "素色壁紙",
+     "pos": "n. 名詞",
+     "room": "plain-wallpaper"
+    },
+    {
+     "f": "R-1-02-floral-wallpaper",
+     "en": "floral wallpaper",
+     "zh": "碎花壁紙",
+     "pos": "n. 名詞",
+     "room": "floral-wallpaper"
+    },
+    {
+     "f": "R-1-03-striped-wallpaper",
+     "en": "striped wallpaper",
+     "zh": "條紋壁紙",
+     "pos": "n. 名詞",
+     "room": "striped-wallpaper"
+    },
+    {
+     "f": "R-1-04-brick-wall",
+     "en": "brick wall",
+     "zh": "磚牆",
+     "pos": "n. 名詞",
+     "room": "brick-wall"
+    },
+    {
+     "f": "R-1-05-starry-wallpaper",
+     "en": "starry wallpaper",
+     "zh": "星空壁紙",
+     "pos": "n. 名詞",
+     "room": "starry-wallpaper"
+    },
+    {
+     "f": "R-1-06-wooden-floor",
+     "en": "wooden floor",
+     "zh": "木地板",
+     "pos": "n. 名詞",
+     "room": "wooden-floor"
+    },
+    {
+     "f": "R-1-07-tile-floor",
+     "en": "tile floor",
+     "zh": "磁磚地板",
+     "pos": "n. 名詞",
+     "room": "tile-floor"
+    },
+    {
+     "f": "R-1-08-checkered-floor",
+     "en": "checkered floor",
+     "zh": "格子地板",
+     "pos": "n. 名詞",
+     "room": "checkered-floor"
+    },
+    {
+     "f": "R-1-09-tatami",
+     "en": "tatami",
+     "zh": "榻榻米",
+     "pos": "n. 名詞",
+     "room": "tatami"
+    }
+   ]
+  },
+  {
+   "id": "R-2",
+   "ch": 100,
+   "zh": "窗戶和窗簾",
+   "en": "Windows and Curtains",
+   "words": [
+    {
+     "f": "R-2-01-square-window",
+     "en": "square window",
+     "zh": "方窗",
+     "pos": "n. 名詞",
+     "room": "square-window"
+    },
+    {
+     "f": "R-2-02-arched-window",
+     "en": "arched window",
+     "zh": "拱形窗",
+     "pos": "n. 名詞",
+     "room": "arched-window"
+    },
+    {
+     "f": "R-2-03-round-window",
+     "en": "round window",
+     "zh": "圓窗",
+     "pos": "n. 名詞",
+     "room": "round-window"
+    },
+    {
+     "f": "R-2-04-garden-view",
+     "en": "garden view",
+     "zh": "花園景色",
+     "pos": "n. 名詞",
+     "room": "garden-view"
+    },
+    {
+     "f": "R-2-05-sea-view",
+     "en": "sea view",
+     "zh": "海景",
+     "pos": "n. 名詞",
+     "room": "sea-view"
+    },
+    {
+     "f": "R-2-06-cherry-blossoms",
+     "en": "cherry blossoms",
+     "zh": "櫻花",
+     "pos": "n. 名詞",
+     "room": "cherry-blossoms"
+    },
+    {
+     "f": "R-2-07-snowy-view",
+     "en": "snowy view",
+     "zh": "雪景",
+     "pos": "n. 名詞",
+     "room": "snowy-view"
+    },
+    {
+     "f": "R-2-08-white-curtain",
+     "en": "white curtain",
+     "zh": "白色窗簾",
+     "pos": "n. 名詞",
+     "room": "white-curtain"
+    },
+    {
+     "f": "R-2-09-lace-curtain",
+     "en": "lace curtain",
+     "zh": "蕾絲窗簾",
+     "pos": "n. 名詞",
+     "room": "lace-curtain"
+    },
+    {
+     "f": "R-2-10-floral-curtain",
+     "en": "floral curtain",
+     "zh": "碎花窗簾",
+     "pos": "n. 名詞",
+     "room": "floral-curtain"
+    },
+    {
+     "f": "R-2-11-blinds",
+     "en": "blinds",
+     "zh": "百葉窗",
+     "pos": "n. 名詞",
+     "room": "blinds"
+    }
+   ]
+  },
+  {
+   "id": "R-3",
+   "ch": 100,
+   "zh": "燈和家具",
+   "en": "Lamps and Furniture",
+   "words": [
+    {
+     "f": "R-3-01-pendant-lamp",
+     "en": "pendant lamp",
+     "zh": "吊燈",
+     "pos": "n. 名詞",
+     "room": "pendant-lamp"
+    },
+    {
+     "f": "R-3-02-string-lights",
+     "en": "string lights",
+     "zh": "燈串",
+     "pos": "n. 名詞",
+     "room": "string-lights"
+    },
+    {
+     "f": "R-3-03-chandelier",
+     "en": "chandelier",
+     "zh": "水晶吊燈",
+     "pos": "n. 名詞",
+     "room": "chandelier"
+    },
+    {
+     "f": "R-3-04-single-bed",
+     "en": "single bed",
+     "zh": "單人床",
+     "pos": "n. 名詞",
+     "room": "single-bed"
+    },
+    {
+     "f": "R-3-05-futon",
+     "en": "futon",
+     "zh": "日式床墊",
+     "pos": "n. 名詞",
+     "room": "futon"
+    },
+    {
+     "f": "R-3-06-bunk-bed",
+     "en": "bunk bed",
+     "zh": "上下舖",
+     "pos": "n. 名詞",
+     "room": "bunk-bed"
+    },
+    {
+     "f": "R-3-07-canopy-bed",
+     "en": "canopy bed",
+     "zh": "公主床",
+     "pos": "n. 名詞",
+     "room": "canopy-bed"
+    },
+    {
+     "f": "R-3-08-cloud-bed",
+     "en": "cloud bed",
+     "zh": "雲朵床",
+     "pos": "n. 名詞",
+     "room": "cloud-bed"
+    },
+    {
+     "f": "R-3-09-bookshelf",
+     "en": "bookshelf",
+     "zh": "書櫃",
+     "pos": "n. 名詞",
+     "room": "bookshelf"
+    },
+    {
+     "f": "R-3-10-dresser",
+     "en": "dresser",
+     "zh": "梳妝台",
+     "pos": "n. 名詞",
+     "room": "dresser"
+    },
+    {
+     "f": "R-3-11-bedside-table",
+     "en": "bedside table",
+     "zh": "床頭櫃",
+     "pos": "n. 名詞",
+     "room": "bedside-table"
+    },
+    {
+     "f": "R-3-12-round-table",
+     "en": "round table",
+     "zh": "小圓桌",
+     "pos": "n. 名詞",
+     "room": "round-table"
+    },
+    {
+     "f": "R-3-13-display-case",
+     "en": "display case",
+     "zh": "公仔展示櫃",
+     "pos": "n. 名詞",
+     "room": "display-shelf"
+    },
+    {
+     "f": "R-3-14-round-rug",
+     "en": "round rug",
+     "zh": "圓地毯",
+     "pos": "n. 名詞",
+     "room": "round-rug"
+    },
+    {
+     "f": "R-3-15-striped-rug",
+     "en": "striped rug",
+     "zh": "條紋地毯",
+     "pos": "n. 名詞",
+     "room": "striped-rug"
+    },
+    {
+     "f": "R-3-16-fluffy-rug",
+     "en": "fluffy rug",
+     "zh": "毛毛地毯",
+     "pos": "n. 名詞",
+     "room": "fluffy-rug"
+    },
+    {
+     "f": "R-3-17-potted-plant",
+     "en": "potted plant",
+     "zh": "盆栽",
+     "pos": "n. 名詞",
+     "room": "potted-plant"
+    },
+    {
+     "f": "R-3-18-cactus",
+     "en": "cactus",
+     "zh": "仙人掌",
+     "pos": "n. 名詞",
+     "room": "cactus"
+    },
+    {
+     "f": "R-3-19-cat-cushion",
+     "en": "cat cushion",
+     "zh": "貓咪坐墊",
+     "pos": "n. 名詞",
+     "room": "cat-cushion"
+    },
+    {
+     "f": "R-3-20-cat-house",
+     "en": "cat house",
+     "zh": "貓屋",
+     "pos": "n. 名詞",
+     "room": "cat-house"
+    }
+   ]
+  },
+  {
+   "id": "R-4",
+   "ch": 100,
+   "zh": "小擺設",
+   "en": "Little Decorations",
+   "words": [
+    {
+     "f": "R-4-01-vase",
+     "en": "vase",
+     "zh": "花瓶",
+     "pos": "n. 名詞",
+     "room": "vase"
+    },
+    {
+     "f": "R-4-02-candle",
+     "en": "candle",
+     "zh": "蠟燭",
+     "pos": "n. 名詞",
+     "room": "candle"
+    },
+    {
+     "f": "R-4-03-stack-of-books",
+     "en": "stack of books",
+     "zh": "一疊書",
+     "pos": "n. 名詞",
+     "room": "stack-of-books"
+    },
+    {
+     "f": "R-4-04-alarm-clock",
+     "en": "alarm clock",
+     "zh": "鬧鐘",
+     "pos": "n. 名詞",
+     "room": "alarm-clock"
+    },
+    {
+     "f": "R-4-05-teddy-bear",
+     "en": "teddy bear",
+     "zh": "泰迪熊",
+     "pos": "n. 名詞",
+     "room": "teddy-bear"
+    },
+    {
+     "f": "R-4-06-globe",
+     "en": "globe",
+     "zh": "地球儀",
+     "pos": "n. 名詞",
+     "room": "globe"
+    },
+    {
+     "f": "R-4-07-cake-stand",
+     "en": "cake stand",
+     "zh": "蛋糕架",
+     "pos": "n. 名詞",
+     "room": "cake-stand"
+    },
+    {
+     "f": "R-4-08-poster",
+     "en": "poster",
+     "zh": "海報",
+     "pos": "n. 名詞",
+     "room": "poster"
+    },
+    {
+     "f": "R-4-09-wall-clock",
+     "en": "wall clock",
+     "zh": "掛鐘",
+     "pos": "n. 名詞",
+     "room": "wall-clock"
+    },
+    {
+     "f": "R-4-10-wreath",
+     "en": "wreath",
+     "zh": "花圈",
+     "pos": "n. 名詞",
+     "room": "wreath"
+    },
+    {
+     "f": "R-4-11-painting",
+     "en": "painting",
+     "zh": "掛畫",
+     "pos": "n. 名詞",
+     "room": "painting"
+    }
+   ]
+  },
+  {
+   "id": "R-5",
+   "ch": 100,
+   "zh": "MOJO 公仔：蔬果、美食、動物",
+   "en": "MOJO Fruits, Food and Animals",
+   "words": [
+    {
+     "f": "R-5-01-carrot",
+     "en": "carrot",
+     "zh": "胡蘿蔔",
+     "pos": "n. 名詞",
+     "room": "mojo-carrot"
+    },
+    {
+     "f": "R-5-02-peach",
+     "en": "peach",
+     "zh": "桃子",
+     "pos": "n. 名詞",
+     "room": "mojo-peach"
+    },
+    {
+     "f": "R-5-03-banana",
+     "en": "banana",
+     "zh": "香蕉",
+     "pos": "n. 名詞",
+     "room": "mojo-banana"
+    },
+    {
+     "f": "R-5-04-apple",
+     "en": "apple",
+     "zh": "蘋果",
+     "pos": "n. 名詞",
+     "room": "mojo-apple"
+    },
+    {
+     "f": "R-5-05-watermelon",
+     "en": "watermelon",
+     "zh": "西瓜",
+     "pos": "n. 名詞",
+     "room": "mojo-watermelon"
+    },
+    {
+     "f": "R-5-06-cherries",
+     "en": "cherries",
+     "zh": "櫻桃",
+     "pos": "n. 名詞",
+     "room": "mojo-cherry"
+    },
+    {
+     "f": "R-5-07-pear",
+     "en": "pear",
+     "zh": "鴨梨",
+     "pos": "n. 名詞",
+     "room": "mojo-pear"
+    },
+    {
+     "f": "R-5-08-lemon",
+     "en": "lemon",
+     "zh": "檸檬",
+     "pos": "n. 名詞",
+     "room": "mojo-lemon"
+    },
+    {
+     "f": "R-5-09-peas",
+     "en": "peas",
+     "zh": "豌豆",
+     "pos": "n. 名詞",
+     "room": "mojo-peas"
+    },
+    {
+     "f": "R-5-10-green-apple",
+     "en": "green apple",
+     "zh": "青蘋果",
+     "pos": "n. 名詞",
+     "room": "mojo-green-apple"
+    },
+    {
+     "f": "R-5-11-strawberry",
+     "en": "strawberry",
+     "zh": "草莓",
+     "pos": "n. 名詞",
+     "room": "mojo-strawberry"
+    },
+    {
+     "f": "R-5-12-chili-pepper",
+     "en": "chili pepper",
+     "zh": "辣椒",
+     "pos": "n. 名詞",
+     "room": "mojo-chili"
+    },
+    {
+     "f": "R-5-13-pumpkin",
+     "en": "pumpkin",
+     "zh": "南瓜",
+     "pos": "n. 名詞",
+     "room": "mojo-pumpkin"
+    },
+    {
+     "f": "R-5-14-fried-shrimp",
+     "en": "fried shrimp",
+     "zh": "炸蝦",
+     "pos": "n. 名詞",
+     "room": "mojo-shrimp"
+    },
+    {
+     "f": "R-5-15-donut",
+     "en": "donut",
+     "zh": "甜甜圈",
+     "pos": "n. 名詞",
+     "room": "mojo-donut"
+    },
+    {
+     "f": "R-5-16-pomelo",
+     "en": "pomelo",
+     "zh": "柚子",
+     "pos": "n. 名詞",
+     "room": "mojo-pomelo"
+    },
+    {
+     "f": "R-5-17-rose",
+     "en": "rose",
+     "zh": "玫瑰花",
+     "pos": "n. 名詞",
+     "room": "mojo-rose"
+    },
+    {
+     "f": "R-5-18-elephant",
+     "en": "elephant",
+     "zh": "大象",
+     "pos": "n. 名詞",
+     "room": "mojo-elephant"
+    },
+    {
+     "f": "R-5-19-bear",
+     "en": "bear",
+     "zh": "熊",
+     "pos": "n. 名詞",
+     "room": "mojo-bear"
+    },
+    {
+     "f": "R-5-20-bunny",
+     "en": "bunny",
+     "zh": "兔兔",
+     "pos": "n. 名詞",
+     "room": "mojo-bunny"
+    },
+    {
+     "f": "R-5-21-guitar",
+     "en": "guitar",
+     "zh": "吉他",
+     "pos": "n. 名詞",
+     "room": "mojo-guitar"
+    },
+    {
+     "f": "R-5-22-bass-guitar",
+     "en": "bass guitar",
+     "zh": "貝斯",
+     "pos": "n. 名詞",
+     "room": "mojo-bass"
+    }
+   ]
+  },
+  {
+   "id": "R-6",
+   "ch": 100,
+   "zh": "MOJO 公仔：變裝、蛋糕、特別款",
+   "en": "MOJO Costumes and Cakes",
+   "words": [
+    {
+     "f": "R-6-01-astronaut",
+     "en": "astronaut",
+     "zh": "太空人",
+     "pos": "n. 名詞",
+     "room": "mojo-astronaut"
+    },
+    {
+     "f": "R-6-02-bee",
+     "en": "bee",
+     "zh": "蜜蜂",
+     "pos": "n. 名詞",
+     "room": "mojo-bee"
+    },
+    {
+     "f": "R-6-03-pink-dragon",
+     "en": "pink dragon",
+     "zh": "粉紅龍",
+     "pos": "n. 名詞",
+     "room": "mojo-pink-dragon"
+    },
+    {
+     "f": "R-6-04-blue-dragon",
+     "en": "blue dragon",
+     "zh": "藍龍",
+     "pos": "n. 名詞",
+     "room": "mojo-blue-dragon"
+    },
+    {
+     "f": "R-6-05-surprise",
+     "en": "surprise",
+     "zh": "驚喜",
+     "pos": "n. 名詞",
+     "room": "mojo-wow"
+    },
+    {
+     "f": "R-6-06-dream",
+     "en": "dream",
+     "zh": "夢想",
+     "pos": "n. 名詞",
+     "room": "mojo-blue"
+    },
+    {
+     "f": "R-6-07-microphone",
+     "en": "microphone",
+     "zh": "麥克風",
+     "pos": "n. 名詞",
+     "room": "mojo-microphone"
+    },
+    {
+     "f": "R-6-08-good-luck",
+     "en": "good luck",
+     "zh": "好運",
+     "pos": "n. 名詞",
+     "room": "mojo-lucky"
+    },
+    {
+     "f": "R-6-09-banana-cake",
+     "en": "banana cake",
+     "zh": "香蕉蛋糕",
+     "pos": "n. 名詞",
+     "room": "cake-banana"
+    },
+    {
+     "f": "R-6-10-blueberry-cake",
+     "en": "blueberry cake",
+     "zh": "藍莓蛋糕",
+     "pos": "n. 名詞",
+     "room": "cake-blue"
+    },
+    {
+     "f": "R-6-11-carrot-cake",
+     "en": "carrot cake",
+     "zh": "胡蘿蔔蛋糕",
+     "pos": "n. 名詞",
+     "room": "cake-carrot"
+    },
+    {
+     "f": "R-6-12-pomelo-cake",
+     "en": "pomelo cake",
+     "zh": "柚子蛋糕",
+     "pos": "n. 名詞",
+     "room": "cake-pomelo"
+    },
+    {
+     "f": "R-6-13-peach-cake",
+     "en": "peach cake",
+     "zh": "桃子蛋糕",
+     "pos": "n. 名詞",
+     "room": "cake-peach"
+    },
+    {
+     "f": "R-6-14-cherry-cake",
+     "en": "cherry cake",
+     "zh": "櫻桃蛋糕",
+     "pos": "n. 名詞",
+     "room": "cake-cherry"
+    },
+    {
+     "f": "R-6-15-apple-cake",
+     "en": "apple cake",
+     "zh": "蘋果蛋糕",
+     "pos": "n. 名詞",
+     "room": "cake-green-apple"
+    },
+    {
+     "f": "R-6-16-hug",
+     "en": "hug",
+     "zh": "擁抱",
+     "pos": "n. 名詞",
+     "room": "special-hug"
+    },
+    {
+     "f": "R-6-17-candied-fruit",
+     "en": "candied fruit",
+     "zh": "糖葫蘆",
+     "pos": "n. 名詞",
+     "room": "special-candy-pair"
+    },
+    {
+     "f": "R-6-18-fruit-skewer",
+     "en": "fruit skewer",
+     "zh": "水果串",
+     "pos": "n. 名詞",
+     "room": "special-candy-stick"
+    },
+    {
+     "f": "R-6-19-birthday-cake",
+     "en": "birthday cake",
+     "zh": "生日蛋糕",
+     "pos": "n. 名詞",
+     "room": "special-birthday"
+    }
+   ]
+  }
+ ],
+ "sentences": {
+  "R-1-01-plain-wallpaper": {
+   "en": "I chose plain wallpaper so the room looks calm and bright.",
+   "zh": "我選了素色壁紙，讓房間看起來安靜又明亮。"
+  },
+  "R-1-02-floral-wallpaper": {
+   "en": "The floral wallpaper makes my bedroom feel like a spring garden.",
+   "zh": "碎花壁紙讓我的臥室感覺像春天的花園。"
+  },
+  "R-1-03-striped-wallpaper": {
+   "en": "Striped wallpaper can make a small room look taller.",
+   "zh": "條紋壁紙可以讓小房間看起來比較高。"
+  },
+  "R-1-04-brick-wall": {
+   "en": "We hung some photos on the brick wall in the living room.",
+   "zh": "我們在客廳的磚牆上掛了一些照片。"
+  },
+  "R-1-05-starry-wallpaper": {
+   "en": "At night, the starry wallpaper glows softly above my bed.",
+   "zh": "晚上，床上方的星空壁紙會發出淡淡的光。"
+  },
+  "R-1-06-wooden-floor": {
+   "en": "My cat loves to lie in the sun on the wooden floor.",
+   "zh": "我的貓喜歡躺在木地板上曬太陽。"
+  },
+  "R-1-07-tile-floor": {
+   "en": "The tile floor in the kitchen is easy to clean.",
+   "zh": "廚房的磁磚地板很好清理。"
+  },
+  "R-1-08-checkered-floor": {
+   "en": "The café has a black and white checkered floor.",
+   "zh": "那家咖啡廳有黑白相間的格子地板。"
+  },
+  "R-1-09-tatami": {
+   "en": "We took off our shoes before we sat on the tatami.",
+   "zh": "我們脫了鞋才坐到榻榻米上。"
+  },
+  "R-2-01-square-window": {
+   "en": "A small square window lets the morning light in.",
+   "zh": "一扇小方窗讓早晨的陽光照進來。"
+  },
+  "R-2-02-arched-window": {
+   "en": "The old house has a beautiful arched window.",
+   "zh": "那棟老房子有一扇很漂亮的拱形窗。"
+  },
+  "R-2-03-round-window": {
+   "en": "I can see the moon through the round window.",
+   "zh": "我從圓窗可以看到月亮。"
+  },
+  "R-2-04-garden-view": {
+   "en": "My grandma's room has a lovely garden view.",
+   "zh": "我奶奶的房間看出去是很美的花園景色。"
+  },
+  "R-2-05-sea-view": {
+   "en": "We booked a hotel room with a sea view.",
+   "zh": "我們訂了一間看得到海景的飯店房間。"
+  },
+  "R-2-06-cherry-blossoms": {
+   "en": "The park is full of cherry blossoms in April.",
+   "zh": "四月的公園開滿了櫻花。"
+  },
+  "R-2-07-snowy-view": {
+   "en": "I drank hot cocoa and enjoyed the snowy view outside.",
+   "zh": "我喝著熱可可，欣賞窗外的雪景。"
+  },
+  "R-2-08-white-curtain": {
+   "en": "The white curtain moves gently in the wind.",
+   "zh": "白色窗簾在風中輕輕飄動。"
+  },
+  "R-2-09-lace-curtain": {
+   "en": "My mom made a lace curtain for the kitchen window.",
+   "zh": "我媽媽幫廚房的窗戶做了一片蕾絲窗簾。"
+  },
+  "R-2-10-floral-curtain": {
+   "en": "The floral curtain matches the pillows on my bed.",
+   "zh": "碎花窗簾跟我床上的枕頭很搭。"
+  },
+  "R-2-11-blinds": {
+   "en": "Please close the blinds; the sun is too bright.",
+   "zh": "請把百葉窗關起來，太陽太刺眼了。"
+  },
+  "R-3-01-pendant-lamp": {
+   "en": "A pendant lamp hangs over the dining table.",
+   "zh": "餐桌上方掛著一盞吊燈。"
+  },
+  "R-3-02-string-lights": {
+   "en": "I put string lights around the mirror.",
+   "zh": "我在鏡子周圍掛了一圈燈串。"
+  },
+  "R-3-03-chandelier": {
+   "en": "The hotel lobby has a huge crystal chandelier.",
+   "zh": "飯店大廳有一盞很大的水晶吊燈。"
+  },
+  "R-3-04-single-bed": {
+   "en": "There is only a single bed in the guest room.",
+   "zh": "客房裡只有一張單人床。"
+  },
+  "R-3-05-futon": {
+   "en": "We fold the futon and put it away every morning.",
+   "zh": "我們每天早上把日式床墊摺好收起來。"
+  },
+  "R-3-06-bunk-bed": {
+   "en": "My sister and I shared a bunk bed when we were kids.",
+   "zh": "我和我妹妹小時候一起睡上下舖。"
+  },
+  "R-3-07-canopy-bed": {
+   "en": "She dreamed of sleeping in a pink canopy bed.",
+   "zh": "她夢想睡在一張粉紅色的公主床上。"
+  },
+  "R-3-08-cloud-bed": {
+   "en": "The cloud bed is so soft that I fell asleep right away.",
+   "zh": "雲朵床好軟，我一躺上去就睡著了。"
+  },
+  "R-3-09-bookshelf": {
+   "en": "My bookshelf is full of comics and travel books.",
+   "zh": "我的書櫃裡放滿了漫畫和旅遊書。"
+  },
+  "R-3-10-dresser": {
+   "en": "She keeps her makeup on the dresser.",
+   "zh": "她把化妝品放在梳妝台上。"
+  },
+  "R-3-11-bedside-table": {
+   "en": "I always put my phone on the bedside table.",
+   "zh": "我總是把手機放在床頭櫃上。"
+  },
+  "R-3-12-round-table": {
+   "en": "We had tea at the little round table by the window.",
+   "zh": "我們在窗邊的小圓桌喝茶。"
+  },
+  "R-3-13-display-case": {
+   "en": "I keep my favorite figures in a display case.",
+   "zh": "我把最喜歡的公仔放在展示櫃裡。"
+  },
+  "R-3-14-round-rug": {
+   "en": "The cat sleeps on the round rug in front of the sofa.",
+   "zh": "貓咪睡在沙發前面的圓地毯上。"
+  },
+  "R-3-15-striped-rug": {
+   "en": "A striped rug makes the hallway look longer.",
+   "zh": "條紋地毯讓走廊看起來比較長。"
+  },
+  "R-3-16-fluffy-rug": {
+   "en": "My feet feel warm on the fluffy rug.",
+   "zh": "踩在毛毛地毯上，我的腳覺得很溫暖。"
+  },
+  "R-3-17-potted-plant": {
+   "en": "Don't forget to water the potted plant.",
+   "zh": "別忘了幫盆栽澆水。"
+  },
+  "R-3-18-cactus": {
+   "en": "A cactus doesn't need much water.",
+   "zh": "仙人掌不太需要水。"
+  },
+  "R-3-19-cat-cushion": {
+   "en": "My cat naps on her cat cushion all afternoon.",
+   "zh": "我的貓整個下午都在她的貓咪坐墊上睡午覺。"
+  },
+  "R-3-20-cat-house": {
+   "en": "The kitten hid inside the cat house.",
+   "zh": "小貓躲進了貓屋裡。"
+  },
+  "R-4-01-vase": {
+   "en": "I put fresh flowers in the vase every week.",
+   "zh": "我每個星期都會在花瓶裡插新鮮的花。"
+  },
+  "R-4-02-candle": {
+   "en": "The candle smells like vanilla.",
+   "zh": "這根蠟燭聞起來有香草的味道。"
+  },
+  "R-4-03-stack-of-books": {
+   "en": "There is a stack of books next to my bed.",
+   "zh": "我的床邊有一疊書。"
+  },
+  "R-4-04-alarm-clock": {
+   "en": "My alarm clock rings at seven every morning.",
+   "zh": "我的鬧鐘每天早上七點響。"
+  },
+  "R-4-05-teddy-bear": {
+   "en": "I have kept this teddy bear since I was five.",
+   "zh": "這隻泰迪熊我從五歲就留到現在。"
+  },
+  "R-4-06-globe": {
+   "en": "He spun the globe and pointed to Japan.",
+   "zh": "他轉了轉地球儀，指著日本。"
+  },
+  "R-4-07-cake-stand": {
+   "en": "The cupcakes look so cute on the cake stand.",
+   "zh": "杯子蛋糕放在蛋糕架上看起來好可愛。"
+  },
+  "R-4-08-poster": {
+   "en": "There is a movie poster on my bedroom door.",
+   "zh": "我臥室的門上貼著一張電影海報。"
+  },
+  "R-4-09-wall-clock": {
+   "en": "The wall clock in the kitchen is five minutes fast.",
+   "zh": "廚房的掛鐘快了五分鐘。"
+  },
+  "R-4-10-wreath": {
+   "en": "We hang a wreath on the front door at Christmas.",
+   "zh": "我們聖誕節會在大門掛一個花圈。"
+  },
+  "R-4-11-painting": {
+   "en": "This painting of the sea was a gift from my friend.",
+   "zh": "這幅海的畫是朋友送我的禮物。"
+  },
+  "R-5-01-carrot": {
+   "en": "Rabbits love to eat carrots.",
+   "zh": "兔子很愛吃胡蘿蔔。"
+  },
+  "R-5-02-peach": {
+   "en": "This peach is so juicy and sweet.",
+   "zh": "這顆桃子好多汁又好甜。"
+  },
+  "R-5-03-banana": {
+   "en": "I eat a banana for breakfast every day.",
+   "zh": "我每天早餐都吃一根香蕉。"
+  },
+  "R-5-04-apple": {
+   "en": "An apple a day keeps the doctor away.",
+   "zh": "一天一蘋果，醫生遠離我。"
+  },
+  "R-5-05-watermelon": {
+   "en": "Cold watermelon is the best snack in summer.",
+   "zh": "冰涼的西瓜是夏天最棒的點心。"
+  },
+  "R-5-06-cherries": {
+   "en": "She put two cherries on top of the cake.",
+   "zh": "她在蛋糕上放了兩顆櫻桃。"
+  },
+  "R-5-07-pear": {
+   "en": "The pear is soft and ready to eat.",
+   "zh": "這顆梨子軟了，可以吃了。"
+  },
+  "R-5-08-lemon": {
+   "en": "I like my tea with a slice of lemon.",
+   "zh": "我喜歡在茶裡加一片檸檬。"
+  },
+  "R-5-09-peas": {
+   "en": "My little brother never eats his peas.",
+   "zh": "我弟弟從來不吃豌豆。"
+  },
+  "R-5-10-green-apple": {
+   "en": "A green apple is a little sour.",
+   "zh": "青蘋果有一點酸。"
+  },
+  "R-5-11-strawberry": {
+   "en": "We picked strawberries at a farm last weekend.",
+   "zh": "我們上週末去農場採草莓。",
+   "key": "strawberr"
+  },
+  "R-5-12-chili-pepper": {
+   "en": "Be careful, this chili pepper is very hot.",
+   "zh": "小心，這根辣椒很辣。"
+  },
+  "R-5-13-pumpkin": {
+   "en": "We made pumpkin soup for dinner.",
+   "zh": "我們晚餐煮了南瓜湯。"
+  },
+  "R-5-14-fried-shrimp": {
+   "en": "The fried shrimp is crispy outside and soft inside.",
+   "zh": "炸蝦外面酥脆、裡面軟嫩。"
+  },
+  "R-5-15-donut": {
+   "en": "I bought a pink donut with sprinkles.",
+   "zh": "我買了一個有彩色糖粒的粉紅甜甜圈。"
+  },
+  "R-5-16-pomelo": {
+   "en": "People in Taiwan eat pomelo during the Moon Festival.",
+   "zh": "台灣人中秋節會吃柚子。"
+  },
+  "R-5-17-rose": {
+   "en": "He gave her a red rose on Valentine's Day.",
+   "zh": "情人節那天他送她一朵紅玫瑰。"
+  },
+  "R-5-18-elephant": {
+   "en": "The baby elephant is walking next to its mother.",
+   "zh": "小象走在媽媽旁邊。"
+  },
+  "R-5-19-bear": {
+   "en": "A bear is looking for fish in the river.",
+   "zh": "一隻熊在河裡找魚。"
+  },
+  "R-5-20-bunny": {
+   "en": "The little bunny has long white ears.",
+   "zh": "那隻小兔兔有一對長長的白耳朵。"
+  },
+  "R-5-21-guitar": {
+   "en": "He plays the guitar and sings in the park.",
+   "zh": "他在公園彈吉他唱歌。"
+  },
+  "R-5-22-bass-guitar": {
+   "en": "She plays bass guitar in a rock band.",
+   "zh": "她在一個搖滾樂團彈貝斯。"
+  },
+  "R-6-01-astronaut": {
+   "en": "The astronaut waved from the space station.",
+   "zh": "太空人在太空站裡揮手。"
+  },
+  "R-6-02-bee": {
+   "en": "A bee is flying from flower to flower.",
+   "zh": "一隻蜜蜂在花朵之間飛來飛去。"
+  },
+  "R-6-03-pink-dragon": {
+   "en": "My niece drew a pink dragon with tiny wings.",
+   "zh": "我姪女畫了一隻有小翅膀的粉紅龍。"
+  },
+  "R-6-04-blue-dragon": {
+   "en": "In the story, a blue dragon lives in the lake.",
+   "zh": "故事裡，有一隻藍龍住在湖裡。"
+  },
+  "R-6-05-surprise": {
+   "en": "What a nice surprise to see you here!",
+   "zh": "在這裡遇到你，真是個驚喜！"
+  },
+  "R-6-06-dream": {
+   "en": "My dream is to travel around the world.",
+   "zh": "我的夢想是環遊世界。"
+  },
+  "R-6-07-microphone": {
+   "en": "Please speak into the microphone.",
+   "zh": "請對著麥克風說話。"
+  },
+  "R-6-08-good-luck": {
+   "en": "Good luck on your test tomorrow!",
+   "zh": "祝你明天考試順利！"
+  },
+  "R-6-09-banana-cake": {
+   "en": "My grandma's banana cake is soft and sweet.",
+   "zh": "我奶奶做的香蕉蛋糕又軟又甜。"
+  },
+  "R-6-10-blueberry-cake": {
+   "en": "The blueberry cake is my favorite at this café.",
+   "zh": "藍莓蛋糕是我在這家咖啡廳最喜歡的。"
+  },
+  "R-6-11-carrot-cake": {
+   "en": "Carrot cake tastes great with cream cheese.",
+   "zh": "胡蘿蔔蛋糕配奶油起司很好吃。"
+  },
+  "R-6-12-pomelo-cake": {
+   "en": "We tried a pomelo cake at the night market.",
+   "zh": "我們在夜市吃到柚子蛋糕。"
+  },
+  "R-6-13-peach-cake": {
+   "en": "The peach cake is light and not too sweet.",
+   "zh": "桃子蛋糕口感清爽，不會太甜。"
+  },
+  "R-6-14-cherry-cake": {
+   "en": "There is a cherry cake in the shop window.",
+   "zh": "店的櫥窗裡放著一個櫻桃蛋糕。"
+  },
+  "R-6-15-apple-cake": {
+   "en": "She baked an apple cake with cinnamon.",
+   "zh": "她烤了一個加肉桂的蘋果蛋糕。"
+  },
+  "R-6-16-hug": {
+   "en": "My friend gave me a big hug at the airport.",
+   "zh": "我朋友在機場給了我一個大大的擁抱。"
+  },
+  "R-6-17-candied-fruit": {
+   "en": "We bought candied fruit on a stick at the night market.",
+   "zh": "我們在夜市買了一串糖葫蘆。"
+  },
+  "R-6-18-fruit-skewer": {
+   "en": "The kids made fruit skewers with grapes and melon.",
+   "zh": "孩子們用葡萄和哈密瓜做了水果串。"
+  },
+  "R-6-19-birthday-cake": {
+   "en": "We sang a song and cut the birthday cake.",
+   "zh": "我們唱了歌，然後切生日蛋糕。"
+  }
+ },
+ "kk": {
+  "R-1-01-plain-wallpaper": {
+   "kk": "[plen] [ˋwɔlˌpepɚ]",
+   "src": "room"
+  },
+  "R-1-02-floral-wallpaper": {
+   "kk": "[ˋflorəl] [ˋwɔlˌpepɚ]",
+   "src": "room"
+  },
+  "R-1-03-striped-wallpaper": {
+   "kk": "[straɪpt] [ˋwɔlˌpepɚ]",
+   "src": "room"
+  },
+  "R-1-04-brick-wall": {
+   "kk": "[brɪk] [wɔl]",
+   "src": "room"
+  },
+  "R-1-05-starry-wallpaper": {
+   "kk": "[ˋstɑrɪ] [ˋwɔlˌpepɚ]",
+   "src": "room"
+  },
+  "R-1-06-wooden-floor": {
+   "kk": "[ˋwʊdṇ] [flor]",
+   "src": "room"
+  },
+  "R-1-07-tile-floor": {
+   "kk": "[taɪl] [flor]",
+   "src": "room"
+  },
+  "R-1-08-checkered-floor": {
+   "kk": "[ˋtʃɛkɚd] [flor]",
+   "src": "room"
+  },
+  "R-1-09-tatami": {
+   "kk": "[təˋtɑmɪ]",
+   "src": "room"
+  },
+  "R-2-01-square-window": {
+   "kk": "[skwɛr] [ˋwɪndo]",
+   "src": "room"
+  },
+  "R-2-02-arched-window": {
+   "kk": "[ɑrtʃt] [ˋwɪndo]",
+   "src": "room"
+  },
+  "R-2-03-round-window": {
+   "kk": "[raʊnd] [ˋwɪndo]",
+   "src": "room"
+  },
+  "R-2-04-garden-view": {
+   "kk": "[ˋgɑrdṇ] [vju]",
+   "src": "room"
+  },
+  "R-2-05-sea-view": {
+   "kk": "[si] [vju]",
+   "src": "room"
+  },
+  "R-2-06-cherry-blossoms": {
+   "kk": "[ˋtʃɛrɪ] [ˋblɑsəmz]",
+   "src": "room"
+  },
+  "R-2-07-snowy-view": {
+   "kk": "[ˋsnoɪ] [vju]",
+   "src": "room"
+  },
+  "R-2-08-white-curtain": {
+   "kk": "[hwaɪt] [ˋkɝtṇ]",
+   "src": "room"
+  },
+  "R-2-09-lace-curtain": {
+   "kk": "[les] [ˋkɝtṇ]",
+   "src": "room"
+  },
+  "R-2-10-floral-curtain": {
+   "kk": "[ˋflorəl] [ˋkɝtṇ]",
+   "src": "room"
+  },
+  "R-2-11-blinds": {
+   "kk": "[blaɪndz]",
+   "src": "room"
+  },
+  "R-3-01-pendant-lamp": {
+   "kk": "[ˋpɛndənt] [læmp]",
+   "src": "room"
+  },
+  "R-3-02-string-lights": {
+   "kk": "[strɪŋ] [laɪts]",
+   "src": "room"
+  },
+  "R-3-03-chandelier": {
+   "kk": "[ˌʃændl̩ˋɪr]",
+   "src": "room"
+  },
+  "R-3-04-single-bed": {
+   "kk": "[ˋsɪŋgḷ] [bɛd]",
+   "src": "room"
+  },
+  "R-3-05-futon": {
+   "kk": "[ˋfutɑn]",
+   "src": "room"
+  },
+  "R-3-06-bunk-bed": {
+   "kk": "[bʌŋk] [bɛd]",
+   "src": "room"
+  },
+  "R-3-07-canopy-bed": {
+   "kk": "[ˋkænəpɪ] [bɛd]",
+   "src": "room"
+  },
+  "R-3-08-cloud-bed": {
+   "kk": "[klaʊd] [bɛd]",
+   "src": "room"
+  },
+  "R-3-09-bookshelf": {
+   "kk": "[ˋbʊkˌʃɛlf]",
+   "src": "room"
+  },
+  "R-3-10-dresser": {
+   "kk": "[ˋdrɛsɚ]",
+   "src": "room"
+  },
+  "R-3-11-bedside-table": {
+   "kk": "[ˋbɛdˌsaɪd] [ˋtebḷ]",
+   "src": "room"
+  },
+  "R-3-12-round-table": {
+   "kk": "[raʊnd] [ˋtebḷ]",
+   "src": "room"
+  },
+  "R-3-13-display-case": {
+   "kk": "[dɪˋsple] [kes]",
+   "src": "room"
+  },
+  "R-3-14-round-rug": {
+   "kk": "[raʊnd] [rʌg]",
+   "src": "room"
+  },
+  "R-3-15-striped-rug": {
+   "kk": "[straɪpt] [rʌg]",
+   "src": "room"
+  },
+  "R-3-16-fluffy-rug": {
+   "kk": "[ˋflʌfɪ] [rʌg]",
+   "src": "room"
+  },
+  "R-3-17-potted-plant": {
+   "kk": "[ˋpɑtɪd] [plænt]",
+   "src": "room"
+  },
+  "R-3-18-cactus": {
+   "kk": "[ˋkæktəs]",
+   "src": "room"
+  },
+  "R-3-19-cat-cushion": {
+   "kk": "[kæt] [ˋkʊʃən]",
+   "src": "room"
+  },
+  "R-3-20-cat-house": {
+   "kk": "[kæt] [haʊs]",
+   "src": "room"
+  },
+  "R-4-01-vase": {
+   "kk": "[ves]",
+   "src": "room"
+  },
+  "R-4-02-candle": {
+   "kk": "[ˋkændḷ]",
+   "src": "room"
+  },
+  "R-4-03-stack-of-books": {
+   "kk": "[stæk] [əv] [bʊks]",
+   "src": "room"
+  },
+  "R-4-04-alarm-clock": {
+   "kk": "[əˋlɑrm] [klɑk]",
+   "src": "room"
+  },
+  "R-4-05-teddy-bear": {
+   "kk": "[ˋtɛdɪ] [bɛr]",
+   "src": "room"
+  },
+  "R-4-06-globe": {
+   "kk": "[glob]",
+   "src": "room"
+  },
+  "R-4-07-cake-stand": {
+   "kk": "[kek] [stænd]",
+   "src": "room"
+  },
+  "R-4-08-poster": {
+   "kk": "[ˋpostɚ]",
+   "src": "room"
+  },
+  "R-4-09-wall-clock": {
+   "kk": "[wɔl] [klɑk]",
+   "src": "room"
+  },
+  "R-4-10-wreath": {
+   "kk": "[riθ]",
+   "src": "room"
+  },
+  "R-4-11-painting": {
+   "kk": "[ˋpentɪŋ]",
+   "src": "room"
+  },
+  "R-5-01-carrot": {
+   "kk": "[ˋkærət]",
+   "src": "room"
+  },
+  "R-5-02-peach": {
+   "kk": "[pitʃ]",
+   "src": "room"
+  },
+  "R-5-03-banana": {
+   "kk": "[bəˋnænə]",
+   "src": "room"
+  },
+  "R-5-04-apple": {
+   "kk": "[ˋæpḷ]",
+   "src": "room"
+  },
+  "R-5-05-watermelon": {
+   "kk": "[ˋwɔtɚˌmɛlən]",
+   "src": "room"
+  },
+  "R-5-06-cherries": {
+   "kk": "[ˋtʃɛrɪz]",
+   "src": "room"
+  },
+  "R-5-07-pear": {
+   "kk": "[pɛr]",
+   "src": "room"
+  },
+  "R-5-08-lemon": {
+   "kk": "[ˋlɛmən]",
+   "src": "room"
+  },
+  "R-5-09-peas": {
+   "kk": "[piz]",
+   "src": "room"
+  },
+  "R-5-10-green-apple": {
+   "kk": "[grin] [ˋæpḷ]",
+   "src": "room"
+  },
+  "R-5-11-strawberry": {
+   "kk": "[ˋstrɔbɛrɪ]",
+   "src": "room"
+  },
+  "R-5-12-chili-pepper": {
+   "kk": "[ˋtʃɪlɪ] [ˋpɛpɚ]",
+   "src": "room"
+  },
+  "R-5-13-pumpkin": {
+   "kk": "[ˋpʌmpkɪn]",
+   "src": "room"
+  },
+  "R-5-14-fried-shrimp": {
+   "kk": "[fraɪd] [ʃrɪmp]",
+   "src": "room"
+  },
+  "R-5-15-donut": {
+   "kk": "[ˋdoˌnʌt]",
+   "src": "room"
+  },
+  "R-5-16-pomelo": {
+   "kk": "[ˋpɑmәlo]",
+   "src": "room"
+  },
+  "R-5-17-rose": {
+   "kk": "[roz]",
+   "src": "room"
+  },
+  "R-5-18-elephant": {
+   "kk": "[ˋɛləfənt]",
+   "src": "room"
+  },
+  "R-5-19-bear": {
+   "kk": "[bɛr]",
+   "src": "room"
+  },
+  "R-5-20-bunny": {
+   "kk": "[ˋbʌnɪ]",
+   "src": "room"
+  },
+  "R-5-21-guitar": {
+   "kk": "[gɪˋtɑr]",
+   "src": "room"
+  },
+  "R-5-22-bass-guitar": {
+   "kk": "[bes] [gɪˋtɑr]",
+   "src": "room"
+  },
+  "R-6-01-astronaut": {
+   "kk": "[ˋæstrəˌnɔt]",
+   "src": "room"
+  },
+  "R-6-02-bee": {
+   "kk": "[bi]",
+   "src": "room"
+  },
+  "R-6-03-pink-dragon": {
+   "kk": "[pɪŋk] [ˋdrægən]",
+   "src": "room"
+  },
+  "R-6-04-blue-dragon": {
+   "kk": "[blu] [ˋdrægən]",
+   "src": "room"
+  },
+  "R-6-05-surprise": {
+   "kk": "[sɚˋpraɪz]",
+   "src": "room"
+  },
+  "R-6-06-dream": {
+   "kk": "[drim]",
+   "src": "room"
+  },
+  "R-6-07-microphone": {
+   "kk": "[ˋmaɪkrəˌfon]",
+   "src": "room"
+  },
+  "R-6-08-good-luck": {
+   "kk": "[gʊd] [lʌk]",
+   "src": "room"
+  },
+  "R-6-09-banana-cake": {
+   "kk": "[bəˋnænə] [kek]",
+   "src": "room"
+  },
+  "R-6-10-blueberry-cake": {
+   "kk": "[ˋbluˌbɛrɪ] [kek]",
+   "src": "room"
+  },
+  "R-6-11-carrot-cake": {
+   "kk": "[ˋkærət] [kek]",
+   "src": "room"
+  },
+  "R-6-12-pomelo-cake": {
+   "kk": "[ˋpɑmәlo] [kek]",
+   "src": "room"
+  },
+  "R-6-13-peach-cake": {
+   "kk": "[pitʃ] [kek]",
+   "src": "room"
+  },
+  "R-6-14-cherry-cake": {
+   "kk": "[ˋtʃɛrɪ] [kek]",
+   "src": "room"
+  },
+  "R-6-15-apple-cake": {
+   "kk": "[ˋæpḷ] [kek]",
+   "src": "room"
+  },
+  "R-6-16-hug": {
+   "kk": "[hʌg]",
+   "src": "room"
+  },
+  "R-6-17-candied-fruit": {
+   "kk": "[ˋkændɪd] [frut]",
+   "src": "room"
+  },
+  "R-6-18-fruit-skewer": {
+   "kk": "[frut] [ˋskjuɚ]",
+   "src": "room"
+  },
+  "R-6-19-birthday-cake": {
+   "kk": "[ˋbɝθˌde] [kek]",
+   "src": "room"
+  }
+ },
+ "dict": {
+  "airport": {
+   "w": "airport",
+   "pos": "n. 名詞",
+   "zh": "機場",
+   "kk": "[ˋɛr͵port]",
+   "note": ""
+  },
+  "alarm": {
+   "w": "alarm",
+   "pos": "n. 名詞",
+   "zh": "鬧鈴；警報",
+   "kk": "[əˋlɑrm]",
+   "note": ""
+  },
+  "april": {
+   "w": "April",
+   "pos": "n. 名詞",
+   "zh": "四月",
+   "kk": "[ˋeprəl]",
+   "note": ""
+  },
+  "arched": {
+   "w": "arched",
+   "pos": "adj. 形容詞",
+   "zh": "拱形的",
+   "kk": "[ɑrtʃt]",
+   "note": ""
+  },
+  "astronaut": {
+   "w": "astronaut",
+   "pos": "n. 名詞",
+   "zh": "太空人",
+   "kk": "[ˋæstrə͵nɔt]",
+   "note": ""
+  },
+  "banana": {
+   "w": "banana",
+   "pos": "n. 名詞",
+   "zh": "香蕉",
+   "kk": "[bəˋnænə]",
+   "note": ""
+  },
+  "band": {
+   "w": "band",
+   "pos": "n. 名詞",
+   "zh": "樂團",
+   "kk": "[bænd]",
+   "note": ""
+  },
+  "bass": {
+   "w": "bass",
+   "pos": "n. 名詞",
+   "zh": "貝斯；低音",
+   "kk": "[bes]",
+   "note": ""
+  },
+  "bedroom": {
+   "w": "bedroom",
+   "pos": "n. 名詞",
+   "zh": "臥室",
+   "kk": "[ˋbɛd͵rum]",
+   "note": ""
+  },
+  "bee": {
+   "w": "bee",
+   "pos": "n. 名詞",
+   "zh": "蜜蜂",
+   "kk": "[bi]",
+   "note": ""
+  },
+  "blinds": {
+   "w": "blind",
+   "pos": "n. 名詞",
+   "zh": "百葉窗",
+   "kk": "[blaɪndz]",
+   "note": "blind 的複數，當「百葉窗」時常用複數"
+  },
+  "blossoms": {
+   "w": "blossom",
+   "pos": "n. 名詞",
+   "zh": "花（多指果樹的花）",
+   "kk": "[ˋblɑsəmz]",
+   "note": "blossom 的複數"
+  },
+  "bookshelf": {
+   "w": "bookshelf",
+   "pos": "n. 名詞",
+   "zh": "書櫃；書架",
+   "kk": "[ˋbʊk͵ʃɛlf]",
+   "note": ""
+  },
+  "brick": {
+   "w": "brick",
+   "pos": "n. 名詞",
+   "zh": "磚塊",
+   "kk": "[brɪk]",
+   "note": ""
+  },
+  "bunk": {
+   "w": "bunk",
+   "pos": "n. 名詞",
+   "zh": "（上下舖的）床位",
+   "kk": "[bʌŋk]",
+   "note": ""
+  },
+  "bunny": {
+   "w": "bunny",
+   "pos": "n. 名詞",
+   "zh": "小兔子（可愛的說法）",
+   "kk": "[ˋbʌnɪ]",
+   "note": ""
+  },
+  "cactus": {
+   "w": "cactus",
+   "pos": "n. 名詞",
+   "zh": "仙人掌",
+   "kk": "[ˋkæktəs]",
+   "note": ""
+  },
+  "candle": {
+   "w": "candle",
+   "pos": "n. 名詞",
+   "zh": "蠟燭",
+   "kk": "[ˋkændḷ]",
+   "note": ""
+  },
+  "canopy": {
+   "w": "canopy",
+   "pos": "n. 名詞",
+   "zh": "（床上的）帳頂",
+   "kk": "[ˋkænəpɪ]",
+   "note": ""
+  },
+  "chandelier": {
+   "w": "chandelier",
+   "pos": "n. 名詞",
+   "zh": "水晶吊燈",
+   "kk": "[͵ʃændḷˋɪr]",
+   "note": ""
+  },
+  "checkered": {
+   "w": "checkered",
+   "pos": "adj. 形容詞",
+   "zh": "格子花紋的",
+   "kk": "[ˋtʃɛkɚd]",
+   "note": ""
+  },
+  "christmas": {
+   "w": "Christmas",
+   "pos": "n. 名詞",
+   "zh": "聖誕節",
+   "kk": "[ˋkrɪsməs]",
+   "note": ""
+  },
+  "clock": {
+   "w": "clock",
+   "pos": "n. 名詞",
+   "zh": "時鐘",
+   "kk": "[klɑk]",
+   "note": ""
+  },
+  "cloud": {
+   "w": "cloud",
+   "pos": "n. 名詞",
+   "zh": "雲",
+   "kk": "[klaʊd]",
+   "note": ""
+  },
+  "cocoa": {
+   "w": "cocoa",
+   "pos": "n. 名詞",
+   "zh": "可可（飲料）",
+   "kk": "[ˋkoko]",
+   "note": ""
+  },
+  "comics": {
+   "w": "comic",
+   "pos": "n. 名詞",
+   "zh": "漫畫",
+   "kk": "[ˋkɑmɪks]",
+   "note": "comic 的複數"
+  },
+  "cupcakes": {
+   "w": "cupcake",
+   "pos": "n. 名詞",
+   "zh": "杯子蛋糕",
+   "kk": "[ˋkʌp͵keks]",
+   "note": "cupcake 的複數"
+  },
+  "curtain": {
+   "w": "curtain",
+   "pos": "n. 名詞",
+   "zh": "窗簾",
+   "kk": "[ˋkɝtṇ]",
+   "note": ""
+  },
+  "cushion": {
+   "w": "cushion",
+   "pos": "n. 名詞",
+   "zh": "坐墊；靠墊",
+   "kk": "[ˋkʊʃən]",
+   "note": ""
+  },
+  "dining": {
+   "w": "dining",
+   "pos": "adj. 形容詞",
+   "zh": "用餐的",
+   "kk": "[ˋdaɪnɪŋ]",
+   "note": "dining table＝餐桌"
+  },
+  "display": {
+   "w": "display",
+   "pos": "n. 名詞",
+   "zh": "展示；陳列",
+   "kk": "[dɪˋsple]",
+   "note": ""
+  },
+  "doctor": {
+   "w": "doctor",
+   "pos": "n. 名詞",
+   "zh": "醫生",
+   "kk": "[ˋdɑktɚ]",
+   "note": ""
+  },
+  "donut": {
+   "w": "donut",
+   "pos": "n. 名詞",
+   "zh": "甜甜圈",
+   "kk": "[ˋdonət]",
+   "note": ""
+  },
+  "dragon": {
+   "w": "dragon",
+   "pos": "n. 名詞",
+   "zh": "龍",
+   "kk": "[ˋdrægən]",
+   "note": ""
+  },
+  "dream": {
+   "w": "dream",
+   "pos": "n. 名詞",
+   "zh": "夢想；夢",
+   "kk": "[drim]",
+   "note": ""
+  },
+  "dreamed": {
+   "w": "dream",
+   "pos": "v. 動詞",
+   "zh": "夢想；做夢",
+   "kk": "[drimd]",
+   "note": "dream 的過去式"
+  },
+  "dresser": {
+   "w": "dresser",
+   "pos": "n. 名詞",
+   "zh": "梳妝台；五斗櫃",
+   "kk": "[ˋdrɛsɚ]",
+   "note": ""
+  },
+  "drew": {
+   "w": "draw",
+   "pos": "v. 動詞",
+   "zh": "畫",
+   "kk": "[dru]",
+   "note": "draw 的過去式"
+  },
+  "elephant": {
+   "w": "elephant",
+   "pos": "n. 名詞",
+   "zh": "大象",
+   "kk": "[ˋɛləfənt]",
+   "note": ""
+  },
+  "enjoyed": {
+   "w": "enjoy",
+   "pos": "v. 動詞",
+   "zh": "享受；喜歡",
+   "kk": "[ɪnˋdʒɔɪd]",
+   "note": "enjoy 的過去式"
+  },
+  "festival": {
+   "w": "festival",
+   "pos": "n. 名詞",
+   "zh": "節日；節慶",
+   "kk": "[ˋfɛstəvḷ]",
+   "note": "Moon Festival＝中秋節"
+  },
+  "figures": {
+   "w": "figure",
+   "pos": "n. 名詞",
+   "zh": "公仔；人像",
+   "kk": "[ˋfɪgjɚz]",
+   "note": "figure 的複數"
+  },
+  "floral": {
+   "w": "floral",
+   "pos": "adj. 形容詞",
+   "zh": "花朵圖案的",
+   "kk": "[ˋflorəl]",
+   "note": ""
+  },
+  "flower": {
+   "w": "flower",
+   "pos": "n. 名詞",
+   "zh": "花",
+   "kk": "[ˋflaʊɚ]",
+   "note": ""
+  },
+  "fold": {
+   "w": "fold",
+   "pos": "v. 動詞",
+   "zh": "摺疊",
+   "kk": "[fold]",
+   "note": ""
+  },
+  "futon": {
+   "w": "futon",
+   "pos": "n. 名詞",
+   "zh": "日式床墊",
+   "kk": "[ˋfutɑn]",
+   "note": ""
+  },
+  "globe": {
+   "w": "globe",
+   "pos": "n. 名詞",
+   "zh": "地球儀",
+   "kk": "[glob]",
+   "note": ""
+  },
+  "glows": {
+   "w": "glow",
+   "pos": "v. 動詞",
+   "zh": "發光",
+   "kk": "[gloz]",
+   "note": "glow 的第三人稱單數"
+  },
+  "grapes": {
+   "w": "grape",
+   "pos": "n. 名詞",
+   "zh": "葡萄",
+   "kk": "[greps]",
+   "note": "grape 的複數"
+  },
+  "guest": {
+   "w": "guest",
+   "pos": "n. 名詞",
+   "zh": "客人",
+   "kk": "[gɛst]",
+   "note": "guest room＝客房"
+  },
+  "guitar": {
+   "w": "guitar",
+   "pos": "n. 名詞",
+   "zh": "吉他",
+   "kk": "[gɪˋtɑr]",
+   "note": ""
+  },
+  "hangs": {
+   "w": "hang",
+   "pos": "v. 動詞",
+   "zh": "掛；吊",
+   "kk": "[hæŋz]",
+   "note": "hang 的第三人稱單數"
+  },
+  "hug": {
+   "w": "hug",
+   "pos": "n. 名詞",
+   "zh": "擁抱",
+   "kk": "[hʌg]",
+   "note": ""
+  },
+  "hung": {
+   "w": "hang",
+   "pos": "v. 動詞",
+   "zh": "掛",
+   "kk": "[hʌŋ]",
+   "note": "hang 的過去式"
+  },
+  "kitten": {
+   "w": "kitten",
+   "pos": "n. 名詞",
+   "zh": "小貓",
+   "kk": "[ˋkɪtṇ]",
+   "note": ""
+  },
+  "lace": {
+   "w": "lace",
+   "pos": "n. 名詞",
+   "zh": "蕾絲",
+   "kk": "[les]",
+   "note": ""
+  },
+  "lake": {
+   "w": "lake",
+   "pos": "n. 名詞",
+   "zh": "湖",
+   "kk": "[lek]",
+   "note": ""
+  },
+  "lets": {
+   "w": "let",
+   "pos": "v. 動詞",
+   "zh": "讓",
+   "kk": "[lɛts]",
+   "note": "let 的第三人稱單數"
+  },
+  "lights": {
+   "w": "light",
+   "pos": "n. 名詞",
+   "zh": "燈",
+   "kk": "[laɪts]",
+   "note": "light 的複數"
+  },
+  "lives": {
+   "w": "live",
+   "pos": "v. 動詞",
+   "zh": "住；生活",
+   "kk": "[lɪvz]",
+   "note": "live 的第三人稱單數"
+  },
+  "lovely": {
+   "w": "lovely",
+   "pos": "adj. 形容詞",
+   "zh": "美好的；可愛的",
+   "kk": "[ˋlʌvlɪ]",
+   "note": ""
+  },
+  "makeup": {
+   "w": "makeup",
+   "pos": "n. 名詞",
+   "zh": "化妝品",
+   "kk": "[ˋmek͵ʌp]",
+   "note": ""
+  },
+  "market": {
+   "w": "market",
+   "pos": "n. 名詞",
+   "zh": "市場",
+   "kk": "[ˋmɑrkɪt]",
+   "note": "night market＝夜市"
+  },
+  "matches": {
+   "w": "match",
+   "pos": "v. 動詞",
+   "zh": "和……相配",
+   "kk": "[ˋmætʃɪz]",
+   "note": "match 的第三人稱單數"
+  },
+  "microphone": {
+   "w": "microphone",
+   "pos": "n. 名詞",
+   "zh": "麥克風",
+   "kk": "[ˋmaɪkrə͵fon]",
+   "note": ""
+  },
+  "moon": {
+   "w": "moon",
+   "pos": "n. 名詞",
+   "zh": "月亮",
+   "kk": "[mun]",
+   "note": ""
+  },
+  "moves": {
+   "w": "move",
+   "pos": "v. 動詞",
+   "zh": "移動；擺動",
+   "kk": "[muvz]",
+   "note": "move 的第三人稱單數"
+  },
+  "naps": {
+   "w": "nap",
+   "pos": "v. 動詞",
+   "zh": "小睡；睡午覺",
+   "kk": "[næps]",
+   "note": "nap 的第三人稱單數"
+  },
+  "painting": {
+   "w": "painting",
+   "pos": "n. 名詞",
+   "zh": "畫；畫作",
+   "kk": "[ˋpentɪŋ]",
+   "note": ""
+  },
+  "peach": {
+   "w": "peach",
+   "pos": "n. 名詞",
+   "zh": "桃子",
+   "kk": "[pitʃ]",
+   "note": ""
+  },
+  "pear": {
+   "w": "pear",
+   "pos": "n. 名詞",
+   "zh": "梨子",
+   "kk": "[pɛr]",
+   "note": ""
+  },
+  "peas": {
+   "w": "pea",
+   "pos": "n. 名詞",
+   "zh": "豌豆",
+   "kk": "[piz]",
+   "note": "pea 的複數"
+  },
+  "pendant": {
+   "w": "pendant",
+   "pos": "adj. 形容詞",
+   "zh": "垂吊的",
+   "kk": "[ˋpɛndənt]",
+   "note": "pendant lamp＝吊燈"
+  },
+  "pillows": {
+   "w": "pillow",
+   "pos": "n. 名詞",
+   "zh": "枕頭",
+   "kk": "[ˋpɪloz]",
+   "note": "pillow 的複數"
+  },
+  "plant": {
+   "w": "plant",
+   "pos": "n. 名詞",
+   "zh": "植物",
+   "kk": "[plænt]",
+   "note": ""
+  },
+  "plays": {
+   "w": "play",
+   "pos": "v. 動詞",
+   "zh": "演奏；玩",
+   "kk": "[plez]",
+   "note": "play 的第三人稱單數"
+  },
+  "pointed": {
+   "w": "point",
+   "pos": "v. 動詞",
+   "zh": "指著",
+   "kk": "[ˋpɔɪntɪd]",
+   "note": "point 的過去式"
+  },
+  "pomelo": {
+   "w": "pomelo",
+   "pos": "n. 名詞",
+   "zh": "柚子",
+   "kk": "[ˋpɑməlo]",
+   "note": ""
+  },
+  "poster": {
+   "w": "poster",
+   "pos": "n. 名詞",
+   "zh": "海報",
+   "kk": "[ˋpostɚ]",
+   "note": ""
+  },
+  "potted": {
+   "w": "potted",
+   "pos": "adj. 形容詞",
+   "zh": "盆栽的",
+   "kk": "[ˋpɑtɪd]",
+   "note": ""
+  },
+  "rabbits": {
+   "w": "rabbit",
+   "pos": "n. 名詞",
+   "zh": "兔子",
+   "kk": "[ˋræbɪts]",
+   "note": "rabbit 的複數"
+  },
+  "rose": {
+   "w": "rose",
+   "pos": "n. 名詞",
+   "zh": "玫瑰",
+   "kk": "[roz]",
+   "note": ""
+  },
+  "rug": {
+   "w": "rug",
+   "pos": "n. 名詞",
+   "zh": "地毯",
+   "kk": "[rʌg]",
+   "note": ""
+  },
+  "sang": {
+   "w": "sing",
+   "pos": "v. 動詞",
+   "zh": "唱歌",
+   "kk": "[sæŋ]",
+   "note": "sing 的過去式"
+  },
+  "since": {
+   "w": "since",
+   "pos": "prep. 介系詞",
+   "zh": "自從",
+   "kk": "[sɪns]",
+   "note": ""
+  },
+  "sings": {
+   "w": "sing",
+   "pos": "v. 動詞",
+   "zh": "唱歌",
+   "kk": "[sɪŋz]",
+   "note": "sing 的第三人稱單數"
+  },
+  "skewers": {
+   "w": "skewer",
+   "pos": "n. 名詞",
+   "zh": "串（烤肉串、水果串）",
+   "kk": "[ˋskjuɚz]",
+   "note": "skewer 的複數"
+  },
+  "sleeps": {
+   "w": "sleep",
+   "pos": "v. 動詞",
+   "zh": "睡覺",
+   "kk": "[slips]",
+   "note": "sleep 的第三人稱單數"
+  },
+  "snowy": {
+   "w": "snowy",
+   "pos": "adj. 形容詞",
+   "zh": "下雪的；積雪的",
+   "kk": "[ˋsnoɪ]",
+   "note": ""
+  },
+  "sofa": {
+   "w": "sofa",
+   "pos": "n. 名詞",
+   "zh": "沙發",
+   "kk": "[ˋsofə]",
+   "note": ""
+  },
+  "softly": {
+   "w": "softly",
+   "pos": "adv. 副詞",
+   "zh": "輕柔地",
+   "kk": "[ˋsɔftlɪ]",
+   "note": ""
+  },
+  "song": {
+   "w": "song",
+   "pos": "n. 名詞",
+   "zh": "歌",
+   "kk": "[sɔŋ]",
+   "note": ""
+  },
+  "speak": {
+   "w": "speak",
+   "pos": "v. 動詞",
+   "zh": "說話",
+   "kk": "[spik]",
+   "note": ""
+  },
+  "spring": {
+   "w": "spring",
+   "pos": "n. 名詞",
+   "zh": "春天",
+   "kk": "[sprɪŋ]",
+   "note": ""
+  },
+  "sprinkles": {
+   "w": "sprinkle",
+   "pos": "n. 名詞",
+   "zh": "（點心上的）彩色糖粒",
+   "kk": "[ˋsprɪŋkḷz]",
+   "note": "sprinkle 的複數"
+  },
+  "spun": {
+   "w": "spin",
+   "pos": "v. 動詞",
+   "zh": "轉動",
+   "kk": "[spʌn]",
+   "note": "spin 的過去式"
+  },
+  "square": {
+   "w": "square",
+   "pos": "adj. 形容詞",
+   "zh": "方形的",
+   "kk": "[skwɛr]",
+   "note": ""
+  },
+  "stack": {
+   "w": "stack",
+   "pos": "n. 名詞",
+   "zh": "一疊；一堆",
+   "kk": "[stæk]",
+   "note": ""
+  },
+  "starry": {
+   "w": "starry",
+   "pos": "adj. 形容詞",
+   "zh": "滿是星星的",
+   "kk": "[ˋstɑrɪ]",
+   "note": ""
+  },
+  "strawberries": {
+   "w": "strawberry",
+   "pos": "n. 名詞",
+   "zh": "草莓",
+   "kk": "[ˋstrɔ͵bɛrɪz]",
+   "note": "strawberry 的複數"
+  },
+  "string": {
+   "w": "string",
+   "pos": "n. 名詞",
+   "zh": "細繩；一串",
+   "kk": "[strɪŋ]",
+   "note": "string lights＝燈串"
+  },
+  "striped": {
+   "w": "striped",
+   "pos": "adj. 形容詞",
+   "zh": "條紋的",
+   "kk": "[straɪpt]",
+   "note": ""
+  },
+  "surprise": {
+   "w": "surprise",
+   "pos": "n. 名詞",
+   "zh": "驚喜",
+   "kk": "[sɚˋpraɪz]",
+   "note": ""
+  },
+  "taller": {
+   "w": "tall",
+   "pos": "adj. 形容詞",
+   "zh": "高的",
+   "kk": "[ˋtɔlɚ]",
+   "note": "tall 的比較級"
+  },
+  "tatami": {
+   "w": "tatami",
+   "pos": "n. 名詞",
+   "zh": "榻榻米",
+   "kk": "[təˋtɑmɪ]",
+   "note": ""
+  },
+  "test": {
+   "w": "test",
+   "pos": "n. 名詞",
+   "zh": "考試；測驗",
+   "kk": "[tɛst]",
+   "note": ""
+  },
+  "tile": {
+   "w": "tile",
+   "pos": "n. 名詞",
+   "zh": "磁磚",
+   "kk": "[taɪl]",
+   "note": ""
+  },
+  "tomorrow": {
+   "w": "tomorrow",
+   "pos": "adv. 副詞",
+   "zh": "明天",
+   "kk": "[təˋmɑro]",
+   "note": ""
+  },
+  "valentine's": {
+   "w": "Valentine's Day",
+   "pos": "n. 名詞",
+   "zh": "情人節",
+   "kk": "[ˋvæləntaɪnz]",
+   "note": "Valentine's Day＝情人節"
+  },
+  "vase": {
+   "w": "vase",
+   "pos": "n. 名詞",
+   "zh": "花瓶",
+   "kk": "[ves]",
+   "note": ""
+  },
+  "walking": {
+   "w": "walk",
+   "pos": "v. 動詞",
+   "zh": "走路",
+   "kk": "[ˋwɔkɪŋ]",
+   "note": "walk 的 -ing 形"
+  },
+  "wallpaper": {
+   "w": "wallpaper",
+   "pos": "n. 名詞",
+   "zh": "壁紙",
+   "kk": "[ˋwɔl͵pepɚ]",
+   "note": ""
+  },
+  "watermelon": {
+   "w": "watermelon",
+   "pos": "n. 名詞",
+   "zh": "西瓜",
+   "kk": "[ˋwɔtɚ͵mɛlən]",
+   "note": ""
+  },
+  "wind": {
+   "w": "wind",
+   "pos": "n. 名詞",
+   "zh": "風",
+   "kk": "[wɪnd]",
+   "note": ""
+  },
+  "wreath": {
+   "w": "wreath",
+   "pos": "n. 名詞",
+   "zh": "花圈",
+   "kk": "[riθ]",
+   "note": ""
+  }
+ }
+}
