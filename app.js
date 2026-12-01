@@ -3,7 +3,7 @@
   'use strict';
   const KEY = 'lara-english-v1';
   // 網站版本：每次更新要同時改這裡和 version.json（數字一樣），手機才會自動換新版
-  const APP_VERSION = 55.1; // 測試版（第二批），上線時改主線下一版
+  const APP_VERSION = 55;
   const DAY = 86400000;
   const INTERVAL = [0, 1, 2, 4, 7, 15]; // 答對後隔幾天再出現（依熟練程度）
   const ROUND = 10;
@@ -123,10 +123,8 @@
     { no: 1, zh: '餐廳美食', talk: '在餐廳說說看' },
     { no: 2, zh: '速食簡餐', talk: '點餐時說說看' },
     { no: 5, zh: '觀光旅遊', talk: '旅行時說說看' },
-    { no: 6, zh: '商店購物', talk: '購物時說說看' },
-    { no: 100, zh: '我的房間', talk: '', label: '房間單字' } // 家具和 MOJO 公仔的英文（2026-12 加，資料在 data/room-words.json）
+    { no: 6, zh: '商店購物', talk: '購物時說說看' }
   ];
-  function chTitle(no) { const c = chInfo(no); return c.label || `第 ${no} 章`; }
   function chOf(u) { return u.ch || 1; }
   function chUnits(no) { return UNITS.filter(u => chOf(u) === no); }
   function chInfo(no) { return CHAPTERS.find(c => c.no === no) || CHAPTERS[0]; }
@@ -477,7 +475,7 @@
       <div class="card prog">
         <div class="ring">${ringSvg(k, n)}<div class="c"><b>${k}<small>/${n}</small></b><span>這個單元</span></div></div>
         <div style="flex-grow:1;display:flex;flex-direction:column;gap:8px">
-          <b style="font-size:15px;font-weight:900">${chTitle(curCh())}進度</b>
+          <b style="font-size:15px;font-weight:900">第 ${curCh()} 章進度</b>
           <div class="bar" style="height:10px"><div style="width:${Math.round(doneN / allN * 100)}%"></div></div>
           <span style="font-size:12px;font-weight:800;color:var(--primary-ink)">學完 ${doneN} / ${allN} 個單元${doneN < allN ? '，慢慢來就好' : '，太厲害了'}</span>
         </div>
@@ -533,8 +531,8 @@
     const cur = currentUnit(), ch = curCh(), L = chUnits(ch);
     const nW = L.reduce((a, u) => a + u.words.length, 0);
     render(`
-      <div class="ch-tabs">${CHAPTERS.filter(c => chUnits(c.no).length).map(c => `<button class="ch-tab ${c.no === ch ? 'on' : ''}" data-ch="${c.no}"><b>${chTitle(c.no)}</b><span>${esc(c.zh)}</span></button>`).join('')}</div>
-      <div><h1 style="font-size:24px;font-weight:900">${ch === 100 ? '' : `第 ${ch} 章 `}${esc(chInfo(ch).zh)}</h1><p class="muted" style="font-size:13px;margin-top:2px">${ch === 100 ? '房間裡的家具和 MOJO 公仔' : '照書本順序'}・${L.length} 個單元・${nW} 個字・照自己的步調學</p></div>
+      <div class="ch-tabs">${CHAPTERS.filter(c => chUnits(c.no).length).map(c => `<button class="ch-tab ${c.no === ch ? 'on' : ''}" data-ch="${c.no}"><b>第 ${c.no} 章</b><span>${esc(c.zh)}</span></button>`).join('')}</div>
+      <div><h1 style="font-size:24px;font-weight:900">第 ${ch} 章 ${esc(chInfo(ch).zh)}</h1><p class="muted" style="font-size:13px;margin-top:2px">照書本順序・${L.length} 個單元・${nW} 個字・照自己的步調學</p></div>
       <div class="list">
         ${L.map(u => {
           const k = knownCount(u), n = u.words.length, done = k === n, now = u === cur;
@@ -1294,7 +1292,7 @@
         ${redeemedHtml()}`;
     } else if (collectTab === 'words') {
       body = `<div class="collect-head"><b>已收集 ${k} / ${Object.keys(WORDS).length}</b><span>學會的字會亮起來，點一下可以聽發音</span></div>
-        ${UNITS.map((u, i) => { const n = knownCount(u); return `${i === 0 || chOf(UNITS[i - 1]) !== chOf(u) ? `<div class="collect-ch">${chOf(u) === 100 ? '' : `第 ${chOf(u)} 章 `}${esc(chInfo(chOf(u)).zh)}</div>` : ''}
+        ${UNITS.map((u, i) => { const n = knownCount(u); return `${i === 0 || chOf(UNITS[i - 1]) !== chOf(u) ? `<div class="collect-ch">第 ${chOf(u)} 章 ${esc(chInfo(chOf(u)).zh)}</div>` : ''}
           <div class="card"><div class="collect-unit"><b>${esc(unitLabel(u))} ${esc(u.zh)}</b><span>${n} / ${u.words.length}</span></div>
           <div class="dex">${u.words.map(w => { const on = S.words[w.f] && S.words[w.f].known; return on
             ? `<button class="dex-card on" data-say="${esc(w.f)}"><img src="${img(w.f)}" alt="" loading="lazy"><span>${esc(w.en)}</span><small>${esc(w.zh)}</small></button>`
@@ -1685,15 +1683,6 @@
     try {
       const s = await fetch('data/sentences.json?v=' + APP_VERSION).then(r => r.ok ? r.json() : null);
       if (s) { SENT = s.sentences || {}; DIALOGUES = s.dialogues || []; }
-    } catch (e) {}
-    // 房間單字（家具、MOJO 公仔）：資料獨立一個檔，打開時併進單元、例句、KK、字典
-    try {
-      const rw = await fetch('data/room-words.json?v=' + APP_VERSION).then(r => r.ok ? r.json() : null);
-      if (rw) {
-        rw.units.forEach(u => { UNITS.push(u); u.words.forEach(w => { WORDS[w.f] = w; }); });
-        Object.assign(SENT, rw.sentences); Object.assign(KK, rw.kk);
-        Object.keys(rw.dict).forEach(k => { if (!DICT[k]) DICT[k] = rw.dict[k]; });
-      }
     } catch (e) {}
     window.LaraApp = { get S() { return S; }, get WORDS() { return WORDS; }, APP_VERSION, save, render, toast, snd, say, esc, myGoal, chUnits, addCat: (el, o) => addCat(el, o), hearts };
     try { if (window.LaraRoom) await LaraRoom.load(); } catch (e) {}
