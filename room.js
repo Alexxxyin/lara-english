@@ -191,12 +191,52 @@
   // ---------- 頁面 ----------
   let tab = 'room', editing = false, cat = 'wall', shopCat = null;
   // 在同一頁裡換東西時，畫面停在原本的位置，不跳回最上面（Alex 2026-12-01）
+  // 佈置時只換房間圖和「我的家具」清單，不整頁重畫（iPhone 整頁重畫會跳到最上面）
   function refresh() {
     const v = document.getElementById('view'), y = window.scrollY;
+    const room = v.querySelector('#mrRoom'), inv = v.querySelector('.mr-inv');
+    if (tab === 'room' && editing && room && inv) {
+      v.style.minHeight = Math.max(v.offsetHeight, parseFloat(v.style.minHeight) || 0) + 'px'; // 撐住高度，換成東西少的分類時頁面不會變短往上跳
+      room.innerHTML = layers(true);
+      const tmp = document.createElement('div'); tmp.innerHTML = inventoryHtml();
+      inv.replaceWith(tmp.firstElementChild);
+      bind();
+      if (window.scrollY !== y) window.scrollTo(0, y);
+      return;
+    }
     const h = Math.max(v.offsetHeight, parseFloat(v.style.minHeight) || 0);
     page(tab);
     v.style.minHeight = h + 'px'; // 內容變短時先撐住高度，畫面才不會被往上拉
     window.scrollTo(0, y);
+  }
+  function bind() {
+    const v = document.getElementById('view'), S = A().S, r = R();
+    v.querySelectorAll('[data-mtab]').forEach(b => b.onclick = () => { location.hash = b.dataset.mtab === 'room' ? '#room' : '#room/' + b.dataset.mtab; });
+    v.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { location.hash = b.dataset.go; });
+    v.querySelectorAll('#mrRoom .tap[data-it]').forEach(b => b.onclick = () => {
+      if (!editing) return wordCard(b.dataset.it);
+      const it = item(b.dataset.it); cat = it.slot === 'wall' && false ? 'wall' : it.slot; refresh();
+      setTimeout(() => { const p = document.querySelector('.mr-inv'); if (p) p.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }, 50);
+    });
+    v.querySelectorAll('[data-cat]').forEach(b => b.onclick = () => { cat = b.dataset.cat; refresh(); });
+    v.querySelectorAll('[data-use]').forEach(b => b.onclick = () => {
+      const id = b.dataset.use; // 點正在用的那件＝收起來
+      if (r.eq[cat] === id) delete r.eq[cat]; else { r.eq[cat] = id; A().say(item(id).en, false, true); }
+      A().save(); refresh();
+    });
+    v.querySelectorAll('[data-shop]').forEach(b => b.onclick = () => { shopCat = b.dataset.shop; location.hash = '#room/shop'; });
+    v.querySelectorAll('[data-scat]').forEach(b => b.onclick = () => { shopCat = shopCat === b.dataset.scat ? null : b.dataset.scat; refresh(); });
+    const e = v.querySelector('#mrEdit'); if (e) e.onclick = () => { editing = !editing; refresh(); };
+    const u = v.querySelector('#mrUse'); if (u) u.onclick = () => { S.room = 'my'; A().save(); A().toast('結算畫面會用妳的房間'); refresh(); };
+    const c = v.querySelector('#mrCat'); if (c) A().addCat(c);
+    v.querySelectorAll('[data-buy]').forEach(b => b.onclick = () => {
+      const it = item(b.dataset.buy);
+      if (R().own.includes(it.id)) { R().eq[it.slot] = it.id; A().save(); A().toast('換上了'); return refresh(); }
+      if (it.need) return A().toast(needText(it.need));
+      buy(it);
+    });
+    v.querySelectorAll('[data-fig]').forEach(b => b.onclick = () => { const f = item(b.dataset.fig); if (r.figs.includes(f.id)) wordCard(f.id); else A().toast(f.need ? needText(f.need) : '抽盲盒才會拿到喔'); });
+    const d = v.querySelector('#mrDraw'); if (d) d.onclick = draw;
   }
   function page(t) {
     if (!D) return load().then(() => page(t));
@@ -241,33 +281,7 @@
       <div class="hello"><h1 style="font-size:24px;font-weight:900">房間</h1><span class="pill purple fish-pill" data-fish><img src="img/fish/fish.webp" alt="">小魚乾 <span data-count="${S.fish}">${S.fish}</span></span></div>
       <div class="mr-tabs">${tabs.map(([id, n]) => `<button data-mtab="${id}" class="${tab === id ? 'on' : ''}"><img src="${uiImg('tab-' + id)}" alt=""><span>${n}</span></button>`).join('')}</div>
       ${body}`, 'collect');
-    const v = document.getElementById('view');
-    v.querySelectorAll('[data-mtab]').forEach(b => b.onclick = () => { location.hash = b.dataset.mtab === 'room' ? '#room' : '#room/' + b.dataset.mtab; });
-    v.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { location.hash = b.dataset.go; });
-    v.querySelectorAll('#mrRoom .tap[data-it]').forEach(b => b.onclick = () => {
-      if (!editing) return wordCard(b.dataset.it);
-      const it = item(b.dataset.it); cat = it.slot === 'wall' && false ? 'wall' : it.slot; refresh();
-      setTimeout(() => { const p = document.querySelector('.mr-inv'); if (p) p.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }, 50);
-    });
-    v.querySelectorAll('[data-cat]').forEach(b => b.onclick = () => { cat = b.dataset.cat; refresh(); });
-    v.querySelectorAll('[data-use]').forEach(b => b.onclick = () => {
-      const id = b.dataset.use; // 點正在用的那件＝收起來
-      if (r.eq[cat] === id) delete r.eq[cat]; else { r.eq[cat] = id; A().say(item(id).en, false, true); }
-      A().save(); refresh();
-    });
-    v.querySelectorAll('[data-shop]').forEach(b => b.onclick = () => { shopCat = b.dataset.shop; location.hash = '#room/shop'; });
-    v.querySelectorAll('[data-scat]').forEach(b => b.onclick = () => { shopCat = shopCat === b.dataset.scat ? null : b.dataset.scat; refresh(); });
-    const e = v.querySelector('#mrEdit'); if (e) e.onclick = () => { editing = !editing; refresh(); };
-    const u = v.querySelector('#mrUse'); if (u) u.onclick = () => { S.room = 'my'; A().save(); A().toast('結算畫面會用妳的房間'); refresh(); };
-    const c = v.querySelector('#mrCat'); if (c) A().addCat(c);
-    v.querySelectorAll('[data-buy]').forEach(b => b.onclick = () => {
-      const it = item(b.dataset.buy);
-      if (R().own.includes(it.id)) { R().eq[it.slot] = it.id; A().save(); A().toast('換上了'); return refresh(); }
-      if (it.need) return A().toast(needText(it.need));
-      buy(it);
-    });
-    v.querySelectorAll('[data-fig]').forEach(b => b.onclick = () => { const f = item(b.dataset.fig); if (r.figs.includes(f.id)) wordCard(f.id); else A().toast(f.need ? needText(f.need) : '抽盲盒才會拿到喔'); });
-    const d = v.querySelector('#mrDraw'); if (d) d.onclick = draw;
+    bind();
     if (got.length) setTimeout(() => A().toast('學習解鎖：' + got.map(x => x.zh).join('、')), 400);
   }
   function shopCard(i) {
