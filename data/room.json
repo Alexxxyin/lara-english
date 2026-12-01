@@ -19,17 +19,17 @@
 {
 "no": 4,
 "name": "動物與樂團",
-"ready": false
+"ready": true
 },
 {
 "no": 5,
 "name": "蔔蔔變裝",
-"ready": false
+"ready": true
 },
 {
 "no": 6,
 "name": "慶生蛋糕",
-"ready": false
+"ready": true
 }
 ],
 "items": [
