@@ -29,7 +29,7 @@
     'round-table': { h: 108 }, painting: { h: 80 }, poster: { h: 100 }, wreath: { h: 96 }, 'wall-clock': { h: 84 }, 'striped-rug': { h: 64 }, 'cardboard-box': { h: 74 }, 'cat-house': { h: 108 }, 'cat-cushion': { h: 64 }, cactus: { h: 84 }, dresser: { h: 230 } };
   const DRAW = ['rug', 'curtain', 'lamp', 'walldeco', 'figshelf', 'cabinet', 'plant', 'table', 'deco', 'bed', 'catbed']; // 由後往前畫
   // 「我的家具」的分類（slot＝放在哪個位置）
-  const CATS = [['wall', '壁紙'], ['floor', '地板'], ['window', '窗戶'], ['view', '窗外'], ['curtain', '窗簾'], ['lamp', '燈'], ['bed', '床'], ['cabinet', '櫃子'], ['table', '桌子'], ['deco', '桌上擺設'], ['walldeco', '牆上裝飾'], ['figshelf', '公仔層架'], ['rug', '地毯'], ['plant', '盆栽'], ['catbed', '貓窩']];
+  const CATS = [['wall', '壁紙'], ['floor', '地板'], ['window', '窗戶'], ['view', '窗外'], ['curtain', '窗簾'], ['lamp', '燈'], ['bed', '床'], ['cabinet', '櫃子'], ['table', '桌子'], ['deco', '桌上擺設'], ['walldeco', '牆上裝飾'], ['figshelf', '展示櫃'], ['rug', '地毯'], ['plant', '盆栽'], ['catbed', '貓窩']];
   const CAT_NAME = Object.fromEntries(CATS);
   const DEFAULT = { wall: 'plain-wallpaper', floor: 'wooden-floor', window: 'square-window', view: 'garden-view', curtain: 'white-curtain', lamp: 'pendant-lamp', bed: 'single-bed', cabinet: 'wardrobe', table: 'bedside-table', catbed: 'cardboard-box' };
 
@@ -72,30 +72,16 @@
     return st.join(';');
   }
   // 房間的圖層（房間頁、結算畫面、收藏頁共用）。tap：每件東西都能點
-  // 公仔層架（床上方的牆）：比較用的三種大小，?shelf=a|b|c（測試）。base＝木板上緣、n＝這一層放幾隻、fh＝公仔最高多高
-  const SHELF_OPT = {
-    a: { x0: 12, x1: 282, fh: 140, rows: [{ base: 212, n: 2 }] },
-    b: { x0: 12, x1: 282, fh: 112, rows: [{ base: 212, n: 3 }] },
-    c: { x0: 12, x1: 282, fh: 96, rows: [{ base: 108, n: 2 }, { base: 214, n: 2 }] }
-  };
-  function shelfCfg() { const m = /[?&]shelf=([abc])/.exec(location.search); return SHELF_OPT[m ? m[1] : 'a']; }
+  // 公仔展示櫃（床上方的牆，Alex 2026-12-01 選「一個大長方形壓克力罩」）：Lara 自己挑 3 隻放進去。
+  // 罩子圖的玻璃是半透明的，公仔畫在罩子後面，看起來像被罩住。GLASS＝玻璃在圖上的範圍（比例）
+  const SHOW_N = 3;
+  const CASE = { x0: 12, x1: 282, bottom: 230, ratio: 198 / 390 };
+  const GLASS = { x0: 0.0564, x1: 0.9436, y0: 0.1162, y1: 0.7374 };
+  function showList() { const r = R(); return (r.show || []).filter(f => r.figs.includes(f) && READY.has(f)).slice(0, SHOW_N); }
   function shelfHtml(id, t) {
-    const cm = /[?&]case=([ab])/.exec(location.search); // 測試：展示櫃造型比較（合成好的圖）
-    if (cm) return `<img class="mr-shelf-img${t}" data-it="${id}" src="img/myroom/test-case-${cm[1]}.webp" alt="" style="left:${pct(12, 900)};width:${pct(270, 900)};bottom:${pct(600 - 230, 600)}">`;
-    const r = R(), c = shelfCfg(), max = c.rows.reduce((a, x) => a + x.n, 0);
-    const show = (r.show && r.show.length ? r.show : r.figs).filter(f => r.figs.includes(f) && READY.has(f)).slice(0, max);
-    const h = [`<div class="mr-shelf${t}" data-it="${id}" style="left:${pct(c.x0, 900)};width:${pct(c.x1 - c.x0, 900)};top:0;height:100%">`];
-    let k = 0;
-    c.rows.forEach(row => {
-      const sw = (c.x1 - c.x0) / row.n;
-      h.push(`<i class="bd" style="top:${pct(row.base, 600)};height:${pct(14, 600)}"></i>`);
-      for (let i = 0; i < row.n; i++) {
-        const f = show[k++];
-        if (f) h.push(`<img class="mr-sfig${t}" data-it="${f}" src="${IMG(f)}" alt="" style="left:${pct(sw * (i + 0.5), c.x1 - c.x0)};bottom:${pct(600 - row.base - 2, 600)};max-height:${pct(c.fh, 600)};max-width:${pct(sw - 12, c.x1 - c.x0)}">`);
-      }
-    });
-    h.push('</div>');
-    return h.join('');
+    const w = CASE.x1 - CASE.x0, h = w * CASE.ratio, sw = (GLASS.x1 - GLASS.x0) / SHOW_N;
+    const figs = showList().map((f, i) => `<img class="mr-sfig${t}" data-it="${f}" src="${IMG(f)}" alt="" style="left:${(GLASS.x0 + sw * (i + 0.5)) * 100}%;bottom:${(1 - GLASS.y1) * 100 + 0.5}%;max-width:${sw * 88}%;max-height:${(GLASS.y1 - GLASS.y0) * 90}%">`).join('');
+    return `<div class="mr-shelf${t}" data-it="${id}" style="left:${pct(CASE.x0, 900)};width:${pct(w, 900)};top:${pct(CASE.bottom - h, 600)};height:${pct(h, 600)}">${figs}<img class="mr-case" src="${IMG(id)}" alt=""></div>`;
   }
   function layers(tap) {
     const r = R(), eq = r.eq, h = [];
@@ -149,6 +135,14 @@
   function catsHtml(attr, cur, forShop) {
     return `<div class="mr-catgrid">${CATS.map(([k, n]) => `<button ${attr}="${k}" class="${cur === k ? 'on' : ''}">${catThumb(k, forShop)}<span>${n}</span></button>`).join('')}</div>`;
   }
+  // 展示櫃裡要放哪 3 隻：從已經有的公仔裡挑，點一下放進去、再點一下拿出來
+  function showPicker() {
+    const r = R(), on = showList(), mine = D.figures.filter(f => r.figs.includes(f.id) && READY.has(f.id));
+    return `<div class="collect-unit" style="margin-top:6px"><b>放進展示櫃的公仔</b><span>${on.length} / ${SHOW_N}</span></div>
+      ${mine.length ? `<p class="muted" style="font-size:12px;margin:0">點一下放進去，再點一次拿出來，最多 ${SHOW_N} 隻</p>
+      <div class="mr-figgrid">${mine.map(f => `<button class="mr-fc pick${on.includes(f.id) ? ' sel' : ''}" data-show="${f.id}"><img src="${IMG(f.id)}" alt=""><b>${esc(f.zh)}</b>${on.includes(f.id) ? '<small>展示中</small>' : ''}</button>`).join('')}</div>`
+      : '<p class="muted" style="font-size:13px;text-align:center">還沒有公仔，去「盲盒」抽一個吧</p>'}`;
+  }
   function inventoryHtml() {
     const r = R(), L = D.items.filter(i => i.slot === cat), mine = L.filter(i => r.own.includes(i.id)), more = L.length - mine.length;
     return `<div class="mr-inv card">
@@ -158,6 +152,7 @@
         ${mine.map(i => `<button class="mr-opt${r.eq[cat] === i.id ? ' on' : ''}" data-use="${i.id}"><img src="${IMG(i.id)}" alt=""><b>${esc(i.en)}</b><small>${r.eq[cat] === i.id ? '使用中' : esc(i.zh)}</small></button>`).join('')}
       </div>
       ${mine.length ? '' : '<p class="muted" style="font-size:13px;text-align:center">這一類還沒有東西</p>'}
+      ${cat === 'figshelf' ? showPicker() : ''}
       ${more ? `<button class="btn ghost" data-shop="${cat}" style="width:100%">商店還有 ${more} 件${esc(CAT_NAME[cat])}</button>` : ''}
     </div>`;
   }
@@ -198,7 +193,9 @@
     if (S.fish < D.price) return A().toast(`小魚乾不夠，還差 ${D.price - S.fish} 隻`);
     const left = seriesOf(s.no).filter(f => !r.figs.includes(f.id));
     const f = left[Math.floor(Math.random() * left.length)];
-    S.fish -= D.price; r.figs.push(f.id); A().save();
+    S.fish -= D.price; r.figs.push(f.id);
+    if (showList().length < SHOW_N) r.show = showList().concat(f.id); // 展示櫃還有空位就直接放進去
+    A().save();
     const L = seriesOf(s.no), n = L.filter(x => r.figs.includes(x.id)).length, again = currentSeries() && S.fish >= D.price;
     const m = document.createElement('div'); m.className = 'mr-open';
     m.innerHTML = `<div class="mr-stage">
@@ -240,8 +237,10 @@
     const v = document.getElementById('view'), S = A().S, r = R();
     v.querySelectorAll('[data-mtab]').forEach(b => b.onclick = () => { location.hash = b.dataset.mtab === 'room' ? '#room' : '#room/' + b.dataset.mtab; });
     v.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { location.hash = b.dataset.go; });
-    v.querySelectorAll('#mrRoom .tap[data-it]').forEach(b => b.onclick = () => {
+    v.querySelectorAll('#mrRoom .tap[data-it]').forEach(b => b.onclick = e => {
+      e.stopPropagation();
       if (!editing) return wordCard(b.dataset.it);
+      if (b.classList.contains('mr-sfig')) { cat = 'figshelf'; refresh(); return; }
       const it = item(b.dataset.it); cat = it.slot === 'wall' && false ? 'wall' : it.slot; refresh();
       setTimeout(() => { const p = document.querySelector('.mr-inv'); if (p) p.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }, 50);
     });
@@ -249,6 +248,13 @@
     v.querySelectorAll('[data-use]').forEach(b => b.onclick = () => {
       const id = b.dataset.use; // 點正在用的那件＝收起來
       if (r.eq[cat] === id) delete r.eq[cat]; else { r.eq[cat] = id; A().say(item(id).en, false, true); }
+      A().save(); refresh();
+    });
+    v.querySelectorAll('[data-show]').forEach(b => b.onclick = () => {
+      const id = b.dataset.show; r.show = showList();
+      if (r.show.includes(id)) r.show = r.show.filter(x => x !== id);
+      else if (r.show.length >= SHOW_N) return A().toast(`最多放 ${SHOW_N} 隻，先點一隻拿出來`);
+      else { r.show.push(id); A().say(item(id).en, false, true); }
       A().save(); refresh();
     });
     v.querySelectorAll('[data-shop]').forEach(b => b.onclick = () => { shopCat = b.dataset.shop; location.hash = '#room/shop'; });
