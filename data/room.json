@@ -1,0 +1,906 @@
+{
+"price": 300,
+"series": [
+{
+"no": 1,
+"name": "蔬果家族 A",
+"ready": true
+},
+{
+"no": 2,
+"name": "蔬果家族 B",
+"ready": true
+},
+{
+"no": 3,
+"name": "美食好朋友",
+"ready": true
+},
+{
+"no": 4,
+"name": "動物與樂團",
+"ready": false
+},
+{
+"no": 5,
+"name": "蔔蔔變裝",
+"ready": false
+},
+{
+"no": 6,
+"name": "慶生蛋糕",
+"ready": false
+}
+],
+"items": [
+{
+"id": "plain-wallpaper",
+"slot": "wall",
+"en": "plain wallpaper",
+"zh": "素色壁紙",
+"pos": "n. 名詞",
+"kk": "[plen] [ˋwɔlˌpepɚ]",
+"free": true
+},
+{
+"id": "floral-wallpaper",
+"slot": "wall",
+"en": "floral wallpaper",
+"zh": "碎花壁紙",
+"pos": "n. 名詞",
+"kk": "[ˋflorəl] [ˋwɔlˌpepɚ]",
+"price": 180
+},
+{
+"id": "striped-wallpaper",
+"slot": "wall",
+"en": "striped wallpaper",
+"zh": "條紋壁紙",
+"pos": "n. 名詞",
+"kk": "[straɪpt] [ˋwɔlˌpepɚ]",
+"price": 180
+},
+{
+"id": "brick-wall",
+"slot": "wall",
+"en": "brick wall",
+"zh": "磚牆",
+"pos": "n. 名詞",
+"kk": "[brɪk] [wɔl]",
+"price": 220
+},
+{
+"id": "starry-wallpaper",
+"slot": "wall",
+"en": "starry wallpaper",
+"zh": "星空壁紙",
+"pos": "n. 名詞",
+"kk": "[ˋstɑrɪ] [ˋwɔlˌpepɚ]",
+"need": {
+"box4": 200
+}
+},
+{
+"id": "wooden-floor",
+"slot": "floor",
+"en": "wooden floor",
+"zh": "木地板",
+"pos": "n. 名詞",
+"kk": "[ˋwʊdṇ] [flor]",
+"free": true
+},
+{
+"id": "tile-floor",
+"slot": "floor",
+"en": "tile floor",
+"zh": "磁磚地板",
+"pos": "n. 名詞",
+"kk": "[taɪl] [flor]",
+"price": 180
+},
+{
+"id": "checkered-floor",
+"slot": "floor",
+"en": "checkered floor",
+"zh": "格子地板",
+"pos": "n. 名詞",
+"kk": "[ˋtʃɛkɚd] [flor]",
+"price": 180
+},
+{
+"id": "tatami",
+"slot": "floor",
+"en": "tatami",
+"zh": "榻榻米",
+"pos": "n. 名詞",
+"kk": "[təˋtɑmɪ]",
+"price": 220
+},
+{
+"id": "square-window",
+"slot": "window",
+"en": "square window",
+"zh": "方窗",
+"pos": "n. 名詞",
+"kk": "[skwɛr] [ˋwɪndo]",
+"free": true
+},
+{
+"id": "arched-window",
+"slot": "window",
+"en": "arched window",
+"zh": "拱形窗",
+"pos": "n. 名詞",
+"kk": "[ɑrtʃt] [ˋwɪndo]",
+"price": 220
+},
+{
+"id": "round-window",
+"slot": "window",
+"en": "round window",
+"zh": "圓窗",
+"pos": "n. 名詞",
+"kk": "[raʊnd] [ˋwɪndo]",
+"price": 220
+},
+{
+"id": "garden-view",
+"slot": "view",
+"en": "garden view",
+"zh": "花園景色",
+"pos": "n. 名詞",
+"kk": "[ˋgɑrdṇ] [vju]",
+"free": true
+},
+{
+"id": "sea-view",
+"slot": "view",
+"en": "sea view",
+"zh": "海景",
+"pos": "n. 名詞",
+"kk": "[si] [vju]",
+"price": 180
+},
+{
+"id": "cherry-blossoms",
+"slot": "view",
+"en": "cherry blossoms",
+"zh": "櫻花",
+"pos": "n. 名詞",
+"kk": "[ˋtʃɛrɪ] [ˋblɑsəmz]",
+"price": 180
+},
+{
+"id": "snowy-view",
+"slot": "view",
+"en": "snowy view",
+"zh": "雪景",
+"pos": "n. 名詞",
+"kk": "[ˋsnoɪ] [vju]",
+"need": {
+"box4": 400
+}
+},
+{
+"id": "white-curtain",
+"slot": "curtain",
+"en": "white curtain",
+"zh": "白色窗簾",
+"pos": "n. 名詞",
+"kk": "[hwaɪt] [ˋkɝtṇ]",
+"free": true
+},
+{
+"id": "lace-curtain",
+"slot": "curtain",
+"en": "lace curtain",
+"zh": "蕾絲窗簾",
+"pos": "n. 名詞",
+"kk": "[les] [ˋkɝtṇ]",
+"price": 120
+},
+{
+"id": "floral-curtain",
+"slot": "curtain",
+"en": "floral curtain",
+"zh": "碎花窗簾",
+"pos": "n. 名詞",
+"kk": "[ˋflorəl] [ˋkɝtṇ]",
+"price": 120
+},
+{
+"id": "blinds",
+"slot": "curtain",
+"en": "blinds",
+"zh": "百葉窗",
+"pos": "n. 名詞",
+"kk": "[blaɪndz]",
+"price": 120
+},
+{
+"id": "pendant-lamp",
+"slot": "lamp",
+"en": "pendant lamp",
+"zh": "吊燈",
+"pos": "n. 名詞",
+"kk": "[ˋpɛndənt] [læmp]",
+"free": true
+},
+{
+"id": "string-lights",
+"slot": "lamp",
+"en": "string lights",
+"zh": "燈串",
+"pos": "n. 名詞",
+"kk": "[strɪŋ] [laɪts]",
+"price": 150
+},
+{
+"id": "chandelier",
+"slot": "lamp",
+"en": "chandelier",
+"zh": "水晶吊燈",
+"pos": "n. 名詞",
+"kk": "[ˌʃændl̩ˋɪr]",
+"price": 250
+},
+{
+"id": "single-bed",
+"slot": "bed",
+"en": "single bed",
+"zh": "單人床",
+"pos": "n. 名詞",
+"kk": "[ˋsɪŋgḷ] [bɛd]",
+"free": true
+},
+{
+"id": "futon",
+"slot": "bed",
+"en": "futon",
+"zh": "日式床墊",
+"pos": "n. 名詞",
+"kk": "[ˋfutɑn]",
+"price": 250
+},
+{
+"id": "bunk-bed",
+"slot": "bed",
+"en": "bunk bed",
+"zh": "上下舖",
+"pos": "n. 名詞",
+"kk": "[bʌŋk] [bɛd]",
+"price": 280
+},
+{
+"id": "canopy-bed",
+"slot": "bed",
+"en": "canopy bed",
+"zh": "公主床",
+"pos": "n. 名詞",
+"kk": "[ˋkænəpɪ] [bɛd]",
+"price": 320
+},
+{
+"id": "cloud-bed",
+"slot": "bed",
+"en": "cloud bed",
+"zh": "雲朵床",
+"pos": "n. 名詞",
+"kk": "[klaʊd] [bɛd]",
+"need": {
+"box4": 600
+}
+},
+{
+"id": "wardrobe",
+"slot": "cabinet",
+"en": "wardrobe",
+"zh": "衣櫃",
+"pos": "n. 名詞",
+"kk": "[ˋwɔrˌdrob]",
+"free": true
+},
+{
+"id": "bookshelf",
+"slot": "cabinet",
+"en": "bookshelf",
+"zh": "書櫃",
+"pos": "n. 名詞",
+"kk": "[ˋbʊkˌʃɛlf]",
+"price": 250
+},
+{
+"id": "dresser",
+"slot": "cabinet",
+"en": "dresser",
+"zh": "梳妝台",
+"pos": "n. 名詞",
+"kk": "[ˋdrɛsɚ]",
+"price": 280
+},
+{
+"id": "bedside-table",
+"slot": "table",
+"en": "bedside table",
+"zh": "床頭櫃",
+"pos": "n. 名詞",
+"kk": "[ˋbɛdˌsaɪd] [ˋtebḷ]",
+"free": true
+},
+{
+"id": "round-table",
+"slot": "table",
+"en": "round table",
+"zh": "小圓桌",
+"pos": "n. 名詞",
+"kk": "[raʊnd] [ˋtebḷ]",
+"price": 220
+},
+{
+"id": "mug",
+"slot": "deco",
+"en": "mug",
+"zh": "馬克杯",
+"pos": "n. 名詞",
+"kk": "[mʌg]",
+"price": 80
+},
+{
+"id": "vase",
+"slot": "deco",
+"en": "vase",
+"zh": "花瓶",
+"pos": "n. 名詞",
+"kk": "[ves]",
+"price": 100
+},
+{
+"id": "candle",
+"slot": "deco",
+"en": "candle",
+"zh": "蠟燭",
+"pos": "n. 名詞",
+"kk": "[ˋkændḷ]",
+"price": 100
+},
+{
+"id": "stack-of-books",
+"slot": "deco",
+"en": "stack of books",
+"zh": "一疊書",
+"pos": "n. 名詞",
+"kk": "[stæk] [əv] [bʊks]",
+"price": 100
+},
+{
+"id": "alarm-clock",
+"slot": "deco",
+"en": "alarm clock",
+"zh": "鬧鐘",
+"pos": "n. 名詞",
+"kk": "[əˋlɑrm] [klɑk]",
+"price": 120
+},
+{
+"id": "teddy-bear",
+"slot": "deco",
+"en": "teddy bear",
+"zh": "泰迪熊",
+"pos": "n. 名詞",
+"kk": "[ˋtɛdɪ] [bɛr]",
+"price": 150
+},
+{
+"id": "globe",
+"slot": "deco",
+"en": "globe",
+"zh": "地球儀",
+"pos": "n. 名詞",
+"kk": "[glob]",
+"need": {
+"ch": 3
+}
+},
+{
+"id": "cake-stand",
+"slot": "deco",
+"en": "cake stand",
+"zh": "蛋糕架",
+"pos": "n. 名詞",
+"kk": "[kek] [stænd]",
+"need": {
+"ch": 4
+}
+},
+{
+"id": "poster",
+"slot": "walldeco",
+"en": "poster",
+"zh": "海報",
+"pos": "n. 名詞",
+"kk": "[ˋpostɚ]",
+"price": 120
+},
+{
+"id": "wall-clock",
+"slot": "walldeco",
+"en": "wall clock",
+"zh": "掛鐘",
+"pos": "n. 名詞",
+"kk": "[wɔl] [klɑk]",
+"price": 150
+},
+{
+"id": "wreath",
+"slot": "walldeco",
+"en": "wreath",
+"zh": "花圈",
+"pos": "n. 名詞",
+"kk": "[riθ]",
+"price": 150
+},
+{
+"id": "painting",
+"slot": "walldeco",
+"en": "painting",
+"zh": "掛畫",
+"pos": "n. 名詞",
+"kk": "[ˋpentɪŋ]",
+"price": 180
+},
+{
+"id": "round-rug",
+"slot": "rug",
+"en": "round rug",
+"zh": "圓地毯",
+"pos": "n. 名詞",
+"kk": "[raʊnd] [rʌg]",
+"price": 150
+},
+{
+"id": "striped-rug",
+"slot": "rug",
+"en": "striped rug",
+"zh": "條紋地毯",
+"pos": "n. 名詞",
+"kk": "[straɪpt] [rʌg]",
+"price": 150
+},
+{
+"id": "fluffy-rug",
+"slot": "rug",
+"en": "fluffy rug",
+"zh": "毛毛地毯",
+"pos": "n. 名詞",
+"kk": "[ˋflʌfɪ] [rʌg]",
+"price": 200
+},
+{
+"id": "potted-plant",
+"slot": "plant",
+"en": "potted plant",
+"zh": "盆栽",
+"pos": "n. 名詞",
+"kk": "[ˋpɑtɪd] [plænt]",
+"price": 100
+},
+{
+"id": "cactus",
+"slot": "plant",
+"en": "cactus",
+"zh": "仙人掌",
+"pos": "n. 名詞",
+"kk": "[ˋkæktəs]",
+"price": 100
+},
+{
+"id": "cardboard-box",
+"slot": "catbed",
+"en": "cardboard box",
+"zh": "紙箱",
+"pos": "n. 名詞",
+"kk": "[ˋkɑrdˌbord] [bɑks]",
+"free": true
+},
+{
+"id": "cat-cushion",
+"slot": "catbed",
+"en": "cat cushion",
+"zh": "貓咪坐墊",
+"pos": "n. 名詞",
+"kk": "[kæt] [ˋkʊʃən]",
+"price": 180
+},
+{
+"id": "cat-house",
+"slot": "catbed",
+"en": "cat house",
+"zh": "貓屋",
+"pos": "n. 名詞",
+"kk": "[kæt] [haʊs]",
+"price": 250
+}
+],
+"figures": [
+{
+"id": "mojo-carrot",
+"series": 1,
+"en": "carrot",
+"zh": "胡蘿蔔",
+"pos": "n. 名詞",
+"kk": "[ˋkærət]"
+},
+{
+"id": "mojo-peach",
+"series": 1,
+"en": "peach",
+"zh": "桃子",
+"pos": "n. 名詞",
+"kk": "[pitʃ]"
+},
+{
+"id": "mojo-banana",
+"series": 1,
+"en": "banana",
+"zh": "香蕉",
+"pos": "n. 名詞",
+"kk": "[bəˋnænə]"
+},
+{
+"id": "mojo-apple",
+"series": 1,
+"en": "apple",
+"zh": "蘋果",
+"pos": "n. 名詞",
+"kk": "[ˋæpḷ]"
+},
+{
+"id": "mojo-watermelon",
+"series": 1,
+"en": "watermelon",
+"zh": "西瓜",
+"pos": "n. 名詞",
+"kk": "[ˋwɔtɚˌmɛlən]"
+},
+{
+"id": "mojo-cherry",
+"series": 1,
+"en": "cherries",
+"zh": "櫻桃",
+"pos": "n. 名詞",
+"kk": "[ˋtʃɛrɪz]"
+},
+{
+"id": "mojo-tomato",
+"series": 2,
+"en": "tomato",
+"zh": "番茄",
+"pos": "n. 名詞",
+"kk": "[təˋmeto]"
+},
+{
+"id": "mojo-pear",
+"series": 2,
+"en": "pear",
+"zh": "鴨梨",
+"pos": "n. 名詞",
+"kk": "[pɛr]"
+},
+{
+"id": "mojo-lemon",
+"series": 2,
+"en": "lemon",
+"zh": "檸檬",
+"pos": "n. 名詞",
+"kk": "[ˋlɛmən]"
+},
+{
+"id": "mojo-peas",
+"series": 2,
+"en": "peas",
+"zh": "豌豆",
+"pos": "n. 名詞",
+"kk": "[piz]"
+},
+{
+"id": "mojo-green-apple",
+"series": 2,
+"en": "green apple",
+"zh": "青蘋果",
+"pos": "n. 名詞",
+"kk": "[grin] [ˋæpḷ]"
+},
+{
+"id": "mojo-strawberry",
+"series": 2,
+"en": "strawberry",
+"zh": "草莓",
+"pos": "n. 名詞",
+"kk": "[ˋstrɔbɛrɪ]"
+},
+{
+"id": "mojo-chili",
+"series": 2,
+"en": "chili pepper",
+"zh": "辣椒",
+"pos": "n. 名詞",
+"kk": "[ˋtʃɪlɪ] [ˋpɛpɚ]"
+},
+{
+"id": "mojo-pumpkin",
+"series": 2,
+"en": "pumpkin",
+"zh": "南瓜",
+"pos": "n. 名詞",
+"kk": "[ˋpʌmpkɪn]"
+},
+{
+"id": "mojo-shrimp",
+"series": 3,
+"en": "fried shrimp",
+"zh": "炸蝦",
+"pos": "n. 名詞",
+"kk": "[fraɪd] [ʃrɪmp]"
+},
+{
+"id": "mojo-bun",
+"series": 3,
+"en": "steamed bun",
+"zh": "小籠包",
+"pos": "n. 名詞",
+"kk": "[stimd] [bʌn]"
+},
+{
+"id": "mojo-yogurt",
+"series": 3,
+"en": "yogurt drink",
+"zh": "養樂多",
+"pos": "n. 名詞",
+"kk": "[ˋjogɚt] [drɪŋk]"
+},
+{
+"id": "mojo-donut",
+"series": 3,
+"en": "donut",
+"zh": "甜甜圈",
+"pos": "n. 名詞",
+"kk": "[ˋdoˌnʌt]"
+},
+{
+"id": "mojo-pomelo",
+"series": 3,
+"en": "pomelo",
+"zh": "柚子",
+"pos": "n. 名詞",
+"kk": "[ˋpɑmәlo]"
+},
+{
+"id": "mojo-rose",
+"series": 3,
+"en": "rose",
+"zh": "玫瑰花",
+"pos": "n. 名詞",
+"kk": "[roz]"
+},
+{
+"id": "mojo-elephant",
+"series": 4,
+"en": "elephant",
+"zh": "大象",
+"pos": "n. 名詞",
+"kk": "[ˋɛləfənt]"
+},
+{
+"id": "mojo-chick",
+"series": 4,
+"en": "chick",
+"zh": "小雞",
+"pos": "n. 名詞",
+"kk": "[tʃɪk]"
+},
+{
+"id": "mojo-bear",
+"series": 4,
+"en": "bear",
+"zh": "熊",
+"pos": "n. 名詞",
+"kk": "[bɛr]"
+},
+{
+"id": "mojo-bunny",
+"series": 4,
+"en": "bunny",
+"zh": "兔兔",
+"pos": "n. 名詞",
+"kk": "[ˋbʌnɪ]"
+},
+{
+"id": "mojo-guitar",
+"series": 4,
+"en": "guitar",
+"zh": "吉他",
+"pos": "n. 名詞",
+"kk": "[gɪˋtɑr]"
+},
+{
+"id": "mojo-bass",
+"series": 4,
+"en": "bass guitar",
+"zh": "貝斯",
+"pos": "n. 名詞",
+"kk": "[bes] [gɪˋtɑr]"
+},
+{
+"id": "mojo-astronaut",
+"series": 5,
+"en": "astronaut",
+"zh": "太空人",
+"pos": "n. 名詞",
+"kk": "[ˋæstrəˌnɔt]"
+},
+{
+"id": "mojo-bee",
+"series": 5,
+"en": "bee",
+"zh": "蜜蜂",
+"pos": "n. 名詞",
+"kk": "[bi]"
+},
+{
+"id": "mojo-pink-dragon",
+"series": 5,
+"en": "pink dragon",
+"zh": "粉紅龍",
+"pos": "n. 名詞",
+"kk": "[pɪŋk] [ˋdrægən]"
+},
+{
+"id": "mojo-blue-dragon",
+"series": 5,
+"en": "blue dragon",
+"zh": "藍龍",
+"pos": "n. 名詞",
+"kk": "[blu] [ˋdrægən]"
+},
+{
+"id": "mojo-wow",
+"series": 5,
+"en": "surprise",
+"zh": "驚喜",
+"pos": "n. 名詞",
+"kk": "[sɚˋpraɪz]"
+},
+{
+"id": "mojo-blue",
+"series": 5,
+"en": "dream",
+"zh": "夢想",
+"pos": "n. 名詞",
+"kk": "[drim]"
+},
+{
+"id": "mojo-microphone",
+"series": 5,
+"en": "microphone",
+"zh": "麥克風",
+"pos": "n. 名詞",
+"kk": "[ˋmaɪkrəˌfon]"
+},
+{
+"id": "mojo-lucky",
+"series": 5,
+"en": "good luck",
+"zh": "好運",
+"pos": "n. 名詞",
+"kk": "[gʊd] [lʌk]"
+},
+{
+"id": "cake-banana",
+"series": 6,
+"en": "banana cake",
+"zh": "香蕉蛋糕",
+"pos": "n. 名詞",
+"kk": "[bəˋnænə] [kek]"
+},
+{
+"id": "cake-blue",
+"series": 6,
+"en": "blueberry cake",
+"zh": "藍色蛋糕",
+"pos": "n. 名詞",
+"kk": "[ˋbluˌbɛrɪ] [kek]"
+},
+{
+"id": "cake-carrot",
+"series": 6,
+"en": "carrot cake",
+"zh": "胡蘿蔔蛋糕",
+"pos": "n. 名詞",
+"kk": "[ˋkærət] [kek]"
+},
+{
+"id": "cake-pomelo",
+"series": 6,
+"en": "pomelo cake",
+"zh": "柚子蛋糕",
+"pos": "n. 名詞",
+"kk": "[ˋpɑmәlo] [kek]"
+},
+{
+"id": "cake-strawberry",
+"series": 6,
+"en": "strawberry cake",
+"zh": "草莓蛋糕",
+"pos": "n. 名詞",
+"kk": "[ˋstrɔbɛrɪ] [kek]"
+},
+{
+"id": "cake-peach",
+"series": 6,
+"en": "peach cake",
+"zh": "桃子蛋糕",
+"pos": "n. 名詞",
+"kk": "[pitʃ] [kek]"
+},
+{
+"id": "cake-cherry",
+"series": 6,
+"en": "cherry cake",
+"zh": "櫻桃蛋糕",
+"pos": "n. 名詞",
+"kk": "[ˋtʃɛrɪ] [kek]"
+},
+{
+"id": "cake-green-apple",
+"series": 6,
+"en": "apple cake",
+"zh": "蘋果蛋糕",
+"pos": "n. 名詞",
+"kk": "[ˋæpḷ] [kek]"
+},
+{
+"id": "special-hug",
+"series": 0,
+"en": "hug",
+"zh": "擁抱",
+"pos": "n. 名詞",
+"kk": "[hʌg]",
+"need": {
+"box4": 300
+}
+},
+{
+"id": "special-candy-pair",
+"series": 0,
+"en": "candied fruit",
+"zh": "糖葫蘆",
+"pos": "n. 名詞",
+"kk": "[ˋkændɪd] [frut]",
+"need": {
+"box4": 500
+}
+},
+{
+"id": "special-candy-stick",
+"series": 0,
+"en": "fruit skewer",
+"zh": "水果串",
+"pos": "n. 名詞",
+"kk": "[frut] [ˋskjuɚ]",
+"need": {
+"box4": 700
+}
+},
+{
+"id": "special-birthday",
+"series": 0,
+"en": "birthday cake",
+"zh": "生日蛋糕",
+"pos": "n. 名詞",
+"kk": "[ˋbɝθˌde] [kek]",
+"need": {
+"box4": 900
+}
+}
+]
+}

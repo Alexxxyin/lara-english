@@ -48,6 +48,7 @@
     if (ok) {
       w.right++; w.known = true;
       w.box = Math.min(w.box + 1, 5);
+      w.best = Math.max(w.best || 0, w.box); // 到過的最高等級（房間的章節解鎖用）
       w.due = startOfToday() + INTERVAL[w.box] * DAY;
     } else {
       w.miss++; w.box = 0; w.due = Date.now();
@@ -81,9 +82,16 @@
   function catsUnlocked() { return CAT_BASE.concat(CAT_UNLOCK.slice(0, unitsDone())); }
   function roomsUnlocked() { const k = knownTotal(); return ROOMS.filter(r => k >= r.need).map(r => r.id); }
   function syncCats() { window.CAT_READY = catsUnlocked(); }
+  // 結算畫面、我的碗的房間背景：舊的 5 間是一張圖；「我的房間」是一層層疊起來的家具
+  function roomStage(cls, id) {
+    const r = roomNow();
+    if (r === 'my' && window.LaraRoom && LaraRoom.ready()) return `<div class="room ${cls} my"${id ? ` id="${id}"` : ''}>${LaraRoom.layers()}`;
+    return `<div class="room ${cls}"${id ? ` id="${id}"` : ''} style="background-image:url(img/room/room-${r === 'my' ? 'a' : r}.webp)">`;
+  }
   function roomNow() {
-    const q = (location.search.match(/room=([a-e])/) || [])[1];
+    const q = (location.search.match(/room=([a-e]|my)/) || [])[1];
     if (q) return q;
+    if (S.room === 'my') return 'my';
     return roomsUnlocked().includes(S.room) ? S.room : 'a';
   }
   // 找出剛解鎖、還沒告訴 Lara 的東西
@@ -1105,7 +1113,7 @@
           <div><b>${r.learned != null ? r.total - r.learned : (pct != null ? pct + '%' : '—')}</b><span>${r.learned != null ? '還不熟' : '答對率'}</span></div>
           <div class="fishy"><b>+${total}</b><span>小魚乾</span></div>
         </div>
-        <div class="room" id="stage" style="background-image:url(img/room/room-${roomNow()}.webp)">
+        ${roomStage('', 'stage')}
           <div class="room-cat" id="doneCat"></div>
           <div class="bowl" id="bowl"><img id="bowlImg" src="${bowlImg(before)}" alt="碗"><span class="bowl-count" id="bowlCount">+0</span></div>
         </div>
@@ -1272,7 +1280,7 @@
       const g = nextGoal(S.fish);
       body = `
         <div class="card my-bowl">
-          <div class="room small" style="background-image:url(img/room/room-${roomNow()}.webp)">
+          ${roomStage('small')}
             <div class="room-cat" id="bowlCat"></div>
             <div class="bowl"><img src="${bowlImg(S.fish)}" alt="碗"></div>
           </div>
@@ -1297,8 +1305,9 @@
             <b>${on ? esc(a.name) : '？？？'}</b>${on ? '' : `<span>學完 ${i + 1} 個單元</span>`}
           </button>`; }).join('')}</div></div>`;
     } else {
-      body = `<div class="collect-head"><b>已解鎖 ${roomsOn.length} / ${ROOMS.length} 個房間</b><span>學會越多字，就會解鎖越多房間。選好的房間會出現在結算畫面。</span></div>
-        <div class="list">${ROOMS.map(r => { const on = roomsOn.includes(r.id), cur = roomNow() === r.id; return `
+      body = `<div class="collect-head"><b>已解鎖 ${roomsOn.length + 1} / ${ROOMS.length + 1} 個房間</b><span>學會越多字，就會解鎖越多房間。選好的房間會出現在結算畫面。</span></div>
+        <div class="list"><div class="card room-card"><div class="room-thumb my">${window.LaraRoom && LaraRoom.ready() ? `<div class="room my">${LaraRoom.layers()}</div>` : ''}</div>
+          <div class="room-row"><b>我的房間</b>${roomNow() === 'my' ? '<span class="pill purple">使用中</span>' : '<button class="btn small" data-room="my">使用這間</button>'}</div></div>${ROOMS.map(r => { const on = roomsOn.includes(r.id), cur = roomNow() === r.id; return `
           <div class="card room-card ${on ? '' : 'locked'}">
             <div class="room-thumb"><i style="background-image:url(img/room/room-${r.id}.webp)"></i>${on ? '' : `<span>學會 ${r.need} 個字解鎖<br>（還差 ${r.need - k} 個）</span>`}</div>
             <div class="room-row"><b>${on ? esc(r.name) : '？？？'}</b>${on ? (cur ? '<span class="pill purple">使用中</span>' : `<button class="btn small" data-room="${r.id}">使用這間</button>`) : '<span class="pill">還沒解鎖</span>'}</div>
@@ -1340,6 +1349,13 @@
   // ---------- 更新日誌 ----------
   // 每次更新網站，在最上面加一筆（id 要比上一筆大），用白話寫給 Lara 看
   const CHANGELOG = [
+    { id: 25, date: '12/1', items: [
+      '底部的「收藏」變成「房間」了！現在有一間可以自己佈置的房間：壁紙、地板、窗戶、窗簾、床、櫃子、地毯、小擺設，都可以用小魚乾買來換。',
+      '每一件家具都是英文單字：點房間裡的東西，就會跳出它的英文、音標和發音。',
+      'MOJO 公仔盲盒開張！一次 300 隻小魚乾，同一彈抽到的一定是還沒有的。抽到的公仔會排在牆上的展示架。',
+      '學習也會送東西：很熟的字越多，會解鎖星空壁紙、雪景、雲朵床，還有特別款公仔。',
+      '佈置好的房間可以用在練習完的結算畫面（房間頁按「把我的房間用在結算畫面」）。原本的碗、單字圖鑑、貓咪動作，在房間頁最下面。'
+    ] },
     { id: 24, date: '12/1', items: [
       '新的一章來了：第 6 章「商店購物」！大賣場、超市、百貨公司、便利商店、網購、3C 產品、藥妝店、書店，一共 238 個字，每個字都有新的圖、例句和發音。',
       '到「單元」上面點「第 6 章」就能切換。',
@@ -1552,6 +1568,7 @@
       case 'review-go': return pageReviewGo(a);
       case 'reward': return pageReward();
       case 'collect': return pageCollect(a);
+      case 'room': return window.LaraRoom ? LaraRoom.page(a) : pageCollect();
       case 'settings': return pageSettings();
       case 'log': return pageLog();
       case '_': return;
@@ -1657,6 +1674,8 @@
       const s = await fetch('data/sentences.json?v=' + APP_VERSION).then(r => r.ok ? r.json() : null);
       if (s) { SENT = s.sentences || {}; DIALOGUES = s.dialogues || []; }
     } catch (e) {}
+    window.LaraApp = { get S() { return S; }, get WORDS() { return WORDS; }, APP_VERSION, save, render, toast, snd, say, esc, myGoal, chUnits, addCat: el => addCat(el) };
+    try { if (window.LaraRoom) await LaraRoom.load(); } catch (e) {}
     window.addEventListener('hashchange', route);
     window.addEventListener('hashchange', () => setTimeout(tryNews, 400));
     route();
