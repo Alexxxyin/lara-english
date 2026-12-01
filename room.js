@@ -80,25 +80,25 @@
   function showList() { const r = R(); return (r.show || []).filter(f => r.figs.includes(f) && READY.has(f)).slice(0, SHOW_N); }
   function shelfHtml(id, t) {
     const w = CASE.x1 - CASE.x0, h = w * CASE.ratio, sw = (GLASS.x1 - GLASS.x0) / SHOW_N;
-    const figs = showList().map((f, i) => `<img class="mr-sfig${t}" data-it="${f}" src="${IMG(f)}" alt="" style="left:${(GLASS.x0 + sw * (i + 0.5)) * 100}%;bottom:${(1 - GLASS.y1) * 100 + 0.5}%;max-width:${sw * 88}%;max-height:${(GLASS.y1 - GLASS.y0) * 90}%">`).join('');
-    return `<div class="mr-shelf${t}" data-it="${id}" style="left:${pct(CASE.x0, 900)};width:${pct(w, 900)};top:${pct(CASE.bottom - h, 600)};height:${pct(h, 600)}">${figs}<img class="mr-case" src="${IMG(id)}" alt=""></div>`;
+    const figs = showList().map((f, i) => `<img class="mr-sfig${t}" data-k="f-${f}" data-it="${f}" src="${IMG(f)}" alt="" style="left:${(GLASS.x0 + sw * (i + 0.5)) * 100}%;bottom:${(1 - GLASS.y1) * 100 + 0.5}%;max-width:${sw * 88}%;max-height:${(GLASS.y1 - GLASS.y0) * 90}%">`).join('');
+    return `<div class="mr-shelf${t}" data-k="shelf" data-it="${id}" style="left:${pct(CASE.x0, 900)};width:${pct(w, 900)};top:${pct(CASE.bottom - h, 600)};height:${pct(h, 600)}">${figs}<img class="mr-case" data-k="case" src="${IMG(id)}" alt=""></div>`;
   }
   function layers(tap) {
     const r = R(), eq = r.eq, h = [];
     const t = tap ? ' tap' : '';
     // 壁紙縮小花紋、蓋一層淡淡的白，才不會搶走前面家具的風采（Alex 2026-12-01）
-    h.push(`<div class="mr-wall${t}"${eq.wall ? ` data-it="${eq.wall}" style="background-image:url(${IMG(eq.wall)})"` : ''}></div><i class="mr-veil"></i>`,
-      `<div class="mr-floor${t}"${eq.floor ? ` data-it="${eq.floor}" style="background-image:url(${IMG(eq.floor)})"` : ''}></div>`, '<i class="mr-base"></i><i class="mr-corner"></i>');
+    h.push(`<div class="mr-wall${t}" data-k="wall"${eq.wall ? ` data-it="${eq.wall}" style="background-image:url(${IMG(eq.wall)})"` : ''}></div><i class="mr-veil" data-k="veil"></i>`,
+      `<div class="mr-floor${t}" data-k="floor"${eq.floor ? ` data-it="${eq.floor}" style="background-image:url(${IMG(eq.floor)})"` : ''}></div>`, '<i class="mr-base" data-k="base"></i><i class="mr-corner" data-k="corner"></i>');
     if (eq.window) {
       const w = eq.window, v = eq.view ? `background-image:url(${IMG(eq.view)})` : 'background:#CFE8F6';
-      h.push(`<div class="mr-win${t}" data-it="${w}" style="${place(geo(w, 'window'))}"><img class="mr-win-frame" src="${IMG(w)}" alt=""><span class="mr-view" style="-webkit-mask-image:url(img/myroom/${w}-mask.png);mask-image:url(img/myroom/${w}-mask.png);${v}"></span><img class="mr-win-frame top" src="${IMG(w)}" alt=""></div>`);
+      h.push(`<div class="mr-win${t}" data-k="win" data-it="${w}" style="${place(geo(w, 'window'))}"><img class="mr-win-frame" src="${IMG(w)}" alt=""><span class="mr-view" style="-webkit-mask-image:url(img/myroom/${w}-mask.png);mask-image:url(img/myroom/${w}-mask.png);${v}"></span><img class="mr-win-frame top" src="${IMG(w)}" alt=""></div>`);
     }
     DRAW.forEach(slot => {
       const id = eq[slot]; if (!id) return;
       if (slot === 'figshelf') return h.push(shelfHtml(id, t));
       const g = geo(id, slot);
-      if (g.sh && g.bottom != null) h.push(`<i class="mr-sh" style="left:${pct(g.cx, 900)};top:${pct(g.bottom - 9, 600)};width:${pct(g.sh, 900)}"></i>`);
-      h.push(`<img class="mr-it${t}" data-it="${id}" data-slot="${slot}" style="${place(g)}" src="${IMG(id)}" alt="">`);
+      if (g.sh && g.bottom != null) h.push(`<i class="mr-sh" data-k="sh-${slot}" style="left:${pct(g.cx, 900)};top:${pct(g.bottom - 9, 600)};width:${pct(g.sh, 900)}"></i>`);
+      h.push(`<img class="mr-it${t}" data-k="it-${slot}" data-it="${id}" data-slot="${slot}" style="${place(g)}" src="${IMG(id)}" alt="">`);
     });
     return h.join('');
   }
@@ -221,9 +221,8 @@
     const room = v.querySelector('#mrRoom'), inv = v.querySelector('.mr-inv');
     if (tab === 'room' && editing && room && inv) {
       v.style.minHeight = Math.max(v.offsetHeight, parseFloat(v.style.minHeight) || 0) + 'px'; // 撐住高度，換成東西少的分類時頁面不會變短往上跳
-      room.innerHTML = layers(true);
-      const tmp = document.createElement('div'); tmp.innerHTML = inventoryHtml();
-      inv.replaceWith(tmp.firstElementChild);
+      const nr = document.createElement('div'); nr.innerHTML = layers(true); morphKids(room, nr);
+      const tmp = document.createElement('div'); tmp.innerHTML = inventoryHtml(); morph(inv, tmp.firstElementChild);
       bind();
       if (window.scrollY !== y) window.scrollTo(0, y);
       return;
@@ -232,6 +231,26 @@
     page(tab);
     v.style.minHeight = h + 'px'; // 內容變短時先撐住高度，畫面才不會被往上拉
     window.scrollTo(0, y);
+  }
+  // 只換有變的地方：一樣的圖片節點留著不動，畫面才不會整個閃一下（Alex 2026-12-01 手機上回報）
+  function morph(a, b) {
+    if (a.nodeType !== b.nodeType || a.nodeName !== b.nodeName) { a.replaceWith(b); return b; }
+    if (a.nodeType === 3) { if (a.nodeValue !== b.nodeValue) a.nodeValue = b.nodeValue; return a; }
+    if (a.nodeType !== 1) return a;
+    [...a.attributes].forEach(x => { if (!b.hasAttribute(x.name)) a.removeAttribute(x.name); });
+    [...b.attributes].forEach(x => { if (a.getAttribute(x.name) !== x.value) a.setAttribute(x.name, x.value); });
+    morphKids(a, b);
+    return a;
+  }
+  function morphKids(a, b) {
+    const ac = [...a.childNodes], bc = [...b.childNodes], key = n => n.nodeType === 1 ? n.getAttribute('data-k') : null;
+    let out;
+    if (bc.some(key)) { // 房間的每一層用 data-k 對應（家具收起來或多一件時，其他的不受影響）
+      const old = new Map(ac.filter(key).map(n => [key(n), n]));
+      out = bc.map(n => { const o = key(n) && old.get(key(n)); if (!o) return n; old.delete(key(n)); return morph(o, n); });
+    } else if (ac.length === bc.length) { out = ac.map((n, i) => morph(n, bc[i])); }
+    else out = bc;
+    if (out.length !== a.childNodes.length || out.some((n, i) => a.childNodes[i] !== n)) a.replaceChildren(...out);
   }
   function bind() {
     const v = document.getElementById('view'), S = A().S, r = R();
