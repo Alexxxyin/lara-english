@@ -86,7 +86,8 @@ h1, h2, h3, p { margin: 0; }
 .ring b small { font-size: 13px; color: var(--muted); }
 .ring span { font-size: 11px; color: var(--muted); }
 .grid3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
-.tile { height: 88px; border-radius: 22px; padding: 12px; display: flex; flex-direction: column; justify-content: space-between; text-align: left; color: var(--ink); }
+.tile { height: 88px; border-radius: 22px; padding: 12px; display: flex; flex-direction: column; justify-content: space-between; text-align: left; color: var(--ink); --c: #FFE4EE; background: var(--c); border: 2px solid color-mix(in srgb, var(--c) 88%, #B96A86); box-shadow: 0 3px 0 color-mix(in srgb, var(--c) 72%, #B96A86); transition: transform 0.08s, box-shadow 0.08s; }
+.tile:active { transform: translateY(2px); box-shadow: 0 1px 0 color-mix(in srgb, var(--c) 72%, #B96A86); }
 .tile b { font-size: 15px; font-weight: 900; }
 .tile span { font-size: 11px; color: #6A5262; }
 .row-card { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
@@ -350,10 +351,10 @@ h1, h2, h3, p { margin: 0; }
 .spell-pos { margin: -4px 0 0; }
 .kk-s { font-style: normal; font-family: 'Lucida Grande', 'Segoe UI', 'Arial Unicode MS', sans-serif; font-size: 10px; color: var(--faint); line-height: 1.2; word-break: break-word; }
 
-.review-tabs button { background: #FFFFFF; border: 2px solid transparent; border-radius: 16px; padding: 10px 4px; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.review-tabs button { background: #FFFFFF; border: 2px solid var(--line); box-shadow: 0 3px 0 #F3DCE5; border-radius: 16px; padding: 10px 4px; display: flex; flex-direction: column; align-items: center; gap: 2px; }
 .review-tabs button b { font-size: 20px; font-weight: 900; }
 .review-tabs button span { font-size: 11px; font-weight: 800; color: var(--muted); }
-.review-tabs button.on { border-color: var(--primary); background: var(--primary-soft); }
+.review-tabs button.on { border-color: var(--primary); background: var(--primary-soft); box-shadow: 0 3px 0 var(--primary-line); }
 
 /* 例句裡可以點的單字 */
 .tw { border-radius: 6px; cursor: pointer; padding: 0 1px; }
@@ -513,11 +514,13 @@ h1, h2, h3, p { margin: 0; }
 .mr-stats { display: flex; justify-content: space-between; gap: 6px; font-size: 12px; color: var(--muted); padding: 12px 14px; flex-wrap: wrap; }
 .mr-stats b { color: var(--primary-ink); font-size: 15px; }
 .mr-links { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 10px; }
-.mr-links button { height: 50px; border-radius: 18px; font-weight: 900; font-size: 15px; color: #6A3A52; border: 2px solid var(--line); }
-.mr-links .c1 { background: #FFEAF1; } .mr-links .c2 { background: #F0EBFD; } .mr-links .c3 { background: #FFF1E4; } .mr-links .c4 { background: #E9F7F0; }
-/* 房間頁所有能點的按鈕：同一種薄薄的立體邊，按下去會往下沉 */
-.mr-links button, .mr-tabs button, .mr-big2 button, .mr-catgrid button, .mr-opt { box-shadow: 0 3px 0 var(--primary-line); transition: transform 0.08s, box-shadow 0.08s; }
-.mr-links button:active, .mr-tabs button:active, .mr-big2 button:active, .mr-catgrid button:active, .mr-opt:active { transform: translateY(3px); box-shadow: 0 0 0 var(--primary-line); }
+.mr-links button { height: 50px; border-radius: 18px; font-weight: 900; font-size: 15px; color: #6A3A52; }
+.mr-links .c1 { --c: #FFEAF1; } .mr-links .c2 { --c: #F0EBFD; } .mr-links .c3 { --c: #FFF1E4; } .mr-links .c4 { --c: #E9F7F0; }
+/* 全站按鈕的立體邊（跟首頁上方三顆一樣）：白色按鈕＝淡粉紅框＋淡粉紅陰影；有顏色的按鈕＝同色系深一點的框和陰影 */
+.mr-tabs button, .mr-big2 button, .mr-catgrid button, .mr-opt { box-shadow: 0 3px 0 #F3DCE5; transition: transform 0.08s, box-shadow 0.08s; }
+.mr-links button { background: var(--c); border: 2px solid color-mix(in srgb, var(--c) 88%, #B96A86); box-shadow: 0 3px 0 color-mix(in srgb, var(--c) 72%, #B96A86); transition: transform 0.08s, box-shadow 0.08s; }
+.mr-tabs button.on, .mr-big2 button, .mr-catgrid button.on, .mr-opt.on { box-shadow: 0 3px 0 var(--primary-line); }
+.mr-links button:active, .mr-tabs button:active, .mr-big2 button:active, .mr-catgrid button:active, .mr-opt:active { transform: translateY(2px); box-shadow: 0 1px 0 #F3DCE5; }
 .mr-tabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
 .mr-tabs button { background: #fff; border: 2px solid var(--line); border-radius: 18px; padding: 6px 2px; display: flex; flex-direction: column; align-items: center; gap: 2px; font-weight: 900; font-size: 12px; }
 .mr-tabs img { width: 44px; height: 40px; object-fit: contain; }
@@ -619,3 +622,21 @@ h1, h2, h3, p { margin: 0; }
 .room-thumb.my { background: #FFE4EE; }
 .room-thumb.my .room.my { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 0; aspect-ratio: auto; }
 #mrUse { box-shadow: 0 3px 0 var(--primary-line); }
+.mr-big2 button { border-color: var(--primary); }
+
+/* ---------- 全站按鈕統一（2026-12-01，Alex：每一頁的按鈕格式要一樣，照首頁上方三顆）----------
+   白色按鈕：淡粉紅框＋淡粉紅立體邊；選中：粉紅框＋粉紅立體邊；有顏色的：同色系深一點的框和立體邊；按下去往下沉 2px */
+:is(.seg button, .unit, .opt, .img-opt, .chip, .play-pill, .dex-card, .cat-cell, .word, .review-row, .redeemed, .wish-size, .log-entry, .ch-tab, .review-tabs button, .mr-tabs button, .mr-big2 button, .mr-catgrid button, .mr-opt, .mr-fc) {
+  border: 2px solid var(--line); box-shadow: 0 3px 0 #F3DCE5; transition: transform 0.08s, box-shadow 0.08s;
+}
+:is(.seg button, .ch-tab, .wish-size, .review-tabs button, .mr-tabs button, .mr-catgrid button, .mr-opt, .mr-big2 button).on, .mr-big2 button, .btn.ghost, #mrUse { border-color: var(--primary); box-shadow: 0 3px 0 var(--primary-line); }
+.btn.soft, .b-good, .b-bad, .cat-cell, .dex-card { --c: var(--primary-soft); }
+.b-good { --c: var(--good-bg); } .b-bad { --c: var(--bad-bg); } .cat-cell, .dex-card { --c: #FFF7FA; }
+.btn.soft, .b-good, .b-bad, .cat-cell, .dex-card { border: 2px solid color-mix(in srgb, var(--c) 86%, #B96A86); box-shadow: 0 3px 0 color-mix(in srgb, var(--c) 72%, #B96A86); }
+.opt.right, .img-opt.right { box-shadow: 0 3px 0 #2FA673; } .opt.wrong, .img-opt.wrong { box-shadow: 0 3px 0 #E0705F; }
+.next-btn.ok { box-shadow: 0 3px 0 #1F7E55; } .next-btn.no { box-shadow: 0 3px 0 #B23F69; }
+.big-play, .fx-modal-card button { box-shadow: 0 3px 0 #B23F69; }
+.mic { box-shadow: 0 3px 0 #E79BB8; }
+.chip.used, .btn:disabled, .btn[disabled] { box-shadow: none; }
+:is(.seg button, .unit, .opt, .img-opt, .chip, .play-pill, .dex-card, .cat-cell, .word, .review-row, .redeemed, .wish-size, .log-entry, .ch-tab, .review-tabs button, .mr-tabs button, .mr-big2 button, .mr-catgrid button, .mr-opt, .mr-fc, .btn, .tile, .chip-btn, .mr-links button, .next-btn, .big-play, .fx-modal-card button):active:not(:disabled) { transform: translateY(2px); box-shadow: 0 1px 0 #F3DCE5; }
+.btn.warm { background: var(--warm-bg); color: var(--warm); border: 2px solid #F6D2A8; box-shadow: 0 3px 0 #EFC28F; }

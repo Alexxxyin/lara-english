@@ -481,12 +481,12 @@
       </div>
       <h3 style="font-size:17px;font-weight:900">練習方式</h3>
       <div class="grid3">
-        <button class="tile" style="background:#FFE4EE" data-go="#flash/${u.id}"><b>單字卡</b><span>聽發音、翻面</span></button>
-        <button class="tile" style="background:#E2EEFF" data-go="#quiz/${u.id}"><b>翻字測驗</b><span>看中文選英文</span></button>
-        <button class="tile" style="background:#FFEEDD" data-go="#listen/${u.id}"><b>聽音測驗</b><span>聽聲音選圖</span></button>
-        <button class="tile" style="background:#E2F5EC" data-go="#spell/${u.id}"><b>拼字測驗</b><span>自己打出來</span></button>
-        <button class="tile" style="background:#FCE6EE" data-go="#speak/${u.id}"><b>口說跟讀</b><span>唸給手機聽</span></button>
-        <button class="tile" style="background:#FFF4CC" data-go="#fill/${u.id}"><b>${fillName}</b><span>${isDlg(u) ? talkText(u) : '把字放進句子'}</span></button>
+        <button class="tile" style="--c:#FFE4EE" data-go="#flash/${u.id}"><b>單字卡</b><span>聽發音、翻面</span></button>
+        <button class="tile" style="--c:#E2EEFF" data-go="#quiz/${u.id}"><b>翻字測驗</b><span>看中文選英文</span></button>
+        <button class="tile" style="--c:#FFEEDD" data-go="#listen/${u.id}"><b>聽音測驗</b><span>聽聲音選圖</span></button>
+        <button class="tile" style="--c:#E2F5EC" data-go="#spell/${u.id}"><b>拼字測驗</b><span>自己打出來</span></button>
+        <button class="tile" style="--c:#FCE6EE" data-go="#speak/${u.id}"><b>口說跟讀</b><span>唸給手機聽</span></button>
+        <button class="tile" style="--c:#FFF4CC" data-go="#fill/${u.id}"><b>${fillName}</b><span>${isDlg(u) ? talkText(u) : '把字放進句子'}</span></button>
       </div>
       ${cloudNewer ? `<div class="card backup-card">
         <div><b>雲端有妳之前的進度</b><p>雲端備份裡有 ${cloudNewer.known} 個學會的字、${cloudNewer.fish} 隻小魚乾，比這支手機多。要拿回來的話，到「設定 → 雲端備份」按「從雲端拿回進度」。</p></div>
@@ -498,7 +498,7 @@
       </div>` : ''}
       <div class="card row-card">
         <div><b style="font-size:15px;font-weight:900">錯題本</b><p class="muted" style="font-size:12px;margin-top:2px">${due ? `有 ${due} 個字該複習了` : weakList().length ? '今天沒有要複習的字' : '還沒有答錯的字'}</p></div>
-        <button class="btn small" style="background:var(--warm-bg);color:var(--warm)" data-go="#review">去看看</button>
+        <button class="btn small warm" data-go="#review">去看看</button>
       </div>
     `, 'home');
     bindGo();
@@ -554,12 +554,12 @@
       ${topBar(unitLabel(u), `${k}/${u.words.length}`, '#units')}
       <div><h1 style="font-size:24px;font-weight:900">${esc(u.zh)}</h1><p class="muted" style="font-size:13px">${esc(u.en)}・點圖片可以聽發音</p></div>
       <div class="grid3">
-        <button class="tile" style="background:#FFE4EE" data-go="#flash/${u.id}"><b>單字卡</b><span>聽發音、翻面</span></button>
-        <button class="tile" style="background:#E2EEFF" data-go="#quiz/${u.id}"><b>翻字測驗</b><span>看中文選英文</span></button>
-        <button class="tile" style="background:#FFEEDD" data-go="#listen/${u.id}"><b>聽音測驗</b><span>聽聲音選圖</span></button>
-        <button class="tile" style="background:#E2F5EC" data-go="#spell/${u.id}"><b>拼字測驗</b><span>自己打出來</span></button>
-        <button class="tile" style="background:#FCE6EE" data-go="#speak/${u.id}"><b>口說跟讀</b><span>唸給手機聽</span></button>
-        <button class="tile" style="background:#FFF4CC" data-go="#fill/${u.id}"><b>${isDlg(u) ? '情境對話' : '例句填空'}</b><span>${isDlg(u) ? talkText(u) : '把字放進句子'}</span></button>
+        <button class="tile" style="--c:#FFE4EE" data-go="#flash/${u.id}"><b>單字卡</b><span>聽發音、翻面</span></button>
+        <button class="tile" style="--c:#E2EEFF" data-go="#quiz/${u.id}"><b>翻字測驗</b><span>看中文選英文</span></button>
+        <button class="tile" style="--c:#FFEEDD" data-go="#listen/${u.id}"><b>聽音測驗</b><span>聽聲音選圖</span></button>
+        <button class="tile" style="--c:#E2F5EC" data-go="#spell/${u.id}"><b>拼字測驗</b><span>自己打出來</span></button>
+        <button class="tile" style="--c:#FCE6EE" data-go="#speak/${u.id}"><b>口說跟讀</b><span>唸給手機聽</span></button>
+        <button class="tile" style="--c:#FFF4CC" data-go="#fill/${u.id}"><b>${isDlg(u) ? '情境對話' : '例句填空'}</b><span>${isDlg(u) ? talkText(u) : '把字放進句子'}</span></button>
       </div>
       <div class="words">
         ${u.words.map(w => `<button class="word ${S.words[w.f] && S.words[w.f].known ? 'known' : ''}" data-say="${esc(w.f)}"><img class="wimg" src="${img(w.f)}" alt="" loading="lazy"><b>${esc(w.en)}</b>${kk(w.f) ? `<i class="kk-s">${esc(kk(w.f))}</i>` : ''}<span>${esc(w.zh)}</span></button>`).join('')}
