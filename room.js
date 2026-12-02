@@ -149,53 +149,78 @@
     const g = geo(id, 'catbed'), top = g.bottom - n.h;
     return catBox(g.cx + (n.dx || 0), top + n.h * n.head + CAT_H, top + n.h * (n.clip || 1));
   }
-  // 跳出貓窩後落地的位置：貓窩左邊的地板（往地毯那邊）
-  function floorStyle() {
-    const id = R().eq.catbed, n = NEST[id]; if (!n) return catStyle();
-    const g = geo(id, 'catbed'), w = n.h * (NEST_AR[id] || 1.3);
-    return catBox(g.cx - w / 2 - 40, g.bottom - 4);
-  }
-  // 躺在地毯上休息的位置
-  function rugStyle() {
-    const id = R().eq.rug; if (!id) return null;
-    const g = geo(id, 'rug');
-    return catBox(g.cx, g.bottom - g.h * 0.3);
-  }
   // ---------- 三花貓自己在房間裡生活（Alex 2026-12-02）----------
-  // 像真的貓：在貓窩待一陣子 → 跳出來落在地板 → 去做一件事（去地毯睡覺／去玩地上的玩具／在地板走走坐坐）→ 走回貓窩旁 → 跳進去坐好
+  // 像真的貓：在貓窩待一下 → 跳出來落在貓窩旁的地板 → 連續做 2～3 件事（去地毯睡覺／玩地上的玩具／在地板坐坐）→ 走回貓窩旁 → 跳進去坐好
+  // 走路會繞過貓窩：從貓窩前面（畫面下面）走，不會從貓窩上面踩過去
   // 走路 walk、跳 hop、玩玩具 p* 是 ChatGPT 畫的；walk、hop 面向右邊，往左時左右翻過來
   // LIFE：時間設定（毫秒），想改節奏改這裡
   const LIFE = {
-    nest: [20000, 30000],   // 在貓窩待多久才出來（20～30 秒隨機）
-    firstOut: [8000, 14000], // 打開房間後第一次出來
+    nest: [8000, 12000],     // 在貓窩待多久才出來（8～12 秒隨機）
+    firstOut: [5000, 8000],  // 打開房間後第一次出來
+    chain: [2, 3],           // 出來一次連續做幾件事
     toy: 7000,               // 玩一個玩具多久
     knead: 2400,             // 在地毯上踩踩
-    sleep: 15000,            // 在地毯上睡多久
+    sleep: 12000,            // 在地毯上睡多久
     stretch: 2400,           // 睡醒伸懶腰
-    sit: 6000                // 在地板上坐一下（沒有地毯和玩具時）
+    sit: 5000,               // 在地板上坐一下
+    speed: 120               // 走路速度（房間 px／秒）
   };
-  const HOP_MS = 1500, WALK_MS = 2600;
+  const HOP_MS = 1500;
   // 在窩裡、地板上坐著時會做的動作（躺下、翻滾那些在窩裡看起來很怪，不做；舊的玩玩具動作畫的是別的玩具，也不做）
   const SIT_ACTS = ['wave', 'yawn', 'tilt', 'groom', 'scratch', 'tail'];
   // 玩具 → 玩它的動作（畫格裡有那個玩具，玩的時候地上的玩具先藏起來）；dx＝貓咪站在玩具右邊多遠（貓咪寬的倍數）
   const TOYPLAY = { 'toy-yarn': { act: 'pyarn', dx: 0.22 }, 'toy-wand': { act: 'pwand', dx: 0.22 }, 'toy-fish': { act: 'pfish', dx: 0.22 }, 'toy-blanket': { act: 'pblanket', dx: 0 } };
+  // 貓窩的範圍（貓咪腳不能踩進這個範圍，不然看起來像踩在貓窩上）
+  function nestZone() {
+    const id = R().eq.catbed, n = NEST[id]; if (!n) return null;
+    const g = geo(id, 'catbed'), w = n.h * (NEST_AR[id] || 1.3);
+    return { x0: g.cx - w / 2 - 28, x1: g.cx + w / 2 + 28, cx: g.cx, front: Math.min(g.bottom + 30, 590), bottom: g.bottom };
+  }
+  const P = (x, y, clip) => ({ x, y, clip });
+  function nestPt() {
+    const id = R().eq.catbed, n = NEST[id];
+    if (!n) return P(450, 560);
+    const g = geo(id, 'catbed'), top = g.bottom - n.h;
+    return P(g.cx + (n.dx || 0), top + n.h * n.head + CAT_H, top + n.h * (n.clip || 1));
+  }
+  function sidePt(side) { const z = nestZone(); return z ? P(side < 0 ? z.x0 - 12 : z.x1 + 12, z.bottom - 4) : nestPt(); } // 跳出來落地的地方：貓窩左邊或右邊
+  function rugPt() { const id = R().eq.rug; if (!id) return null; const g = geo(id, 'rug'); return P(g.cx, g.bottom - g.h * 0.3); }
+  function toyPt(id) { const k = toysHere().indexOf(id); if (k < 0) return null; const g = Object.assign({}, TOYPOS[k], SIZE[id] || {}); return P(g.cx + ((TOYPLAY[id] || {}).dx || 0) * CAT, g.bottom); }
+  function sitPt() { // 地板上隨便一個地方，但不在貓窩上面或後面
+    const z = nestZone();
+    for (let i = 0; i < 20; i++) { const p = P(110 + Math.random() * 680, 420 + Math.random() * 165); if (!z || p.x < z.x0 || p.x > z.x1 || p.y >= z.front - 10) return p; }
+    return P(150, 560);
+  }
+  const ptStyle = p => catBox(p.x, p.y, p.clip);
+  // 從 a 走到 b：直線會穿過貓窩的話，先走到貓窩前面再繞過去
+  function route(a, b) {
+    const z = nestZone(); if (!z) return [b];
+    const hits = t => { const x = a.x + (b.x - a.x) * t, y = a.y + (b.y - a.y) * t; return x > z.x0 && x < z.x1 && y < z.front - 10; };
+    let hit = false; for (let t = 0.02; t <= 0.98; t += 0.04) if (hits(t)) { hit = true; break; }
+    if (!hit) return [b];
+    const side = x => x < z.cx ? z.x0 : z.x1, path = [];
+    if (a.x <= z.x0 || a.x >= z.x1 || a.y < z.front - 10) path.push(P(side(a.x), z.front));
+    if (b.x <= z.x0 || b.x >= z.x1) { if (side(b.x) !== (path[0] || {}).x) path.push(P(side(b.x), z.front)); }
+    else path.push(P(b.x, z.front));
+    path.push(b);
+    return path;
+  }
   let lifeT = null, life = null;
   function catLife(el) {
     clearTimeout(lifeT);
-    let where = 'nest', busy = false, last = '';
+    let where = 'nest', busy = false, last = '', cur = nestPt(), todo = 0;
     const alive = () => document.body.contains(el) && !editing;
     const later = (ms, f) => { lifeT = setTimeout(() => { if (alive()) f(); }, ms); };
     const rnd = ([a, b]) => a + Math.random() * (b - a);
     const sit = () => roomCat && roomCat.pool(SIT_ACTS);
     sit();
-    const face = style => { const x0 = parseFloat(el.style.left), x1 = parseFloat((style.match(/left:([\d.]+)/) || [])[1]); if (Math.abs(x1 - x0) > 0.5) el.classList.toggle('mr-left', x1 < x0); };
-    // 移動：kind＝walk 或 hop；front＝在貓窩前片前面的時間範圍 [開始, 結束]（毫秒）
-    const move = (style, kind, ms, front, done) => {
-      face(style);
+    // 一段移動：kind＝walk 或 hop；front＝在貓窩前片前面的時間範圍 [開始, 結束]（毫秒）
+    const step = (p, kind, ms, front, done) => {
+      if (Math.abs(p.x - cur.x) > 2) el.classList.toggle('mr-left', p.x < cur.x);
       el.classList.add('mr-moving');
       if (roomCat) roomCat.play(kind, ms + 400);
       const from = { left: el.style.left, top: el.style.top };
-      el.style.cssText = style + `;transition-duration:${ms}ms`;
+      el.style.cssText = ptStyle(p) + `;transition-duration:${ms}ms`;
       if (kind === 'hop' && el.animate) { // 跳：中間往上拱一點，才像跳起來
         const to = { left: el.style.left, top: el.style.top }, peak = Math.min(parseFloat(from.top), parseFloat(to.top)) - 7 + '%';
         el.style.transitionProperty = 'none';
@@ -203,39 +228,44 @@
       }
       if (front) { setTimeout(() => el.classList.add('mr-up'), front[0]); if (front[1] != null) setTimeout(() => el.classList.remove('mr-up'), front[1]); }
       else el.classList.add('mr-up');
+      cur = p;
       setTimeout(() => { el.classList.remove('mr-moving'); if (alive()) done(); }, ms);
     };
-    const out = done => { if (where !== 'nest') return done(); el.classList.add('mr-left'); move(floorStyle(), 'hop', HOP_MS, [450, null], () => { where = 'floor'; done(); }); };
-    const home = () => move(floorStyle(), 'walk', WALK_MS, null, () => {
-      el.classList.remove('mr-left');
-      move(catStyle(), 'hop', HOP_MS, [0, 1000], () => { el.classList.remove('mr-up', 'mr-left'); where = 'nest'; busy = false; sit(); roomCat.next(); later(rnd(LIFE.nest), go); });
-    });
+    const walkTo = (b, done) => {
+      const path = route(cur, b);
+      const next = () => { const p = path.shift(); if (!p) return done(); const ms = Math.max(700, Math.hypot(p.x - cur.x, p.y - cur.y) / LIFE.speed * 1000); step(p, 'walk', ms, null, next); };
+      next();
+    };
+    const out = (target, done) => { if (where !== 'nest') return done(); const side = target && target.x > nestPt().x ? 1 : -1; step(sidePt(side), 'hop', HOP_MS, [450, null], () => { where = 'floor'; done(); }); };
+    const home = () => {
+      const side = cur.x > nestPt().x ? 1 : -1;
+      walkTo(sidePt(side), () => step(nestPt(), 'hop', HOP_MS, [0, 1000], () => { el.classList.remove('mr-up', 'mr-left'); where = 'nest'; busy = false; sit(); roomCat.next(); later(rnd(LIFE.nest), go); }));
+    };
     const toyEls = id => [...document.querySelectorAll(`#mrRoom [data-k="toy-${id}"], #mrRoom [data-k="tsh-${id}"]`)];
-    const doToy = id => {
-      const k = toysHere().indexOf(id); if (k < 0) return home();
-      const g = Object.assign({ h: 50 }, TOYPOS[k], SIZE[id] || {}), tp = TOYPLAY[id] || {};
-      move(catBox(g.cx + (tp.dx || 0) * CAT, g.bottom), 'walk', WALK_MS, null, () => {
-        const act = tp.act && roomCat.has(tp.act) ? tp.act : item(id).act;
+    const doToy = (id, done) => {
+      const p = toyPt(id); if (!p) return done();
+      walkTo(p, () => {
+        const tp = TOYPLAY[id] || {}, own = tp.act && roomCat.has(tp.act);
         el.classList.remove('mr-left');
-        if (tp.act && roomCat.has(tp.act)) toyEls(id).forEach(e => e.classList.add('mr-hide')); // 畫格裡有玩具，地上的先藏起來
-        roomCat.play(act, LIFE.toy);
-        later(LIFE.toy, () => { toyEls(id).forEach(e => e.classList.remove('mr-hide')); home(); });
+        if (own) toyEls(id).forEach(e => e.classList.add('mr-hide')); // 畫格裡有玩具，地上的先藏起來
+        roomCat.play(own ? tp.act : item(id).act, LIFE.toy);
+        later(LIFE.toy, () => { toyEls(id).forEach(e => e.classList.remove('mr-hide')); done(); });
       });
     };
-    const doRug = () => move(rugStyle(), 'walk', WALK_MS, null, () => {
+    const doRug = done => walkTo(rugPt(), () => {
       roomCat.play(roomCat.has('kneadrug') ? 'kneadrug' : 'tilt', LIFE.knead);
-      later(LIFE.knead, () => { roomCat.play('sleep', LIFE.sleep); later(LIFE.sleep, () => { roomCat.play('stretch', LIFE.stretch); later(LIFE.stretch, home); }); });
+      later(LIFE.knead, () => { roomCat.play('sleep', LIFE.sleep); later(LIFE.sleep, () => { roomCat.play('stretch', LIFE.stretch); later(LIFE.stretch, done); }); });
     });
-    const doSit = () => move(catBox(150 + Math.random() * 600, 430 + Math.random() * 140), 'walk', WALK_MS, null, () => { sit(); roomCat.next(); later(LIFE.sit, home); });
-    // 每次出來輪流做不同的事
-    const go = () => {
-      if (busy) return; busy = true;
-      const L = (rugStyle() ? ['rug'] : []).concat(toysHere().map(id => 'toy:' + id));
-      const pick = L.length ? (L.filter(x => x !== last)[Math.floor(Math.random() * L.filter(x => x !== last).length)] || L[0]) : 'sit';
-      last = pick;
-      out(() => pick === 'rug' ? doRug() : pick === 'sit' ? doSit() : doToy(pick.slice(4)));
+    const doSit = done => walkTo(sitPt(), () => { sit(); roomCat.next(); later(LIFE.sit, done); });
+    const choose = () => {
+      const L = (rugPt() ? ['rug'] : []).concat(toysHere().map(id => 'toy:' + id), ['sit']).filter(x => x !== last);
+      return L[Math.floor(Math.random() * L.length)];
     };
-    life = { playToy(id) { if (busy || !alive()) return false; clearTimeout(lifeT); busy = true; last = 'toy:' + id; out(() => doToy(id)); return true; } };
+    const target = pick => pick === 'rug' ? rugPt() : pick === 'sit' ? null : toyPt(pick.slice(4));
+    const run = pick => { last = pick; todo--; const done = () => todo > 0 ? run(choose()) : home(); pick === 'rug' ? doRug(done) : pick === 'sit' ? doSit(done) : doToy(pick.slice(4), done); };
+    // 出來一次連續做 2～3 件事，做完才回貓窩
+    const go = () => { if (busy) return; busy = true; todo = Math.round(rnd(LIFE.chain)); const pick = choose(); out(target(pick), () => run(pick)); };
+    life = { playToy(id) { if (busy || !alive()) return false; clearTimeout(lifeT); busy = true; todo = 1; const pick = 'toy:' + id; out(toyPt(id), () => run(pick)); return true; } };
     later(rnd(LIFE.firstOut), go);
   }
   const NEST_AR = { 'cardboard-box': 360 / 254, 'cat-cushion': 360 / 272, 'cat-house': 356 / 360 }; // 寬／高
