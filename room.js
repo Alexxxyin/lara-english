@@ -238,14 +238,14 @@
     const sit = () => roomCat && roomCat.pool(SIT_ACTS);
     sit();
     // 一段移動：kind＝walk 或 hop；front＝在貓窩前片前面的時間範圍 [開始, 結束]（毫秒）
-    const step = (p, kind, ms, front, done) => {
+    const step = (p, kind, ms, front, done, peakPct = 7) => {
       if (Math.abs(p.x - cur.x) > 2) el.classList.toggle('mr-left', p.x < cur.x);
       el.classList.add('mr-moving');
       if (roomCat) roomCat.play(kind, ms + 400);
       const from = { left: el.style.left, top: el.style.top };
       el.style.cssText = ptStyle(p) + `;transition-duration:${ms}ms`;
       if (kind === 'hop' && el.animate) { // 跳：中間往上拱一點，才像跳起來
-        const to = { left: el.style.left, top: el.style.top }, peak = Math.min(parseFloat(from.top), parseFloat(to.top)) - 7 + '%';
+        const to = { left: el.style.left, top: el.style.top }, peak = Math.min(parseFloat(from.top), parseFloat(to.top)) - peakPct + '%';
         el.style.transitionProperty = 'none';
         el.animate([from, { left: `calc((${from.left} + ${to.left}) / 2)`, top: peak, offset: 0.55 }, to], { duration: ms, easing: 'ease-in-out' });
       }
@@ -265,25 +265,22 @@
       walkTo(sidePt(side), () => step(nestPt(), 'hop', HOP_MS, [0, 1000], () => { el.classList.remove('mr-up', 'mr-left'); where = 'nest'; busy = false; sit(); roomCat.next(); later(rnd(LIFE.nest), go); }));
     };
     const toyEls = id => [...document.querySelectorAll(`#mrRoom [data-k="toy-${id}"], #mrRoom [data-k="tsh-${id}"]`)];
-    // 換位置＋換動作時淡出淡入一下（走到玩具旁 → 開始玩、玩完 → 離開），不會硬切
-    const swap = (p, f, done) => {
-      const t = 180;
-      if (el.animate) el.animate([{ opacity: 1 }, { opacity: 0 }, { opacity: 1 }], { duration: t * 2, easing: 'ease-in-out' });
-      setTimeout(() => { el.style.cssText = ptStyle(p) + ';transition-duration:0ms'; cur = p; f(); }, t);
-      setTimeout(() => { if (alive()) done(); }, t * 2);
-    };
-    // 玩玩具：先走到玩具右邊停下（不踩到玩具），面向玩具，再淡出淡入換成「玩」的畫格（畫格裡有玩具，地上的先藏起來）
+    // 玩玩具：先走到玩具旁邊停下（不踩到玩具），面向玩具看一眼，再「撲」過去：落地那一刻地上的玩具藏起來、換成玩的畫格（畫格裡有玩具）。
+    // 玩完再跳開，地上的玩具在起跳時放回來。全程不淡出淡入（Alex 2026-12-03：淡出會像身體突然消失一下）
+    const POUNCE_MS = 1100;
     const doToy = (id, done) => {
       const p = toyPt(id); if (!p) return done();
       const t = TOYPOS[toysHere().indexOf(id)];
       const near = [P(t.cx + CAT * 0.62, t.bottom + 2), P(t.cx - CAT * 0.62, t.bottom + 2), P(t.cx + CAT * 0.3, Math.min(t.bottom + 30, 592))].find(q => q.x > 70 && q.x < 830 && !blocked(q.x, q.y, id)) || P(t.cx + CAT * 0.62, t.bottom + 2); // 停在玩具旁邊：右邊、左邊、前面，哪邊空著就停哪邊
       walkTo(near, () => {
         el.classList.toggle('mr-left', near.x > t.cx); roomCat.play('tilt', 900); // 面向玩具看一眼
-        later(700, () => {
+        later(800, () => step(p, 'hop', POUNCE_MS, null, () => {
           const tp = TOYPLAY[id] || {}, own = tp.act && roomCat.has(tp.act);
-          swap(p, () => { el.classList.remove('mr-left'); if (own) toyEls(id).forEach(e => e.classList.add('mr-hide')); roomCat.play(own ? tp.act : item(id).act, LIFE.toy); }, () =>
-            later(LIFE.toy, () => swap(near, () => { toyEls(id).forEach(e => e.classList.remove('mr-hide')); roomCat.play('tilt', 800); }, () => later(400, done))));
-        });
+          el.classList.remove('mr-left'); // 玩的畫格是正面的，不翻
+          if (own) toyEls(id).forEach(e => e.classList.add('mr-hide'));
+          roomCat.play(own ? tp.act : item(id).act, LIFE.toy);
+          later(LIFE.toy, () => { toyEls(id).forEach(e => e.classList.remove('mr-hide')); step(near, 'hop', POUNCE_MS, null, done, 4); });
+        }, 4));
       });
     };
     const doRug = done => walkTo(rugPt(), () => {
