@@ -706,5 +706,12 @@ h1, h2, h3, p { margin: 0; }
 .mr-editing-name { margin: 0 0 8px; font-size: 14px; color: #6A3A52; }
 .mr-wall.bare, .mr-floor.bare { background-size: 50% auto; }
 .mr-namebox input { width: 100%; box-sizing: border-box; height: 44px; border-radius: 14px; border: 2px solid var(--line); padding: 0 12px; font-size: 16px; margin: 10px 0 12px; }
-.mr-namebtns { display: flex; gap: 10px; }
+.mr-namebtns { display: flex; gap: 10px; width: 100%; }
 .mr-namebtns button { flex: 1; }
+/* 我的收藏三顆：房間頁下面和收藏頁上面長得一樣（Alex 2026-12-02），一排三個 */
+.mr-links { grid-template-columns: repeat(3, 1fr); }
+.collect-tabs.mr-links { margin-bottom: 14px; }
+.collect-tabs.mr-links button.on { border: 3px solid color-mix(in srgb, var(--c) 55%, #B96A86); box-shadow: 0 3px 0 color-mix(in srgb, var(--c) 45%, #B96A86); }
+.mr-namebtns button { padding: 0 10px; white-space: nowrap; }
+.mr-namebtns [data-no] { background: #fff; color: var(--primary); border: 2px solid var(--line); box-shadow: 0 3px 0 #F3DCE5; }
+.mr-room .mr-hide { visibility: hidden; }

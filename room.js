@@ -46,6 +46,8 @@
     if (!(r.cur >= 0 && r.cur < r.rooms.length)) r.cur = 0;
     if (Object.getOwnPropertyDescriptor(r, 'eq') && Object.getOwnPropertyDescriptor(r, 'eq').enumerable) delete r.eq;
     if (!Object.getOwnPropertyDescriptor(r, 'eq')) Object.defineProperty(r, 'eq', { get() { return r.rooms[r.cur].eq; }, configurable: true, enumerable: false });
+    // 玩具每間各自擺（Alex 2026-12-02：新房間只有紙箱）。舊存檔：第一間放所有買過的玩具
+    r.rooms.forEach((x, i) => { if (!x.toys) x.toys = i ? [] : D.items.filter(t => t.slot === 'toy' && r.own.includes(t.id) && !(r.hideToys || []).includes(t.id)).map(t => t.id); });
     const acc = r.rooms[r.cur].eq.acc; r.rooms.forEach(x => { if (acc) x.eq.acc = acc; else delete x.eq.acc; }); // 頭上配件每間都一樣
     r.own = [...new Set(r.own)]; // 不重複（曾經出現同一件買兩次）
     D.items.filter(i => i.free).forEach(i => { if (!r.own.includes(i.id)) r.own.push(i.id); });
@@ -124,7 +126,7 @@
       if (slot === 'catbed' && NEST[id]) h.push(`<img class="mr-it mr-front${t}" data-k="front-${id}" data-it="${id}" style="${place(g)}" src="${IMG(id + '-front')}" alt="">`);
     });
     // 玩具：買了幾個擺幾個
-    D.items.filter(i => i.slot === 'toy' && r.own.includes(i.id) && !(r.hideToys || []).includes(i.id)).slice(0, TOYPOS.length).forEach((it, k) => {
+    toysHere().map(item).filter(Boolean).forEach((it, k) => {
       const g = Object.assign({ h: 50 }, TOYPOS[k], SIZE[it.id] || {});
       h.push(`<i class="mr-sh" data-k="tsh-${it.id}" style="left:${pct(g.cx, 900)};top:${pct(g.bottom - 8, 600)};width:${pct(64, 900)}"></i><img class="mr-it mr-toy${t}" data-k="toy-${it.id}" data-it="${it.id}" style="${place(g)}" src="${IMG(it.id)}" alt="">`);
     });
@@ -132,6 +134,7 @@
   }
 
   // 三花貓的位置：有貓窩就坐在貓窩裡，沒有就站在房間中間
+  function toysHere() { const r = R(); return r.rooms[r.cur].toys.filter(id => r.own.includes(id)).slice(0, TOYPOS.length); }
   // 三花貓在房間裡的大小：不管在貓窩、地板、地毯都一樣大（Alex 2026-12-02：箱子裡很大、走到地毯變小很怪）
   // CAT＝貓咪畫布的寬（房間 px），坐著的貓大約佔畫布高的 0.72
   const CAT = 172, CAT_H = CAT * 0.72;
@@ -158,20 +161,38 @@
     const g = geo(id, 'rug');
     return catBox(g.cx, g.bottom - g.h * 0.3);
   }
-  // 三花貓自己去地毯休息（Alex 2026-12-02）。像真的貓一樣：
-  // 從貓窩跳出來落在地板 → 走到地毯 → 踩踩地毯 → 縮成一團睡覺 → 醒來伸懶腰 → 走回貓窩旁 → 跳進貓窩坐好
-  // 走路 walk、跳 hop 是 ChatGPT 畫的；畫格都是面向右邊，往左時左右翻過來
-  let walkT = null;
+  // ---------- 三花貓自己在房間裡生活（Alex 2026-12-02）----------
+  // 像真的貓：在貓窩待一陣子 → 跳出來落在地板 → 去做一件事（去地毯睡覺／去玩地上的玩具／在地板走走坐坐）→ 走回貓窩旁 → 跳進去坐好
+  // 走路 walk、跳 hop、玩玩具 p* 是 ChatGPT 畫的；walk、hop 面向右邊，往左時左右翻過來
+  // LIFE：時間設定（毫秒），想改節奏改這裡
+  const LIFE = {
+    nest: [20000, 30000],   // 在貓窩待多久才出來（20～30 秒隨機）
+    firstOut: [8000, 14000], // 打開房間後第一次出來
+    toy: 7000,               // 玩一個玩具多久
+    knead: 2400,             // 在地毯上踩踩
+    sleep: 15000,            // 在地毯上睡多久
+    stretch: 2400,           // 睡醒伸懶腰
+    sit: 6000                // 在地板上坐一下（沒有地毯和玩具時）
+  };
   const HOP_MS = 1500, WALK_MS = 2600;
-  function catWalk(el) {
-    clearTimeout(walkT);
+  // 在窩裡、地板上坐著時會做的動作（躺下、翻滾那些在窩裡看起來很怪，不做；舊的玩玩具動作畫的是別的玩具，也不做）
+  const SIT_ACTS = ['wave', 'yawn', 'tilt', 'groom', 'scratch', 'tail'];
+  // 玩具 → 玩它的動作（畫格裡有那個玩具，玩的時候地上的玩具先藏起來）；dx＝貓咪站在玩具右邊多遠（貓咪寬的倍數）
+  const TOYPLAY = { 'toy-yarn': { act: 'pyarn', dx: 0.22 }, 'toy-wand': { act: 'pwand', dx: 0.22 }, 'toy-fish': { act: 'pfish', dx: 0.22 }, 'toy-blanket': { act: 'pblanket', dx: 0 } };
+  let lifeT = null, life = null;
+  function catLife(el) {
+    clearTimeout(lifeT);
+    let where = 'nest', busy = false, last = '';
     const alive = () => document.body.contains(el) && !editing;
-    const later = (ms, f) => { walkT = setTimeout(() => { if (alive()) f(); }, ms); };
-    const face = style => { const x0 = parseFloat(el.style.left), x1 = parseFloat((style.match(/left:([\d.]+)/) || [])[1]); if (x1 !== x0) el.classList.toggle('mr-left', x1 < x0); };
-    // 移動：kind＝walk 或 hop；front＝在貓窩前片前面（z）的時間範圍 [開始, 結束]（毫秒）
+    const later = (ms, f) => { lifeT = setTimeout(() => { if (alive()) f(); }, ms); };
+    const rnd = ([a, b]) => a + Math.random() * (b - a);
+    const sit = () => roomCat && roomCat.pool(SIT_ACTS);
+    sit();
+    const face = style => { const x0 = parseFloat(el.style.left), x1 = parseFloat((style.match(/left:([\d.]+)/) || [])[1]); if (Math.abs(x1 - x0) > 0.5) el.classList.toggle('mr-left', x1 < x0); };
+    // 移動：kind＝walk 或 hop；front＝在貓窩前片前面的時間範圍 [開始, 結束]（毫秒）
     const move = (style, kind, ms, front, done) => {
       face(style);
-      el.classList.add('mr-moving'); el.style.transitionDuration = ms + 'ms';
+      el.classList.add('mr-moving');
       if (roomCat) roomCat.play(kind, ms + 400);
       const from = { left: el.style.left, top: el.style.top };
       el.style.cssText = style + `;transition-duration:${ms}ms`;
@@ -184,28 +205,45 @@
       else el.classList.add('mr-up');
       setTimeout(() => { el.classList.remove('mr-moving'); if (alive()) done(); }, ms);
     };
-    const toRug = () => {
-      const rug = rugStyle(); if (!rug) return later(20000, toRug);
-      el.classList.add('mr-left');
-      move(floorStyle(), 'hop', HOP_MS, [450, null], () => // 跳出來：起跳前還在窩裡（被前片擋住），騰空後才在前面
-        move(rug, 'walk', WALK_MS, null, () => {
-          roomCat.play('knead', 2200);
-          later(2200, () => { roomCat.play('sleep', 15000); later(15000, wake); });
-        }));
-    };
-    const wake = () => { roomCat.play('stretch', 2400); later(2400, back); };
-    const back = () => move(floorStyle(), 'walk', WALK_MS, null, () => {
+    const out = done => { if (where !== 'nest') return done(); el.classList.add('mr-left'); move(floorStyle(), 'hop', HOP_MS, [450, null], () => { where = 'floor'; done(); }); };
+    const home = () => move(floorStyle(), 'walk', WALK_MS, null, () => {
       el.classList.remove('mr-left');
-      move(catStyle(), 'hop', HOP_MS, [0, 1000], () => { el.classList.remove('mr-up', 'mr-left'); roomCat.next(); later(25000 + Math.random() * 15000, toRug); });
+      move(catStyle(), 'hop', HOP_MS, [0, 1000], () => { el.classList.remove('mr-up', 'mr-left'); where = 'nest'; busy = false; sit(); roomCat.next(); later(rnd(LIFE.nest), go); });
     });
-    later(12000 + Math.random() * 8000, toRug);
+    const toyEls = id => [...document.querySelectorAll(`#mrRoom [data-k="toy-${id}"], #mrRoom [data-k="tsh-${id}"]`)];
+    const doToy = id => {
+      const k = toysHere().indexOf(id); if (k < 0) return home();
+      const g = Object.assign({ h: 50 }, TOYPOS[k], SIZE[id] || {}), tp = TOYPLAY[id] || {};
+      move(catBox(g.cx + (tp.dx || 0) * CAT, g.bottom), 'walk', WALK_MS, null, () => {
+        const act = tp.act && roomCat.has(tp.act) ? tp.act : item(id).act;
+        el.classList.remove('mr-left');
+        if (tp.act && roomCat.has(tp.act)) toyEls(id).forEach(e => e.classList.add('mr-hide')); // 畫格裡有玩具，地上的先藏起來
+        roomCat.play(act, LIFE.toy);
+        later(LIFE.toy, () => { toyEls(id).forEach(e => e.classList.remove('mr-hide')); home(); });
+      });
+    };
+    const doRug = () => move(rugStyle(), 'walk', WALK_MS, null, () => {
+      roomCat.play(roomCat.has('kneadrug') ? 'kneadrug' : 'tilt', LIFE.knead);
+      later(LIFE.knead, () => { roomCat.play('sleep', LIFE.sleep); later(LIFE.sleep, () => { roomCat.play('stretch', LIFE.stretch); later(LIFE.stretch, home); }); });
+    });
+    const doSit = () => move(catBox(150 + Math.random() * 600, 430 + Math.random() * 140), 'walk', WALK_MS, null, () => { sit(); roomCat.next(); later(LIFE.sit, home); });
+    // 每次出來輪流做不同的事
+    const go = () => {
+      if (busy) return; busy = true;
+      const L = (rugStyle() ? ['rug'] : []).concat(toysHere().map(id => 'toy:' + id));
+      const pick = L.length ? (L.filter(x => x !== last)[Math.floor(Math.random() * L.filter(x => x !== last).length)] || L[0]) : 'sit';
+      last = pick;
+      out(() => pick === 'rug' ? doRug() : pick === 'sit' ? doSit() : doToy(pick.slice(4)));
+    };
+    life = { playToy(id) { if (busy || !alive()) return false; clearTimeout(lifeT); busy = true; last = 'toy:' + id; out(() => doToy(id)); return true; } };
+    later(rnd(LIFE.firstOut), go);
   }
   const NEST_AR = { 'cardboard-box': 360 / 254, 'cat-cushion': 360 / 272, 'cat-house': 356 / 360 }; // 寬／高
 
   // ---------- 貓咪玩具：點了三花貓做對應的動作，順便唸玩具的英文 ----------
   let roomCat = null;
   function playToy(it) {
-    if (roomCat) roomCat.play(it.act);
+    if (life) life.playToy(it.id); // 點地上的玩具：貓咪有空就跑過去玩
     A().say(it.en, false, true);
     A().toast(`${it.en}　${it.zh}`);
   }
@@ -268,7 +306,7 @@
       ${catsHtml('data-cat', cat)}
       <p class="muted" style="font-size:12px;margin:0">點一下換上，再點一次就收起來</p>
       <div class="mr-grid">
-        ${mine.map(i => `<button class="mr-opt${r.eq[cat] === i.id ? ' on' : ''}" data-use="${i.id}"><img src="${IMG(i.id)}" alt=""><b>${esc(i.en)}</b><small>${r.eq[cat] === i.id ? '使用中' : esc(i.zh)}</small></button>`).join('')}
+        ${mine.map(i => { const on = cat === 'toy' ? toysHere().includes(i.id) : r.eq[cat] === i.id; return `<button class="mr-opt${on ? ' on' : ''}" data-use="${i.id}"><img src="${IMG(i.id)}" alt=""><b>${esc(i.en)}</b><small>${on ? (cat === 'toy' ? '在房間裡' : '使用中') : esc(i.zh)}</small></button>`; }).join('')}
       </div>
       ${mine.length ? '' : '<p class="muted" style="font-size:13px;text-align:center">這一類還沒有東西</p>'}
       ${cat === 'figshelf' ? showPicker() : ''}
@@ -295,7 +333,9 @@
     m.querySelector('[data-yes]').onclick = () => {
       if (!ok) return;
       const r = R(); S.fish -= it.price; if (!r.own.includes(it.id)) r.own.push(it.id); (r.bought = r.bought || []).push({ id: it.id, t: Date.now() });
-      r.eq[it.slot] = it.id; A().save();
+      if (it.slot === 'toy') { const T = r.rooms[r.cur].toys; if (!T.includes(it.id) && toysHere().length < TOYPOS.length) T.push(it.id); }
+      else r.eq[it.slot] = it.id;
+      A().save();
       m.remove(); A().snd('complete'); setTimeout(() => A().snd('fish'), 600);
       A().toast(`買好了！${it.zh}放進房間了`);
       setTimeout(() => A().say(it.en, false, true), 300);
@@ -474,7 +514,12 @@
     v.querySelectorAll('[data-cat]').forEach(b => b.onclick = () => { cat = b.dataset.cat; refresh(); });
     v.querySelectorAll('[data-use]').forEach(b => b.onclick = () => {
       const id = b.dataset.use; // 點正在用的那件＝收起來
-      if (cat === 'toy') { A().say(item(id).en, false, true); return A().toast('買了的玩具都會擺在貓咪旁邊'); }
+      if (cat === 'toy') { // 玩具：點一下擺進這間，再點一次收起來，一間最多 4 個
+        const T = r.rooms[r.cur].toys;
+        if (T.includes(id)) T.splice(T.indexOf(id), 1);
+        else { if (toysHere().length >= TOYPOS.length) return A().toast(`一間最多放 ${TOYPOS.length} 個玩具`); T.push(id); A().say(item(id).en, false, true); }
+        A().save(); return refresh();
+      }
       if (r.eq[cat] === id) delete r.eq[cat]; else { r.eq[cat] = id; A().say(item(id).en, false, true); }
       if (cat === 'acc') window.CAT_ACC = r.eq.acc || ''; // 換上／拿下頭上配件，所有貓咪馬上跟著換
       A().save(); refresh();
@@ -491,10 +536,10 @@
     const e = v.querySelector('#mrEdit'); if (e) e.onclick = () => { editing = !editing; refresh(); };
     v.querySelectorAll('[data-room]').forEach(b => b.onclick = () => { const i = +b.dataset.room; if (i === R().cur) return; R().cur = i; R(); A().save(); refresh(); });
     const nr = v.querySelector('[data-newroom]'); if (nr) nr.onclick = () => nameBox('新房間的名字', '房間 ' + (R().rooms.length + 1), n => {
-      const r2 = R(), acc = r2.eq.acc; r2.rooms.push({ name: n, eq: Object.assign({ catbed: 'cardboard-box' }, acc ? { acc } : {}) }); r2.cur = r2.rooms.length - 1; A().save();
+      const r2 = R(), acc = r2.eq.acc; r2.rooms.push({ name: n, toys: [], eq: Object.assign({ catbed: 'cardboard-box' }, acc ? { acc } : {}) }); r2.cur = r2.rooms.length - 1; A().save();
       A().toast('新房間蓋好了，按「佈置」放家具吧'); refresh(); });
     const rn = v.querySelector('#mrRename'); if (rn) rn.onclick = () => nameBox('房間的名字', R().rooms[R().cur].name, n => { R().rooms[R().cur].name = n; A().save(); refresh(); });
-    const c = v.querySelector('#mrCat'); roomCat = c ? A().addCat(c, { fixed: true }) : null; clearTimeout(walkT); if (c) catWalk(c);
+    const c = v.querySelector('#mrCat'); roomCat = c ? A().addCat(c, { fixed: true }) : null; clearTimeout(lifeT); life = null; if (c) catLife(c);
     v.querySelectorAll('[data-buy]').forEach(b => b.onclick = () => {
       const it = item(b.dataset.buy);
       if (R().own.includes(it.id)) { R().eq[it.slot] = it.id; A().save(); A().toast('換上了'); return refresh(); }

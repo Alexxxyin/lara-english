@@ -3,7 +3,7 @@
   'use strict';
   const KEY = 'lara-english-v1';
   // 網站版本：每次更新要同時改這裡和 version.json（數字一樣），手機才會自動換新版
-  const APP_VERSION = 55.7; // 測試版（第二批），上線時改主線下一版
+  const APP_VERSION = 55.8; // 測試版（第二批），上線時改主線下一版
   const DAY = 86400000;
   const INTERVAL = [0, 1, 2, 4, 7, 15]; // 答對後隔幾天再出現（依熟練程度）
   const ROUND = 10;
@@ -1317,7 +1317,7 @@
     }
     render(`
       <div class="hello"><h1 style="font-size:24px;font-weight:900">我的收藏</h1><span class="pill purple fish-pill" data-fish><img src="img/fish/fish.webp" alt="">小魚乾 <span data-count="${S.fish}">${S.fish}</span></span></div>
-      <div class="seg collect-tabs">${tabs.map(([id, n]) => `<button data-tab="${id}" class="${collectTab === id ? 'on' : ''}">${n}</button>`).join('')}</div>
+      <div class="mr-links collect-tabs">${tabs.map(([id, n], i) => `<button data-tab="${id}" class="c${i + 1}${collectTab === id ? ' on' : ''}">${n}</button>`).join('')}</div>
       ${body}
     `, 'collect');
     view.querySelectorAll('.collect-tabs button').forEach(b => b.onclick = () => pageCollect(b.dataset.tab));

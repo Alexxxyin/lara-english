@@ -18,8 +18,14 @@
     { id: 'fish', name: '吃小魚乾' },
     { id: 'tilt', name: '歪頭' },
     { id: 'walk', name: '走路', hidden: true }, // 房間裡走去地毯用（2026-12-02），不在平常輪播裡
-    { id: 'hop', name: '跳出／跳進貓窩', hidden: true, keepY: true }
+    { id: 'hop', name: '跳出／跳進貓窩', hidden: true, keepY: true },
+    { id: 'pyarn', name: '玩毛線球', hidden: true }, // 房間裡玩地上的玩具（2026-12-02），畫格裡的玩具跟商店的一樣
+    { id: 'pwand', name: '玩逗貓棒', hidden: true },
+    { id: 'pfish', name: '吃小魚乾零食', hidden: true },
+    { id: 'pblanket', name: '在小毯子上踩奶', hidden: true },
+    { id: 'kneadrug', name: '在地毯上踩踩', hidden: true }
   ];
+  window.CAT_HAVE = ['walk', 'hop', 'pyarn', 'pwand', 'pfish', 'pblanket', 'kneadrug']; // 已經畫好的房間專用動作（ChatGPT 畫完一組就加進來）
   const FPS = 6;
   const sheets = {};
   // 頭上配件（2026-12-02）：window.CAT_ACC = 'acc-bow' 之類，所有貓咪都戴。
@@ -134,7 +140,8 @@
     size(); window.addEventListener('resize', onResize);
     play(idx);
     timer = setInterval(tick, 1000 / FPS);
-    return { stop() { clearInterval(timer); window.removeEventListener('resize', onResize); }, next, play(id, hold) { const i = list.findIndex(a => a.id === id); if (i >= 0) play(i, hold); else { const a = ACTIONS.find(x => x.id === id); if (a) play(0, hold, a); } }, list, get action() { return cur; } };
+    const base = list;
+    return { pool(ids) { const f = base.filter(a => ids.includes(a.id)); list = f.length ? f : base; idx = Math.max(0, list.indexOf(cur)); }, has: id => !!(window.CAT_HAVE || []).includes(id), stop() { clearInterval(timer); window.removeEventListener('resize', onResize); }, next, play(id, hold) { const i = list.findIndex(a => a.id === id); if (i >= 0) play(i, hold); else { const a = ACTIONS.find(x => x.id === id); if (a) play(0, hold, a); } }, list, get action() { return cur; } };
   }
 
   window.CatPlayer = CatPlayer;
