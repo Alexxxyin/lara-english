@@ -3,7 +3,7 @@
   'use strict';
   const KEY = 'lara-english-v1';
   // 網站版本：每次更新要同時改這裡和 version.json（數字一樣），手機才會自動換新版
-  const APP_VERSION = 57;
+  const APP_VERSION = 58;
   const DAY = 86400000;
   const INTERVAL = [0, 1, 2, 4, 7, 15]; // 答對後隔幾天再出現（依熟練程度）
   const ROUND = 10;
@@ -240,7 +240,6 @@
     (root || view).querySelectorAll('.tw').forEach(t => t.onclick = e => { e.stopPropagation(); wordSheet(t.dataset.w, t.dataset.f, t, t.dataset.s); });
   }
   // ---------- 備份 ----------
-  const BACKUP_DAYS = 3; // Alex 2026-11-27：每 3 天提醒一次
   async function backupNow() {
     const name = 'lara-english-backup-' + today() + '.json';
     const text = JSON.stringify(S, null, 1);
@@ -261,13 +260,7 @@
     toast('備份好了');
     return true;
   }
-  // 要不要在首頁提醒：有在學、而且離上次備份（或開始用）超過 3 天、也沒有按「之後再說」
-  function needBackup() {
-    if (S.cloudBackupAt && Date.now() - S.cloudBackupAt < BACKUP_DAYS * DAY) return false;
-    const learned = Object.keys(S.words).length > 0;
-    const since = S.lastBackup || S.firstUse || Date.now();
-    return learned && Date.now() - since > BACKUP_DAYS * DAY && Date.now() > (S.backupSnooze || 0);
-  }
+  // 首頁的「該備份囉」提醒 2026-12-03 拿掉（Alex：已經有雲端自動備份，不用再手動備份傳 LINE）。設定頁的匯出／匯入備份還在。
   function toast(msg) {
     const t = document.createElement('div'); t.className = 'toast'; t.textContent = msg;
     document.body.appendChild(t); setTimeout(() => t.remove(), 1800);
@@ -505,10 +498,6 @@
         <div><b>雲端有妳之前的進度</b><p>雲端備份裡有 ${cloudNewer.known} 個學會的字、${cloudNewer.fish} 隻小魚乾，比這支手機多。要拿回來的話，到「設定 → 雲端備份」按「從雲端拿回進度」。</p></div>
         <div class="backup-btns"><button class="btn small" data-go="#settings">去設定</button></div>
       </div>` : ''}
-      ${needBackup() ? `<div class="card backup-card">
-        <div><b>該備份囉</b><p>${S.lastBackup ? `上次備份是 ${Math.floor((Date.now() - S.lastBackup) / DAY)} 天前` : '還沒備份過'}。按「現在備份」，選 <b class="hl">LINE</b>，傳給自己就好。換手機或進度不見時，在 LINE 點開那個檔案，再到「設定 → 匯入備份」就能找回來。</p></div>
-        <div class="backup-btns"><button class="btn soft small" id="bkLater">之後再說</button><button class="btn small" id="bkNow">現在備份</button></div>
-      </div>` : ''}
       <div class="card row-card">
         <div><b style="font-size:15px;font-weight:900">錯題本</b><p class="muted" style="font-size:12px;margin-top:2px">${due ? `有 ${due} 個字該複習了` : weakList().length ? '今天沒有要複習的字' : '還沒有答錯的字'}</p></div>
         <button class="btn small warm" data-go="#review">去看看</button>
@@ -526,8 +515,6 @@
       bubble.classList.remove('show'); void bubble.offsetWidth; bubble.classList.add('show');
       clearTimeout(bubble.__t); bubble.__t = setTimeout(() => bubble.classList.remove('show'), 2400);
     });
-    const bn = view.querySelector('#bkNow'); if (bn) bn.onclick = async () => { if (await backupNow()) pageHome(); };
-    const bl = view.querySelector('#bkLater'); if (bl) bl.onclick = () => { S.backupSnooze = Date.now() + 1 * DAY; save(); pageHome(); };
   }
   // 首頁貓咪頭上的話（前 5 下是提示，之後隨機）；index.html 的手寫字型只下載這些字，改了文字要一起更新
   // 字體（昭源甜圓體 700）、顏色在 app.css 的 .cat-say；index.html 的字型網址只下載這些字，改了文字要一起更新
@@ -1506,6 +1493,9 @@
   // ---------- 更新日誌 ----------
   // 每次更新網站，在最上面加一筆（id 要比上一筆大），用白話寫給 Lara 看
   const CHANGELOG = [
+    { id: 30, date: '12/3', items: [
+      '首頁不會再跳「該備份囉」了：妳的進度會自動備份到雲端，不用再自己按備份、傳 LINE。'
+    ] },
     { id: 29, date: '12/3', items: [
       '房間裡的三花貓會自己生活了：在紙箱待一下就跳出來，去地毯上踩踩、睡個午覺，去玩地上的玩具，玩夠了再跳回紙箱。',
       '商店多了 4 種貓咪玩具：毛線球、逗貓棒、小魚乾零食、小毯子。擺進房間，貓咪就會自己去玩；點一下玩具，牠也會跑過去。',
