@@ -26,7 +26,7 @@
   // 貓窩：前片疊在貓咪前面（紙箱、坐墊切下半、貓屋挖掉門洞）。cut＝前片從圖的多高開始（比例），cat＝貓咪大小（貓窩寬的幾倍）、feet＝貓腳在貓窩的多高（比例）
   const NEST = { 'cardboard-box': { h: 158, head: 0.02 }, 'cat-cushion': { h: 146, head: 0.08 }, 'cat-house': { h: 250, head: 0.53, clip: 0.895 } }; // 貓屋：貓咪在門洞後面，只露出頭，身體被屋子擋住（clip＝屋身底部）
   // 貓咪玩具：買了幾個就擺幾個，圍在貓咪旁邊的地板上（Alex 2026-12-02）
-  const TOYPOS = [{ cx: 330, bottom: 592 }, { cx: 625, bottom: 592 }, { cx: 660, bottom: 515 }, { cx: 255, bottom: 548 }];
+  const TOYPOS = [{ cx: 255, bottom: 592 }, { cx: 715, bottom: 592 }, { cx: 700, bottom: 505 }, { cx: 110, bottom: 575 }]; // 離貓窩遠一點，貓窩前面留一條走道
   // 個別東西的大小微調（有些東西天生比較扁或比較高）
   const SIZE = { 'cardboard-box': { h: 158 }, 'cat-cushion': { h: 146 }, 'cat-house': { h: 250, sh: 260 }, 'toy-yarn': { h: 46 }, 'toy-wand': { h: 52 }, 'toy-fish': { h: 54 }, 'toy-blanket': { h: 50 }, 'string-lights': { cx: 400, top: 6, h: 48 }, chandelier: { h: 100 }, blinds: { top: 48, h: 140 }, futon: { h: 112, sh: 300 }, 'bunk-bed': { h: 262 }, 'canopy-bed': { h: 250 }, 'cloud-bed': { h: 160 },
     'round-table': { h: 108 }, painting: { h: 80 }, poster: { h: 100 }, wreath: { h: 96 }, 'wall-clock': { h: 84 }, 'striped-rug': { h: 114 }, cactus: { h: 84 }, dresser: { h: 230 } };
@@ -188,21 +188,44 @@
   function toyPt(id) { const k = toysHere().indexOf(id); if (k < 0) return null; const g = Object.assign({}, TOYPOS[k], SIZE[id] || {}); return P(g.cx + ((TOYPLAY[id] || {}).dx || 0) * CAT, g.bottom); }
   function sitPt() { // 地板上隨便一個地方，但不在貓窩上面或後面
     const z = nestZone();
-    for (let i = 0; i < 20; i++) { const p = P(110 + Math.random() * 680, 420 + Math.random() * 165); if (!z || p.x < z.x0 || p.x > z.x1 || p.y >= z.front - 10) return p; }
+    for (let i = 0; i < 30; i++) { const p = P(110 + Math.random() * 680, 420 + Math.random() * 165); if (!blocked(p.x, p.y)) return p; }
     return P(150, 560);
   }
   const ptStyle = p => catBox(p.x, p.y, p.clip);
-  // 從 a 走到 b：直線會穿過貓窩的話，先走到貓窩前面再繞過去
-  function route(a, b) {
-    const z = nestZone(); if (!z) return [b];
-    const hits = t => { const x = a.x + (b.x - a.x) * t, y = a.y + (b.y - a.y) * t; return x > z.x0 && x < z.x1 && y < z.front - 10; };
-    let hit = false; for (let t = 0.02; t <= 0.98; t += 0.04) if (hits(t)) { hit = true; break; }
-    if (!hit) return [b];
-    const side = x => x < z.cx ? z.x0 : z.x1, path = [];
-    if (a.x <= z.x0 || a.x >= z.x1 || a.y < z.front - 10) path.push(P(side(a.x), z.front));
-    if (b.x <= z.x0 || b.x >= z.x1) { if (side(b.x) !== (path[0] || {}).x) path.push(P(side(b.x), z.front)); }
-    else path.push(P(b.x, z.front));
-    path.push(b);
+  // 走路不能經過的地方：貓窩（含後面）、地上的玩具（Alex 2026-12-02：踩過貓窩、毛線球看起來像 bug）
+  // 貓咪的腳在 (x, y)；玩具的範圍是玩具左右各 50、玩具底往上 65 到往下 14（再近就會畫在玩具上面）
+  function blocked(x, y, skip) {
+    const z = nestZone();
+    if (z && x > z.x0 && x < z.x1 && y < z.front - 10) return true;
+    return toysHere().some((id, k) => { if (id === skip) return false; const t = TOYPOS[k]; return Math.abs(x - t.cx) < 50 && y > t.bottom - 65 && y < t.bottom + 14; });
+  }
+  // 從 a 走到 b：在地板上用格子找一條不經過貓窩和玩具的路，再把能直走的地方拉直
+  function route(a, b, skip) {
+    const G = 10, X0 = 70, X1 = 830, Y0 = 400, Y1 = 592;
+    const free = (x, y) => x >= X0 && x <= X1 && y >= Y0 && y <= Y1 && !blocked(x, y, skip);
+    const clear = (p, q) => { const n = Math.ceil(Math.hypot(q.x - p.x, q.y - p.y) / 2); for (let i = 1; i < n; i++) { const t = i / n; if (blocked(p.x + (q.x - p.x) * t, p.y + (q.y - p.y) * t, skip)) return false; } return true; };
+    if (clear(a, b)) return [b];
+    const W = Math.floor((X1 - X0) / G) + 1, H = Math.floor((Y1 - Y0) / G) + 1;
+    const cell = p => [Math.max(0, Math.min(W - 1, Math.round((p.x - X0) / G))), Math.max(0, Math.min(H - 1, Math.round((p.y - Y0) / G)))];
+    const pos = (i, j) => P(X0 + i * G, Y0 + j * G);
+    const [si, sj] = cell(a), [gi, gj] = cell(b), key = (i, j) => j * W + i;
+    const dist = new Map([[key(si, sj), 0]]), prev = new Map(), open = [[0, si, sj]];
+    let found = false;
+    while (open.length) {
+      open.sort((p, q) => p[0] - q[0]); const [, i, j] = open.shift();
+      if (i === gi && j === gj) { found = true; break; }
+      for (const [di, dj] of [[1, 0], [-1, 0], [0, 1], [0, -1], [1, 1], [1, -1], [-1, 1], [-1, -1]]) {
+        const ni = i + di, nj = j + dj; if (ni < 0 || nj < 0 || ni >= W || nj >= H) continue;
+        const q = pos(ni, nj); if (!(ni === gi && nj === gj) && (!free(q.x, q.y) || !clear(pos(i, j), q))) continue;
+        const d = dist.get(key(i, j)) + Math.hypot(di, dj), k = key(ni, nj);
+        if (d < (dist.has(k) ? dist.get(k) : Infinity)) { dist.set(k, d); prev.set(k, key(i, j)); open.push([d + Math.hypot(gi - ni, gj - nj), ni, nj]); }
+      }
+    }
+    if (!found) return [b];
+    const cells = []; for (let k = key(gi, gj); k !== undefined; k = prev.get(k)) cells.unshift(pos(k % W, Math.floor(k / W)));
+    cells[cells.length - 1] = b;
+    const path = []; let from = a, i = 0; // 拉直：從目前的點，跳到最遠一個能直走到的點
+    while (i < cells.length) { let j = cells.length - 1; while (j > i && !clear(from, cells[j])) j--; path.push(cells[j]); from = cells[j]; i = j + 1; }
     return path;
   }
   let lifeT = null, life = null;
@@ -231,8 +254,8 @@
       cur = p;
       setTimeout(() => { el.classList.remove('mr-moving'); if (alive()) done(); }, ms);
     };
-    const walkTo = (b, done) => {
-      const path = route(cur, b);
+    const walkTo = (b, done, skip) => {
+      const path = route(cur, b, skip);
       const next = () => { const p = path.shift(); if (!p) return done(); const ms = Math.max(700, Math.hypot(p.x - cur.x, p.y - cur.y) / LIFE.speed * 1000); step(p, 'walk', ms, null, next); };
       next();
     };
@@ -242,14 +265,25 @@
       walkTo(sidePt(side), () => step(nestPt(), 'hop', HOP_MS, [0, 1000], () => { el.classList.remove('mr-up', 'mr-left'); where = 'nest'; busy = false; sit(); roomCat.next(); later(rnd(LIFE.nest), go); }));
     };
     const toyEls = id => [...document.querySelectorAll(`#mrRoom [data-k="toy-${id}"], #mrRoom [data-k="tsh-${id}"]`)];
+    // 換位置＋換動作時淡出淡入一下（走到玩具旁 → 開始玩、玩完 → 離開），不會硬切
+    const swap = (p, f, done) => {
+      const t = 180;
+      if (el.animate) el.animate([{ opacity: 1 }, { opacity: 0 }, { opacity: 1 }], { duration: t * 2, easing: 'ease-in-out' });
+      setTimeout(() => { el.style.cssText = ptStyle(p) + ';transition-duration:0ms'; cur = p; f(); }, t);
+      setTimeout(() => { if (alive()) done(); }, t * 2);
+    };
+    // 玩玩具：先走到玩具右邊停下（不踩到玩具），面向玩具，再淡出淡入換成「玩」的畫格（畫格裡有玩具，地上的先藏起來）
     const doToy = (id, done) => {
       const p = toyPt(id); if (!p) return done();
-      walkTo(p, () => {
-        const tp = TOYPLAY[id] || {}, own = tp.act && roomCat.has(tp.act);
-        el.classList.remove('mr-left');
-        if (own) toyEls(id).forEach(e => e.classList.add('mr-hide')); // 畫格裡有玩具，地上的先藏起來
-        roomCat.play(own ? tp.act : item(id).act, LIFE.toy);
-        later(LIFE.toy, () => { toyEls(id).forEach(e => e.classList.remove('mr-hide')); done(); });
+      const t = TOYPOS[toysHere().indexOf(id)];
+      const near = [P(t.cx + CAT * 0.62, t.bottom + 2), P(t.cx - CAT * 0.62, t.bottom + 2), P(t.cx + CAT * 0.3, Math.min(t.bottom + 30, 592))].find(q => q.x > 70 && q.x < 830 && !blocked(q.x, q.y, id)) || P(t.cx + CAT * 0.62, t.bottom + 2); // 停在玩具旁邊：右邊、左邊、前面，哪邊空著就停哪邊
+      walkTo(near, () => {
+        el.classList.toggle('mr-left', near.x > t.cx); roomCat.play('tilt', 900); // 面向玩具看一眼
+        later(700, () => {
+          const tp = TOYPLAY[id] || {}, own = tp.act && roomCat.has(tp.act);
+          swap(p, () => { el.classList.remove('mr-left'); if (own) toyEls(id).forEach(e => e.classList.add('mr-hide')); roomCat.play(own ? tp.act : item(id).act, LIFE.toy); }, () =>
+            later(LIFE.toy, () => swap(near, () => { toyEls(id).forEach(e => e.classList.remove('mr-hide')); roomCat.play('tilt', 800); }, () => later(400, done))));
+        });
       });
     };
     const doRug = done => walkTo(rugPt(), () => {
@@ -652,5 +686,5 @@
     D.items.forEach(i => { if (!r.own.includes(i.id)) r.own.push(i.id); });
     A().save();
   }
-  window.LaraRoom = { page, layers: () => (D ? layers(false) : ''), load, ready: () => !!D };
+  window.LaraRoom = { _route: (a, b, skip) => route(a, b, skip), _blocked: blocked, page, layers: () => (D ? layers(false) : ''), load, ready: () => !!D };
 })();

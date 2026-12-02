@@ -40,7 +40,7 @@
 "zh": "毛線球",
 "pos": "n. 名詞",
 "kk": "[jɑrn] [bɔl]",
-"price": 100,
+"price": 60,
 "act": "yarn"
 },
 {
@@ -50,7 +50,7 @@
 "zh": "逗貓棒",
 "pos": "n. 名詞",
 "kk": "[kæt] [ˋtizɚ]",
-"price": 120,
+"price": 72,
 "act": "butterfly"
 },
 {
@@ -60,7 +60,7 @@
 "zh": "小魚乾零食",
 "pos": "n. 名詞",
 "kk": "[fɪʃ] [trits]",
-"price": 120,
+"price": 72,
 "act": "fish"
 },
 {
@@ -70,7 +70,7 @@
 "zh": "小毯子",
 "pos": "n. 名詞",
 "kk": "[ˋblæŋkɪt]",
-"price": 150,
+"price": 90,
 "act": "knead"
 },
 {
@@ -80,7 +80,7 @@
 "zh": "蝴蝶結",
 "pos": "n. 名詞",
 "kk": "[bo]",
-"price": 150
+"price": 90
 },
 {
 "id": "acc-crown",
@@ -89,7 +89,7 @@
 "zh": "小皇冠",
 "pos": "n. 名詞",
 "kk": "[kraʊn]",
-"price": 200
+"price": 120
 },
 {
 "id": "acc-strawberry",
@@ -98,7 +98,7 @@
 "zh": "草莓帽",
 "pos": "n. 名詞",
 "kk": "[ˋstrɔ͵bɛrɪ] [hæt]",
-"price": 200
+"price": 120
 },
 {
 "id": "acc-party",
@@ -107,7 +107,7 @@
 "zh": "生日帽",
 "pos": "n. 名詞",
 "kk": "[ˋpɑrtɪ] [hæt]",
-"price": 150
+"price": 90
 },
 {
 "id": "plain-wallpaper",
