@@ -3,7 +3,7 @@
   'use strict';
   const KEY = 'lara-english-v1';
   // 網站版本：每次更新要同時改這裡和 version.json（數字一樣），手機才會自動換新版
-  const APP_VERSION = 55.6; // 測試版（第二批），上線時改主線下一版
+  const APP_VERSION = 55.7; // 測試版（第二批），上線時改主線下一版
   const DAY = 86400000;
   const INTERVAL = [0, 1, 2, 4, 7, 15]; // 答對後隔幾天再出現（依熟練程度）
   const ROUND = 10;
@@ -83,10 +83,10 @@
   function roomsUnlocked() { const k = knownTotal(); return ROOMS.filter(r => k >= r.need).map(r => r.id); }
   function syncCats() { window.CAT_READY = catsUnlocked(); }
   // 結算畫面、我的碗的房間背景：舊的 5 間是一張圖；「我的房間」是一層層疊起來的家具
+  // 2026-12-02 起只用 Lara 自己佈置、現在住的那一間（Alex：畫死的 5 間房間背景拿掉）
   function roomStage(cls, id) {
-    const r = roomNow();
-    if (r === 'my' && window.LaraRoom && LaraRoom.ready()) return `<div class="room ${cls} my"${id ? ` id="${id}"` : ''}>${LaraRoom.layers()}`;
-    return `<div class="room ${cls}"${id ? ` id="${id}"` : ''} style="background-image:url(img/room/room-${r === 'my' ? 'a' : r}.webp)">`;
+    if (window.LaraRoom && LaraRoom.ready()) return `<div class="room ${cls} my"${id ? ` id="${id}"` : ''}>${LaraRoom.layers()}`;
+    return `<div class="room ${cls} my"${id ? ` id="${id}"` : ''}>`;
   }
   function roomNow() {
     const q = (location.search.match(/room=([a-e]|my)/) || [])[1];
@@ -1119,8 +1119,8 @@
           <div class="bowl" id="bowl"><img id="bowlImg" src="${bowlImg(before)}" alt="碗"><span class="bowl-count" id="bowlCount">+0</span></div>
         </div>
         <p class="bowl-msg" id="bowlMsg">小魚乾正在放進碗裡⋯</p>
-        ${(() => { if (r.demo) return ''; const nu = newUnlocks(); save(); if (!nu.cats.length && !nu.rooms.length) return '';
-          return `<div class="unlock"><b>新解鎖！</b>${nu.cats.map(c => `<span>貓咪動作「${esc((window.CAT_ACTIONS.find(a => a.id === c) || {}).name || c)}」</span>`).join('')}${nu.rooms.map(x => `<span>房間「${esc(ROOMS.find(q => q.id === x).name)}」</span>`).join('')}<a href="#collect">去收藏看看</a></div>`; })()}
+        ${(() => { if (r.demo) return ''; const nu = newUnlocks(); save(); if (!nu.cats.length) return '';
+          return `<div class="unlock"><b>新解鎖！</b>${nu.cats.map(c => `<span>貓咪動作「${esc((window.CAT_ACTIONS.find(a => a.id === c) || {}).name || c)}」</span>`).join('')}<a href="#collect">去收藏看看</a></div>`; })()}
         <div class="goals">${goalHtml(u, after)}</div>
         ${r.seenN != null ? `<p class="muted" style="font-size:12px">這個單元已經看過 ${r.seenN} / ${r.unitN} 個字</p>` : ''}
         ${r.left ? `<p class="muted" style="font-size:12px">這一類還有 ${r.left} 個字沒練到</p>` : ''}
@@ -1275,7 +1275,8 @@
     if (tab) collectTab = tab;
     const k = knownTotal(), ud = unitsDone();
     const catsOn = catsUnlocked(), roomsOn = roomsUnlocked();
-    const tabs = [['bowl', '我的碗'], ['words', '單字圖鑑'], ['cats', '貓咪動作'], ['rooms', '房間']];
+    if (collectTab === 'rooms') collectTab = 'bowl';
+    const tabs = [['bowl', '我的碗'], ['words', '單字圖鑑'], ['cats', '貓咪動作']];
     let body = '';
     if (collectTab === 'bowl') {
       const g = nextGoal(S.fish);

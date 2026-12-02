@@ -17,7 +17,8 @@
     { id: 'yarn', name: '玩毛線球' },
     { id: 'fish', name: '吃小魚乾' },
     { id: 'tilt', name: '歪頭' },
-    { id: 'walk', name: '走路', hidden: true } // 房間裡走去地毯用（2026-12-02），不在平常輪播裡
+    { id: 'walk', name: '走路', hidden: true }, // 房間裡走去地毯用（2026-12-02），不在平常輪播裡
+    { id: 'hop', name: '跳出／跳進貓窩', hidden: true, keepY: true }
   ];
   const FPS = 6;
   const sheets = {};
@@ -90,7 +91,8 @@
       if (cur.keepY) { T = Math.min(...rel.map(q => q.y)); B = Math.max(...rel.map(q => q.y + q.h)); }
       else { T = 0; B = Math.max(...rel.map(q => q.h)); }
       const room = accOn() ? 0.78 : 0.94; // 戴配件時上面留空間，配件才不會被切掉
-      const s = Math.min(W * 0.94 / (R - L), H * room / (B - T));
+      // fixed：房間裡的貓咪每個動作都用同一個比例畫（不然走路、伸懶腰這種寬的動作會被縮小，看起來忽大忽小）
+      const s = opts.fixed ? W / cell : Math.min(W * 0.94 / (R - L), H * room / (B - T));
       const ox = (W - (R - L) * s) / 2, oy = H * 0.97 - (B - T) * s;
       const r = rel[frame];
       const dx = ox + (r.x - L) * s;
