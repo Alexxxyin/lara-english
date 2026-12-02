@@ -16,7 +16,8 @@
     { id: 'scratch', name: '抓抓耳朵' },
     { id: 'yarn', name: '玩毛線球' },
     { id: 'fish', name: '吃小魚乾' },
-    { id: 'tilt', name: '歪頭' }
+    { id: 'tilt', name: '歪頭' },
+    { id: 'walk', name: '走路', hidden: true } // 房間裡走去地毯用（2026-12-02），不在平常輪播裡
   ];
   const FPS = 6;
   const sheets = {};
@@ -62,7 +63,7 @@
 
   function CatPlayer(box, opts) {
     opts = opts || {};
-    let list = opts.actions ? ACTIONS.filter(a => opts.actions.includes(a.id)) : ACTIONS;
+    let list = (opts.actions ? ACTIONS.filter(a => opts.actions.includes(a.id)) : ACTIONS).filter(a => !a.hidden);
     if (window.CAT_READY) {
       const f = list.filter(a => window.CAT_READY.includes(a.id));
       list = f.length ? f : ACTIONS.filter(a => window.CAT_READY.includes(a.id));
@@ -104,9 +105,9 @@
         ctx.drawImage(im, -aw / 2, hd.w * A.dy * s - ah, aw, ah); ctx.restore();
       }
     }
-    async function play(i, hold) {
-      idx = (i + list.length) % list.length; cur = list[idx];
-      if (accOn() && !HEADS[cur.id]) { const ok = list.filter(a => HEADS[a.id]); if (ok.length) { cur = ok[Math.floor(Math.random() * ok.length)]; idx = list.indexOf(cur); } } // 戴配件時不做翻滾、翻肚、四腳朝天
+    async function play(i, hold, only) {
+      if (only) cur = only; else { idx = (i + list.length) % list.length; cur = list[idx]; }
+      if (!only && accOn() && !HEADS[cur.id]) { const ok = list.filter(a => HEADS[a.id]); if (ok.length) { cur = ok[Math.floor(Math.random() * ok.length)]; idx = list.indexOf(cur); } } // 戴配件時不做翻滾、翻肚、四腳朝天
       sheet = await loadSheet(cur.id); frame = 0;
       switchAt = performance.now() + (hold || 3000 + Math.random() * 1000); // hold：要停在這個動作多久（貓咪在地毯上睡覺）
       draw();
@@ -131,7 +132,7 @@
     size(); window.addEventListener('resize', onResize);
     play(idx);
     timer = setInterval(tick, 1000 / FPS);
-    return { stop() { clearInterval(timer); window.removeEventListener('resize', onResize); }, next, play(id, hold) { const i = list.findIndex(a => a.id === id); if (i >= 0) play(i, hold); }, list, get action() { return cur; } };
+    return { stop() { clearInterval(timer); window.removeEventListener('resize', onResize); }, next, play(id, hold) { const i = list.findIndex(a => a.id === id); if (i >= 0) play(i, hold); else { const a = ACTIONS.find(x => x.id === id); if (a) play(0, hold, a); } }, list, get action() { return cur; } };
   }
 
   window.CatPlayer = CatPlayer;

@@ -34,7 +34,7 @@
   // 「我的家具」的分類（slot＝放在哪個位置）
   const CATS = [['wall', '壁紙'], ['floor', '地板'], ['window', '窗戶'], ['view', '窗外'], ['curtain', '窗簾'], ['lamp', '燈'], ['cabinet', '櫃子'], ['table', '桌子'], ['deco', '桌上擺設'], ['walldeco', '牆上裝飾'], ['figshelf', '展示櫃'], ['rug', '地毯'], ['plant', '盆栽'], ['catbed', '貓窩'], ['toy', '貓咪玩具'], ['acc', '頭上配件']]; // acc 不畫在房間，是三花貓戴在頭上的
   const CAT_NAME = Object.fromEntries(CATS);
-  const DEFAULT = { wall: 'plain-wallpaper', floor: 'wooden-floor', window: 'square-window', view: 'garden-view', curtain: 'white-curtain', lamp: 'pendant-lamp', bed: 'single-bed', cabinet: 'wardrobe', table: 'bedside-table', catbed: 'cardboard-box' };
+  const DEFAULT = { wall: 'plain-wallpaper', floor: 'wooden-floor', window: 'square-window', view: 'garden-view', curtain: 'white-curtain', lamp: 'pendant-lamp', bed: 'single-bed', cabinet: 'wardrobe', table: 'bedside-table', rug: 'striped-rug', catbed: 'cardboard-box' };
 
   function R() {
     const S = A().S;
@@ -44,6 +44,16 @@
     D.items.filter(i => i.free).forEach(i => { if (!r.own.includes(i.id)) r.own.push(i.id); });
     if (!r.shelfInit) { if (!r.own.includes('display-shelf')) r.own.push('display-shelf'); if (!('figshelf' in r.eq)) r.eq.figshelf = 'display-shelf'; r.shelfInit = 1; } // 公仔層架（2026-12-01 加）：舊存檔也直接放上
     if (!r.init) { Object.keys(DEFAULT).forEach(k => { if (!(k in r.eq)) r.eq[k] = DEFAULT[k]; }); r.init = 1; } // 只在第一次放預設家具；之後收起來的就保持空著
+    if (!r.rugInit) { // 2026-12-02 床拿掉、送基本款地毯（Alex）：買過的床退小魚乾，買過條紋地毯的也退（現在免費）
+      const paid = (r.bought || []).map(b => b.id);
+      let back = 0;
+      D.items.filter(i => i.slot === 'bed' && i.price && r.own.includes(i.id)).forEach(i => { back += i.price; r.own = r.own.filter(x => x !== i.id); });
+      if (paid.includes('striped-rug')) back += 150;
+      delete r.eq.bed;
+      if (!r.eq.rug) r.eq.rug = 'striped-rug';
+      if (back) { S.fish = (S.fish || 0) + back; r.refund = back; }
+      r.rugInit = 1; A().save();
+    }
     return r;
   }
   const item = id => D.items.find(i => i.id === id) || D.figures.find(i => i.id === id);
@@ -128,14 +138,17 @@
     const g = geo(id, 'rug'), w = g.h * 1.9, size = w * 0.62, feet = g.bottom - g.h * 0.3;
     return `left:${pct(g.cx, 900)};top:${pct(feet - size * 0.97, 600)};bottom:auto;width:${pct(size, 900)};clip-path:none`;
   }
-  // 三花貓自己走去地毯上躺一下，再走回貓窩（Alex 2026-12-02）。沒有走路的畫格，先用移動＋小跳步代替
+  // 三花貓自己走去地毯上躺一下，再走回貓窩（Alex 2026-12-02）。走路畫格 walk 是 ChatGPT 畫的
   let walkT = null;
   function catWalk(el) {
     clearTimeout(walkT);
     const go = (ms, f) => { walkT = setTimeout(() => { if (document.body.contains(el) && !editing) f(); }, ms); };
     const move = (style, onRug) => {
+      const x0 = parseFloat(el.style.left), x1 = parseFloat((style.match(/left:([\d.]+)/) || [])[1]);
       el.classList.add('mr-walking'); el.style.cssText = style;
-      setTimeout(() => { el.classList.remove('mr-walking'); el.classList.toggle('mr-onrug', onRug); }, 2600);
+      el.classList.toggle('mr-left', x1 < x0); // 走路畫格是往右走，往左走時左右翻過來
+      if (roomCat) roomCat.play('walk', 2600);
+      setTimeout(() => { el.classList.remove('mr-walking', 'mr-left'); el.classList.toggle('mr-onrug', onRug); }, 2600);
     };
     const toRug = () => {
       const st = rugStyle(); if (!st) return go(20000, toRug);
@@ -480,6 +493,7 @@
       ${body}`, 'collect');
     bind();
     if (got.length) setTimeout(() => A().toast('學習解鎖：' + got.map(x => x.zh).join('、')), 400);
+    if (r.refund) { const n = r.refund; delete r.refund; A().save(); setTimeout(() => A().toast(`床拿掉了、條紋地毯改成免費送妳，之前買的退還 ${n} 隻小魚乾`), 900); }
   }
   function shopCard(i) {
     const r = R(), own = r.own.includes(i.id), on = Object.values(r.eq).includes(i.id);

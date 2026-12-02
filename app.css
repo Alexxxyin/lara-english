@@ -694,8 +694,7 @@ h1, h2, h3, p { margin: 0; }
 .mr-room .mr-cat { z-index: 3; }
 .mr-room .mr-front { z-index: 4; }
 .mr-room .mr-toy { z-index: 5; }
-/* 三花貓走去地毯（2026-12-02）：走的時候在最前面、小跳步 */
+/* 三花貓走去地毯（2026-12-02）：走的時候在最前面，往左走時左右翻過來 */
 .mr-room .mr-cat.mr-walking, .mr-room .mr-cat.mr-onrug { z-index: 6; }
 .mr-room .mr-cat.mr-walking { transition: left 2.6s ease-in-out, top 2.6s ease-in-out, width 2.6s ease-in-out; }
-.mr-room .mr-cat.mr-walking canvas { animation: mrHop .32s ease-in-out infinite alternate; }
-@keyframes mrHop { from { transform: translateY(0); } to { transform: translateY(-5%); } }
+.mr-room .mr-cat.mr-left canvas { transform: scaleX(-1); }
