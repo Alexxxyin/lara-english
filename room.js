@@ -16,24 +16,23 @@
     curtain: { cx: 400, top: 34, h: 212 },
     lamp: { cx: 668, top: 0, h: 86 },
     walldeco: { cx: 585, top: 108, h: 84 }, // 床上方的牆讓給公仔層架（Alex 2026-12-01），牆上裝飾移到窗戶右邊
-    bed: { cx: 185, bottom: 482, h: 205, sh: 330 },
     cabinet: { cx: 800, bottom: 362, h: 262, sh: 170 },
     table: { cx: 652, bottom: 368, h: 96, sh: 120 },
     deco: { cx: 652, bottom: 280, h: 58 },
     plant: { cx: 548, bottom: 358, h: 96, sh: 66 },
-    rug: { cx: 455, bottom: 588, h: 76 },
-    catbed: { cx: 450, bottom: 594, h: 140, sh: 210 } // 貓窩在房間中間，三花貓坐在裡面（Alex 2026-12-02）
+    rug: { cx: 200, bottom: 505, h: 128 }, // 床拿掉了，原本床的位置改放地毯，三花貓會自己走去上面休息（Alex 2026-12-02）
+    catbed: { cx: 470, bottom: 548, h: 140, sh: 210 } // 貓窩在房間中間偏後，三花貓坐在裡面（Alex 2026-12-02）
   };
   // 貓窩：前片疊在貓咪前面（紙箱、坐墊切下半、貓屋挖掉門洞）。cut＝前片從圖的多高開始（比例），cat＝貓咪大小（貓窩寬的幾倍）、feet＝貓腳在貓窩的多高（比例）
-  const NEST = { 'cardboard-box': { h: 158, cat: 0.86, feet: 0.62 }, 'cat-cushion': { h: 146, cat: 0.9, feet: 0.64 }, 'cat-house': { h: 250, cat: 0.46, feet: 0.84 } };
+  const NEST = { 'cardboard-box': { h: 158, cat: 0.86, feet: 0.62 }, 'cat-cushion': { h: 146, cat: 0.9, feet: 0.64 }, 'cat-house': { h: 250, cat: 0.6, feet: 1.12, clip: 0.895 } }; // 貓屋：貓咪在門洞後面，只露出頭，身體被屋子擋住（clip＝屋身底部，貓咪超過的部分切掉）
   // 貓咪玩具：買了幾個就擺幾個，圍在貓咪旁邊的地板上（Alex 2026-12-02）
-  const TOYPOS = [{ cx: 250, bottom: 594 }, { cx: 655, bottom: 594 }, { cx: 292, bottom: 532 }, { cx: 612, bottom: 532 }];
+  const TOYPOS = [{ cx: 330, bottom: 592 }, { cx: 625, bottom: 592 }, { cx: 660, bottom: 515 }, { cx: 255, bottom: 548 }];
   // 個別東西的大小微調（有些東西天生比較扁或比較高）
   const SIZE = { 'cardboard-box': { h: 158 }, 'cat-cushion': { h: 146 }, 'cat-house': { h: 250, sh: 260 }, 'toy-yarn': { h: 46 }, 'toy-wand': { h: 52 }, 'toy-fish': { h: 54 }, 'toy-blanket': { h: 50 }, 'string-lights': { cx: 400, top: 6, h: 48 }, chandelier: { h: 100 }, blinds: { top: 48, h: 140 }, futon: { h: 112, sh: 300 }, 'bunk-bed': { h: 262 }, 'canopy-bed': { h: 250 }, 'cloud-bed': { h: 160 },
-    'round-table': { h: 108 }, painting: { h: 80 }, poster: { h: 100 }, wreath: { h: 96 }, 'wall-clock': { h: 84 }, 'striped-rug': { h: 64 }, cactus: { h: 84 }, dresser: { h: 230 } };
-  const DRAW = ['rug', 'curtain', 'lamp', 'walldeco', 'figshelf', 'cabinet', 'plant', 'table', 'deco', 'bed', 'catbed']; // 由後往前畫
+    'round-table': { h: 108 }, painting: { h: 80 }, poster: { h: 100 }, wreath: { h: 96 }, 'wall-clock': { h: 84 }, 'striped-rug': { h: 114 }, cactus: { h: 84 }, dresser: { h: 230 } };
+  const DRAW = ['rug', 'curtain', 'lamp', 'walldeco', 'figshelf', 'cabinet', 'plant', 'table', 'deco', 'catbed']; // 床不畫了（Alex 2026-12-02：貓咪睡貓窩就好） // 由後往前畫
   // 「我的家具」的分類（slot＝放在哪個位置）
-  const CATS = [['wall', '壁紙'], ['floor', '地板'], ['window', '窗戶'], ['view', '窗外'], ['curtain', '窗簾'], ['lamp', '燈'], ['bed', '床'], ['cabinet', '櫃子'], ['table', '桌子'], ['deco', '桌上擺設'], ['walldeco', '牆上裝飾'], ['figshelf', '展示櫃'], ['rug', '地毯'], ['plant', '盆栽'], ['catbed', '貓窩'], ['toy', '貓咪玩具'], ['acc', '頭上配件']]; // acc 不畫在房間，是三花貓戴在頭上的
+  const CATS = [['wall', '壁紙'], ['floor', '地板'], ['window', '窗戶'], ['view', '窗外'], ['curtain', '窗簾'], ['lamp', '燈'], ['cabinet', '櫃子'], ['table', '桌子'], ['deco', '桌上擺設'], ['walldeco', '牆上裝飾'], ['figshelf', '展示櫃'], ['rug', '地毯'], ['plant', '盆栽'], ['catbed', '貓窩'], ['toy', '貓咪玩具'], ['acc', '頭上配件']]; // acc 不畫在房間，是三花貓戴在頭上的
   const CAT_NAME = Object.fromEntries(CATS);
   const DEFAULT = { wall: 'plain-wallpaper', floor: 'wooden-floor', window: 'square-window', view: 'garden-view', curtain: 'white-curtain', lamp: 'pendant-lamp', bed: 'single-bed', cabinet: 'wardrobe', table: 'bedside-table', catbed: 'cardboard-box' };
 
@@ -119,8 +118,33 @@
     const id = R().eq.catbed, n = NEST[id];
     if (!n) return `left:50%;bottom:3%;width:30%`;
     const g = geo(id, 'catbed'), im = D.items.find(i => i.id === id), w = n.h * (NEST_AR[id] || 1.3), size = w * n.cat / 0.94;
-    const feet = g.bottom - n.h * (1 - n.feet);
-    return `left:${pct(g.cx, 900)};top:${pct(feet - size * 0.97, 600)};bottom:auto;width:${pct(size, 900)}`;
+    const feet = g.bottom - n.h * (1 - n.feet), top = feet - size * 0.97;
+    const clip = n.clip ? `;clip-path:inset(0 0 ${((top + size) - (g.bottom - n.h * (1 - n.clip))) / size * 100}% 0)` : '';
+    return `left:${pct(g.cx, 900)};top:${pct(top, 600)};bottom:auto;width:${pct(size, 900)}${clip}`;
+  }
+  // 三花貓躺在地毯上休息的位置
+  function rugStyle() {
+    const id = R().eq.rug; if (!id) return null;
+    const g = geo(id, 'rug'), w = g.h * 1.9, size = w * 0.62, feet = g.bottom - g.h * 0.3;
+    return `left:${pct(g.cx, 900)};top:${pct(feet - size * 0.97, 600)};bottom:auto;width:${pct(size, 900)};clip-path:none`;
+  }
+  // 三花貓自己走去地毯上躺一下，再走回貓窩（Alex 2026-12-02）。沒有走路的畫格，先用移動＋小跳步代替
+  let walkT = null;
+  function catWalk(el) {
+    clearTimeout(walkT);
+    const go = (ms, f) => { walkT = setTimeout(() => { if (document.body.contains(el) && !editing) f(); }, ms); };
+    const move = (style, onRug) => {
+      el.classList.add('mr-walking'); el.style.cssText = style;
+      setTimeout(() => { el.classList.remove('mr-walking'); el.classList.toggle('mr-onrug', onRug); }, 2600);
+    };
+    const toRug = () => {
+      const st = rugStyle(); if (!st) return go(20000, toRug);
+      move(st, true);
+      setTimeout(() => roomCat && roomCat.play('sleep', 14000), 2600);
+      go(16000 + 2600, back);
+    };
+    const back = () => { move(catStyle(), false); setTimeout(() => roomCat && roomCat.next(), 2600); go(25000 + Math.random() * 15000, toRug); };
+    go(12000 + Math.random() * 8000, toRug);
   }
   const NEST_AR = { 'cardboard-box': 360 / 254, 'cat-cushion': 360 / 272, 'cat-house': 356 / 360 }; // 寬／高
 
@@ -401,7 +425,7 @@
     v.querySelectorAll('[data-scat]').forEach(b => b.onclick = () => { shopCat = shopCat === b.dataset.scat ? null : b.dataset.scat; refresh(); });
     const e = v.querySelector('#mrEdit'); if (e) e.onclick = () => { editing = !editing; refresh(); };
     const u = v.querySelector('#mrUse'); if (u) u.onclick = () => { S.room = 'my'; A().save(); A().toast('結算畫面會用妳的房間'); refresh(); };
-    const c = v.querySelector('#mrCat'); roomCat = c ? A().addCat(c) : null;
+    const c = v.querySelector('#mrCat'); roomCat = c ? A().addCat(c) : null; clearTimeout(walkT); if (c) catWalk(c);
     v.querySelectorAll('[data-buy]').forEach(b => b.onclick = () => {
       const it = item(b.dataset.buy);
       if (R().own.includes(it.id)) { R().eq[it.slot] = it.id; A().save(); A().toast('換上了'); return refresh(); }
@@ -425,7 +449,7 @@
           <button class="btn" id="mrEdit" style="width:100%">佈置好了</button>${inventoryHtml()}` : `
         <p class="muted mr-tip">點房間裡的東西，看它的英文</p>
         <div class="mr-big2"><button id="mrEdit"><img src="${uiImg('edit')}" alt="">佈置</button><button data-go="#room/shop"><img src="${uiImg('shop')}" alt="">商店</button></div>
-        <div class="mr-stats card"><span>家具單字 <b>${r.own.filter(id => item(id) && !item(id).free).length}</b> / ${D.items.filter(i => !i.free).length}</span><span>公仔 <b>${r.figs.length}</b> / ${D.figures.length}</span><span>很熟 <b>${box4()}</b> 個字</span></div>
+        <div class="mr-stats card"><span>家具單字 <b>${r.own.filter(id => item(id) && !item(id).free && CAT_NAME[item(id).slot]).length}</b> / ${D.items.filter(i => !i.free && CAT_NAME[i.slot]).length}</span><span>公仔 <b>${r.figs.length}</b> / ${D.figures.length}</span><span>很熟 <b>${box4()}</b> 個字</span></div>
         ${S.room === 'my' ? '' : `<button class="btn ghost" id="mrUse" style="width:100%">把我的房間用在結算畫面</button>`}
         <div class="collect-head"><b>我的收藏</b><span>碗、單字圖鑑、貓咪動作、房間背景都在這裡</span></div>
         <div class="mr-links"><button class="c1" data-go="#collect/bowl">我的碗</button><button class="c2" data-go="#collect/words">單字圖鑑</button><button class="c3" data-go="#collect/cats">貓咪動作</button><button class="c4" data-go="#collect/rooms">房間背景</button></div>`}`;

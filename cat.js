@@ -104,11 +104,11 @@
         ctx.drawImage(im, -aw / 2, hd.w * A.dy * s - ah, aw, ah); ctx.restore();
       }
     }
-    async function play(i) {
+    async function play(i, hold) {
       idx = (i + list.length) % list.length; cur = list[idx];
       if (accOn() && !HEADS[cur.id]) { const ok = list.filter(a => HEADS[a.id]); if (ok.length) { cur = ok[Math.floor(Math.random() * ok.length)]; idx = list.indexOf(cur); } } // 戴配件時不做翻滾、翻肚、四腳朝天
       sheet = await loadSheet(cur.id); frame = 0;
-      switchAt = performance.now() + 3000 + Math.random() * 1000;
+      switchAt = performance.now() + (hold || 3000 + Math.random() * 1000); // hold：要停在這個動作多久（貓咪在地毯上睡覺）
       draw();
     }
     function tick() {
@@ -131,7 +131,7 @@
     size(); window.addEventListener('resize', onResize);
     play(idx);
     timer = setInterval(tick, 1000 / FPS);
-    return { stop() { clearInterval(timer); window.removeEventListener('resize', onResize); }, next, play(id) { const i = list.findIndex(a => a.id === id); if (i >= 0) play(i); }, list, get action() { return cur; } };
+    return { stop() { clearInterval(timer); window.removeEventListener('resize', onResize); }, next, play(id, hold) { const i = list.findIndex(a => a.id === id); if (i >= 0) play(i, hold); }, list, get action() { return cur; } };
   }
 
   window.CatPlayer = CatPlayer;
