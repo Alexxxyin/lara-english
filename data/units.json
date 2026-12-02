@@ -3130,6 +3130,18 @@
     "en": "souvenir",
     "zh": "紀念品、伴手禮",
     "pos": "n. 名詞"
+   },
+   {
+    "f": "d-58-luggage",
+    "en": "luggage",
+    "zh": "行李（不可數）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "d-59-baggage",
+    "en": "baggage",
+    "zh": "行李（不可數）",
+    "pos": "n. 名詞"
    }
   ]
  },
@@ -3448,6 +3460,12 @@
     "en": "checkout",
     "zh": "結帳退房",
     "pos": "n. 名詞"
+   },
+   {
+    "f": "d-60-reserve",
+    "en": "reserve",
+    "zh": "預訂；保留",
+    "pos": "v. 動詞"
    }
   ]
  },
@@ -4219,6 +4237,12 @@
     "f": "d-35-palace",
     "en": "palace",
     "zh": "皇宮、宮殿",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "d-61-europa",
+    "en": "Europa",
+    "zh": "木衛二（木星的衛星）",
     "pos": "n. 名詞"
    }
   ]

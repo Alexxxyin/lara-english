@@ -3,12 +3,24 @@
   'use strict';
   const KEY = 'lara-english-v1';
   // 網站版本：每次更新要同時改這裡和 version.json（數字一樣），手機才會自動換新版
-  const APP_VERSION = 55.98; // 測試版（第二批），上線時改主線下一版
+  const APP_VERSION = 57;
   const DAY = 86400000;
   const INTERVAL = [0, 1, 2, 4, 7, 15]; // 答對後隔幾天再出現（依熟練程度）
   const ROUND = 10;
 
   let UNITS = [], WORDS = {}, SENT = {}, DIALOGUES = [], KK = {}, DICT = {};
+  // 情境對話的 ★ 片語（ph-…）和「這句一定要會」（mk-…）：不畫圖、不算單元進度，但跟單字一樣記熟練度、會進錯題本（Alex 2026-12-01）
+  let EXTRA = {};
+  function buildExtra() {
+    EXTRA = {};
+    DIALOGUES.forEach(d => {
+      (d.phrases || []).forEach(p => { EXTRA[p.id] = Object.assign({ type: 'ph', unit: d.unit }, p); });
+      if (d.must) EXTRA[d.must.id] = Object.assign({ type: 'mk', unit: d.unit }, d.must);
+    });
+  }
+  const isItem = f => !!(WORDS[f] || EXTRA[f]);
+  const itemOf = f => WORDS[f] || EXTRA[f];
+  const sayOf = f => (EXTRA[f] && EXTRA[f].say) || itemOf(f).en;
   let S; // 存檔
   const view = document.getElementById('view');
   const nav = document.getElementById('nav');
@@ -112,7 +124,7 @@
   }
 
   // 錯題本：答錯過、還沒練熟的字
-  function weakList() { return Object.keys(S.words).filter(f => WORDS[f] && (S.words[f].miss > 0 || S.words[f].unsure > 0) && S.words[f].box < 4); }
+  function weakList() { return Object.keys(S.words).filter(f => isItem(f) && (S.words[f].miss > 0 || S.words[f].unsure > 0) && S.words[f].box < 4); }
   function dueList() { const now = Date.now(); return weakList().filter(f => S.words[f].due <= now); }
 
   function unitOf(id) { return UNITS.find(u => u.id === id); }
@@ -565,8 +577,9 @@
       <div class="words">
         ${u.words.map(w => `<button class="word ${S.words[w.f] && S.words[w.f].known ? 'known' : ''}" data-say="${esc(w.f)}"><img class="wimg" src="${img(w.f)}" alt="" loading="lazy"><b>${esc(w.en)}</b>${kk(w.f) ? `<i class="kk-s">${esc(kk(w.f))}</i>` : ''}<span>${esc(w.zh)}</span></button>`).join('')}
       </div>
+      ${isDlg(u) ? dialogueExtrasHtml(u) : ''}
     `, 'units');
-    bindBack('#units'); bindGo();
+    bindBack('#units'); bindGo(); bindExtras();
     view.querySelectorAll('[data-say]').forEach(b => b.onclick = () => say(WORDS[b.dataset.say].en, false, true));
   }
 
@@ -658,12 +671,12 @@
         else { b.classList.add('wrong'); wrongs.push(f); snd('wrong'); FX.visual('wrong', null, b); }
         record(f, ok);
         if (ok) earn(1);
-        const w = WORDS[f];
+        const w = itemOf(f);
         // 答對／答錯和「下一題」合成一顆按鈕，整題放得進一個畫面
         view.querySelector('#fb').innerHTML = `<button class="next-btn ${ok ? 'ok' : 'no'}" id="next"><span class="nb-t"><b>${ok ? '答對了' : '答案是'}：${esc(w.en)}</b><small>${w.pos ? `<span class="nb-pos">${esc(w.pos)}</span>` : ''}${esc(w.zh)}</small></span><span class="nb-go">下一題 ›</span></button>`;
         const nb = view.querySelector('#next'); const r = nb.getBoundingClientRect();
         if (r.bottom > window.innerHeight) nb.scrollIntoView({ block: 'end', behavior: 'smooth' });
-        say(w.en);
+        say(q.sayAfter || sayOf(f));
         view.querySelector('#next').onclick = () => { i++; show(); };
       });
     }
@@ -839,65 +852,138 @@
   }
 
   // ---------- 情境對話 ----------
+  // 對話照抄書上（主角換成 Lara，Alex 2026-12-01）。每句可以有好幾個空格：{t: 句子裡的字, k: 'w' 單字 | 'p' 片語, id: 片語編號}
+  // 單字空格記在那個字（不一定是這個單元的字，例如 d3 的 suitcase 在 5-2），片語記在 ph-…；練完跳出「這句一定要會」情境題
+  function wordFor(t, u) {
+    const lt = t.toLowerCase();
+    const hit = ws => ws.find(w => w.en.toLowerCase() === lt) || ws.find(w => lt.includes(w.en.toLowerCase())) || ws.find(w => w.en.length > 4 && lt.startsWith(w.en.toLowerCase().slice(0, -1)));
+    return hit(u.words) || hit(Object.values(WORDS));
+  }
   function pageDialogue(u) {
     const d = DIALOGUES.find(x => x.unit === u.id);
     if (!d) { render(`${topBar('情境對話', '', '#unit/' + u.id)}<div class="card">對話還在準備中。</div>`, null, true); return bindBack(); }
-    const blanks = d.lines.map((l, k) => l.blank ? k : -1).filter(k => k >= 0);
-    const filled = {};
-    let cur = 0, right = 0, missed = new Set();
-    const me = who => /lara/i.test(who);
-    function lineHtml(l, k) {
-      let e = tapWords(l.en);
-      if (l.blank) {
-        const i = l.en.toLowerCase().indexOf(l.blank.toLowerCase());
-        if (i >= 0) e = tapWords(l.en.slice(0, i)) + `<span class="blank">${filled[k] ? tapWords(l.en.slice(i, i + l.blank.length)) : '&nbsp;'}</span>` + tapWords(l.en.slice(i + l.blank.length));
+    const blanks = [];
+    d.lines.forEach((l, k) => (l.blank || []).forEach((b, j) => blanks.push({ k, j, t: b.t, kind: b.k, id: b.id })));
+    const filled = new Set();
+    let cur = 0, right = 0;
+    const missed = new Set();
+    const me = who => /lara/i.test(who || '');
+    function enHtml(l, k) {
+      const bs = (l.blank || []).map((b, j) => Object.assign({ j }, b));
+      // 依序切開：空格（還沒填）、填好的字、片語（填好後可點）
+      let out = '', pos = 0;
+      const text = l.en;
+      for (const b of bs) {
+        const i = text.toLowerCase().indexOf(b.t.toLowerCase(), pos);
+        if (i < 0) continue;
+        out += tapWords(text.slice(pos, i));
+        const done = filled.has(k + ':' + b.j), seg = text.slice(i, i + b.t.length);
+        const isNow = blanks[cur] && blanks[cur].k === k && blanks[cur].j === b.j;
+        if (!done) out += `<span class="blank${isNow ? ' now' : ''}">&nbsp;</span>`;
+        else if (b.k === 'p') out += `<span class="ph" data-ph="${esc(b.id)}">${esc(seg)}</span>`;
+        else out += `<span class="filled">${tapWords(seg)}</span>`;
+        pos = i + b.t.length;
       }
-      return `<div class="line ${me(l.who) ? 'me' : ''}"><span class="line-top"><span class="who">${esc(l.who)}</span><button class="play-pill" data-line="${k}" data-own-sound>播放</button></span><span class="e">${e}</span><span class="z">${esc(l.zh)}</span></div>`;
+      return out + tapWords(text.slice(pos));
     }
+    function lineHtml(l, k) {
+      if (l.section) return `<div class="dlg-sec"><b>${esc(l.section)}</b><span>${esc(l.zh || '')}</span></div>`;
+      if (l.narr) return `<div class="line narr"><span class="e">${enHtml(l, k)}</span><span class="z">${esc(l.zh)}</span></div>`;
+      return `<div class="line ${me(l.who) ? 'me' : ''}"><span class="line-top"><span class="who">${esc(l.who)}</span><button class="play-pill" data-line="${k}" data-own-sound>播放</button></span><span class="e">${enHtml(l, k)}</span><span class="z">${esc(l.zh)}</span></div>`;
+    }
+    const chipsAll = shuffle(blanks.map((b, i) => i));
     let shown = false;
     function show() {
       const done = cur >= blanks.length;
-      const chips = shuffle(blanks.map(k => d.lines[k].blank));
       const keepY = shown ? window.scrollY : 0; // 選完字重畫時留在原位，不要跳回最上面（Alex 2026-11-30）
       render(`
         ${topBar('情境對話', `${Math.min(cur, blanks.length)} / ${blanks.length}`, '#unit/' + u.id)}
-        <div><h2 style="font-size:20px;font-weight:900">${esc(d.title)}</h2><p class="muted" style="font-size:13px">${esc(d.titleZh || '')}・點「播放」聽整句，點單字看意思</p></div>
+        <div><h2 style="font-size:20px;font-weight:900">${esc(d.title)}</h2><p class="muted" style="font-size:13px">${esc(d.titleZh || '')}・點「播放」聽整句，點單字看意思，粉紅底線是片語</p></div>
         <div class="dlg">${d.lines.map(lineHtml).join('')}</div>
         <div style="position:sticky;bottom:calc(12px + env(safe-area-inset-bottom));background:var(--bg);padding-top:8px">
-        ${done ? `<button class="btn" id="fin" style="width:100%">完成</button>` : `<p style="font-size:13px;font-weight:800;margin-bottom:8px">第 ${cur + 1} 個空格要填哪個字？</p><div class="chips">${chips.map(c => `<button class="chip ${Object.values(filled).includes(c) ? 'used' : ''}" data-c="${esc(c)}">${esc(c)}</button>`).join('')}</div>`}
+        ${done ? `<button class="btn" id="fin" style="width:100%">完成</button>` : `<p style="font-size:13px;font-weight:800;margin-bottom:8px">第 ${cur + 1} 個空格要填${blanks[cur].kind === 'p' ? '哪個片語' : '哪個字'}？</p><div class="chips">${chipsAll.map(i => `<button class="chip ${i < cur ? 'used' : ''} ${blanks[i].kind === 'p' ? 'chip-ph' : ''}" data-i="${i}">${esc(blanks[i].t)}</button>`).join('')}</div>`}
         </div>
       `, null, true);
       if (shown) {
         window.scrollTo(0, keepY);
-        // 下一個空格被下面的選字區擋住的話，往下捲到看得到
-        const nextLine = !done && view.querySelectorAll('.dlg .line')[blanks[cur]];
+        const nextBlank = !done && view.querySelector('.blank.now');
         const bar = view.querySelector('.dlg + div');
-        if (nextLine && bar) {
-          const over = nextLine.getBoundingClientRect().bottom - bar.getBoundingClientRect().top + 12;
+        if (nextBlank && bar) {
+          const over = nextBlank.getBoundingClientRect().bottom - bar.getBoundingClientRect().top + 24;
           if (over > 0) window.scrollBy({ top: over, behavior: 'smooth' });
         }
       }
       shown = true;
       bindBack();
       view.querySelectorAll('[data-line]').forEach(b => b.onclick = () => say(d.lines[+b.dataset.line].en, false, true));
+      view.querySelectorAll('.ph[data-ph]').forEach(p => p.onclick = e => { e.stopPropagation(); phraseSheet(p.dataset.ph, p); });
       bindTapWords();
       const fin = view.querySelector('#fin');
-      if (fin) fin.onclick = () => finish(u, { right, total: blanks.length, back: '#unit/' + u.id });
-      view.querySelectorAll('[data-c]').forEach(b => b.onclick = () => {
+      if (fin) fin.onclick = () => d.must ? mustPop(d.must, () => finish(u, { right, total: blanks.length, back: '#unit/' + u.id })) : finish(u, { right, total: blanks.length, back: '#unit/' + u.id });
+      view.querySelectorAll('[data-i]').forEach(b => b.onclick = () => {
         if (b.classList.contains('used')) return;
-        const k = blanks[cur], want = d.lines[k].blank;
-        const f = u.words.find(w => w.en.toLowerCase() === want.toLowerCase()) || u.words.find(w => want.toLowerCase().includes(w.en.toLowerCase()));
-        if (b.dataset.c === want) {
-          if (!missed.has(k)) { right++; if (f) record(f.f, true); earn(1); }
-          snd('correct'); filled[k] = want; cur++; say(d.lines[k].en);
+        const want = blanks[cur], pick = blanks[+b.dataset.i];
+        const key = want.kind === 'p' ? want.id : (wordFor(want.t, u) || {}).f;
+        if (pick.t.toLowerCase() === want.t.toLowerCase()) {
+          if (!missed.has(cur)) { right++; if (key) record(key, true); earn(1); }
+          snd('correct'); filled.add(want.k + ':' + want.j);
+          cur++; say(d.lines[want.k].en);
           setTimeout(show, 450);
         } else {
           snd('wrong'); FX.visual('wrong', null, b);
-          if (!missed.has(k)) { missed.add(k); if (f) record(f.f, false); }
+          if (!missed.has(cur)) { missed.add(cur); if (key) record(key, false); }
         }
       });
     }
     show();
+  }
+  // 練完對話：「這句一定要會」先考一題情境題，答完顯示類似說法、可以跟著唸
+  function mustPop(m, done) {
+    const others = shuffle(Object.keys(EXTRA).filter(k => k !== m.id && EXTRA[k].type === 'mk' && !(m.not || []).includes(EXTRA[k].unit))).slice(0, 2);
+    const opts = shuffle([m.id, ...others]);
+    const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+    const box = document.createElement('div'); box.className = 'must-pop';
+    let answered = false;
+    function paint(fb) {
+      box.innerHTML = `<div class="mp">
+        <span class="must-tag">這句一定要會！</span>
+        ${!answered ? `<p class="mp-q">${esc(m.q)}</p><p class="muted" style="font-size:13px;margin:0">要說哪一句？</p>
+          <div class="opts">${opts.map(k => `<button class="opt" data-mk="${k}">${esc(EXTRA[k].en)}</button>`).join('')}</div>${fb || ''}`
+        : `<div class="mp-main"><b>${esc(m.en)}</b><small>${esc(m.zh)}</small></div>
+          <div class="mp-btns"><button class="btn soft" data-mksay="${esc(m.id)}" data-own-sound>播放</button>${SR ? '<button class="btn soft" id="mpMic">跟著唸</button>' : ''}</div>
+          <div id="mpFb">${fb || ''}</div>
+          <p class="must-note">${esc(m.note)}：</p>
+          ${m.alts.map((a, k) => `<button class="must-alt" data-alt="${esc(m.id)}|${k}" data-own-sound><b>${esc(a.en)}</b>${a.zh ? `<small>${esc(a.zh)}</small>` : ''}</button>`).join('')}
+          <button class="btn" id="mpOk" style="width:100%;margin-top:6px">記住了</button>`}
+      </div>`;
+      bindExtras(box);
+      box.querySelectorAll('[data-mk]').forEach(b => b.onclick = () => {
+        const ok = b.dataset.mk === m.id;
+        record(m.id, ok);
+        if (ok) { snd('correct'); earn(1); answered = true; paint(); say(m.en); }
+        else { snd('wrong'); b.classList.add('wrong'); b.disabled = true; }
+      });
+      const ok = box.querySelector('#mpOk'); if (ok) ok.onclick = () => { stopMic(); box.remove(); done(); };
+      const mic = box.querySelector('#mpMic');
+      if (mic) mic.onclick = () => {
+        if (rec) { stopMic(); mic.textContent = '跟著唸'; return; }
+        if (window.speechSynthesis) speechSynthesis.cancel();
+        rec = new SR(); rec.lang = 'en-US'; rec.interimResults = false; rec.maxAlternatives = 5;
+        mic.textContent = '在聽了，請唸';
+        rec.onresult = e => {
+          const alts = Array.from(e.results[0]).map(a => a.transcript);
+          const t = norm(m.en), hit = alts.some(a => norm(a) === t || (' ' + norm(a) + ' ').includes(' ' + t + ' '));
+          snd(hit ? 'correct' : 'wrong');
+          box.querySelector('#mpFb').innerHTML = `<div class="feedback ${hit ? 'ok' : 'no'}"><span>${hit ? '唸得很好' : '再試一次看看'}</span><span style="font-weight:600">手機聽到：${esc(alts[0] || '（沒聽清楚）')}</span></div>`;
+          mic.textContent = '跟著唸';
+        };
+        rec.onerror = () => { mic.textContent = '跟著唸'; };
+        rec.onend = () => { rec = null; };
+        try { rec.start(); } catch (e) { rec = null; }
+      };
+    }
+    paint();
+    document.body.appendChild(box);
   }
 
   // ---------- 完成畫面 ----------
@@ -1213,7 +1299,7 @@
     const score = f => (S.words[f].miss || 0) + (S.words[f].unsure || 0);
     const weak = weakList().sort((a, b) => score(b) - score(a));
     const due = dueList();
-    const good = Object.keys(S.words).filter(f => WORDS[f] && S.words[f].box >= 4);
+    const good = Object.keys(S.words).filter(f => isItem(f) && S.words[f].box >= 4);
     const lists = { due, weak, good };
     const list = lists[reviewTab] || weak;
     const label = x => [x.miss ? `錯 ${x.miss} 次` : '', x.unsure ? `還不熟 ${x.unsure} 次` : ''].filter(Boolean).join('・');
@@ -1228,16 +1314,84 @@
       <button class="btn" id="go" ${list.length ? '' : 'disabled'} style="width:100%">${list.length ? { due: '開始複習', weak: '練習還在練習的', good: '再複習很熟的' }[reviewTab] + ` ${list.length} 個字` + (list.length > ROUND ? `（一輪 ${ROUND} 個）` : '') : empty}</button>
       <div class="list">
         ${list.map(f => { const x = S.words[f]; const d = Math.ceil((x.due - Date.now()) / DAY); const tag = reviewTab === 'good' ? '<span class="pill" style="background:var(--good-bg);color:var(--good)">很熟了</span>' : (label(x) ? `<span class="miss">${label(x)}</span>` : '');
-          return `<button class="review-row" data-say="${f}" style="text-align:left"><img src="${img(f)}" alt="" loading="lazy"><div class="t"><b>${esc(WORDS[f].en)}</b><span>${esc(WORDS[f].zh)}${reviewTab === 'good' ? '' : '・' + (x.due <= Date.now() ? '現在複習' : d + ' 天後複習')}</span></div>${tag}</button>`; }).join('') || `<p class="muted" style="text-align:center;padding:20px">${empty}</p>`}
+          const it = itemOf(f), pic = WORDS[f] ? `<img src="${img(f)}" alt="" loading="lazy">` : `<span class="extra-ico">${EXTRA[f].type === 'ph' ? '片語' : '一定<br>要會'}</span>`;
+          return `<button class="review-row" data-say="${f}" style="text-align:left">${pic}<div class="t"><b>${esc(it.en)}</b><span>${esc(it.zh)}${reviewTab === 'good' ? '' : '・' + (x.due <= Date.now() ? '現在複習' : d + ' 天後複習')}</span></div>${tag}</button>`; }).join('') || `<p class="muted" style="text-align:center;padding:20px">${empty}</p>`}
       </div>
     `, 'review');
     view.querySelectorAll('.review-tabs button').forEach(b => b.onclick = () => pageReview(b.dataset.tab));
-    view.querySelectorAll('[data-say]').forEach(b => b.onclick = () => say(WORDS[b.dataset.say].en, false, true));
+    view.querySelectorAll('[data-say]').forEach(b => b.onclick = () => say(sayOf(b.dataset.say), false, true));
     const g = view.querySelector('#go'); if (g) g.onclick = () => go('#review-go/' + reviewTab);
   }
+  // 片語：給中文和對話裡那句（片語挖空），選英文；這句一定要會：給情境，選該說哪一句
+  function blankOut(text, hit) {
+    const i = text.toLowerCase().indexOf(hit.toLowerCase());
+    return i < 0 ? esc(text) : esc(text.slice(0, i)) + '<span class="blank">&nbsp;</span>' + esc(text.slice(i + hit.length));
+  }
+  function extraQuestion(f) {
+    const x = EXTRA[f];
+    const same = Object.keys(EXTRA).filter(k => k !== f && EXTRA[k].type === x.type && !(x.not || []).includes(EXTRA[k].unit));
+    const others = shuffle(same).slice(0, x.type === 'ph' ? 3 : 2);
+    if (x.type === 'ph') return {
+      kind: 'text', sayAfter: x.ex,
+      html: `<span class="extra-tag">片語</span><div class="q-prompt">${esc(x.zh)}</div><div class="q-sent">${blankOut(x.ex, x.hit)}</div><span class="muted" style="font-size:13px">${esc(x.exZh)}</span>`,
+      choices: shuffle([f, ...others]).map(k => ({ f: k, label: EXTRA[k].hit }))
+    };
+    return {
+      kind: 'text',
+      html: `<span class="extra-tag">這句一定要會</span><div class="q-prompt" style="font-size:17px;line-height:1.5">${esc(x.q)}</div><span class="muted" style="font-size:13px">要說哪一句？</span>`,
+      choices: shuffle([f, ...others]).map(k => ({ f: k, label: EXTRA[k].en }))
+    };
+  }
+  // 點片語跳出小卡（跟點單字的小卡同一種樣子）
+  function phraseSheet(id, el) {
+    const x = EXTRA[id]; if (!x) return;
+    document.querySelectorAll('.tw.on, .ph.on').forEach(t => t.classList.remove('on'));
+    if (el) el.classList.add('on');
+    const m = document.createElement('div'); m.className = 'word-sheet';
+    m.innerHTML = `<div class="ws">
+      <div class="ws-head"><span class="t"><b>${esc(x.en)}</b></span></div>
+      <div class="ws-row"><span class="ws-pos">片語</span><span class="ws-zh">${esc(x.zh)}</span></div>
+      ${x.note ? `<span class="ws-note">${esc(x.note)}</span>` : ''}
+      <div class="ws-btns"><button class="btn" data-ws="play" data-own-sound>播放</button><button class="btn ghost" data-ws="slow" data-own-sound>慢速</button><button class="btn soft" data-ws="close">關閉</button></div>
+    </div>`;
+    const close = () => { m.remove(); if (el) el.classList.remove('on'); };
+    m.onclick = e => { if (e.target === m) close(); };
+    m.querySelector('[data-ws="play"]').onclick = () => say(x.say, false, true);
+    m.querySelector('[data-ws="slow"]').onclick = () => say(x.say, true, true);
+    m.querySelector('[data-ws="close"]').onclick = close;
+    document.body.appendChild(m);
+    say(x.say, false, true);
+  }
+  const levelOf = f => { const x = S.words[f]; return !x ? '' : x.box >= 4 ? '<span class="lv good">已經很熟</span>' : '<span class="lv">還在練習</span>'; };
+  // 單元頁：片語區＋這句一定要會（只有情境對話單元有）
+  function dialogueExtrasHtml(u) {
+    const d = DIALOGUES.find(x => x.unit === u.id); if (!d) return '';
+    const ph = (d.phrases || []).length ? `<div class="ph-sec"><h3>這段對話的片語</h3>${d.phrases.map(p => `
+      <div class="ph-card"><div class="t"><b>${esc(p.en)}</b>${levelOf(p.id)}<span class="zh">${esc(p.zh)}</span><span class="ex">${blankHit(p.ex, p.hit)}</span></div>
+      <button class="btn soft small" data-phsay="${esc(p.id)}" data-own-sound>播放</button></div>`).join('')}</div>` : '';
+    return ph + (d.must ? mustCardHtml(d.must) : '');
+  }
+  function blankHit(text, hit) {
+    const i = text.toLowerCase().indexOf(hit.toLowerCase());
+    return i < 0 ? esc(text) : esc(text.slice(0, i)) + '<u>' + esc(text.slice(i, i + hit.length)) + '</u>' + esc(text.slice(i + hit.length));
+  }
+  function mustCardHtml(m) {
+    return `<div class="must-card"><span class="must-tag">這句一定要會！</span>
+      <div class="must-main"><span><b>${esc(m.en)}</b>${levelOf(m.id)}<small>${esc(m.zh)}</small></span><button class="btn soft small" data-mksay="${esc(m.id)}" data-own-sound>播放</button></div>
+      <p class="must-note">${esc(m.note)}：</p>
+      ${m.alts.map((a, k) => `<button class="must-alt" data-alt="${esc(m.id)}|${k}" data-own-sound><b>${esc(a.en)}</b>${a.zh ? `<small>${esc(a.zh)}</small>` : ''}</button>`).join('')}
+    </div>`;
+  }
+  function bindExtras(root) {
+    root = root || view;
+    root.querySelectorAll('[data-phsay]').forEach(b => b.onclick = () => say(EXTRA[b.dataset.phsay].say, false, true));
+    root.querySelectorAll('[data-mksay]').forEach(b => b.onclick = () => say(EXTRA[b.dataset.mksay].en, false, true));
+    root.querySelectorAll('[data-alt]').forEach(b => b.onclick = () => { const [id, k] = b.dataset.alt.split('|'); const a = EXTRA[id].alts[+k]; say(a.say || a.en, false, true); });
+  }
+
   // 錯題本一輪 10 個；同一次打開網站裡練過的先不重複，全部練過才重來
   const reviewSeen = {};
-  function reviewSource(tab) { return tab === 'weak' ? weakList() : tab === 'good' ? Object.keys(S.words).filter(f => WORDS[f] && S.words[f].box >= 4) : dueList(); }
+  function reviewSource(tab) { return tab === 'weak' ? weakList() : tab === 'good' ? Object.keys(S.words).filter(f => isItem(f) && S.words[f].box >= 4) : dueList(); }
   function pageReviewGo(tab) {
     tab = tab || 'due';
     const seen = reviewSeen[tab] || (reviewSeen[tab] = new Set());
@@ -1253,6 +1407,7 @@
     choiceRound({
       unit: null, title: { weak: '練習還在練習的字', good: '複習很熟的字' }[tab] || '複習', back: '#review', items, again: left ? '再來 ' + Math.min(left, ROUND) + ' 個' : '再練一輪', left,
       build: (f) => {
+        if (EXTRA[f]) return extraQuestion(f);
         const sameUnit = UNITS.find(u => u.words.some(w => w.f === f)).words.map(w => w.f);
         if (Math.random() < 0.5) return {
           kind: 'text',
@@ -1351,6 +1506,21 @@
   // ---------- 更新日誌 ----------
   // 每次更新網站，在最上面加一筆（id 要比上一筆大），用白話寫給 Lara 看
   const CHANGELOG = [
+    { id: 29, date: '12/3', items: [
+      '房間裡的三花貓會自己生活了：在紙箱待一下就跳出來，去地毯上踩踩、睡個午覺，去玩地上的玩具，玩夠了再跳回紙箱。',
+      '商店多了 4 種貓咪玩具：毛線球、逗貓棒、小魚乾零食、小毯子。擺進房間，貓咪就會自己去玩；點一下玩具，牠也會跑過去。',
+      '可以有好幾間房間了！房間頁上面按「新增房間」、取個名字，就有一間水泥牆的空房間（附一個紙箱）讓妳從頭佈置。家具買一次，每一間都能用。點房間名字就能搬過去住，結算畫面也會用那一間。',
+      '床拿掉了，三花貓睡紙箱和地毯就好，送妳一張條紋地毯。',
+      '全部降價：家具和玩具都打 6 折，MOJO 盲盒一次只要 60 隻小魚乾。',
+      '原本收藏裡那 5 間房間背景拿掉了，現在都用妳自己佈置的房間。'
+    ] },
+    { id: 28, date: '12/2', items: [
+      '10 段情境對話都換成書上的對話了，主角換成 Lara！對話裡的空格變多，一句可能有兩三個空格要填。',
+      '書上側欄的 ★ 片語（像 come to、be in a hurry）也收進來了：對話單元頁下面有「這段對話的片語」，對話練習也會考片語，答錯一樣會進錯題本。',
+      '「這句一定要會！」也加進來了：單元頁最下面有一張卡，練完對話還會跳出一題情境題，答對可以聽類似說法、跟著唸。',
+      '補了 4 個書上有的字：luggage、baggage、reserve、Europa。',
+      'Alex 把對話裡點了會唸的新字都聽過一遍，19 個唸得怪的已經重錄（像 begin、specific、vacancies），Ms. 也改唸成 Miss。'
+    ] },
     { id: 27, date: '12/2', items: [
       '底部的「收藏」變成「房間」了！現在有一間可以自己佈置的房間：壁紙、地板、窗戶、窗簾、燈、床、櫃子、桌子、地毯、小擺設，都可以用小魚乾買來換。按「佈置」就能看到自己有哪些家具，點一下換上，再點一下收起來。',
       '每一件家具都是英文單字：點房間裡的東西，就會跳出它的英文、音標和發音。',
@@ -1683,7 +1853,7 @@
     try { const a = await fetch('audio/index.json?v=' + APP_VERSION).then(r => r.ok ? r.json() : null); if (a) AUDIO = a; } catch (e) {}
     try {
       const s = await fetch('data/sentences.json?v=' + APP_VERSION).then(r => r.ok ? r.json() : null);
-      if (s) { SENT = s.sentences || {}; DIALOGUES = s.dialogues || []; }
+      if (s) { SENT = s.sentences || {}; DIALOGUES = s.dialogues || []; buildExtra(); }
     } catch (e) {}
     window.LaraApp = { get S() { return S; }, get WORDS() { return WORDS; }, APP_VERSION, save, render, toast, snd, say, esc, myGoal, chUnits, addCat: (el, o) => addCat(el, o), hearts };
     try { if (window.LaraRoom) await LaraRoom.load(); } catch (e) {}

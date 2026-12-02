@@ -715,3 +715,46 @@ h1, h2, h3, p { margin: 0; }
 .mr-namebtns button { padding: 0 10px; white-space: nowrap; }
 .mr-namebtns [data-no] { background: #fff; color: var(--primary); border: 2px solid var(--line); box-shadow: 0 3px 0 #F3DCE5; }
 .mr-room .mr-hide { visibility: hidden; }
+/* 情境對話補充（2026-12-01）：旁白、小節、片語、這句一定要會 */
+.line.narr { align-self: center; max-width: 92%; background: #F4EEF1; box-shadow: none; }
+.line.narr .e { font-size: 13px; font-weight: 700; font-style: italic; color: var(--muted); }
+.dlg-sec { display: flex; flex-direction: column; gap: 1px; margin-top: 6px; }
+.dlg-sec b { font-size: 14px; font-weight: 900; color: var(--primary-ink); }
+.dlg-sec span { font-size: 12px; color: var(--muted); font-weight: 700; }
+.blank.now { background: var(--primary-soft); border-radius: 6px 6px 0 0; }
+.ph { background: var(--primary-soft); border-bottom: 2px solid var(--primary); border-radius: 4px; padding: 0 2px; cursor: pointer; }
+.ph.on { background: var(--primary-line); }
+.chip.chip-ph { border-color: var(--primary); color: var(--primary-ink); }
+.ph-sec, .must-card { display: flex; flex-direction: column; gap: 8px; margin-top: 4px; }
+.ph-sec h3 { font-size: 16px; font-weight: 900; margin: 6px 2px 0; }
+.ph-card { display: flex; align-items: center; gap: 10px; background: #FFFFFF; border-radius: 18px; padding: 12px 14px; box-shadow: var(--shadow); }
+.ph-card .t { flex-grow: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.ph-card .t b { font-size: 16px; font-weight: 900; }
+.ph-card .zh { font-size: 13px; color: var(--muted); font-weight: 700; }
+.ph-card .ex { font-size: 12px; color: var(--ink); }
+.ph-card .ex u, .must-card u { text-decoration-color: var(--primary); text-decoration-thickness: 2px; }
+.lv { display: inline-block; font-size: 11px; font-weight: 900; color: var(--warm); background: var(--warm-bg); border-radius: 999px; padding: 1px 8px; margin-left: 6px; vertical-align: 2px; }
+.lv.good { color: var(--good); background: var(--good-bg); }
+.must-card { background: #FFF1E0; border: 2px solid #F6D2A8; border-radius: 22px; padding: 14px 16px; }
+.must-tag { align-self: flex-start; font-size: 12px; font-weight: 900; color: var(--warm); background: #FFFFFF; border: 2px solid #F6D2A8; border-radius: 999px; padding: 2px 10px; }
+.must-main { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.must-main > span { display: flex; flex-direction: column; }
+.must-main b { font-size: 20px; font-weight: 900; }
+.must-main small { font-size: 13px; color: var(--muted); font-weight: 700; }
+.must-note { font-size: 12px; color: var(--muted); margin: 2px 0 0; }
+.must-alt { display: flex; flex-direction: column; align-items: flex-start; gap: 1px; text-align: left; width: 100%; background: #FFFFFF; border: 2px solid var(--line); box-shadow: 0 3px 0 #F3DCE5; border-radius: 14px; padding: 8px 12px; color: var(--ink); }
+.must-alt:active { transform: translateY(2px); box-shadow: 0 1px 0 #F3DCE5; }
+.must-alt b { font-size: 14px; font-weight: 800; }
+.must-alt small { font-size: 12px; color: var(--muted); font-weight: 700; }
+.must-pop { position: fixed; inset: 0; z-index: 85; background: rgba(58, 34, 51, 0.45); display: flex; align-items: center; justify-content: center; padding: 16px; animation: fxFade 0.15s ease; }
+.must-pop .mp { width: 100%; max-width: 420px; max-height: 88vh; overflow-y: auto; background: var(--bg); border-radius: 26px; padding: 20px 18px; display: flex; flex-direction: column; gap: 10px; box-sizing: border-box; }
+.must-pop .mp-q { font-size: 17px; font-weight: 800; line-height: 1.5; margin: 0; }
+.must-pop .opts { display: flex; flex-direction: column; gap: 8px; }
+.must-pop .mp-main { text-align: center; display: flex; flex-direction: column; gap: 2px; }
+.must-pop .mp-main b { font-size: 24px; font-weight: 900; }
+.must-pop .mp-main small { font-size: 14px; color: var(--muted); font-weight: 700; }
+.must-pop .mp-btns { display: flex; gap: 8px; justify-content: center; }
+.extra-ico { width: 52px; height: 52px; border-radius: 12px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 12px; font-weight: 900; line-height: 1.2; color: var(--primary-ink); background: var(--primary-soft); }
+.extra-tag { font-size: 12px; font-weight: 900; color: var(--primary-ink); background: var(--primary-soft); border-radius: 999px; padding: 2px 10px; }
+.q-sent { font-size: 16px; font-weight: 800; line-height: 1.5; text-align: center; }
+.ph-card > .btn, .must-main > .btn { flex-shrink: 0; white-space: nowrap; }
