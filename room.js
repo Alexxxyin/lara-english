@@ -32,7 +32,7 @@
     'round-table': { h: 108 }, painting: { h: 80 }, poster: { h: 100 }, wreath: { h: 96 }, 'wall-clock': { h: 84 }, 'striped-rug': { h: 114 }, cactus: { h: 84 }, dresser: { h: 230 } };
   const DRAW = ['rug', 'curtain', 'lamp', 'walldeco', 'figshelf', 'cabinet', 'plant', 'table', 'deco', 'catbed']; // 床不畫了（Alex 2026-12-02：貓咪睡貓窩就好） // 由後往前畫
   // 「我的家具」的分類（slot＝放在哪個位置）
-  const CATS = [['wall', '壁紙'], ['floor', '地板'], ['window', '窗戶'], ['view', '窗外'], ['curtain', '窗簾'], ['lamp', '燈'], ['cabinet', '櫃子'], ['table', '桌子'], ['deco', '桌上擺設'], ['walldeco', '牆上裝飾'], ['figshelf', '展示櫃'], ['rug', '地毯'], ['plant', '盆栽'], ['catbed', '貓窩'], ['toy', '貓咪玩具'], ['acc', '頭上配件']]; // acc 不畫在房間，是三花貓戴在頭上的
+  const CATS = [['wall', '壁紙'], ['floor', '地板'], ['window', '窗戶'], ['view', '窗外'], ['curtain', '窗簾'], ['lamp', '燈'], ['cabinet', '櫃子'], ['table', '桌子'], ['deco', '桌上擺設'], ['walldeco', '牆上裝飾'], ['figshelf', '展示櫃'], ['rug', '地毯'], ['plant', '盆栽'], ['catbed', '貓窩'], ['toy', '貓咪玩具']]; // 頭上配件 acc 先拿掉（Alex 2026-12-03：玩玩具時配件不會跟著動，先簡單一點），資料和畫格頭位置留著，之後要再開加回這裡
   const CAT_NAME = Object.fromEntries(CATS);
   const DEFAULT = { wall: 'plain-wallpaper', floor: 'wooden-floor', window: 'square-window', view: 'garden-view', curtain: 'white-curtain', lamp: 'pendant-lamp', bed: 'single-bed', cabinet: 'wardrobe', table: 'bedside-table', rug: 'striped-rug', catbed: 'cardboard-box' };
 
@@ -671,7 +671,7 @@
     return fetch('data/room.json?v=' + A().APP_VERSION).then(r => r.json()).then(j => {
       D = j;
       return fetch('img/myroom/list.json?v=' + A().APP_VERSION).then(r => r.json()).then(L => { L.forEach(x => READY.add(x)); }).catch(() => {});
-    }).then(testAll).then(() => { window.CAT_ACC = R().eq.acc || ''; }); // R() 會把舊存檔換成好幾間房間的格式
+    }).then(testAll).then(() => { R(); window.CAT_ACC = ''; }); // R() 會把舊存檔換成好幾間房間的格式；頭上配件先不戴
   }
   // 測試用（Alex 2026-12-01）：本機測試網址加 ?testall → 小魚乾 9999、商店每件家具都放進「我的家具」。
   // 只在 localhost／127.0.0.1／192.168.x 有用，正式網站（github.io）不會觸發。
