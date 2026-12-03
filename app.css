@@ -758,3 +758,39 @@ h1, h2, h3, p { margin: 0; }
 .extra-tag { font-size: 12px; font-weight: 900; color: var(--primary-ink); background: var(--primary-soft); border-radius: 999px; padding: 2px 10px; }
 .q-sent { font-size: 16px; font-weight: 800; line-height: 1.5; text-align: center; }
 .ph-card > .btn, .must-main > .btn { flex-shrink: 0; white-space: nowrap; }
+
+/* ---------- 聖誕節專區（2026-12-03，Alex：要有聖誕氣氛，紅綠白交錯、小鈴鐺、槲寄生）----------
+   紅底白點＝下雪；紅白綠白斜條紋；分類框綠紅輪流。按鈕照全站統一：有顏色的用 --c，框和立體邊取同色系深一點，按下去沉 2px */
+.xm-banner { --c: #C8384A; position: relative; display: flex; flex-direction: column; gap: 10px; width: 100%; padding: 12px 12px 12px; border-radius: 22px; color: #fff; text-align: left;
+  background-color: var(--c); background-image: radial-gradient(circle, rgba(255, 255, 255, 0.5) 1.6px, transparent 2.2px); background-size: 22px 22px;
+  border: 2px solid color-mix(in srgb, var(--c) 80%, #4A0B14); box-shadow: 0 3px 0 color-mix(in srgb, var(--c) 70%, #4A0B14); transition: transform 0.08s, box-shadow 0.08s; }
+.xm-banner:active { transform: translateY(2px); box-shadow: 0 1px 0 color-mix(in srgb, var(--c) 70%, #4A0B14); }
+.xm-row { display: flex; gap: 12px; align-items: center; }
+.xm-art { width: 74px; height: 84px; object-fit: contain; flex-shrink: 0; background: #fff; border-radius: 16px; padding: 4px; }
+.xm-txt { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.xm-txt b { font-size: 18px; font-weight: 900; white-space: nowrap; }
+.xm-txt > span { font-size: 12.5px; font-weight: 700; }
+.xm-when { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.xm-when > span { white-space: nowrap; }
+.xm-left { font-style: normal; font-size: 12px; font-weight: 900; padding: 3px 10px; border-radius: 999px; background: #fff; color: #9E2636; white-space: nowrap; }
+.xm-bells { position: absolute; right: -4px; top: -16px; width: 52px; height: 52px; object-fit: contain; transform: rotate(12deg); pointer-events: none; }
+.xm-stripe { display: block; height: 10px; border-radius: 999px; flex-shrink: 0;
+  background: repeating-linear-gradient(135deg, #C8384A 0 9px, #FFFFFF 9px 18px, #2E7D57 18px 27px, #FFFFFF 27px 36px); }
+.xm-back { align-self: flex-start; white-space: nowrap; }
+.xm-head { position: relative; display: flex; flex-direction: column; gap: 10px; padding: 26px 16px 14px; margin-top: 12px; border-radius: 26px; color: #fff;
+  background-color: #C8384A; background-image: radial-gradient(circle, rgba(255, 255, 255, 0.5) 1.6px, transparent 2.2px); background-size: 22px 22px;
+  border: 2px solid #9E2636; box-shadow: 0 4px 0 #9E2636; }
+.xm-mist { position: absolute; left: 50%; top: -30px; width: 64px; height: 64px; object-fit: contain; transform: translateX(-50%); }
+.xm-title { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.xm-title b { font-size: 22px; font-weight: 900; white-space: nowrap; }
+.xm-head p { margin: 0; font-size: 13px; line-height: 1.6; font-weight: 700; }
+.xm-foot { display: flex; justify-content: space-between; align-items: center; }
+.xm-foot img { width: 48px; height: 48px; object-fit: contain; }
+.xm-got { font-size: 12px; font-weight: 900; background: #2E7D57; border-radius: 999px; padding: 4px 10px; white-space: nowrap; }
+.xm-sec.g { border: 2px solid #2E7D57; box-shadow: 0 4px 0 #CFE3D8; }
+.xm-sec.r { border: 2px solid #C8384A; box-shadow: 0 4px 0 #F1C9CF; }
+.xm-tag { color: #fff; border-radius: 999px; padding: 3px 12px; font-size: 14px; white-space: nowrap; }
+.xm-sec.g .xm-tag { background: #2E7D57; }
+.xm-sec.r .xm-tag { background: #C8384A; }
+.xm-sec .mr-opt small { color: #9E2636; }
+.mr-opt.off img { filter: grayscale(1) opacity(0.45); }

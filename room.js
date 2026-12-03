@@ -16,20 +16,29 @@
     curtain: { cx: 400, top: 34, h: 212 },
     lamp: { cx: 668, top: 0, h: 86 },
     walldeco: { cx: 585, top: 108, h: 84 }, // 床上方的牆讓給公仔層架（Alex 2026-12-01），牆上裝飾移到窗戶右邊
-    cabinet: { cx: 800, bottom: 362, h: 262, sh: 170 },
-    table: { cx: 652, bottom: 368, h: 96, sh: 120 },
-    deco: { cx: 652, bottom: 280, h: 58 },
+    cabinet: { cx: 770, bottom: 362, h: 262, sh: 170 }, // 2026-12-03 往左一點（Alex：聖誕樹、壁爐也放這格）
+    table: { cx: 766, bottom: 546, h: 120, sh: 140 }, // 2026-12-03 小桌從靠牆搬到紙箱右邊、櫃子前面（Alex：桌子矮，擋到聖誕樹也沒關係）
+    deco: { cx: 766, bottom: 450, h: 68 }, // 桌上擺設跟著小桌走（實際高度看 geo() 依桌子算）
     plant: { cx: 548, bottom: 358, h: 96, sh: 66 },
     rug: { cx: 200, bottom: 505, h: 128 }, // 床拿掉了，原本床的位置改放地毯，三花貓會自己走去上面休息（Alex 2026-12-02）
     catbed: { cx: 470, bottom: 548, h: 140, sh: 210 } // 貓窩在房間中間偏後，三花貓坐在裡面（Alex 2026-12-02）
   };
   // 貓窩：前片疊在貓咪前面（紙箱、坐墊切下半、貓屋挖掉門洞）。cut＝前片從圖的多高開始（比例），cat＝貓咪大小（貓窩寬的幾倍）、feet＝貓腳在貓窩的多高（比例）
-  const NEST = { 'cardboard-box': { h: 158, head: 0.02 }, 'cat-cushion': { h: 146, head: 0.08 }, 'cat-house': { h: 250, head: 0.53, clip: 0.895 } }; // 貓屋：貓咪在門洞後面，只露出頭，身體被屋子擋住（clip＝屋身底部）
+  const NEST = { 'cardboard-box': { h: 158, head: 0.02 }, 'cat-cushion': { h: 146, head: 0.08 }, 'cat-house': { h: 250, head: 0.53, clip: 0.895 }, 'gift-box': { h: 150, head: 0.04, dx: -44 } }; // 禮物盒：盒子在圖的左邊，蓋子在右邊，貓咪坐左邊的盒子裡 // 貓屋：貓咪在門洞後面，只露出頭，身體被屋子擋住（clip＝屋身底部）
   // 貓咪玩具：買了幾個就擺幾個，圍在貓咪旁邊的地板上（Alex 2026-12-02）
-  const TOYPOS = [{ cx: 255, bottom: 592 }, { cx: 715, bottom: 592 }, { cx: 700, bottom: 505 }, { cx: 110, bottom: 575 }]; // 離貓窩遠一點，貓窩前面留一條走道
+  // 2026-12-03 小桌搬到右前方，右邊兩個位置拿掉，只留左邊兩個（Alex：玩具可以有很多種，自己挑哪兩個擺出來）
+  const TOYPOS = [{ cx: 255, bottom: 592 }, { cx: 110, bottom: 575 }]; // 離貓窩遠一點，貓窩前面留一條走道
   // 個別東西的大小微調（有些東西天生比較扁或比較高）
   const SIZE = { 'cardboard-box': { h: 158 }, 'cat-cushion': { h: 146 }, 'cat-house': { h: 250, sh: 260 }, 'toy-yarn': { h: 46 }, 'toy-wand': { h: 52 }, 'toy-fish': { h: 54 }, 'toy-blanket': { h: 50 }, 'string-lights': { cx: 400, top: 6, h: 48 }, chandelier: { h: 100 }, blinds: { top: 48, h: 140 }, futon: { h: 112, sh: 300 }, 'bunk-bed': { h: 262 }, 'canopy-bed': { h: 250 }, 'cloud-bed': { h: 160 },
-    'round-table': { h: 108 }, painting: { h: 80 }, poster: { h: 100 }, wreath: { h: 96 }, 'wall-clock': { h: 84 }, 'striped-rug': { h: 114 }, cactus: { h: 84 }, dresser: { h: 230 } };
+    'round-table': { h: 132 }, painting: { h: 80 }, poster: { h: 100 }, wreath: { h: 96 }, 'wall-clock': { h: 84 }, 'striped-rug': { h: 114 }, cactus: { h: 84 }, dresser: { h: 230 },
+    // 聖誕節專區（2026-12-03）
+    'classic-tree': { h: 280, sh: 190 }, 'snowy-tree': { h: 280, sh: 190 }, 'candy-tree': { h: 280, sh: 190 },
+    'brick-fireplace': { h: 210, sh: 230 }, 'stone-fireplace': { h: 210, sh: 230 }, 'wooden-fireplace': { h: 210, sh: 230 },
+    'tablecloth-table': { h: 128 }, 'christmas-lights': { cx: 400, top: 6, h: 44 }, 'star-lamp': { h: 100 },
+    'christmas-wreath': { h: 92 }, stocking: { h: 92 }, mistletoe: { h: 92 }, 'snowflake-rug': { h: 120 }, 'gift-box': { h: 150, sh: 230 },
+    'toy-bell-ball': { h: 44 }, 'toy-candy-cane': { h: 54 }, 'toy-gingerbread': { h: 50 }, 'toy-xmas-blanket': { h: 50 } };
+  // 桌面在桌子圖的多高（從底往上算的比例），桌上擺設放在桌面上
+  const TABLE_TOP = { 'bedside-table': 0.92, 'round-table': 0.96, 'tablecloth-table': 0.86 };
   const DRAW = ['rug', 'curtain', 'lamp', 'walldeco', 'figshelf', 'cabinet', 'plant', 'table', 'deco', 'catbed']; // 床不畫了（Alex 2026-12-02：貓咪睡貓窩就好） // 由後往前畫
   // 「我的家具」的分類（slot＝放在哪個位置）
   const CATS = [['wall', '壁紙'], ['floor', '地板'], ['window', '窗戶'], ['view', '窗外'], ['curtain', '窗簾'], ['lamp', '燈'], ['cabinet', '櫃子'], ['table', '桌子'], ['deco', '桌上擺設'], ['walldeco', '牆上裝飾'], ['figshelf', '展示櫃'], ['rug', '地毯'], ['plant', '盆栽'], ['catbed', '貓窩'], ['toy', '貓咪玩具']]; // 頭上配件 acc 先拿掉（Alex 2026-12-03：玩玩具時配件不會跟著動，先簡單一點），資料和畫格頭位置留著，之後要再開加回這裡
@@ -48,6 +57,7 @@
     if (!Object.getOwnPropertyDescriptor(r, 'eq')) Object.defineProperty(r, 'eq', { get() { return r.rooms[r.cur].eq; }, configurable: true, enumerable: false });
     // 玩具每間各自擺（Alex 2026-12-02：新房間只有紙箱）。舊存檔：第一間放所有買過的玩具
     r.rooms.forEach((x, i) => { if (!x.toys) x.toys = i ? [] : D.items.filter(t => t.slot === 'toy' && r.own.includes(t.id) && !(r.hideToys || []).includes(t.id)).map(t => t.id); });
+    if (!r.toy2) { r.rooms.forEach(x => { const k = x.toys.filter(id => r.own.includes(id)).slice(0, TOYPOS.length); x.toys.splice(0, x.toys.length, ...k); }); r.toy2 = 1; } // 2026-12-03 玩具位置剩 2 個：舊存檔擺了 3、4 個的留前兩個（只整理一次，陣列原地改，別的地方拿著的參照才不會失效）
     const acc = r.rooms[r.cur].eq.acc; r.rooms.forEach(x => { if (acc) x.eq.acc = acc; else delete x.eq.acc; }); // 頭上配件每間都一樣
     r.own = [...new Set(r.own)]; // 不重複（曾經出現同一件買兩次）
     D.items.filter(i => i.free).forEach(i => { if (!r.own.includes(i.id)) r.own.push(i.id); });
@@ -67,6 +77,17 @@
   }
   const item = id => D.items.find(i => i.id === id) || D.figures.find(i => i.id === id);
   const pct = (v, of) => (v / of * 100).toFixed(2) + '%';
+
+  // ---------- 聖誕節專區（Alex 2026-12-03）----------
+  // 12 月才開、到 12/31；買過的永遠留著，沒買的 1/1 下架，明年 12 月再開。倒數只放在商店的聖誕專區。
+  const isLocal = () => { const h = location.hostname; return h === 'localhost' || h === '127.0.0.1' || h.startsWith('192.168.'); };
+  function xmasLeft() { // 還有幾天（12/31 當天是 0）；不是 12 月回傳 -1。本機測試加 ?xmas=off 可以看下架後的樣子
+    if (isLocal() && /[?&]xmas=off\b/.test(location.search)) return -1;
+    const n = new Date(); return n.getMonth() === 11 ? 31 - n.getDate() : -1;
+  }
+  const xmasOpen = () => xmasLeft() >= 0;
+  const xmasLeftText = () => { const n = xmasLeft(); return n > 0 ? `還有 ${n} 天` : '今天是最後一天'; };
+  const sellable = i => !i.free && (!i.season || xmasOpen()); // 現在商店買得到的
 
   // 很熟的字（錯題本「已經很熟」：box ≥ 4）
   function box4() { const S = A().S, W = A().WORDS; return Object.keys(W).filter(f => S.words[f] && S.words[f].box >= 4).length; }
@@ -88,7 +109,11 @@
   function uiImg(k) { return IMG(READY.has('ui-' + k) ? 'ui-' + k : UI_TEMP[k]); }
 
   // ---------- 畫房間 ----------
-  function geo(id, slot) { return Object.assign({}, SLOTS[slot], SIZE[id] || {}); }
+  function geo(id, slot) {
+    const g = Object.assign({}, SLOTS[slot], SIZE[id] || {});
+    if (slot === 'deco') { const tid = R().eq.table; if (tid) { const tg = geo(tid, 'table'); g.cx = tg.cx; g.bottom = tg.bottom - tg.h * (TABLE_TOP[tid] || 0.92); } }
+    return g;
+  }
   function place(g) {
     const st = [`left:${pct(g.cx, 900)}`, `height:${pct(g.h, 600)}`];
     st.push(g.top != null ? `top:${pct(g.top, 600)}` : `bottom:${pct(600 - g.bottom, 600)}`);
@@ -169,7 +194,9 @@
   // 在窩裡、地板上坐著時會做的動作（躺下、翻滾那些在窩裡看起來很怪，不做；舊的玩玩具動作畫的是別的玩具，也不做）
   const SIT_ACTS = ['wave', 'yawn', 'tilt', 'groom', 'scratch', 'tail'];
   // 玩具 → 玩它的動作（畫格裡有那個玩具，玩的時候地上的玩具先藏起來）；dx＝貓咪站在玩具右邊多遠（貓咪寬的倍數）
-  const TOYPLAY = { 'toy-yarn': { act: 'pyarn', dx: 0.22 }, 'toy-wand': { act: 'pwand', dx: 0.22 }, 'toy-fish': { act: 'pfish', dx: 0.22 }, 'toy-blanket': { act: 'pblanket', dx: 0 } };
+  const TOYPLAY = { 'toy-yarn': { act: 'pyarn', dx: 0.22 }, 'toy-wand': { act: 'pwand', dx: 0.22 }, 'toy-fish': { act: 'pfish', dx: 0.22 }, 'toy-blanket': { act: 'pblanket', dx: 0 },
+    // 聖誕玩具先借用同一組玩的畫格（畫格裡是原本的玩具），之後要的話再請 ChatGPT 畫聖誕版
+    'toy-bell-ball': { act: 'pyarn', dx: 0.22 }, 'toy-candy-cane': { act: 'pwand', dx: 0.22 }, 'toy-gingerbread': { act: 'pfish', dx: 0.22 }, 'toy-xmas-blanket': { act: 'pblanket', dx: 0 } };
   // 貓窩的範圍（貓咪腳不能踩進這個範圍，不然看起來像踩在貓窩上）
   function nestZone() {
     const id = R().eq.catbed, n = NEST[id]; if (!n) return null;
@@ -197,6 +224,8 @@
   function blocked(x, y, skip) {
     const z = nestZone();
     if (z && x > z.x0 && x < z.x1 && y < z.front - 10) return true;
+    const tid = R().eq.table; // 小桌在地板右前方：桌子和桌子後面都不能走（不然貓咪會畫在桌子上面）
+    if (tid) { const tg = geo(tid, 'table'); if (Math.abs(x - tg.cx) < tg.h * 0.6 + 24 && y < tg.bottom + 14) return true; }
     return toysHere().some((id, k) => { if (id === skip) return false; const t = TOYPOS[k]; return Math.abs(x - t.cx) < 50 && y > t.bottom - 65 && y < t.bottom + 14; });
   }
   // 從 a 走到 b：在地板上用格子找一條不經過貓窩和玩具的路，再把能直走的地方拉直
@@ -299,7 +328,7 @@
     life = { playToy(id) { if (busy || !alive()) return false; clearTimeout(lifeT); busy = true; todo = 1; const pick = 'toy:' + id; out(toyPt(id), () => run(pick)); return true; } };
     later(rnd(LIFE.firstOut), go);
   }
-  const NEST_AR = { 'cardboard-box': 360 / 254, 'cat-cushion': 360 / 272, 'cat-house': 356 / 360 }; // 寬／高
+  const NEST_AR = { 'cardboard-box': 360 / 254, 'cat-cushion': 360 / 272, 'cat-house': 356 / 360, 'gift-box': 360 / 234 }; // 寬／高
 
   // ---------- 貓咪玩具：點了三花貓做對應的動作，順便唸玩具的英文 ----------
   let roomCat = null;
@@ -362,7 +391,7 @@
       : '<p class="muted" style="font-size:13px;text-align:center">還沒有公仔，去「盲盒」抽一個吧</p>'}`;
   }
   function inventoryHtml() {
-    const r = R(), L = D.items.filter(i => i.slot === cat), mine = L.filter(i => r.own.includes(i.id)), more = L.length - mine.length;
+    const r = R(), L = D.items.filter(i => i.slot === cat), mine = L.filter(i => r.own.includes(i.id)), more = L.filter(i => !r.own.includes(i.id) && !i.free && !i.season).length;
     return `<div class="mr-inv card">
       ${catsHtml('data-cat', cat)}
       <p class="muted" style="font-size:12px;margin:0">點一下換上，再點一次就收起來</p>
@@ -393,6 +422,7 @@
     m.querySelector('[data-no]').onclick = () => m.remove();
     m.querySelector('[data-yes]').onclick = () => {
       if (!ok) return;
+      if (it.season && !xmasOpen()) { m.remove(); return A().toast('聖誕節專區明年 12 月再開'); }
       const r = R(); S.fish -= it.price; if (!r.own.includes(it.id)) r.own.push(it.id); (r.bought = r.bought || []).push({ id: it.id, t: Date.now() });
       if (it.slot === 'toy') { const T = r.rooms[r.cur].toys; if (!T.includes(it.id) && toysHere().length < TOYPOS.length) T.push(it.id); }
       else r.eq[it.slot] = it.id;
@@ -577,8 +607,8 @@
       const id = b.dataset.use; // 點正在用的那件＝收起來
       if (cat === 'toy') { // 玩具：點一下擺進這間，再點一次收起來，一間最多 4 個
         const T = r.rooms[r.cur].toys;
-        if (T.includes(id)) T.splice(T.indexOf(id), 1);
-        else { if (toysHere().length >= TOYPOS.length) return A().toast(`一間最多放 ${TOYPOS.length} 個玩具`); T.push(id); A().say(item(id).en, false, true); }
+        if (toysHere().includes(id)) T.splice(T.indexOf(id), 1);
+        else { if (toysHere().length >= TOYPOS.length) return A().toast(`一間最多擺 ${TOYPOS.length} 個玩具，先點一個收起來`); T.push(id); A().say(item(id).en, false, true); }
         A().save(); return refresh();
       }
       if (r.eq[cat] === id) delete r.eq[cat]; else { r.eq[cat] = id; A().say(item(id).en, false, true); }
@@ -603,7 +633,12 @@
     const c = v.querySelector('#mrCat'); roomCat = c ? A().addCat(c, { fixed: true }) : null; clearTimeout(lifeT); life = null; if (c) catLife(c);
     v.querySelectorAll('[data-buy]').forEach(b => b.onclick = () => {
       const it = item(b.dataset.buy);
-      if (R().own.includes(it.id)) { R().eq[it.slot] = it.id; A().save(); A().toast('換上了'); return refresh(); }
+      if (R().own.includes(it.id)) {
+        if (it.slot === 'toy') { const T = R().rooms[R().cur].toys; if (toysHere().includes(it.id)) return A().toast('已經在房間裡了'); if (toysHere().length >= TOYPOS.length) return A().toast(`一間最多擺 ${TOYPOS.length} 個玩具，去「佈置」收起一個再換`); T.push(it.id); }
+        else R().eq[it.slot] = it.id;
+        A().save(); A().toast('換上了'); return refresh();
+      }
+      if (it.season && !xmasOpen()) return A().toast('聖誕節專區明年 12 月再開');
       if (it.need) return A().toast(needText(it.need));
       buy(it);
     });
@@ -625,16 +660,19 @@
           <button class="btn" id="mrEdit" style="width:100%">佈置好了</button>${inventoryHtml()}` : `
         <p class="muted mr-tip">點房間裡的東西，看它的英文。三花貓住在妳選的這一間，結算畫面也會用這一間</p>
         <div class="mr-big2"><button id="mrEdit"><img src="${uiImg('edit')}" alt="">佈置</button><button data-go="#room/shop"><img src="${uiImg('shop')}" alt="">商店</button></div>
-        <div class="mr-stats card"><span>家具單字 <b>${r.own.filter(id => item(id) && !item(id).free && CAT_NAME[item(id).slot]).length}</b> / ${D.items.filter(i => !i.free && CAT_NAME[i.slot]).length}</span><span>公仔 <b>${r.figs.length}</b> / ${D.figures.length}</span><span>很熟 <b>${box4()}</b> 個字</span></div>
+        <div class="mr-stats card"><span>家具單字 <b>${r.own.filter(id => item(id) && !item(id).free && CAT_NAME[item(id).slot]).length}</b> / ${D.items.filter(i => !i.free && CAT_NAME[i.slot] && (sellable(i) || r.own.includes(i.id))).length}</span><span>公仔 <b>${r.figs.length}</b> / ${D.figures.length}</span><span>很熟 <b>${box4()}</b> 個字</span></div>
         <button class="btn ghost" id="mrRename" style="width:100%">幫「${esc(r.rooms[r.cur].name)}」改名字</button>
         <div class="collect-head"><b>我的收藏</b><span>碗、單字圖鑑、貓咪動作都在這裡</span></div>
         <div class="mr-links"><button class="c1" data-go="#collect/bowl">我的碗</button><button class="c2" data-go="#collect/words">單字圖鑑</button><button class="c3" data-go="#collect/cats">貓咪動作</button></div>`}`;
     } else if (tab === 'shop') {
       const ks = CATS.map(c => c[0]);
       body = `<p class="muted" style="font-size:13px">買了會直接放進房間，每一件都是英文單字。</p>
+        ${xmasOpen() ? xmasBanner() : ''}
         ${catsHtml('data-scat', shopCat, true)}` +
-        (shopCat ? [shopCat] : ks).map(k => { const L = D.items.filter(i => i.slot === k && !i.free); return L.length ? `
+        (shopCat ? [shopCat] : ks).map(k => { const L = D.items.filter(i => i.slot === k && !i.free && !i.season); return L.length ? `
         <div class="card" id="shop-${k}"><div class="collect-unit"><b>${CAT_NAME[k]}</b></div><div class="mr-grid">${L.map(shopCard).join('')}</div></div>` : ''; }).join('');
+    } else if (tab === 'xmas') {
+      body = xmasPage();
     } else if (tab === 'box') {
       const s = poolLeft().length;
       body = `
@@ -652,15 +690,40 @@
     }
     A().render(`
       <div class="hello"><h1 style="font-size:24px;font-weight:900">房間</h1><span class="pill purple fish-pill" data-fish><img src="img/fish/fish.webp" alt="">小魚乾 <span data-count="${S.fish}">${S.fish}</span></span></div>
-      <div class="mr-tabs">${tabs.map(([id, n]) => `<button data-mtab="${id}" class="${tab === id ? 'on' : ''}"><img src="${uiImg('tab-' + id)}" alt=""><span>${n}</span></button>`).join('')}</div>
+      <div class="mr-tabs">${tabs.map(([id, n]) => `<button data-mtab="${id}" class="${tab === id || (tab === 'xmas' && id === 'shop') ? 'on' : ''}"><img src="${uiImg('tab-' + id)}" alt=""><span>${n}</span></button>`).join('')}</div>
       ${body}`, 'collect');
     bind();
     if (got.length) setTimeout(() => A().toast('學習解鎖：' + got.map(x => x.zh).join('、')), 400);
     if (r.refund) { const n = r.refund; delete r.refund; A().save(); setTimeout(() => A().toast(`床拿掉了、條紋地毯改成免費送妳，之前買的退還 ${n} 隻小魚乾`), 900); }
   }
+  // 商店上方的聖誕大卡（Alex 2026-12-03 選 A：點進去才是專區頁）
+  function xmasItems() { return D.items.filter(i => i.season === 'xmas'); }
+  function xmasBanner() {
+    return `<button class="xm-banner" data-go="#room/xmas">
+      <img class="xm-bells" src="${IMG('jingle-bells')}" alt="">
+      <span class="xm-row"><img class="xm-art" src="${IMG('classic-tree')}" alt="">
+        <span class="xm-txt"><b>聖誕節專區</b><span>${xmasItems().length} 件聖誕家具，每個分類都有</span><span class="xm-when"><span>12/31 前都買得到</span><i class="xm-left">${xmasLeftText()}</i></span></span></span>
+      <i class="xm-stripe"></i></button>`;
+  }
+  const XGROUP = { cabinet: '聖誕樹、壁爐' };
+  function xmasPage() {
+    const r = R(), L = xmasItems(), got = L.filter(i => r.own.includes(i.id)).length, open = xmasOpen();
+    const groups = CATS.map(c => c[0]).filter(k => L.some(i => i.slot === k));
+    return `<button class="btn ghost small xm-back" data-go="#room/shop">回商店</button>
+      <div class="xm-head">
+        <img class="xm-mist" src="${IMG('mistletoe')}" alt="">
+        <div class="xm-title"><b>聖誕節專區</b>${open ? `<i class="xm-left">${xmasLeftText()}</i>` : ''}</div>
+        <p>${open ? '12/31 前都買得到。買過的會一直留在「我的家具」，沒買到的明年 12 月還會再回來。' : '今年的聖誕節專區結束了，明年 12 月會再回來。買過的都在「我的家具」裡。'}</p>
+        <div class="xm-foot"><span class="xm-got">已收集 ${got} / ${L.length}</span><img src="${IMG('jingle-bells')}" alt=""></div>
+        <i class="xm-stripe"></i>
+      </div>
+      ${groups.map((k, n) => { const G = L.filter(i => i.slot === k); return `
+      <div class="card xm-sec ${n % 2 ? 'r' : 'g'}"><div class="collect-unit"><b class="xm-tag">${XGROUP[k] || CAT_NAME[k]}</b><span>${G.length} 件</span></div><div class="mr-grid">${G.map(i => open || r.own.includes(i.id) ? shopCard(i) : `<span class="mr-opt off"><img src="${IMG(i.id)}" alt=""><b>${esc(i.en)}</b><span class="zh">${esc(i.zh)}</span><small>明年 12 月</small></span>`).join('')}</div></div>`; }).join('')}
+      <i class="xm-stripe"></i>`;
+  }
   function shopCard(i) {
-    const r = R(), own = r.own.includes(i.id), on = Object.values(r.eq).includes(i.id);
-    return `<button class="mr-opt${on ? ' on' : ''}${!own && i.need ? ' lock' : ''}" data-buy="${i.id}"><img src="${IMG(i.id)}" alt=""><b>${esc(i.en)}</b><span class="zh">${esc(i.zh)}</span><small>${on ? '使用中' : own ? '已擁有，點一下換上' : i.need ? needText(i.need) : i.price + ' 隻'}</small></button>`;
+    const r = R(), own = r.own.includes(i.id), on = i.slot === 'toy' ? toysHere().includes(i.id) : Object.values(r.eq).includes(i.id);
+    return `<button class="mr-opt${on ? ' on' : ''}${!own && i.need ? ' lock' : ''}" data-buy="${i.id}"><img src="${IMG(i.id)}" alt=""><b>${esc(i.en)}</b><span class="zh">${esc(i.zh)}</span><small>${on ? (i.slot === 'toy' ? '在房間裡' : '使用中') : own ? '已擁有，點一下換上' : i.need ? needText(i.need) : i.price + ' 隻'}</small></button>`;
   }
   function figCell(f, special) {
     const r = R(), on = r.figs.includes(f.id), ok = READY.has(f.id);
@@ -676,12 +739,11 @@
   // 測試用（Alex 2026-12-01）：本機測試網址加 ?testall → 小魚乾 9999、商店每件家具都放進「我的家具」。
   // 只在 localhost／127.0.0.1／192.168.x 有用，正式網站（github.io）不會觸發。
   function testAll() {
-    const h = location.hostname, local = h === 'localhost' || h === '127.0.0.1' || h.startsWith('192.168.');
-    if (!local || !/[?&]testall\b/.test(location.search)) return;
+    if (!isLocal() || !/[?&]testall\b/.test(location.search)) return;
     const S = A().S, r = R();
     S.fish = Math.max(S.fish || 0, 9999);
     D.items.forEach(i => { if (!r.own.includes(i.id)) r.own.push(i.id); });
     A().save();
   }
-  window.LaraRoom = { _route: (a, b, skip) => route(a, b, skip), _blocked: blocked, page, layers: () => (D ? layers(false) : ''), load, ready: () => !!D };
+  window.LaraRoom = { _route: (a, b, skip) => route(a, b, skip), _blocked: blocked, _xmasLeft: xmasLeft, _geo: geo, _toypos: TOYPOS, page, layers: () => (D ? layers(false) : ''), load, ready: () => !!D };
 })();

@@ -604,6 +604,290 @@
 "pos": "n. 名詞",
 "kk": "[kæt] [haʊs]",
 "price": 150
+},
+{
+"id": "snowflake-wallpaper",
+"slot": "wall",
+"en": "snowflake wallpaper",
+"zh": "雪花壁紙",
+"pos": "n. 名詞",
+"kk": "[ˋsnoˌflek] [ˋwɔlˌpepɚ]",
+"price": 86,
+"season": "xmas"
+},
+{
+"id": "plaid-floor",
+"slot": "floor",
+"en": "plaid floor",
+"zh": "格紋地板",
+"pos": "n. 名詞",
+"kk": "[plæd] [flor]",
+"price": 86,
+"season": "xmas"
+},
+{
+"id": "frosty-window",
+"slot": "window",
+"en": "frosty window",
+"zh": "結霜的窗",
+"pos": "n. 名詞",
+"kk": "[ˋfrɔstɪ] [ˋwɪndo]",
+"price": 106,
+"season": "xmas"
+},
+{
+"id": "christmas-town",
+"slot": "view",
+"en": "Christmas town",
+"zh": "聖誕夜小鎮",
+"pos": "n. 名詞",
+"kk": "[ˋkrɪsməs] [taʊn]",
+"price": 86,
+"season": "xmas"
+},
+{
+"id": "velvet-curtains",
+"slot": "curtain",
+"en": "velvet curtains",
+"zh": "紅絲絨窗簾",
+"pos": "n. 名詞",
+"kk": "[ˋvɛlvɪt] [ˋkɝtn̩z]",
+"price": 58,
+"season": "xmas"
+},
+{
+"id": "christmas-lights",
+"slot": "lamp",
+"en": "Christmas lights",
+"zh": "彩色燈串",
+"pos": "n. 名詞",
+"kk": "[ˋkrɪsməs] [laɪts]",
+"price": 72,
+"season": "xmas"
+},
+{
+"id": "star-lamp",
+"slot": "lamp",
+"en": "star lamp",
+"zh": "星星吊燈",
+"pos": "n. 名詞",
+"kk": "[stɑr] [læmp]",
+"price": 120,
+"season": "xmas"
+},
+{
+"id": "classic-tree",
+"slot": "cabinet",
+"en": "classic Christmas tree",
+"zh": "經典聖誕樹",
+"pos": "n. 名詞",
+"kk": "[ˋklæsɪk] [ˋkrɪsməs] [tri]",
+"price": 150,
+"season": "xmas"
+},
+{
+"id": "snowy-tree",
+"slot": "cabinet",
+"en": "snowy Christmas tree",
+"zh": "白雪聖誕樹",
+"pos": "n. 名詞",
+"kk": "[ˋsnoɪ] [ˋkrɪsməs] [tri]",
+"price": 150,
+"season": "xmas"
+},
+{
+"id": "candy-tree",
+"slot": "cabinet",
+"en": "candy Christmas tree",
+"zh": "糖果聖誕樹",
+"pos": "n. 名詞",
+"kk": "[ˋkændɪ] [ˋkrɪsməs] [tri]",
+"price": 150,
+"season": "xmas"
+},
+{
+"id": "brick-fireplace",
+"slot": "cabinet",
+"en": "brick fireplace",
+"zh": "紅磚壁爐",
+"pos": "n. 名詞",
+"kk": "[brɪk] [ˋfaɪrˌples]",
+"price": 134,
+"season": "xmas"
+},
+{
+"id": "stone-fireplace",
+"slot": "cabinet",
+"en": "stone fireplace",
+"zh": "白石壁爐",
+"pos": "n. 名詞",
+"kk": "[ston] [ˋfaɪrˌples]",
+"price": 134,
+"season": "xmas"
+},
+{
+"id": "wooden-fireplace",
+"slot": "cabinet",
+"en": "wooden fireplace",
+"zh": "木頭壁爐",
+"pos": "n. 名詞",
+"kk": "[ˋwʊdn̩] [ˋfaɪrˌples]",
+"price": 134,
+"season": "xmas"
+},
+{
+"id": "tablecloth-table",
+"slot": "table",
+"en": "tablecloth table",
+"zh": "格子桌巾小桌",
+"pos": "n. 名詞",
+"kk": "[ˋtebḷˌklɔθ] [ˋtebḷ]",
+"price": 106,
+"season": "xmas"
+},
+{
+"id": "gingerbread-house",
+"slot": "deco",
+"en": "gingerbread house",
+"zh": "薑餅屋",
+"pos": "n. 名詞",
+"kk": "[ˋdʒɪndʒɚˌbrɛd] [haʊs]",
+"price": 58,
+"season": "xmas"
+},
+{
+"id": "snow-globe",
+"slot": "deco",
+"en": "snow globe",
+"zh": "雪花水晶球",
+"pos": "n. 名詞",
+"kk": "[sno] [glob]",
+"price": 58,
+"season": "xmas"
+},
+{
+"id": "hot-cocoa",
+"slot": "deco",
+"en": "hot cocoa",
+"zh": "熱可可",
+"pos": "n. 名詞",
+"kk": "[hɑt] [ˋkoko]",
+"price": 38,
+"season": "xmas"
+},
+{
+"id": "christmas-candle",
+"slot": "deco",
+"en": "Christmas candle",
+"zh": "聖誕蠟燭",
+"pos": "n. 名詞",
+"kk": "[ˋkrɪsməs] [ˋkændḷ]",
+"price": 48,
+"season": "xmas"
+},
+{
+"id": "christmas-wreath",
+"slot": "walldeco",
+"en": "Christmas wreath",
+"zh": "聖誕花圈",
+"pos": "n. 名詞",
+"kk": "[ˋkrɪsməs] [riθ]",
+"price": 72,
+"season": "xmas"
+},
+{
+"id": "stocking",
+"slot": "walldeco",
+"en": "stocking",
+"zh": "聖誕襪",
+"pos": "n. 名詞",
+"kk": "[ˋstɑkɪŋ]",
+"price": 58,
+"season": "xmas"
+},
+{
+"id": "mistletoe",
+"slot": "walldeco",
+"en": "mistletoe",
+"zh": "槲寄生",
+"pos": "n. 名詞",
+"kk": "[ˋmɪsḷˌto]",
+"price": 58,
+"season": "xmas"
+},
+{
+"id": "snowflake-rug",
+"slot": "rug",
+"en": "snowflake rug",
+"zh": "雪花地毯",
+"pos": "n. 名詞",
+"kk": "[ˋsnoˌflek] [rʌg]",
+"price": 72,
+"season": "xmas"
+},
+{
+"id": "poinsettia",
+"slot": "plant",
+"en": "poinsettia",
+"zh": "聖誕紅",
+"pos": "n. 名詞",
+"kk": "[pɔɪnˋsɛtɪə]",
+"price": 48,
+"season": "xmas"
+},
+{
+"id": "gift-box",
+"slot": "catbed",
+"en": "gift box",
+"zh": "禮物盒貓窩",
+"pos": "n. 名詞",
+"kk": "[gɪft] [bɑks]",
+"price": 86,
+"season": "xmas"
+},
+{
+"id": "toy-bell-ball",
+"slot": "toy",
+"en": "bell ball",
+"zh": "鈴鐺球",
+"pos": "n. 名詞",
+"kk": "[bɛl] [bɔl]",
+"price": 48,
+"season": "xmas",
+"act": "yarn"
+},
+{
+"id": "toy-candy-cane",
+"slot": "toy",
+"en": "candy cane teaser",
+"zh": "拐杖糖逗貓棒",
+"pos": "n. 名詞",
+"kk": "[ˋkændɪ] [ken] [ˋtizɚ]",
+"price": 58,
+"season": "xmas",
+"act": "butterfly"
+},
+{
+"id": "toy-gingerbread",
+"slot": "toy",
+"en": "gingerbread cookie",
+"zh": "薑餅人餅乾",
+"pos": "n. 名詞",
+"kk": "[ˋdʒɪndʒɚˌbrɛd] [ˋkʊkɪ]",
+"price": 58,
+"season": "xmas",
+"act": "fish"
+},
+{
+"id": "toy-xmas-blanket",
+"slot": "toy",
+"en": "Christmas blanket",
+"zh": "聖誕毛毯",
+"pos": "n. 名詞",
+"kk": "[ˋkrɪsməs] [ˋblæŋkɪt]",
+"price": 72,
+"season": "xmas",
+"act": "knead"
 }
 ],
 "figures": [
