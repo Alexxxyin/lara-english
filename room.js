@@ -24,7 +24,9 @@
     catbed: { cx: 470, bottom: 548, h: 140, sh: 210 } // 貓窩在房間中間偏後，三花貓坐在裡面（Alex 2026-12-02）
   };
   // 貓窩：前片疊在貓咪前面（紙箱、坐墊切下半、貓屋挖掉門洞）。cut＝前片從圖的多高開始（比例），cat＝貓咪大小（貓窩寬的幾倍）、feet＝貓腳在貓窩的多高（比例）
-  const NEST = { 'cardboard-box': { h: 158, head: 0.02 }, 'cat-cushion': { h: 146, head: 0.08 }, 'cat-house': { h: 250, head: 0.53, clip: 0.895 }, 'gift-box': { h: 150, head: 0.04, dx: -44, side: -1 } }; // 禮物盒：盒子在圖的左邊，蓋子在右邊，貓咪坐左邊的盒子裡；side：-1＝一律從左邊跳進跳出（從右邊會穿過蓋子，看起來被切掉，Alex 2026-12-03） // 貓屋：貓咪在門洞後面，只露出頭，身體被屋子擋住（clip＝屋身底部）
+  // rim＝箱口（前片上緣）在圖的多高：跳進跳出時貓咪的腳要高過這裡才換前後層（Alex 2026-12-03：跳進跳出破圖，要 0.1 秒逐格看）
+  // behind：前片是整個屋子（貓屋），貓咪從屋子後面繞進門洞，整段跳都在前片後面，起跳和落地的地方離屋子遠一點不重疊
+  const NEST = { 'cardboard-box': { h: 158, head: 0.02, rim: 0.405 }, 'cat-cushion': { h: 146, head: 0.08, rim: 0.551 }, 'cat-house': { h: 250, head: 0.53, clip: 0.895, behind: true }, 'gift-box': { h: 150, head: 0.04, dx: -44, side: -1, rim: 0.363 } }; // 禮物盒：盒子在圖的左邊，蓋子在右邊，貓咪坐左邊的盒子裡；side：-1＝一律從左邊跳進跳出（從右邊會穿過蓋子，看起來被切掉，Alex 2026-12-03） // 貓屋：貓咪在門洞後面，只露出頭，身體被屋子擋住（clip＝屋身底部）
   // 貓咪玩具：買了幾個就擺幾個，圍在貓咪旁邊的地板上（Alex 2026-12-02）
   // 2026-12-03 小桌搬到右前方，右邊兩個位置拿掉，只留左邊兩個（Alex：玩具可以有很多種，自己挑哪兩個擺出來）
   const TOYPOS = [{ cx: 255, bottom: 592 }, { cx: 110, bottom: 575 }]; // 離貓窩遠一點，貓窩前面留一條走道
@@ -211,7 +213,75 @@
     return P(g.cx + (n.dx || 0), top + n.h * n.head + CAT_H, top + n.h * (n.clip || 1));
   }
   function nestSide() { const n = NEST[R().eq.catbed]; return n && n.side || 0; } // 有些貓窩只能從一邊進出
-  function sidePt(side) { const z = nestZone(); return z ? P(side < 0 ? z.x0 - 12 : z.x1 + 12, z.bottom - 4) : nestPt(); } // 跳出來落地的地方：貓窩左邊或右邊
+  // 跳出來落地的地方：貓窩左邊或右邊。貓屋（behind）：離屋子遠一點，貓咪站在那裡完全不會跟屋子重疊（HOP_HALF＝跳的畫格貓咪最寬的一邊離畫布中線多遠）
+  const HOP_HALF = 0.4 * CAT;
+  function sidePt(side) {
+    const z = nestZone(); if (!z) return nestPt();
+    const id = R().eq.catbed, n = NEST[id];
+    if (n.behind) { const g = geo(id, 'catbed'), w = n.h * (NEST_AR[id] || 1.3), x = side < 0 ? g.cx - w / 2 - HOP_HALF - 8 : g.cx + w / 2 + HOP_HALF + 8; return P(Math.max(75, Math.min(825, x)), z.bottom - 4); }
+    return P(side < 0 ? z.x0 - 12 : z.x1 + 12, z.bottom - 4);
+  }
+  // ---------- 跳進跳出貓窩（Alex 2026-12-03：要 0.1 秒逐格看，不能破圖）----------
+  // 跳的畫格和位置用同一個時鐘一格一格算（不再各跑各的計時器）；什麼時候躲到前片後面，看貓咪那一格有沒有碰到前片：
+  // 只在「完全沒碰到前片」的那一刻換前後層，所以換的瞬間畫面不會變。跳的高度要讓腳高過箱口，才會有這一刻。
+  const FRONT_PROF = {}; // 前片每一直行最上面有顏色的地方（圖高的比例）
+  function frontProf() {
+    const id = R().eq.catbed; if (!NEST[id]) return null;
+    if (FRONT_PROF[id]) return FRONT_PROF[id].tops ? FRONT_PROF[id] : null;
+    const rec = FRONT_PROF[id] = {}, im = new Image();
+    im.onload = () => {
+      const c = document.createElement('canvas'), w = c.width = im.naturalWidth, h = c.height = im.naturalHeight, x = c.getContext('2d');
+      x.drawImage(im, 0, 0); const d = x.getImageData(0, 0, w, h).data, tops = new Float32Array(w);
+      for (let i = 0; i < w; i++) { let j = 0; while (j < h && d[(j * w + i) * 4 + 3] < 40) j++; tops[i] = j / h; }
+      rec.tops = tops;
+    };
+    im.src = IMG(id + '-front');
+    return null;
+  }
+  // 貓咪（腳在 x, feet；b＝這一格貓咪畫出來的左右範圍）有沒有碰到前片；前片還沒載好就當作有碰到
+  function hitsFront(x, feet, b, flip) {
+    const f = frontProf(); if (!f || !b) return true;
+    const id = R().eq.catbed, n = NEST[id], g = geo(id, 'catbed'), w = n.h * (NEST_AR[id] || 1.3), left = g.cx - w / 2, top = g.bottom - n.h, W = f.tops.length;
+    const x0 = x + ((flip ? 1 - b.x1 : b.x0) - 0.5) * CAT, x1 = x + ((flip ? 1 - b.x0 : b.x1) - 0.5) * CAT;
+    for (let rx = Math.max(x0, left); rx <= Math.min(x1, left + w); rx += 1) {
+      const tp = f.tops[Math.min(W - 1, Math.floor((rx - left) / w * W))];
+      if (tp < 1 && top + tp * n.h < feet + 3) return true;
+    }
+    return false;
+  }
+  const HOP_AIR = [2 / 9, 7 / 9]; // hop.webp：第 3 格離地、第 7 格落地
+  function hopPlan(a, b, dir) {
+    const id = R().eq.catbed, n = NEST[id];
+    if (!n) return { a, b, dir, apex: Math.min(a.y, b.y) - 30, flip: b.x < a.x - 2, clipY: null, hx: [0, 0], sw: 0, none: true }; // 沒有貓窩：在地板上跳一下，一直在前面
+    const g = geo(id, 'catbed'), w = n.h * (NEST_AR[id] || 1.3), top = g.bottom - n.h;
+    const apex = n.rim != null ? top + n.h * n.rim - 10 : Math.min(a.y, b.y) - 30; // 最高點：腳高過箱口 10px
+    return { a, b, dir, apex, flip: b.x < a.x - 2, clipY: n.clip ? top + n.h * n.clip : null, hx: [g.cx - w / 2, g.cx + w / 2], sw: 1 };
+  }
+  function hopPose(pl, t) {
+    const k = Math.min(8, Math.floor(t * 9)), u = Math.max(0, Math.min(1, (t - HOP_AIR[0]) / (HOP_AIR[1] - HOP_AIR[0])));
+    const H = Math.max(0, (pl.a.y + pl.b.y) / 2 - pl.apex);
+    return { k, x: pl.a.x + (pl.b.x - pl.a.x) * u, y: pl.a.y + (pl.b.y - pl.a.y) * u - 4 * H * u * (1 - u) };
+  }
+  // 換前後層的時間：第一個完全沒碰到前片的時刻（跳進去：從這時起在前片後面；跳出來：從這時起在前片前面）
+  function hopSwitch(pl) {
+    if (pl.none) return pl.dir === 'in' ? 1 : 0;
+    for (let i = 0; i <= 300; i++) { const t = i / 300, q = hopPose(pl, t); if (!hitsFront(q.x, q.y, roomCat.box(q.k), pl.flip)) return t; }
+    if (isLocal()) console.warn('貓咪跳' + (pl.dir === 'in' ? '進' : '出') + R().eq.catbed + '：找不到不碰前片的時刻');
+    return 1;
+  }
+  function hopDraw(pl, t, el) {
+    const q = hopPose(pl, t), behind = pl.dir === 'in' ? t >= pl.sw : t < pl.sw;
+    roomCat.frameTo(q.k);
+    let clip = 'none'; // 貓屋：在屋子後面時，屋底下（兩根柱子中間）不能露出腳
+    if (behind && pl.clipY != null) {
+      const L = q.x - CAT / 2, T = q.y - CAT * 0.97, X0 = ((pl.hx[0] - L) / CAT * 100).toFixed(1), X1 = ((pl.hx[1] - L) / CAT * 100).toFixed(1), Y = (pl.clipY - T) / CAT * 100;
+      if (Y < 100) clip = `polygon(0 0,100% 0,100% 100%,${X1}% 100%,${X1}% ${Y.toFixed(1)}%,${X0}% ${Y.toFixed(1)}%,${X0}% 100%,0 100%)`;
+    }
+    el.style.cssText = catBox(q.x, q.y) + `;transition:none;clip-path:${clip}`;
+    el.classList.toggle('mr-up', !behind);
+    el.classList.toggle('mr-left', pl.flip);
+    return { k: q.k, x: q.x, y: q.y, behind };
+  }
   function rugPt() { const id = R().eq.rug; if (!id) return null; const g = geo(id, 'rug'); return P(g.cx, g.bottom - g.h * 0.3); }
   function toyPt(id) { const k = toysHere().indexOf(id); if (k < 0) return null; const g = Object.assign({}, TOYPOS[k], SIZE[id] || {}); return P(g.cx + ((TOYPLAY[id] || {}).dx || 0) * CAT, g.bottom); }
   function sitPt() { // 地板上隨便一個地方，但不在貓窩上面或後面
@@ -267,51 +337,52 @@
     const rnd = ([a, b]) => a + Math.random() * (b - a);
     const sit = () => roomCat && roomCat.pool(SIT_ACTS);
     sit();
-    // 一段移動：kind＝walk 或 hop；front＝在貓窩前片前面的時間範圍 [開始, 結束]（毫秒）
-    const step = (p, kind, ms, front, done, peakPct = 7) => {
+    frontProf(); // 先載好前片的形狀
+    // 走一段（地板上一律在貓窩前片前面）
+    const step = (p, ms, done) => {
       if (Math.abs(p.x - cur.x) > 2) el.classList.toggle('mr-left', p.x < cur.x);
-      el.classList.add('mr-moving');
-      if (roomCat) roomCat.play(kind, ms + 400);
-      const from = { left: el.style.left, top: el.style.top };
+      el.classList.add('mr-moving', 'mr-up');
+      if (roomCat) roomCat.play('walk', ms + 400);
+      void el.offsetWidth; // 跳完是 transition:none，先讓瀏覽器記住目前位置，走路才會滑過去
       el.style.cssText = ptStyle(p) + `;transition-duration:${ms}ms`;
-      if (kind === 'hop' && el.animate) { // 跳：中間往上拱一點，才像跳起來
-        const to = { left: el.style.left, top: el.style.top }, peak = Math.min(parseFloat(from.top), parseFloat(to.top)) - peakPct + '%';
-        el.style.transitionProperty = 'none';
-        el.animate([from, { left: `calc((${from.left} + ${to.left}) / 2)`, top: peak, offset: 0.55 }, to], { duration: ms, easing: 'ease-in-out' });
-      }
-      if (front) { setTimeout(() => el.classList.add('mr-up'), front[0]); if (front[1] != null) setTimeout(() => el.classList.remove('mr-up'), front[1]); }
-      else el.classList.add('mr-up');
       cur = p;
       setTimeout(() => { el.classList.remove('mr-moving'); if (alive()) done(); }, ms);
     };
+    // 跳進跳出貓窩：每一格都照時間算位置、畫格、前後層
+    const hop = (b, dir, done) => {
+      const pl = hopPlan(cur, b, dir);
+      roomCat.drive('hop').then(() => {
+        if (!alive()) return;
+        pl.sw = hopSwitch(pl);
+        const t0 = performance.now();
+        const f = now => { if (!alive()) return; const t = Math.min(1, (now - t0) / HOP_MS); hopDraw(pl, t, el); if (t < 1) requestAnimationFrame(f); else { cur = b; done(); } };
+        requestAnimationFrame(f);
+      });
+    };
     const walkTo = (b, done, skip) => {
       const path = route(cur, b, skip);
-      const next = () => { const p = path.shift(); if (!p) return done(); const ms = Math.max(700, Math.hypot(p.x - cur.x, p.y - cur.y) / LIFE.speed * 1000); step(p, 'walk', ms, null, next); };
+      const next = () => { const p = path.shift(); if (!p) return done(); const ms = Math.max(700, Math.hypot(p.x - cur.x, p.y - cur.y) / LIFE.speed * 1000); step(p, ms, next); };
       next();
     };
-    const out = (target, done) => { if (where !== 'nest') return done(); const side = nestSide() || (target && target.x > nestPt().x ? 1 : -1); step(sidePt(side), 'hop', HOP_MS, [450, null], () => { where = 'floor'; done(); }); };
+    const out = (target, done) => { if (where !== 'nest') return done(); const side = nestSide() || (target && target.x > nestPt().x ? 1 : -1); hop(sidePt(side), 'out', () => { where = 'floor'; done(); }); };
     const home = () => {
       const side = nestSide() || (cur.x > nestPt().x ? 1 : -1);
-      walkTo(sidePt(side), () => step(nestPt(), 'hop', HOP_MS, [0, 1000], () => { el.classList.remove('mr-up', 'mr-left'); where = 'nest'; busy = false; sit(); roomCat.next(); later(rnd(LIFE.nest), go); }));
+      walkTo(sidePt(side), () => hop(nestPt(), 'in', () => { el.style.cssText = ptStyle(nestPt()); el.classList.remove('mr-up', 'mr-left'); where = 'nest'; busy = false; sit(); roomCat.next(); later(rnd(LIFE.nest), go); }));
     };
     const toyEls = id => [...document.querySelectorAll(`#mrRoom [data-k="toy-${id}"], #mrRoom [data-k="tsh-${id}"]`)];
-    // 玩玩具：先走到玩具旁邊停下（不踩到玩具），面向玩具看一眼，再「撲」過去：落地那一刻地上的玩具藏起來、換成玩的畫格（畫格裡有玩具）。
-    // 玩完再跳開，地上的玩具在起跳時放回來。全程不淡出淡入（Alex 2026-12-03：淡出會像身體突然消失一下）
-    const POUNCE_MS = 1100;
+    // 玩玩具：從旁邊直接走到玩的位置，一到就開始玩（Alex 2026-12-03：走到旁邊停一下、再往上撲一下很不自然）：
+    // 到的那一刻地上的玩具藏起來、換成玩的畫格（畫格裡有玩具），不停頓、不跳。玩完玩具放回來，走回旁邊。全程不淡出淡入
     const doToy = (id, done) => {
       const p = toyPt(id); if (!p) return done();
       const t = TOYPOS[toysHere().indexOf(id)];
       const near = [P(t.cx + CAT * 0.62, t.bottom + 2), P(t.cx - CAT * 0.62, t.bottom + 2), P(t.cx + CAT * 0.3, Math.min(t.bottom + 30, 592))].find(q => q.x > 70 && q.x < 830 && !blocked(q.x, q.y, id)) || P(t.cx + CAT * 0.62, t.bottom + 2); // 停在玩具旁邊：右邊、左邊、前面，哪邊空著就停哪邊
-      walkTo(near, () => {
-        el.classList.toggle('mr-left', near.x > t.cx); roomCat.play('tilt', 900); // 面向玩具看一眼
-        later(800, () => step(p, 'hop', POUNCE_MS, null, () => {
-          const tp = TOYPLAY[id] || {}, own = tp.act && roomCat.has(tp.act);
-          el.classList.remove('mr-left'); // 玩的畫格是正面的，不翻
-          if (own) toyEls(id).forEach(e => e.classList.add('mr-hide'));
-          roomCat.play(own ? tp.act : item(id).act, LIFE.toy);
-          later(LIFE.toy, () => { toyEls(id).forEach(e => e.classList.remove('mr-hide')); step(near, 'hop', POUNCE_MS, null, done, 4); });
-        }, 4));
-      });
+      walkTo(near, () => step(p, Math.max(500, Math.hypot(p.x - near.x, p.y - near.y) / LIFE.speed * 1000), () => { // 旁邊 → 玩的位置，接著走不停
+        const tp = TOYPLAY[id] || {}, own = tp.act && roomCat.has(tp.act);
+        el.classList.remove('mr-left'); // 玩的畫格是正面的，不翻
+        if (own) toyEls(id).forEach(e => e.classList.add('mr-hide'));
+        roomCat.play(own ? tp.act : item(id).act, LIFE.toy);
+        later(LIFE.toy, () => { toyEls(id).forEach(e => e.classList.remove('mr-hide')); walkTo(near, done, id); });
+      }));
     };
     const doRug = done => walkTo(rugPt(), () => {
       roomCat.play(roomCat.has('kneadrug') ? 'kneadrug' : 'tilt', LIFE.knead);
@@ -325,7 +396,10 @@
     const target = pick => pick === 'rug' ? rugPt() : pick === 'sit' ? null : toyPt(pick.slice(4));
     const run = pick => { last = pick; todo--; const done = () => todo > 0 ? run(choose()) : home(); pick === 'rug' ? doRug(done) : pick === 'sit' ? doSit(done) : doToy(pick.slice(4), done); };
     // 出來一次連續做 2～3 件事，做完才回貓窩
-    if (isLocal()) window.__roomDbg = { out: () => { clearTimeout(lifeT); busy = true; out(P(900, 500), () => {}); }, home: () => { clearTimeout(lifeT); busy = true; home(); }, outL: () => { clearTimeout(lifeT); busy = true; out(P(0, 500), () => {}); }, hin: side => { clearTimeout(lifeT); busy = true; const q = sidePt(side); el.style.cssText = ptStyle(q); cur = q; where = 'floor'; step(nestPt(), 'hop', HOP_MS, [0, 1000], () => {}); } }; // 本機測試用：逐格看跳進跳出
+    if (isLocal()) window.__roomDbg = { out: () => { clearTimeout(lifeT); busy = true; out(P(900, 500), () => {}); }, home: () => { clearTimeout(lifeT); busy = true; home(); }, outL: () => { clearTimeout(lifeT); busy = true; out(P(0, 500), () => {}); }, hin: side => { clearTimeout(lifeT); busy = true; const q = sidePt(side); el.style.cssText = ptStyle(q); cur = q; where = 'floor'; hop(nestPt(), 'in', () => {}); },
+      // 停在跳的某一刻（t＝0～1）：dir 'in'／'out'，side -1 左、1 右；回傳那一格的位置和前後層
+      hopAt: async (dir, side, t) => { clearTimeout(lifeT); busy = true; frontProf(); await roomCat.drive('hop'); const s = sidePt(side), n = nestPt(), pl = dir === 'in' ? hopPlan(s, n, 'in') : hopPlan(n, s, 'out'); pl.sw = hopSwitch(pl); return Object.assign(hopDraw(pl, t, el), { sw: pl.sw }); },
+      toy: id => { clearTimeout(lifeT); busy = true; where = 'floor'; cur = P(300, 560); el.style.cssText = ptStyle(cur); todo = 1; run('toy:' + id); } }; // 本機測試用：逐格看跳進跳出
     const go = () => { if (busy) return; busy = true; todo = Math.round(rnd(LIFE.chain)); const pick = choose(); out(target(pick), () => run(pick)); };
     life = { playToy(id) { if (busy || !alive()) return false; clearTimeout(lifeT); busy = true; todo = 1; const pick = 'toy:' + id; out(toyPt(id), () => run(pick)); return true; } };
     later(rnd(LIFE.firstOut), go);

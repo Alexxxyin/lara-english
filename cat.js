@@ -84,7 +84,7 @@
     canvas.className = 'cat-canvas';
     box.appendChild(canvas);
     const ctx = canvas.getContext('2d');
-    let cur = null, sheet = null, frame = 0, timer = null, switchAt = 0, idx = Math.floor(Math.random() * list.length);
+    let cur = null, sheet = null, frame = 0, timer = null, switchAt = 0, idx = Math.floor(Math.random() * list.length), manual = false; // manual：房間程式自己指定畫哪一格（跳進跳出貓窩，畫格和位置用同一個時鐘）
 
     function size() {
       const dpr = window.devicePixelRatio || 1; // 用 clientWidth，不受彈出動畫的縮放影響
@@ -118,6 +118,7 @@
       }
     }
     async function play(i, hold, only) {
+      manual = false;
       if (only) cur = only; else { idx = (i + list.length) % list.length; cur = list[idx]; }
       if (!only && accOn() && !HEADS[cur.id]) { const ok = list.filter(a => HEADS[a.id]); if (ok.length) { cur = ok[Math.floor(Math.random() * ok.length)]; idx = list.indexOf(cur); } } // 戴配件時不做翻滾、翻肚、四腳朝天
       sheet = await loadSheet(cur.id); frame = 0;
@@ -125,7 +126,7 @@
       draw();
     }
     function tick() {
-      if (!sheet) return;
+      if (!sheet || manual) return;
       frame = (frame + 1) % 9; draw();
       if (performance.now() > switchAt && frame === 0) next();
     }
@@ -145,7 +146,11 @@
     play(idx);
     timer = setInterval(tick, 1000 / FPS);
     const base = list;
-    return { pool(ids) { const f = base.filter(a => ids.includes(a.id)); list = f.length ? f : base; idx = Math.max(0, list.indexOf(cur)); }, has: id => !!(window.CAT_HAVE || []).includes(id), stop() { clearInterval(timer); window.removeEventListener('resize', onResize); }, next, play(id, hold) { const i = list.findIndex(a => a.id === id); if (i >= 0) play(i, hold); else { const a = ACTIONS.find(x => x.id === id); if (a) play(0, hold, a); } }, list, get action() { return cur; } };
+    return { pool(ids) { const f = base.filter(a => ids.includes(a.id)); list = f.length ? f : base; idx = Math.max(0, list.indexOf(cur)); }, has: id => !!(window.CAT_HAVE || []).includes(id), stop() { clearInterval(timer); window.removeEventListener('resize', onResize); }, next, play(id, hold) { const i = list.findIndex(a => a.id === id); if (i >= 0) play(i, hold); else { const a = ACTIONS.find(x => x.id === id); if (a) play(0, hold, a); } }, list, get action() { return cur; },
+      // 房間跳進跳出貓窩用：drive 先載好畫格、停掉自動換格；frameTo 指定第幾格；box 算某一格貓咪實際畫出來的範圍（畫布寬的比例）
+      async drive(id) { const a = ACTIONS.find(x => x.id === id); if (!a) return false; const sh = await loadSheet(id); manual = true; cur = a; sheet = sh; frame = 0; draw(); return true; },
+      frameTo(k) { if (!manual || !sheet) return; k = Math.max(0, Math.min(8, k)); if (k !== frame) { frame = k; draw(); } },
+      box(k) { if (!sheet) return null; const fr = sheet.frames, cell = sheet.cell, W = canvas.width; const rel = fr.map((q, j) => ({ x: q.x - (j % 3) * cell, w: q.w })); const L = Math.min(...rel.map(q => q.x)), R = Math.max(...rel.map(q => q.x + q.w)); const s = opts.fixed ? W / cell : W * 0.94 / (R - L), ox = (W - (R - L) * s) / 2, r = rel[k]; return { x0: (ox + (r.x - L) * s) / W, x1: (ox + (r.x - L + r.w) * s) / W }; } };
   }
 
   window.CatPlayer = CatPlayer;

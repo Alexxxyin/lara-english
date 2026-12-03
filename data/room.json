@@ -616,6 +616,26 @@
 "season": "xmas"
 },
 {
+"id": "holly-wallpaper",
+"slot": "wall",
+"en": "holly wallpaper",
+"zh": "冬青壁紙",
+"pos": "n. 名詞",
+"kk": "[ˋhɑlɪ] [ˋwɔlˌpepɚ]",
+"price": 86,
+"season": "xmas"
+},
+{
+"id": "christmas-tree-wallpaper",
+"slot": "wall",
+"en": "Christmas tree wallpaper",
+"zh": "聖誕樹壁紙",
+"pos": "n. 名詞",
+"kk": "[ˋkrɪsməs] [tri] [ˋwɔlˌpepɚ]",
+"price": 86,
+"season": "xmas"
+},
+{
 "id": "plaid-floor",
 "slot": "floor",
 "en": "plaid floor",
