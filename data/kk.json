@@ -3810,5 +3810,997 @@
 "d-61-europa": {
 "kk": "[jʊˋropə]",
 "src": "book"
+},
+"7-1-01-a-container-of-strawberry-yogurt": {
+"kk": "[kənˋtenɚ] [ˋstrɔˏbɛri] [ˋjogɚt]",
+"src": "book"
+},
+"7-1-02-a-carton-of-cranberry-juice": {
+"kk": "[ˋkɑrtn̩] [ˋkrænˏbɛri] [dʒus]",
+"src": "book"
+},
+"7-1-03-a-jar-of-marmalade": {
+"kk": "[dʒɑr] [ˋmɑrməˏled]",
+"src": "book"
+},
+"7-1-04-a-tray-of-pastries": {
+"kk": "[tre] [ˋpestriz]",
+"src": "book"
+},
+"7-1-05-a-loaf-of-bread": {
+"kk": "[lof] [brɛd]",
+"src": "book"
+},
+"7-1-06-a-bunch-of-turnips": {
+"kk": "[bʌntʃ] [ˋtɝnəps]",
+"src": "book"
+},
+"7-1-07-an-ear-of-corn": {
+"kk": "[ɪr] [kɔrn]",
+"src": "book"
+},
+"7-1-08-a-pot-of-herbs": {
+"kk": "[pɑt] [hɝbz]",
+"src": "book"
+},
+"7-1-09-a-bouquet-of-lilies": {
+"kk": "[buˋke] [ˋlɪliz]",
+"src": "book"
+},
+"7-1-10-a-pound-of-cherries": {
+"kk": "[paʊnd] [ˋtʃɛriz]",
+"src": "book"
+},
+"7-1-11-a-crate-of-melons": {
+"kk": "[kret] [ˋmɛlənz]",
+"src": "book"
+},
+"7-1-12-a-gallon-of-apple-cider": {
+"kk": "[ˋgælən] [ˋæpḷ] [ˋsaɪdɚ]",
+"src": "book"
+},
+"7-1-13-a-basket-of-pears": {
+"kk": "[ˋbæskɪt] [pɛrz]",
+"src": "book"
+},
+"7-1-14-a-box-of-blueberries": {
+"kk": "[bɑks] [ˋbluˏbɛriz]",
+"src": "book"
+},
+"d-62-haggler": {
+"kk": "[ˋhæglɚ]",
+"src": "book"
+},
+"d-63-haggle": {
+"kk": "[ˋhægḷ]",
+"src": "book"
+},
+"d-64-vendor": {
+"kk": "[ˋvɛndɚ]",
+"src": "book"
+},
+"d-65-steep": {
+"kk": "[stip]",
+"src": "book"
+},
+"d-66-bruise": {
+"kk": "[bruz]",
+"src": "book"
+},
+"d-67-slight": {
+"kk": "[slaɪt]",
+"src": "book"
+},
+"d-68-ripe": {
+"kk": "[raɪp]",
+"src": "book"
+},
+"d-69-discount": {
+"kk": "[ˋdɪsˏkaʊnt]",
+"src": "book"
+},
+"7-2-01-eggplant": {
+"kk": "[ˋɛgˏplænt]",
+"src": "book"
+},
+"7-2-02-cauliflower": {
+"kk": "[ˋkɔlɪˏflaʊɚ]",
+"src": "book"
+},
+"7-2-03-cabbage": {
+"kk": "[ˋkæbɪdʒ]",
+"src": "book"
+},
+"7-2-04-portobello-mushroom": {
+"kk": "[ˏpɔrtəˋbɛlo] [ˋmʌʃˏrum]",
+"src": "book"
+},
+"7-2-05-yellow-onion": {
+"kk": "[ˋjɛlo] [ˋʌnjən]",
+"src": "book"
+},
+"7-2-06-red-garlic": {
+"kk": "[rɛd] [ˋgɑrlɪk]",
+"src": "book"
+},
+"7-2-07-cremini-mushroom": {
+"kk": "[krɪˋmini]",
+"src": "book"
+},
+"7-2-08-shiitake-mushroom": {
+"kk": "[ʃɪˋtɑki]",
+"src": "book"
+},
+"7-2-09-straw-mushroom": {
+"kk": "[strɔ]",
+"src": "book"
+},
+"7-2-10-shallot": {
+"kk": "[ʃəˋlɑt]",
+"src": "book"
+},
+"7-2-11-green-onion": {
+"kk": "[grin] [ˋʌnjən]",
+"src": "book"
+},
+"7-2-12-pumpkin": {
+"kk": "[ˋpʌmpkən]",
+"src": "book"
+},
+"7-2-13-loofah": {
+"kk": "[ˋlufə]",
+"src": "book"
+},
+"7-2-14-asparagus": {
+"kk": "[əˋspɛrəgəs]",
+"src": "book"
+},
+"7-2-15-zucchini": {
+"kk": "[zuˋkini]",
+"src": "book"
+},
+"7-2-16-yellow-squash": {
+"kk": "[ˋjɛlo] [skwɑʃ]",
+"src": "book"
+},
+"7-2-17-leek": {
+"kk": "[lik]",
+"src": "book"
+},
+"7-2-18-okra": {
+"kk": "[ˋokrə]",
+"src": "book"
+},
+"7-2-19-green-bean": {
+"kk": "[grin] [bin]",
+"src": "book"
+},
+"7-2-20-bean-sprouts": {
+"kk": "[bin] [spraʊts]",
+"src": "book"
+},
+"7-2-21-garden-peas": {
+"kk": "[ˋgɑrdn̩] [piz]",
+"src": "book"
+},
+"7-2-22-pod": {
+"kk": "[pɑd]",
+"src": "book"
+},
+"7-2-23-beet": {
+"kk": "[bit]",
+"src": "book"
+},
+"7-2-24-brussels-sprout": {
+"kk": "[ˋbrʌsḷz] [spraʊt]",
+"src": "book"
+},
+"7-2-25-watercress": {
+"kk": "[ˋwɔtɚˏkrɛs]",
+"src": "book"
+},
+"7-2-26-artichoke": {
+"kk": "[ˋɑrtɪˏtʃok]",
+"src": "book"
+},
+"7-2-27-bitter-gourd": {
+"kk": "[ˋbɪtɚ] [gord]",
+"src": "book"
+},
+"7-2-28-sweet-potato": {
+"kk": "[swit] [pəˋteto]",
+"src": "book"
+},
+"7-2-29-wax-gourd": {
+"kk": "[wæks] [gord]",
+"src": "book"
+},
+"7-2-30-carrot": {
+"kk": "[ˋkɛrət]",
+"src": "book"
+},
+"7-2-31-spinach": {
+"kk": "[ˋspɪnɪtʃ]",
+"src": "book"
+},
+"7-2-32-broccoli": {
+"kk": "[ˋbrɑkəli]",
+"src": "book"
+},
+"7-2-33-celery": {
+"kk": "[ˋsɛləri]",
+"src": "book"
+},
+"7-3-01-rambutan": {
+"kk": "[ræmˋbutn̩]",
+"src": "book"
+},
+"7-3-02-durian": {
+"kk": "[ˋdʊriən]",
+"src": "book"
+},
+"7-3-03-kiwi-kiwifruit": {
+"kk": "[ˋkiwi] [ˋkiwiˏfrut]",
+"src": "book"
+},
+"7-3-04-cherry": {
+"kk": "[ˋtʃɛri]",
+"src": "book"
+},
+"7-3-05-strawberry": {
+"kk": "[ˋstrɔˏbɛri]",
+"src": "book"
+},
+"7-3-06-blackberry": {
+"kk": "[ˋblækˏbɛri]",
+"src": "book"
+},
+"7-3-07-mulberry": {
+"kk": "[ˋmʌlˏbɛri]",
+"src": "book"
+},
+"7-3-08-raspberry": {
+"kk": "[ˋræzˏbɛri]",
+"src": "book"
+},
+"7-3-09-grape": {
+"kk": "[grep]",
+"src": "book"
+},
+"7-3-10-cantaloupe": {
+"kk": "[ˋkæntəˏlop]",
+"src": "book"
+},
+"7-3-11-tangerine": {
+"kk": "[ˋtændʒəˏrin]",
+"src": "book"
+},
+"7-3-12-peach": {
+"kk": "[pitʃ]",
+"src": "book"
+},
+"7-3-13-persimmon": {
+"kk": "[pɚˋsɪmən]",
+"src": "book"
+},
+"7-3-14-mangosteen": {
+"kk": "[ˋmæŋgəˏstin]",
+"src": "book"
+},
+"7-3-15-watermelon": {
+"kk": "[ˋwɔtɚˏmɛlən]",
+"src": "book"
+},
+"7-3-16-asian-pear": {
+"kk": "[ˋedʒən] [pɛr]",
+"src": "book"
+},
+"7-3-17-jujube": {
+"kk": "[ˋdʒuˏdʒub]",
+"src": "book"
+},
+"7-3-18-passion-fruit": {
+"kk": "[ˋpæʃən] [frut]",
+"src": "book"
+},
+"7-3-19-orange": {
+"kk": "[ˋɔrɪndʒ]",
+"src": "book"
+},
+"7-3-20-plum": {
+"kk": "[plʌm]",
+"src": "book"
+},
+"7-3-21-lemon": {
+"kk": "[ˋlɛmən]",
+"src": "book"
+},
+"7-3-22-grapefruit": {
+"kk": "[ˋgrepˏfrut]",
+"src": "book"
+},
+"7-3-23-pear": {
+"kk": "[pɛr]",
+"src": "book"
+},
+"7-3-24-apple": {
+"kk": "[ˋæpḷ]",
+"src": "book"
+},
+"7-3-25-guava": {
+"kk": "[ˋgwɑvə]",
+"src": "book"
+},
+"7-3-26-mango": {
+"kk": "[ˋmæŋgo]",
+"src": "book"
+},
+"7-3-27-papaya": {
+"kk": "[pəˋpaɪə]",
+"src": "book"
+},
+"7-4-01-banana": {
+"kk": "[bəˋnænə]",
+"src": "book"
+},
+"7-4-02-lychee-litchi": {
+"kk": "[ˋlitʃi]",
+"src": "book"
+},
+"7-4-03-kumquat": {
+"kk": "[ˋkʌmˏkwɑt]",
+"src": "book"
+},
+"7-4-04-loquat": {
+"kk": "[ˋloˏkwɑt]",
+"src": "book"
+},
+"7-4-05-wax-apple": {
+"kk": "[wæks] [ˋæpḷ]",
+"src": "book"
+},
+"7-4-06-sugar-apple": {
+"kk": "[ˋʃʊgɚ] [ˋæpḷ]",
+"src": "book"
+},
+"7-4-07-longan": {
+"kk": "[ˋlɔŋgən]",
+"src": "book"
+},
+"7-4-08-carambola": {
+"kk": "[ˏkærəmˋbolə]",
+"src": "book"
+},
+"7-4-09-pitahaya": {
+"kk": "[ˏpɪtəˋhaɪə]",
+"src": "book"
+},
+"7-4-10-pineapple": {
+"kk": "[ˋpaɪˏnæpḷ]",
+"src": "book"
+},
+"7-4-11-pomelo": {
+"kk": "[ˋpɑməˏlo]",
+"src": "book"
+},
+"7-5-01-white-shrimp": {
+"kk": "[waɪt] [ʃrɪmp]",
+"src": "book"
+},
+"7-5-02-geoduck": {
+"kk": "[ˋguiˏdʌk]",
+"src": "book"
+},
+"7-5-03-sea-snail": {
+"kk": "[si] [snel]",
+"src": "book"
+},
+"7-5-04-razor-clam": {
+"kk": "[ˋrezɚ] [klæm]",
+"src": "book"
+},
+"7-5-05-northern-shrimp-sweet-shrimp": {
+"kk": "[ˋnɔrðɚn] [swit] [ʃrɪmp]",
+"src": "book"
+},
+"7-5-06-king-crab": {
+"kk": "[kɪŋ] [kræb]",
+"src": "book"
+},
+"7-5-07-lobster": {
+"kk": "[ˋlɑbstɚ]",
+"src": "book"
+},
+"7-5-08-red-snapper": {
+"kk": "[rɛd] [ˋsnæpɚ]",
+"src": "book"
+},
+"7-5-09-silver-pomfret": {
+"kk": "[ˋsɪlvɚ] [ˋpɑmfrət]",
+"src": "book"
+},
+"7-5-10-horsehead-tilefish": {
+"kk": "[ˋhɔrsˏhɛd] [ˋtaɪlˏfɪʃ]",
+"src": "book"
+},
+"7-5-11-cuttlefish": {
+"kk": "[ˋkʌtḷˏfɪʃ]",
+"src": "book"
+},
+"7-5-12-squid": {
+"kk": "[skwɪd]",
+"src": "book"
+},
+"7-5-13-neritic-squid": {
+"kk": "[nəˋrɪtɪk] [skwɪd]",
+"src": "book"
+},
+"7-6-01-gilthead-bream": {
+"kk": "[ˋgɪltˏhɛd] [brɪm]",
+"src": "book"
+},
+"7-6-02-crayfish": {
+"kk": "[ˋkreˏfɪʃ]",
+"src": "book"
+},
+"7-6-03-scallop": {
+"kk": "[ˋskæləp]",
+"src": "book"
+},
+"7-6-04-boston-lobster": {
+"kk": "[ˋbɔstən] [ˋlɑbstɚ]",
+"src": "book"
+},
+"7-6-05-oyster": {
+"kk": "[ˋɔɪstɚ]",
+"src": "book"
+},
+"7-6-06-octopus": {
+"kk": "[ˋɑktəpəs]",
+"src": "book"
+},
+"7-6-07-sardine": {
+"kk": "[sɑrˋdin]",
+"src": "book"
+},
+"7-6-08-mackerel": {
+"kk": "[ˋmækrəl]",
+"src": "book"
+},
+"7-6-09-prawn": {
+"kk": "[prɔn]",
+"src": "book"
+},
+"7-6-10-crab": {
+"kk": "[kræb]",
+"src": "book"
+},
+"7-6-11-swordfish": {
+"kk": "[ˋsordˏfɪʃ]",
+"src": "book"
+},
+"7-6-12-mola": {
+"kk": "[ˋmolə]",
+"src": "book"
+},
+"7-6-13-grouper": {
+"kk": "[ˋgrupɚ]",
+"src": "book"
+},
+"7-6-14-cod-codfish": {
+"kk": "[kɑd] [ˋkɑdˏfɪʃ]",
+"src": "book"
+},
+"7-6-15-yellow-croaker": {
+"kk": "[ˋjɛlo] [ˋkrokɚ]",
+"src": "book"
+},
+"7-6-16-sea-bass": {
+"kk": "[si] [bæs]",
+"src": "book"
+},
+"7-6-17-cobia": {
+"kk": "[ˋkobiə]",
+"src": "book"
+},
+"7-6-18-milkfish": {
+"kk": "[ˋmɪlkˏfɪʃ]",
+"src": "book"
+},
+"7-6-19-herring": {
+"kk": "[ˋhɛrɪŋ]",
+"src": "book"
+},
+"7-6-20-pacific-saury": {
+"kk": "[pəˋsɪfɪk] [ˋsɔri]",
+"src": "book"
+},
+"7-6-21-anchovy": {
+"kk": "[ˋænˏtʃovi]",
+"src": "book"
+},
+"7-6-22-tilapia": {
+"kk": "[təˋlɑpiə]",
+"src": "book"
+},
+"7-6-23-flounder": {
+"kk": "[ˋflaʊndɚ]",
+"src": "book"
+},
+"7-6-24-greenland-halibut": {
+"kk": "[ˋgrinlənd] [ˋhæləbət]",
+"src": "book"
+},
+"7-6-25-sakura-shrimp": {
+"kk": "[səˋkurə] [ʃrɪmp]",
+"src": "book"
+},
+"7-6-26-hairtail": {
+"kk": "[ˋhɛrˏtel]",
+"src": "book"
+},
+"7-6-27-clam": {
+"kk": "[klæm]",
+"src": "book"
+},
+"7-6-28-abalone": {
+"kk": "[ˋæbəˏloni]",
+"src": "book"
+},
+"7-7-01-chopped-garlic": {
+"kk": "[tʃɑpt] [ˋgɑrlɪk]",
+"src": "book"
+},
+"7-7-02-dipping-sauce": {
+"kk": "[ˋdɪpɪŋ] [sɔs]",
+"src": "book"
+},
+"7-7-03-chopped-green-onion": {
+"kk": "[tʃɑpt] [grin] [ˋʌnjən]",
+"src": "book"
+},
+"7-7-04-chili-paste": {
+"kk": "[ˋtʃɪli] [pest]",
+"src": "book"
+},
+"7-7-05-spicy-broth": {
+"kk": "[ˋspaɪsi] [brɔθ]",
+"src": "book"
+},
+"7-7-06-beef-slice": {
+"kk": "[bif] [slaɪs]",
+"src": "book"
+},
+"7-7-07-frozen-tofu": {
+"kk": "[ˋfrozn̩] [ˋtofu]",
+"src": "book"
+},
+"7-7-08-duck-blood": {
+"kk": "[dʌk] [blʌd]",
+"src": "book"
+},
+"7-7-09-induction-cooker": {
+"kk": "[ɪnˋdʌkʃən] [ˋkʊkɚ]",
+"src": "book"
+},
+"7-7-10-chinese-medicine-broth": {
+"kk": "[tʃaɪˋniz] [ˋmɛdɪsən] [brɔθ]",
+"src": "book"
+},
+"7-7-11-ladle": {
+"kk": "[ˋledḷ]",
+"src": "book"
+},
+"7-7-12-egg-dumpling": {
+"kk": "[ɛg] [ˋdʌmplɪŋ]",
+"src": "book"
+},
+"7-7-13-fish-ball": {
+"kk": "[fɪʃ] [bɔl]",
+"src": "book"
+},
+"7-7-14-white-vinegar": {
+"kk": "[waɪt] [ˋvɪnɪgɚ]",
+"src": "book"
+},
+"7-7-15-wagyu-beef": {
+"kk": "[ˋwɑgju] [bif]",
+"src": "book"
+},
+"7-7-16-glass-noodles-cellophane-noodles": {
+"kk": "[glæs] [ˋsɛləˏfen] [ˋnudḷz]",
+"src": "book"
+},
+"7-7-17-bok-choy": {
+"kk": "[ˋbɑkˋtʃɔɪ]",
+"src": "book"
+},
+"7-7-18-free-range-egg": {
+"kk": "[ˋfriˏrendʒ] [ɛg]",
+"src": "book"
+},
+"7-7-19-fish-paste-cake": {
+"kk": "[fɪʃ] [pest] [kek]",
+"src": "book"
+},
+"7-7-20-shacha-sauce": {
+"kk": "[ˋʃɑtʃɑ] [sɔs]",
+"src": "book"
+},
+"7-7-21-fish-dumpling": {
+"kk": "[fɪʃ] [ˋdʌmplɪŋ]",
+"src": "book"
+},
+"7-7-22-water-spinach": {
+"kk": "[ˋwɔtɚ] [ˋspɪnɪtʃ]",
+"src": "book"
+},
+"7-7-23-taro": {
+"kk": "[ˋtɑro]",
+"src": "book"
+},
+"7-7-24-lotus-root": {
+"kk": "[ˋlotəs] [rut]",
+"src": "book"
+},
+"7-7-25-pork-shoulder": {
+"kk": "[pork] [ˋʃoldɚ]",
+"src": "book"
+},
+"7-7-26-crab-stick": {
+"kk": "[kræb] [stɪk]",
+"src": "book"
+},
+"7-7-27-napa-cabbage-chinese-cabbage": {
+"kk": "[ˋnæpə] [tʃaɪˋniz] [ˋkæbɪdʒ]",
+"src": "book"
+},
+"7-8-01-baby-corn": {
+"kk": "[ˋbebi] [kɔrn]",
+"src": "book"
+},
+"7-8-02-basting-brush": {
+"kk": "[ˋbestɪŋ] [brʌʃ]",
+"src": "book"
+},
+"7-8-03-barbecue-sauce": {
+"kk": "[ˋbɑrbɪˏkju] [sɔs]",
+"src": "book"
+},
+"7-8-04-button-mushroom": {
+"kk": "[ˋbʌtn̩] [ˋmʌʃˏrum]",
+"src": "book"
+},
+"7-8-05-spareribs": {
+"kk": "[ˋspɛrˏrɪbz]",
+"src": "book"
+},
+"7-8-06-skewer": {
+"kk": "[ˋskjuɚ]",
+"src": "book"
+},
+"7-8-07-grill-grate": {
+"kk": "[grɪl] [gret]",
+"src": "book"
+},
+"7-8-08-chicken-drumstick": {
+"kk": "[ˋdrʌmˏstɪk]",
+"src": "book"
+},
+"7-8-09-chicken-wing": {
+"kk": "[ˋtʃɪkn̩] [wɪŋ]",
+"src": "book"
+},
+"7-8-10-ayu": {
+"kk": "[ˋɑju]",
+"src": "book"
+},
+"7-8-11-corn-on-the-cob": {
+"kk": "[kɔrn] [kɑb]",
+"src": "book"
+},
+"7-8-12-lamb-chop": {
+"kk": "[læm] [tʃɑp]",
+"src": "book"
+},
+"7-8-13-water-bamboo-shoot": {
+"kk": "[ˋwɔtɚ] [ˏbæmˋbu] [ʃut]",
+"src": "book"
+},
+"7-8-14-king-oyster-mushroom": {
+"kk": "[kɪŋ] [ˋɔɪstɚ] [ˋmʌʃˏrum]",
+"src": "book"
+},
+"7-8-15-marbling": {
+"kk": "[ˋmɑrblɪŋ]",
+"src": "book"
+},
+"7-8-16-sliced-beef-flank": {
+"kk": "[slaɪst] [bif] [flæŋk]",
+"src": "book"
+},
+"7-8-17-lighter": {
+"kk": "[ˋlaɪtɚ]",
+"src": "book"
+},
+"7-8-18-fire-starter": {
+"kk": "[faɪr] [ˋstɑrtɚ]",
+"src": "book"
+},
+"7-8-19-marshmallow": {
+"kk": "[ˋmɑrʃˏmɛlo]",
+"src": "book"
+},
+"7-8-20-charcoal": {
+"kk": "[ˋtʃɑrˏkol]",
+"src": "book"
+},
+"d-70-definitely": {
+"kk": "[ˋdɛfənɪtli]",
+"src": "book"
+},
+"d-71-thigh": {
+"kk": "[θaɪ]",
+"src": "book"
+},
+"d-72-floret": {
+"kk": "[ˋflɔrət]",
+"src": "book"
+},
+"d-73-soak": {
+"kk": "[sok]",
+"src": "book"
+},
+"d-74-recipe": {
+"kk": "[ˋrɛsəpi]",
+"src": "book"
+},
+"7-9-01-sunflower": {
+"kk": "[ˋsʌnˏflaʊɚ]",
+"src": "book"
+},
+"7-9-02-hyacinth": {
+"kk": "[ˋhaɪəˏsɪnθ]",
+"src": "book"
+},
+"7-9-03-tulip": {
+"kk": "[ˋtuləp]",
+"src": "book"
+},
+"7-9-04-rose": {
+"kk": "[roz]",
+"src": "book"
+},
+"7-9-05-orchid": {
+"kk": "[ˋɔrkəd]",
+"src": "book"
+},
+"7-9-06-iris": {
+"kk": "[ˋaɪrəs]",
+"src": "book"
+},
+"7-9-07-jasmine": {
+"kk": "[ˋdʒæzmən]",
+"src": "book"
+},
+"7-9-08-violet": {
+"kk": "[ˋvaɪələt]",
+"src": "book"
+},
+"7-9-09-gardenia": {
+"kk": "[gɑrˋdinjə]",
+"src": "book"
+},
+"7-9-10-carnation": {
+"kk": "[kɑrˋneʃən]",
+"src": "book"
+},
+"7-9-11-azalea": {
+"kk": "[əˋzeljə]",
+"src": "book"
+},
+"7-9-12-marigold": {
+"kk": "[ˋmɛrəˏgold]",
+"src": "book"
+},
+"7-9-13-lilac": {
+"kk": "[ˋlaɪˏlæk]",
+"src": "book"
+},
+"7-9-14-hibiscus": {
+"kk": "[haɪˋbɪskəs]",
+"src": "book"
+},
+"7-9-15-chrysanthemum": {
+"kk": "[krɪˋsænθəməm]",
+"src": "book"
+},
+"7-9-16-daisy": {
+"kk": "[ˋdezi]",
+"src": "book"
+},
+"7-9-17-stamen": {
+"kk": "[ˋstemən]",
+"src": "book"
+},
+"7-9-18-bud": {
+"kk": "[bʌd]",
+"src": "book"
+},
+"7-9-19-stalk": {
+"kk": "[stɔk]",
+"src": "book"
+},
+"7-9-20-petal": {
+"kk": "[ˋpɛtḷ]",
+"src": "book"
+},
+"7-9-21-cosmos": {
+"kk": "[ˋkɑzməs]",
+"src": "book"
+},
+"7-9-22-dahlia": {
+"kk": "[ˋdæljə]",
+"src": "book"
+},
+"7-9-23-baby-s-breath": {
+"kk": "[ˋbebiz] [brɛθ]",
+"src": "book"
+},
+"7-9-24-stem": {
+"kk": "[stɛm]",
+"src": "book"
+},
+"7-9-25-hydrangea": {
+"kk": "[haɪˋdrendʒə]",
+"src": "book"
+},
+"7-9-26-peony": {
+"kk": "[ˋpiəni]",
+"src": "book"
+},
+"7-9-27-dandelion": {
+"kk": "[ˋdændəˏlaɪən]",
+"src": "book"
+},
+"7-9-28-morning-glory": {
+"kk": "[ˋmɔrnɪŋ] [ˋglɔri]",
+"src": "book"
+},
+"7-9-29-water-lily": {
+"kk": "[ˋwɔtɚ] [ˋlɪli]",
+"src": "book"
+},
+"7-9-30-lavender": {
+"kk": "[ˋlævəndɚ]",
+"src": "book"
+},
+"7-10-01-bougainvillea": {
+"kk": "[ˏbugənˋvɪljə]",
+"src": "book"
+},
+"7-10-02-cherry-blossom": {
+"kk": "[ˋtʃɛri] [ˋblɑsəm]",
+"src": "book"
+},
+"7-10-03-plum-blossom": {
+"kk": "[plʌm] [ˋblɑsəm]",
+"src": "book"
+},
+"7-10-04-pussy-willow": {
+"kk": "[ˋpʊsi] [ˋwɪlo]",
+"src": "book"
+},
+"7-10-05-crane-flower": {
+"kk": "[kren] [ˋflaʊɚ]",
+"src": "book"
+},
+"7-10-06-flamingo-flower-flamingo-lily": {
+"kk": "[fləˋmɪŋgo] [ˋflaʊɚ] [ˋlɪli]",
+"src": "book"
+},
+"7-10-07-lily": {
+"kk": "[ˋlɪli]",
+"src": "book"
+},
+"7-10-08-narcissus": {
+"kk": "[nɑrˋsɪsəs]",
+"src": "book"
+},
+"7-10-09-camellia": {
+"kk": "[kəˋmiljə]",
+"src": "book"
+},
+"7-10-10-pansy": {
+"kk": "[ˋpænzi]",
+"src": "book"
+},
+"7-10-11-calla-lily-arum-lily": {
+"kk": "[ˋkælə] [ˋærəm] [ˋlɪli]",
+"src": "book"
+},
+"7-10-12-lotus-seedpod": {
+"kk": "[ˋlotəs] [ˋsidˏpɑd]",
+"src": "book"
+},
+"7-10-13-lotus": {
+"kk": "[ˋlotəs]",
+"src": "book"
+},
+"7-11-01-monkey-cups": {
+"kk": "[ˋmʌŋki] [kʌps]",
+"src": "book"
+},
+"7-11-02-pothos": {
+"kk": "[ˋpoθəs]",
+"src": "book"
+},
+"7-11-03-ivy": {
+"kk": "[ˋaɪvi]",
+"src": "book"
+},
+"7-11-04-aloe-vera": {
+"kk": "[ˋæloˋvɛrə]",
+"src": "book"
+},
+"7-11-05-jade-plant": {
+"kk": "[dʒed] [plænt]",
+"src": "book"
+},
+"7-11-06-fern": {
+"kk": "[fɝn]",
+"src": "book"
+},
+"7-11-07-monstera": {
+"kk": "[ˋmɑnztərə]",
+"src": "book"
+},
+"7-11-08-snake-plant": {
+"kk": "[snek] [plænt]",
+"src": "book"
+},
+"7-11-09-zz-plant": {
+"kk": "[ˋziˋzi] [plænt]",
+"src": "book"
+},
+"7-11-10-ghost-plant": {
+"kk": "[gost] [plænt]",
+"src": "book"
+},
+"7-11-11-succulent-plants": {
+"kk": "[ˋsʌkjələnt] [plænts]",
+"src": "book"
+},
+"7-11-12-cactus": {
+"kk": "[ˋkæktəs]",
+"src": "book"
+},
+"d-75-represent": {
+"kk": "[ˏrɛprɪˋzɛnt]",
+"src": "book"
+},
+"d-76-everlasting": {
+"kk": "[ˏɛvɚˋlæstɪŋ]",
+"src": "book"
+},
+"d-77-purity": {
+"kk": "[ˋpjʊrəti]",
+"src": "book"
+},
+"d-78-shopkeeper": {
+"kk": "[ˋʃɑpˏkipɚ]",
+"src": "book"
+},
+"d-79-determined": {
+"kk": "[dɪˋtɝmənd]",
+"src": "book"
+},
+"d-80-suit": {
+"kk": "[sut]",
+"src": "book"
+},
+"d-81-wilt": {
+"kk": "[wɪlt]",
+"src": "book"
 }
 }
