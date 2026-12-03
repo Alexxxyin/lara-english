@@ -26,7 +26,9 @@
   // 貓窩：前片疊在貓咪前面（紙箱、坐墊切下半、貓屋挖掉門洞）。cut＝前片從圖的多高開始（比例），cat＝貓咪大小（貓窩寬的幾倍）、feet＝貓腳在貓窩的多高（比例）
   // rim＝箱口（前片上緣）在圖的多高：跳進跳出時貓咪的腳要高過這裡才換前後層（Alex 2026-12-03：跳進跳出破圖，要 0.1 秒逐格看）
   // behind：前片是整個屋子（貓屋），貓咪從屋子後面繞進門洞，整段跳都在前片後面，起跳和落地的地方離屋子遠一點不重疊
-  const NEST = { 'cardboard-box': { h: 158, head: 0.02, rim: 0.405 }, 'cat-cushion': { h: 146, head: 0.08, rim: 0.551 }, 'cat-house': { h: 250, head: 0.53, clip: 0.895, behind: true }, 'gift-box': { h: 150, head: 0.04, dx: -44, side: -1, rim: 0.363 } }; // 禮物盒：盒子在圖的左邊，蓋子在右邊，貓咪坐左邊的盒子裡；side：-1＝一律從左邊跳進跳出（從右邊會穿過蓋子，看起來被切掉，Alex 2026-12-03） // 貓屋：貓咪在門洞後面，只露出頭，身體被屋子擋住（clip＝屋身底部）
+  const NEST = { 'cardboard-box': { h: 158, head: 0.02, rim: 0.405 }, 'cat-cushion': { h: 146, head: 0.08, rim: 0.551 }, 'cat-house': { h: 250, head: 0.53, clip: 0.895, behind: true }, 'gift-box': { h: 150, head: 0.04, dx: -44, side: -1, rim: 0.363 },
+    // 聖誕帽：帽子形的小窩，前片挖掉帽洞，貓咪坐在洞裡（跟貓屋一樣從後面進出）；雪橇：前片＝整台雪橇去掉坐墊，只從左邊（前端低）進出，右邊椅背太高
+    'santa-hat-bed': { h: 215, head: 0.284, dx: -23, behind: true }, 'sleigh-bed': { h: 140, head: -0.264, dx: 2, side: -1, rim: 0.2 } }; // 禮物盒：盒子在圖的左邊，蓋子在右邊，貓咪坐左邊的盒子裡；side：-1＝一律從左邊跳進跳出（從右邊會穿過蓋子，看起來被切掉，Alex 2026-12-03） // 貓屋：貓咪在門洞後面，只露出頭，身體被屋子擋住（clip＝屋身底部）
   // 貓咪玩具：買了幾個就擺幾個，圍在貓咪旁邊的地板上（Alex 2026-12-02）
   // 2026-12-03 小桌搬到右前方，右邊兩個位置拿掉，只留左邊兩個（Alex：玩具可以有很多種，自己挑哪兩個擺出來）
   const TOYPOS = [{ cx: 255, bottom: 592 }, { cx: 110, bottom: 575 }]; // 離貓窩遠一點，貓窩前面留一條走道
@@ -38,9 +40,11 @@
     'brick-fireplace': { h: 210, sh: 230 }, 'stone-fireplace': { h: 210, sh: 230 }, 'wooden-fireplace': { h: 210, sh: 230 },
     'tablecloth-table': { h: 128 }, 'christmas-lights': { cx: 400, top: 6, h: 44 }, 'star-lamp': { h: 100 },
     'christmas-wreath': { h: 92 }, stocking: { h: 92 }, mistletoe: { h: 92 }, 'snowflake-rug': { h: 120 }, 'gift-box': { h: 150, sh: 230 },
+    'santa-hat-bed': { h: 215, sh: 250 }, 'sleigh-bed': { h: 140, sh: 210 }, 'bell-lamp': { h: 100 }, 'log-table': { h: 110 }, 'candy-cane-table': { h: 118 },
+    'christmas-tree-rug': { h: 112 }, 'gingerbread-rug': { h: 112 }, // 這兩塊畫成立著的，圖已經壓扁成鋪在地上
     'toy-bell-ball': { h: 44 }, 'toy-candy-cane': { h: 54 }, 'toy-gingerbread': { h: 50 }, 'toy-xmas-blanket': { h: 50 } };
   // 桌面在桌子圖的多高（從底往上算的比例），桌上擺設放在桌面上
-  const TABLE_TOP = { 'bedside-table': 0.92, 'round-table': 0.96, 'tablecloth-table': 0.86 };
+  const TABLE_TOP = { 'bedside-table': 0.92, 'round-table': 0.96, 'tablecloth-table': 0.86, 'log-table': 0.68, 'candy-cane-table': 0.9 };
   const DRAW = ['rug', 'curtain', 'lamp', 'walldeco', 'figshelf', 'cabinet', 'plant', 'table', 'deco', 'catbed']; // 床不畫了（Alex 2026-12-02：貓咪睡貓窩就好） // 由後往前畫
   // 「我的家具」的分類（slot＝放在哪個位置）
   const CATS = [['wall', '壁紙'], ['floor', '地板'], ['window', '窗戶'], ['view', '窗外'], ['curtain', '窗簾'], ['lamp', '燈'], ['cabinet', '櫃子'], ['table', '桌子'], ['deco', '桌上擺設'], ['walldeco', '牆上裝飾'], ['figshelf', '展示櫃'], ['rug', '地毯'], ['plant', '盆栽'], ['catbed', '貓窩'], ['toy', '貓咪玩具']]; // 頭上配件 acc 先拿掉（Alex 2026-12-03：玩玩具時配件不會跟著動，先簡單一點），資料和畫格頭位置留著，之後要再開加回這裡
@@ -404,7 +408,7 @@
     life = { playToy(id) { if (busy || !alive()) return false; clearTimeout(lifeT); busy = true; todo = 1; const pick = 'toy:' + id; out(toyPt(id), () => run(pick)); return true; } };
     later(rnd(LIFE.firstOut), go);
   }
-  const NEST_AR = { 'cardboard-box': 360 / 254, 'cat-cushion': 360 / 272, 'cat-house': 356 / 360, 'gift-box': 360 / 234 }; // 寬／高
+  const NEST_AR = { 'cardboard-box': 360 / 254, 'cat-cushion': 360 / 272, 'cat-house': 356 / 360, 'gift-box': 360 / 234, 'santa-hat-bed': 360 / 291, 'sleigh-bed': 360 / 254 }; // 寬／高
 
   // ---------- 貓咪玩具：點了三花貓做對應的動作，順便唸玩具的英文 ----------
   let roomCat = null;

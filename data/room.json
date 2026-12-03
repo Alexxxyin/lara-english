@@ -908,6 +908,176 @@
 "price": 72,
 "season": "xmas",
 "act": "knead"
+},
+{
+"id": "snowy-arch-window",
+"slot": "window",
+"en": "snowy arch window",
+"zh": "雪拱窗",
+"pos": "n. 名詞",
+"kk": "[ˋsnoɪ] [ɑrtʃ] [ˋwɪndo]",
+"price": 106,
+"season": "xmas"
+},
+{
+"id": "wreath-window",
+"slot": "window",
+"en": "wreath window",
+"zh": "花圈圓窗",
+"pos": "n. 名詞",
+"kk": "[riθ] [ˋwɪndo]",
+"price": 106,
+"season": "xmas"
+},
+{
+"id": "snowy-forest",
+"slot": "view",
+"en": "snowy forest",
+"zh": "雪松林",
+"pos": "n. 名詞",
+"kk": "[ˋsnoɪ] [ˋfɔrɪst]",
+"price": 86,
+"season": "xmas"
+},
+{
+"id": "snowman-yard",
+"slot": "view",
+"en": "snowman yard",
+"zh": "雪人庭院",
+"pos": "n. 名詞",
+"kk": "[ˋsnoˌmæn] [jɑrd]",
+"price": 86,
+"season": "xmas"
+},
+{
+"id": "plaid-curtains",
+"slot": "curtain",
+"en": "plaid curtains",
+"zh": "格紋窗簾",
+"pos": "n. 名詞",
+"kk": "[plæd] [ˋkɝtn̩z]",
+"price": 58,
+"season": "xmas"
+},
+{
+"id": "snowflake-curtains",
+"slot": "curtain",
+"en": "snowflake curtains",
+"zh": "雪花窗簾",
+"pos": "n. 名詞",
+"kk": "[ˋsnoˌflek] [ˋkɝtn̩z]",
+"price": 58,
+"season": "xmas"
+},
+{
+"id": "bell-lamp",
+"slot": "lamp",
+"en": "bell lamp",
+"zh": "鈴鐺吊燈",
+"pos": "n. 名詞",
+"kk": "[bɛl] [læmp]",
+"price": 120,
+"season": "xmas"
+},
+{
+"id": "log-table",
+"slot": "table",
+"en": "log table",
+"zh": "樹樁小桌",
+"pos": "n. 名詞",
+"kk": "[lɔg] [ˋtebḷ]",
+"price": 106,
+"season": "xmas"
+},
+{
+"id": "candy-cane-table",
+"slot": "table",
+"en": "candy cane table",
+"zh": "拐杖糖小桌",
+"pos": "n. 名詞",
+"kk": "[ˋkændɪ] [ken] [ˋtebḷ]",
+"price": 106,
+"season": "xmas"
+},
+{
+"id": "christmas-tree-rug",
+"slot": "rug",
+"en": "Christmas tree rug",
+"zh": "聖誕樹地毯",
+"pos": "n. 名詞",
+"kk": "[ˋkrɪsməs] [tri] [rʌg]",
+"price": 72,
+"season": "xmas"
+},
+{
+"id": "gingerbread-rug",
+"slot": "rug",
+"en": "gingerbread rug",
+"zh": "薑餅人地毯",
+"pos": "n. 名詞",
+"kk": "[ˋdʒɪndʒɚˌbrɛd] [rʌg]",
+"price": 72,
+"season": "xmas"
+},
+{
+"id": "christmas-cactus",
+"slot": "plant",
+"en": "Christmas cactus",
+"zh": "聖誕仙人掌",
+"pos": "n. 名詞",
+"kk": "[ˋkrɪsməs] [ˋkæktəs]",
+"price": 48,
+"season": "xmas"
+},
+{
+"id": "potted-pine",
+"slot": "plant",
+"en": "potted pine",
+"zh": "小松樹盆栽",
+"pos": "n. 名詞",
+"kk": "[ˋpɑtɪd] [paɪn]",
+"price": 48,
+"season": "xmas"
+},
+{
+"id": "santa-hat-bed",
+"slot": "catbed",
+"en": "Santa hat bed",
+"zh": "聖誕帽貓窩",
+"pos": "n. 名詞",
+"kk": "[ˋsæntə] [hæt] [bɛd]",
+"price": 86,
+"season": "xmas"
+},
+{
+"id": "sleigh-bed",
+"slot": "catbed",
+"en": "sleigh bed",
+"zh": "雪橇貓窩",
+"pos": "n. 名詞",
+"kk": "[sle] [bɛd]",
+"price": 86,
+"season": "xmas"
+},
+{
+"id": "gingerbread-floor",
+"slot": "floor",
+"en": "gingerbread floor",
+"zh": "薑餅地板",
+"pos": "n. 名詞",
+"kk": "[ˋdʒɪndʒɚˌbrɛd] [flor]",
+"price": 86,
+"season": "xmas"
+},
+{
+"id": "candy-cane-floor",
+"slot": "floor",
+"en": "candy cane floor",
+"zh": "拐杖糖地板",
+"pos": "n. 名詞",
+"kk": "[ˋkændɪ] [ken] [flor]",
+"price": 86,
+"season": "xmas"
 }
 ],
 "figures": [
