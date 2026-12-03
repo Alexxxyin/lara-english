@@ -75,7 +75,15 @@
     const t = today(); S.days = S.days || {}; S.days[t] = (S.days[t] || 0) + 1;
     const ks = Object.keys(S.days); if (ks.length > 90) ks.sort().slice(0, ks.length - 90).forEach(k => delete S.days[k]);
     save();
-    if (touchDay()) setTimeout(() => { FX.visual('streak', null, document.querySelector('[data-streak]') || document.body, S.streak.count); if (S.settings.sound) FX.sound('complete'); }, 600);
+    if (touchDay()) streakFx();
+  }
+  function streakFx() { setTimeout(() => { FX.visual('streak', null, document.querySelector('[data-streak]') || document.body, S.streak.count); if (S.settings.sound) FX.sound('complete'); }, 600); }
+  // 連續天數改成「有打開網站、點了畫面任何地方」就算今天有來（Alex 2026-12-04：不一定要學單字）；原本的紀錄照舊接著算
+  function touchVisit() {
+    if (S.streak.last === today()) return;
+    const fx = touchDay();
+    const b = document.querySelector('#streakBtn b'); if (b) b.textContent = streakNow(); // 首頁的數字馬上跟著變
+    if (fx) streakFx();
   }
   // 練習中答對的小魚乾先記著，結算畫面再一次放進碗裡
   // ---------- 收藏與解鎖 ----------
@@ -506,7 +514,7 @@
     `, 'home');
     bindGo();
     addCat(view.querySelector('#heroCat'));
-    const sb = view.querySelector('#streakBtn'); if (sb) sb.onclick = () => toast(st ? `已經連續學習 ${st} 天了，好棒！` : '今天學一點，就會開始累積天數喔');
+    const sb = view.querySelector('#streakBtn'); if (sb) sb.onclick = () => toast(streakNow() ? `已經連續來了 ${streakNow()} 天，好棒！` : '今天來看看，就會開始累積天數喔');
     // 點貓咪：頭上出現手寫小字（iPhone 剛打開時要點幾下才會喵，先告訴 Lara）
     const catCv = view.querySelector('#heroCat canvas'), bubble = view.querySelector('#catSay');
     if (catCv && bubble) catCv.addEventListener('click', () => {
@@ -1867,6 +1875,7 @@
     window.LaraApp = { get S() { return S; }, get WORDS() { return WORDS; }, APP_VERSION, save, render, toast, snd, say, esc, myGoal, chUnits, addCat: (el, o) => addCat(el, o), hearts };
     try { if (window.LaraRoom) await LaraRoom.load(); } catch (e) {}
     window.addEventListener('hashchange', route);
+    document.addEventListener('pointerdown', touchVisit, true);
     window.addEventListener('hashchange', () => setTimeout(tryNews, 400));
     route();
     startCloud();
