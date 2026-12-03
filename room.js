@@ -19,7 +19,7 @@
     cabinet: { cx: 770, bottom: 362, h: 262, sh: 170 }, // 2026-12-03 往左一點（Alex：聖誕樹、壁爐也放這格）
     table: { cx: 766, bottom: 546, h: 120, sh: 140 }, // 2026-12-03 小桌從靠牆搬到紙箱右邊、櫃子前面（Alex：桌子矮，擋到聖誕樹也沒關係）
     deco: { cx: 766, bottom: 450, h: 68 }, // 桌上擺設跟著小桌走（實際高度看 geo() 依桌子算）
-    plant: { cx: 548, bottom: 358, h: 96, sh: 66 },
+    plant: { cx: 548, bottom: 358, h: 96 }, // 盆栽下面不畫陰影（Alex 2026-12-03：不要盆栽下面那圈咖啡色）
     rug: { cx: 200, bottom: 505, h: 128 }, // 床拿掉了，原本床的位置改放地毯，三花貓會自己走去上面休息（Alex 2026-12-02）
     catbed: { cx: 470, bottom: 548, h: 140, sh: 210 } // 貓窩在房間中間偏後，三花貓坐在裡面（Alex 2026-12-02）
   };
@@ -45,9 +45,11 @@
     'toy-bell-ball': { h: 44 }, 'toy-candy-cane': { h: 54 }, 'toy-gingerbread': { h: 50 }, 'toy-xmas-blanket': { h: 50 } };
   // 桌面在桌子圖的多高（從底往上算的比例），桌上擺設放在桌面上
   const TABLE_TOP = { 'bedside-table': 0.92, 'round-table': 0.96, 'tablecloth-table': 0.86, 'log-table': 0.68, 'candy-cane-table': 0.9 };
-  const DRAW = ['rug', 'curtain', 'lamp', 'walldeco', 'figshelf', 'cabinet', 'plant', 'table', 'deco', 'catbed']; // 床不畫了（Alex 2026-12-02：貓咪睡貓窩就好） // 由後往前畫
+  // 公仔櫃下面的地上放兩組盆栽，一組 3 個同款，兩組可以選不同款（Alex 2026-12-03）：plant2＝左組、plant3＝右組，選的是「盆栽」那一類的東西，大小跟原本的盆栽一樣、站在同一條線上
+  const PGROUP = { plant2: [40, 104, 168], plant3: [272, 336, 400] }, SRC = { plant2: 'plant', plant3: 'plant' }, srcSlot = k => SRC[k] || k;
+  const DRAW = ['rug', 'curtain', 'lamp', 'walldeco', 'figshelf', 'plant2', 'plant3', 'cabinet', 'plant', 'table', 'deco', 'catbed']; // 床不畫了（Alex 2026-12-02：貓咪睡貓窩就好） // 由後往前畫
   // 「我的家具」的分類（slot＝放在哪個位置）
-  const CATS = [['wall', '壁紙'], ['floor', '地板'], ['window', '窗戶'], ['view', '窗外'], ['curtain', '窗簾'], ['lamp', '燈'], ['cabinet', '櫃子'], ['table', '桌子'], ['deco', '桌上擺設'], ['walldeco', '牆上裝飾'], ['figshelf', '展示櫃'], ['rug', '地毯'], ['plant', '盆栽'], ['catbed', '貓窩'], ['toy', '貓咪玩具']]; // 頭上配件 acc 先拿掉（Alex 2026-12-03：玩玩具時配件不會跟著動，先簡單一點），資料和畫格頭位置留著，之後要再開加回這裡
+  const CATS = [['wall', '壁紙'], ['floor', '地板'], ['window', '窗戶'], ['view', '窗外'], ['curtain', '窗簾'], ['lamp', '燈'], ['cabinet', '櫃子'], ['table', '桌子'], ['deco', '桌上擺設'], ['walldeco', '牆上裝飾'], ['figshelf', '展示櫃'], ['rug', '地毯'], ['plant', '盆栽'], ['plant2', '盆栽左組'], ['plant3', '盆栽右組'], ['catbed', '貓窩'], ['toy', '貓咪玩具']]; // 頭上配件 acc 先拿掉（Alex 2026-12-03：玩玩具時配件不會跟著動，先簡單一點），資料和畫格頭位置留著，之後要再開加回這裡
   const CAT_NAME = Object.fromEntries(CATS);
   const DEFAULT = { wall: 'plain-wallpaper', floor: 'wooden-floor', window: 'square-window', view: 'garden-view', curtain: 'white-curtain', lamp: 'pendant-lamp', bed: 'single-bed', cabinet: 'wardrobe', table: 'bedside-table', rug: 'striped-rug', catbed: 'cardboard-box' };
 
@@ -151,6 +153,7 @@
     DRAW.forEach(slot => {
       const id = eq[slot]; if (!id) return;
       if (slot === 'figshelf') return h.push(shelfHtml(id, t));
+      if (PGROUP[slot]) return PGROUP[slot].forEach((cx, n) => h.push(`<img class="mr-it${t}" data-k="pg-${slot}-${n}" data-it="${id}" data-slot="${slot}" style="${place(Object.assign(geo(id, 'plant'), { cx }))}" src="${IMG(id)}" alt="">`));
       const g = geo(id, slot);
       if (g.sh && g.bottom != null) h.push(`<i class="mr-sh" data-k="sh-${slot}" style="left:${pct(g.cx, 900)};top:${pct(g.bottom - 9, 600)};width:${pct(g.sh, 900)}"></i>`);
       h.push(`<img class="mr-it${t}" data-k="it-${slot}" data-it="${id}" data-slot="${slot}" style="${place(g)}" src="${IMG(id)}" alt="">`);
@@ -454,13 +457,13 @@
   // 分類按鈕的小圖：目前房間裡用的那件（沒放就用這類的第一件、淡淡的）
   const SWATCH = ['wall', 'floor', 'view'];
   function catThumb(k, forShop) {
-    const r = R(), L = D.items.filter(i => i.slot === k);
+    const r = R(), L = D.items.filter(i => i.slot === srcSlot(k));
     const toyOwn = k === 'toy' && L.find(i => r.own.includes(i.id)); // 玩具不用換上，有買就亮
     const id = forShop ? (L.find(i => !i.free) || L[0]).id : (toyOwn ? toyOwn.id : (r.eq[k] || L[0].id)), dim = !forShop && !r.eq[k] && !toyOwn;
     return SWATCH.includes(k) ? `<i class="th${dim ? ' dim' : ''}" style="background-image:url(${IMG(id)})"></i>` : `<img class="${dim ? 'dim' : ''}" src="${IMG(id)}" alt="">`;
   }
   function catsHtml(attr, cur, forShop) {
-    return `<div class="mr-catgrid">${CATS.map(([k, n]) => `<button ${attr}="${k}" class="${cur === k ? 'on' : ''}">${catThumb(k, forShop)}<span>${n}</span></button>`).join('')}</div>`;
+    return `<div class="mr-catgrid">${CATS.filter(([k]) => !(forShop && SRC[k])).map(([k, n]) => `<button ${attr}="${k}" class="${cur === k ? 'on' : ''}">${catThumb(k, forShop)}<span>${n}</span></button>`).join('')}</div>`;
   }
   // 展示櫃裡要放哪 3 隻：從已經有的公仔裡挑，點一下放進去、再點一下拿出來
   function showPicker() {
@@ -471,7 +474,7 @@
       : '<p class="muted" style="font-size:13px;text-align:center">還沒有公仔，去「盲盒」抽一個吧</p>'}`;
   }
   function inventoryHtml() {
-    const r = R(), L = D.items.filter(i => i.slot === cat), mine = L.filter(i => r.own.includes(i.id)), more = L.filter(i => !r.own.includes(i.id) && !i.free && !i.season).length;
+    const r = R(), L = D.items.filter(i => i.slot === srcSlot(cat)), mine = L.filter(i => r.own.includes(i.id)), more = L.filter(i => !r.own.includes(i.id) && !i.free && !i.season).length;
     return `<div class="mr-inv card">
       ${catsHtml('data-cat', cat)}
       <p class="muted" style="font-size:12px;margin:0">點一下換上，再點一次就收起來</p>
@@ -480,7 +483,7 @@
       </div>
       ${mine.length ? '' : '<p class="muted" style="font-size:13px;text-align:center">這一類還沒有東西</p>'}
       ${cat === 'figshelf' ? showPicker() : ''}
-      ${more ? `<button class="btn ghost" data-shop="${cat}" style="width:100%">商店還有 ${more} 件${esc(CAT_NAME[cat])}</button>` : ''}
+      ${more ? `<button class="btn ghost" data-shop="${srcSlot(cat)}" style="width:100%">商店還有 ${more} 件${esc(CAT_NAME[srcSlot(cat)])}</button>` : ''}
     </div>`;
   }
 
@@ -679,7 +682,7 @@
       e.stopPropagation();
       if (!editing) { const it = item(b.dataset.it); if (it && it.act) return playToy(it); return wordCard(b.dataset.it); }
       if (b.classList.contains('mr-sfig')) { cat = 'figshelf'; refresh(); return; }
-      const it = item(b.dataset.it); cat = it.slot === 'wall' && false ? 'wall' : it.slot; refresh();
+      const it = item(b.dataset.it); cat = SRC[b.dataset.slot] ? b.dataset.slot : it.slot; refresh(); // 點盆栽組就打開那一組
       setTimeout(() => { const p = document.querySelector('.mr-inv'); if (p) p.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }, 50);
     });
     v.querySelectorAll('[data-cat]').forEach(b => b.onclick = () => { cat = b.dataset.cat; refresh(); });
