@@ -3824,6 +3824,999 @@
   "d-61-europa": {
    "en": "Europa is one of Jupiter's moons, and it is covered with ice.",
    "zh": "木衛二是木星的衛星之一，表面覆蓋著冰。"
+  },
+  "7-1-01-a-container-of-strawberry-yogurt": {
+   "en": "I always keep a container of strawberry yogurt in the fridge for breakfast.",
+   "zh": "我冰箱裡總是放著一盒草莓優格當早餐。"
+  },
+  "7-1-02-a-carton-of-cranberry-juice": {
+   "en": "Could you grab a carton of cranberry juice on your way home?",
+   "zh": "妳回家路上可以順便買一盒蔓越莓汁嗎？"
+  },
+  "7-1-03-a-jar-of-marmalade": {
+   "en": "My aunt gave me a jar of marmalade that she made herself.",
+   "zh": "阿姨給了我一罐她自己做的橘子果醬。"
+  },
+  "7-1-04-a-tray-of-pastries": {
+   "en": "The hotel left a tray of pastries in the meeting room for us.",
+   "zh": "飯店在會議室幫我們放了一盤糕點。"
+  },
+  "7-1-05-a-loaf-of-bread": {
+   "en": "We bought a loaf of bread to make sandwiches for the picnic.",
+   "zh": "我們買了一條麵包要做野餐的三明治。"
+  },
+  "7-1-06-a-bunch-of-turnips": {
+   "en": "The farmer sold me a bunch of turnips for just fifty dollars.",
+   "zh": "那位農夫只用五十塊就賣我一把蕪菁。"
+  },
+  "7-1-07-an-ear-of-corn": {
+   "en": "I had an ear of corn and a bowl of soup for lunch.",
+   "zh": "我午餐吃了一穗玉米和一碗湯。"
+  },
+  "7-1-08-a-pot-of-herbs": {
+   "en": "I keep a pot of herbs on my kitchen windowsill.",
+   "zh": "我在廚房窗台上養了一盆香草。"
+  },
+  "7-1-09-a-bouquet-of-lilies": {
+   "en": "He brought a bouquet of lilies to the hospital to cheer her up.",
+   "zh": "他帶了一束百合花去醫院幫她打氣。"
+  },
+  "7-1-10-a-pound-of-cherries": {
+   "en": "A pound of cherries costs more than I expected.",
+   "zh": "一磅櫻桃比我想的還貴。"
+  },
+  "7-1-11-a-crate-of-melons": {
+   "en": "The shop owner carried a crate of melons out to the front.",
+   "zh": "老闆把一箱甜瓜搬到店門口。"
+  },
+  "7-1-12-a-gallon-of-apple-cider": {
+   "en": "We bought a gallon of apple cider for the autumn party.",
+   "zh": "我們買了一加侖蘋果汁要在秋天的派對喝。"
+  },
+  "7-1-13-a-basket-of-pears": {
+   "en": "My neighbor left a basket of pears at my door.",
+   "zh": "鄰居在我家門口放了一籃梨子。"
+  },
+  "7-1-14-a-box-of-blueberries": {
+   "en": "I eat a box of blueberries almost every week.",
+   "zh": "我幾乎每個禮拜都會吃一盒藍莓。"
+  },
+  "d-62-haggler": {
+   "en": "My mom is a great haggler, so I always take her shopping with me.",
+   "zh": "我媽很會殺價，所以我買東西都帶她一起去。"
+  },
+  "d-63-haggle": {
+   "en": "Tourists often haggle with street vendors over prices.",
+   "zh": "觀光客常跟路邊攤販討價還價。"
+  },
+  "d-64-vendor": {
+   "en": "The vendor gave me an extra orange for free.",
+   "zh": "那個攤販多送我一顆柳橙。"
+  },
+  "d-65-steep": {
+   "en": "The rent in this area is too steep for me.",
+   "zh": "這一區的房租對我來說太貴了。"
+  },
+  "d-66-bruise": {
+   "en": "Peaches bruise easily, so don't put anything heavy on them.",
+   "zh": "桃子很容易碰傷，所以不要壓重物在上面。"
+  },
+  "d-67-slight": {
+   "en": "I have a slight cold, but I'm fine to go to work.",
+   "zh": "我有一點小感冒，不過可以去上班。"
+  },
+  "d-68-ripe": {
+   "en": "These mangoes are ripe, so let's eat them today.",
+   "zh": "這些芒果熟了，我們今天就吃掉吧。"
+  },
+  "d-69-discount": {
+   "en": "Students get a ten percent discount at this café.",
+   "zh": "學生在這間咖啡店可以打九折。"
+  },
+  "7-2-01-eggplant": {
+   "en": "My grandma makes the best eggplant with garlic and basil.",
+   "zh": "我阿嬤做的塔香茄子最好吃。"
+  },
+  "7-2-02-cauliflower": {
+   "en": "You can roast cauliflower with olive oil and a little salt.",
+   "zh": "白花椰菜可以加橄欖油和一點鹽去烤。"
+  },
+  "7-2-03-cabbage": {
+   "en": "A whole cabbage is enough for three meals.",
+   "zh": "一整顆高麗菜夠煮三餐。"
+  },
+  "7-2-04-portobello-mushroom": {
+   "en": "I grilled a portobello mushroom instead of a beef patty.",
+   "zh": "我烤了一朵波特菇取代牛肉排。"
+  },
+  "7-2-05-yellow-onion": {
+   "en": "Cutting a yellow onion always makes me cry.",
+   "zh": "切黃洋蔥總是讓我流眼淚。"
+  },
+  "7-2-06-red-garlic": {
+   "en": "Red garlic has a stronger smell than white garlic.",
+   "zh": "紅蒜頭的味道比白蒜頭重。"
+  },
+  "7-2-07-cremini-mushroom": {
+   "en": "Slice the cremini mushrooms and fry them with butter.",
+   "zh": "把棕色蘑菇切片，用奶油去煎。"
+  },
+  "7-2-08-shiitake-mushroom": {
+   "en": "Dried shiitake mushrooms make the soup smell amazing.",
+   "zh": "乾香菇讓湯聞起來超香。"
+  },
+  "7-2-09-straw-mushroom": {
+   "en": "Straw mushrooms are often used in Thai soups.",
+   "zh": "草菇常用在泰式湯品裡。"
+  },
+  "7-2-10-shallot": {
+   "en": "Fried shallot is a must in my braised pork rice.",
+   "zh": "炸紅蔥頭是我的滷肉飯一定要有的。"
+  },
+  "7-2-11-green-onion": {
+   "en": "Sprinkle some green onion on top before you serve the noodles.",
+   "zh": "麵端上桌前在上面撒一點青蔥。"
+  },
+  "7-2-12-pumpkin": {
+   "en": "We made pumpkin soup when it got cold.",
+   "zh": "天氣變冷的時候我們煮了南瓜湯。"
+  },
+  "7-2-13-loofah": {
+   "en": "Loofah cooked with clams is a classic summer dish.",
+   "zh": "絲瓜炒蛤蜊是夏天的經典菜。"
+  },
+  "7-2-14-asparagus": {
+   "en": "Asparagus is in season in spring.",
+   "zh": "蘆筍是春天當季的蔬菜。"
+  },
+  "7-2-15-zucchini": {
+   "en": "I added zucchini to the pasta to make it healthier.",
+   "zh": "我在義大利麵裡加了櫛瓜，比較健康。"
+  },
+  "7-2-16-yellow-squash": {
+   "en": "Yellow squash tastes sweet when you roast it.",
+   "zh": "夏南瓜烤過吃起來是甜的。"
+  },
+  "7-2-17-leek": {
+   "en": "My mom puts leek in her stir-fried pork slices.",
+   "zh": "我媽會在炒肉片裡加大蔥。"
+  },
+  "7-2-18-okra": {
+   "en": "Okra feels a little slimy, but it's good for you.",
+   "zh": "秋葵吃起來有點黏，不過對身體很好。"
+  },
+  "7-2-19-green-bean": {
+   "en": "I stir-fried the green beans with dried shrimp.",
+   "zh": "我把四季豆和蝦米一起炒。"
+  },
+  "7-2-20-bean-sprouts": {
+   "en": "Bean sprouts go really well with beef noodles.",
+   "zh": "豆芽菜跟牛肉麵很搭。"
+  },
+  "7-2-21-garden-peas": {
+   "en": "I bought some garden peas to add to the soup.",
+   "zh": "我買了一些甜豆要加到湯裡。"
+  },
+  "7-2-22-pod": {
+   "en": "Each pod has about six peas inside.",
+   "zh": "每個豆莢裡大約有六顆豆子。"
+  },
+  "7-2-23-beet": {
+   "en": "Beet juice can turn your hands pink.",
+   "zh": "甜菜根汁會把手染成粉紅色。"
+  },
+  "7-2-24-brussels-sprout": {
+   "en": "I didn't like brussels sprouts until I tried them roasted.",
+   "zh": "我本來不喜歡抱子甘藍，直到吃了烤的。"
+  },
+  "7-2-25-watercress": {
+   "en": "Watercress soup is very light and fresh.",
+   "zh": "西洋菜湯很清爽。"
+  },
+  "7-2-26-artichoke": {
+   "en": "I had no idea how to eat an artichoke the first time.",
+   "zh": "第一次吃朝鮮薊時，我完全不知道要怎麼吃。"
+  },
+  "7-2-27-bitter-gourd": {
+   "en": "Bitter gourd with salted egg is less bitter than you think.",
+   "zh": "鹹蛋苦瓜沒有妳想的那麼苦。"
+  },
+  "7-2-28-sweet-potato": {
+   "en": "A hot roasted sweet potato is perfect on a cold day.",
+   "zh": "冷天氣來一顆熱騰騰的烤地瓜最棒了。"
+  },
+  "7-2-29-wax-gourd": {
+   "en": "Wax gourd tea is a popular drink in Taiwan's summer.",
+   "zh": "冬瓜茶是台灣夏天很受歡迎的飲料。"
+  },
+  "7-2-30-carrot": {
+   "en": "Carrots taste sweeter when they're cooked.",
+   "zh": "紅蘿蔔煮過會比較甜。"
+  },
+  "7-2-31-spinach": {
+   "en": "Spinach shrinks a lot when you cook it.",
+   "zh": "菠菜一煮就縮好多。"
+  },
+  "7-2-32-broccoli": {
+   "en": "I steam broccoli and eat it with a little soy sauce.",
+   "zh": "我把青花菜蒸熟，沾一點醬油吃。"
+  },
+  "7-2-33-celery": {
+   "en": "I add celery to my soup for a fresh smell.",
+   "zh": "我在湯裡加芹菜，讓味道更清香。"
+  },
+  "7-3-01-rambutan": {
+   "en": "Rambutan tastes a lot like lychee.",
+   "zh": "紅毛丹吃起來很像荔枝。"
+  },
+  "7-3-02-durian": {
+   "en": "Some people love durian, but I can't stand the smell.",
+   "zh": "有些人很愛榴槤，但我受不了那個味道。"
+  },
+  "7-3-03-kiwi-kiwifruit": {
+   "en": "A kiwi has more vitamin C than an orange.",
+   "zh": "一顆奇異果的維他命 C 比一顆柳橙還多。"
+  },
+  "7-3-04-cherry": {
+   "en": "She put a cherry on top of the cake.",
+   "zh": "她在蛋糕上放了一顆櫻桃。"
+  },
+  "7-3-05-strawberry": {
+   "en": "Strawberry season in Taiwan is in winter.",
+   "zh": "台灣的草莓季在冬天。"
+  },
+  "7-3-06-blackberry": {
+   "en": "This blackberry jam is from my friend's garden.",
+   "zh": "這罐黑莓果醬來自我朋友的花園。"
+  },
+  "7-3-07-mulberry": {
+   "en": "Mulberry juice will stain your clothes.",
+   "zh": "桑葚汁會把衣服染色。"
+  },
+  "7-3-08-raspberry": {
+   "en": "There's a raspberry on top of each cupcake.",
+   "zh": "每個杯子蛋糕上都有一顆覆盆莓。"
+  },
+  "7-3-09-grape": {
+   "en": "Peeling every grape takes too much time.",
+   "zh": "每顆葡萄都剝皮太花時間了。"
+  },
+  "7-3-10-cantaloupe": {
+   "en": "This cantaloupe smells so sweet.",
+   "zh": "這顆哈密瓜聞起來好甜。"
+  },
+  "7-3-11-tangerine": {
+   "en": "Tangerines are easy to peel, so I take one to work.",
+   "zh": "橘子很好剝，所以我會帶一顆去上班。"
+  },
+  "7-3-12-peach": {
+   "en": "A ripe peach is so juicy that it drips down your hand.",
+   "zh": "熟透的水蜜桃多汁到會滴到手上。"
+  },
+  "7-3-13-persimmon": {
+   "en": "Persimmons are sweetest in autumn.",
+   "zh": "柿子在秋天最甜。"
+  },
+  "7-3-14-mangosteen": {
+   "en": "Mangosteen is called the queen of fruits.",
+   "zh": "山竹被稱為水果皇后。"
+  },
+  "7-3-15-watermelon": {
+   "en": "Nothing beats cold watermelon on a hot day.",
+   "zh": "大熱天沒什麼比冰西瓜更棒了。"
+  },
+  "7-3-16-asian-pear": {
+   "en": "Asian pears are crunchy and full of juice.",
+   "zh": "水梨脆脆的，汁很多。"
+  },
+  "7-3-17-jujube": {
+   "en": "Green jujubes are crisp and a little sweet.",
+   "zh": "青棗脆脆的，有點甜。"
+  },
+  "7-3-18-passion-fruit": {
+   "en": "I love passion fruit in my green tea.",
+   "zh": "我喜歡在綠茶裡加百香果。"
+  },
+  "7-3-19-orange": {
+   "en": "I squeeze an orange for fresh juice every morning.",
+   "zh": "我每天早上擠一顆柳橙做新鮮果汁。"
+  },
+  "7-3-20-plum": {
+   "en": "These plums are a little sour, but I like them.",
+   "zh": "這些李子有點酸，但我很喜歡。"
+  },
+  "7-3-21-lemon": {
+   "en": "Add a squeeze of lemon to the fish.",
+   "zh": "在魚上擠一點檸檬汁。"
+  },
+  "7-3-22-grapefruit": {
+   "en": "Grapefruit is a little bitter but very refreshing.",
+   "zh": "葡萄柚有點苦，但很清爽。"
+  },
+  "7-3-23-pear": {
+   "en": "This pear is soft and sweet.",
+   "zh": "這顆西洋梨又軟又甜。"
+  },
+  "7-3-24-apple": {
+   "en": "An apple a day keeps the doctor away.",
+   "zh": "一天一蘋果，醫生遠離我。"
+  },
+  "7-3-25-guava": {
+   "en": "Guava with plum powder is a classic Taiwanese snack.",
+   "zh": "芭樂沾梅子粉是台灣的經典點心。"
+  },
+  "7-3-26-mango": {
+   "en": "Mango shaved ice is my favorite summer dessert.",
+   "zh": "芒果冰是我最愛的夏天甜點。"
+  },
+  "7-3-27-papaya": {
+   "en": "Papaya milk is a popular drink in night markets.",
+   "zh": "木瓜牛奶是夜市很受歡迎的飲料。"
+  },
+  "7-4-01-banana": {
+   "en": "I eat a banana before I go to the gym.",
+   "zh": "我去健身房前會吃一根香蕉。"
+  },
+  "7-4-02-lychee-litchi": {
+   "en": "Fresh lychee is only around for a few weeks in summer.",
+   "zh": "新鮮荔枝夏天只有幾個禮拜吃得到。"
+  },
+  "7-4-03-kumquat": {
+   "en": "Kumquat tea helps when you have a sore throat.",
+   "zh": "喉嚨痛的時候喝金桔茶有幫助。"
+  },
+  "7-4-04-loquat": {
+   "en": "Loquat syrup is a common cough remedy.",
+   "zh": "枇杷膏是常見的止咳良方。"
+  },
+  "7-4-05-wax-apple": {
+   "en": "A good wax apple is crisp and full of water.",
+   "zh": "好吃的蓮霧又脆又多汁。"
+  },
+  "7-4-06-sugar-apple": {
+   "en": "A sugar apple is ready to eat when it feels soft.",
+   "zh": "釋迦摸起來軟軟的就可以吃了。"
+  },
+  "7-4-07-longan": {
+   "en": "Dried longan is often used in sweet soups.",
+   "zh": "龍眼乾常用來煮甜湯。"
+  },
+  "7-4-08-carambola": {
+   "en": "A slice of carambola looks just like a star.",
+   "zh": "楊桃切片看起來就像星星。"
+  },
+  "7-4-09-pitahaya": {
+   "en": "Red pitahaya can turn your mouth purple.",
+   "zh": "紅肉火龍果會把嘴巴染成紫色。"
+  },
+  "7-4-10-pineapple": {
+   "en": "Pineapple cakes are a popular gift from Taiwan.",
+   "zh": "鳳梨酥是很受歡迎的台灣伴手禮。"
+  },
+  "7-4-11-pomelo": {
+   "en": "We eat pomelo and mooncakes at the Mid-Autumn Festival.",
+   "zh": "中秋節我們會吃柚子和月餅。"
+  },
+  "7-5-01-white-shrimp": {
+   "en": "White shrimp are great for grilling at a barbecue.",
+   "zh": "白蝦拿來烤肉很棒。"
+  },
+  "7-5-02-geoduck": {
+   "en": "Geoduck sashimi is crunchy and sweet.",
+   "zh": "象拔蚌生魚片脆脆甜甜的。"
+  },
+  "7-5-03-sea-snail": {
+   "en": "My dad loves sea snails cooked with basil.",
+   "zh": "我爸很愛塔香海螺。"
+  },
+  "7-5-04-razor-clam": {
+   "en": "Razor clams are steamed with garlic at this seafood restaurant.",
+   "zh": "這家海鮮餐廳的竹蟶是用蒜蓉蒸的。"
+  },
+  "7-5-05-northern-shrimp-sweet-shrimp": {
+   "en": "Sweet shrimp sushi melts in your mouth.",
+   "zh": "甜蝦壽司入口即化。",
+   "key": "sweet shrimp"
+  },
+  "7-5-06-king-crab": {
+   "en": "We shared a king crab for my birthday dinner.",
+   "zh": "我生日晚餐我們一起吃了一隻帝王蟹。"
+  },
+  "7-5-07-lobster": {
+   "en": "The lobster at this restaurant is fresh from the tank.",
+   "zh": "這家餐廳的龍蝦是從水箱現撈的。"
+  },
+  "7-5-08-red-snapper": {
+   "en": "The chef steamed a red snapper with ginger and green onion.",
+   "zh": "主廚用薑和蔥清蒸了一條紅鯛。"
+  },
+  "7-5-09-silver-pomfret": {
+   "en": "Silver pomfret is a common dish at Lunar New Year.",
+   "zh": "白鯧是過年常見的菜。"
+  },
+  "7-5-10-horsehead-tilefish": {
+   "en": "Pan-fried horsehead tilefish has very soft meat.",
+   "zh": "乾煎馬頭魚的肉很軟嫩。"
+  },
+  "7-5-11-cuttlefish": {
+   "en": "Cuttlefish balls are my favorite in hot pot.",
+   "zh": "花枝丸是我火鍋裡最愛的料。"
+  },
+  "7-5-12-squid": {
+   "en": "We ordered grilled squid at the night market.",
+   "zh": "我們在夜市點了烤魷魚。"
+  },
+  "7-5-13-neritic-squid": {
+   "en": "Neritic squid is often boiled and dipped in wasabi soy sauce.",
+   "zh": "透抽常常燙熟後沾芥末醬油吃。"
+  },
+  "7-6-01-gilthead-bream": {
+   "en": "The restaurant baked a whole gilthead bream with lemon.",
+   "zh": "那家餐廳用檸檬烤了一整條金頭鯛。"
+  },
+  "7-6-02-crayfish": {
+   "en": "Spicy crayfish is a popular late-night snack.",
+   "zh": "麻辣小龍蝦是很受歡迎的宵夜。"
+  },
+  "7-6-03-scallop": {
+   "en": "The scallop was seared with butter until golden.",
+   "zh": "扇貝用奶油煎到金黃。"
+  },
+  "7-6-04-boston-lobster": {
+   "en": "We had a Boston lobster at the seafood buffet.",
+   "zh": "我們在海鮮吃到飽吃到了波士頓龍蝦。"
+  },
+  "7-6-05-oyster": {
+   "en": "Oyster omelets are a must-eat at the night market.",
+   "zh": "蚵仔煎是夜市必吃的。"
+  },
+  "7-6-06-octopus": {
+   "en": "Takoyaki has small pieces of octopus inside.",
+   "zh": "章魚燒裡面有小塊的章魚。"
+  },
+  "7-6-07-sardine": {
+   "en": "I put canned sardines on toast for a quick lunch.",
+   "zh": "我把罐頭沙丁魚放在吐司上當快速午餐。"
+  },
+  "7-6-08-mackerel": {
+   "en": "Grilled mackerel goes well with rice.",
+   "zh": "烤鯖魚很下飯。"
+  },
+  "7-6-09-prawn": {
+   "en": "These prawns are as big as my hand.",
+   "zh": "這些明蝦跟我的手一樣大。"
+  },
+  "7-6-10-crab": {
+   "en": "Be careful, the crab's claws are sharp.",
+   "zh": "小心，螃蟹的鉗子很利。"
+  },
+  "7-6-11-swordfish": {
+   "en": "Swordfish steak is thick and meaty.",
+   "zh": "劍旗魚排厚厚的，很有肉。"
+  },
+  "7-6-12-mola": {
+   "en": "Hualien is famous for mola dishes.",
+   "zh": "花蓮以曼波魚料理出名。"
+  },
+  "7-6-13-grouper": {
+   "en": "Steamed grouper is a popular dish at wedding banquets.",
+   "zh": "清蒸石斑是喜宴上常見的菜。"
+  },
+  "7-6-14-cod-codfish": {
+   "en": "Cod is soft, so be careful when you flip it.",
+   "zh": "鱈魚很軟，翻面的時候要小心。"
+  },
+  "7-6-15-yellow-croaker": {
+   "en": "My grandma braises yellow croaker with soy sauce.",
+   "zh": "我阿嬤用醬油紅燒黃魚。"
+  },
+  "7-6-16-sea-bass": {
+   "en": "Sea bass soup is good for people recovering from surgery.",
+   "zh": "鱸魚湯對開刀後在休養的人很好。"
+  },
+  "7-6-17-cobia": {
+   "en": "Cobia is often served as sashimi in Penghu.",
+   "zh": "在澎湖，海鱺常做成生魚片。"
+  },
+  "7-6-18-milkfish": {
+   "en": "Milkfish congee is a famous breakfast in Tainan.",
+   "zh": "虱目魚粥是台南有名的早餐。"
+  },
+  "7-6-19-herring": {
+   "en": "Pickled herring is popular in northern Europe.",
+   "zh": "醃鯡魚在北歐很受歡迎。"
+  },
+  "7-6-20-pacific-saury": {
+   "en": "Grilled Pacific saury with salt is simple but delicious.",
+   "zh": "鹽烤秋刀魚簡單但很好吃。"
+  },
+  "7-6-21-anchovy": {
+   "en": "I don't like anchovy on my pizza because it's too salty.",
+   "zh": "我不喜歡披薩上放鯷魚，太鹹了。"
+  },
+  "7-6-22-tilapia": {
+   "en": "Tilapia is cheap and easy to cook.",
+   "zh": "吳郭魚便宜又好煮。"
+  },
+  "7-6-23-flounder": {
+   "en": "A flounder lies flat on the bottom of the sea.",
+   "zh": "比目魚平平地躺在海底。"
+  },
+  "7-6-24-greenland-halibut": {
+   "en": "Pan-fried Greenland halibut is rich and oily.",
+   "zh": "乾煎扁鱈很油潤。"
+  },
+  "7-6-25-sakura-shrimp": {
+   "en": "Donggang is famous for its sakura shrimp.",
+   "zh": "東港以櫻花蝦聞名。"
+  },
+  "7-6-26-hairtail": {
+   "en": "Fried hairtail is a common home-cooked dish.",
+   "zh": "炸白帶魚是常見的家常菜。"
+  },
+  "7-6-27-clam": {
+   "en": "Clam soup with ginger is very light.",
+   "zh": "薑絲蛤蜊湯很清淡。"
+  },
+  "7-6-28-abalone": {
+   "en": "Canned abalone is a luxury gift during Lunar New Year.",
+   "zh": "鮑魚罐頭是過年的高級禮品。"
+  },
+  "7-7-01-chopped-garlic": {
+   "en": "Put some chopped garlic in your dipping sauce.",
+   "zh": "在沾醬裡放一點蒜末。"
+  },
+  "7-7-02-dipping-sauce": {
+   "en": "Everyone makes their own dipping sauce at a hot pot restaurant.",
+   "zh": "在火鍋店每個人都自己調沾醬。"
+  },
+  "7-7-03-chopped-green-onion": {
+   "en": "Chopped green onion makes any soup look better.",
+   "zh": "撒上蔥花，什麼湯看起來都更好吃。"
+  },
+  "7-7-04-chili-paste": {
+   "en": "Just a little chili paste is enough for me.",
+   "zh": "我只要一點點辣椒醬就夠了。"
+  },
+  "7-7-05-spicy-broth": {
+   "en": "The spicy broth is too hot for me, so I eat from the other side.",
+   "zh": "麻辣湯底對我來說太辣了，所以我吃另一邊。"
+  },
+  "7-7-06-beef-slice": {
+   "en": "A thin beef slice only needs a few seconds in the pot.",
+   "zh": "薄牛肉片只要在鍋裡涮幾秒就好。"
+  },
+  "7-7-07-frozen-tofu": {
+   "en": "Frozen tofu soaks up all the flavor of the soup.",
+   "zh": "凍豆腐會吸飽湯的味道。"
+  },
+  "7-7-08-duck-blood": {
+   "en": "Duck blood is soft and smooth in spicy hot pot.",
+   "zh": "麻辣鍋裡的鴨血又軟又滑。"
+  },
+  "7-7-09-induction-cooker": {
+   "en": "Each table has its own induction cooker.",
+   "zh": "每一桌都有自己的電磁爐。"
+  },
+  "7-7-10-chinese-medicine-broth": {
+   "en": "Chinese medicine broth is a good choice in winter.",
+   "zh": "冬天選養生湯底很不錯。"
+  },
+  "7-7-11-ladle": {
+   "en": "Use the ladle to scoop some soup into your bowl.",
+   "zh": "用湯勺舀一些湯到妳的碗裡。"
+  },
+  "7-7-12-egg-dumpling": {
+   "en": "Egg dumplings are my must-order item for hot pot.",
+   "zh": "蛋餃是我吃火鍋必點的。"
+  },
+  "7-7-13-fish-ball": {
+   "en": "This fish ball has soup inside, so be careful.",
+   "zh": "這顆魚丸裡面有湯汁，小心燙。"
+  },
+  "7-7-14-white-vinegar": {
+   "en": "A little white vinegar helps clean the kettle.",
+   "zh": "一點白醋可以幫忙清熱水壺。"
+  },
+  "7-7-15-wagyu-beef": {
+   "en": "Wagyu beef is so tender that it melts in your mouth.",
+   "zh": "和牛嫩到入口即化。"
+  },
+  "7-7-16-glass-noodles-cellophane-noodles": {
+   "en": "Glass noodles should go in near the end.",
+   "zh": "冬粉要在快吃完前再放。"
+  },
+  "7-7-17-bok-choy": {
+   "en": "Bok choy cooks fast, so don't leave it in too long.",
+   "zh": "青江菜熟得很快，不要煮太久。"
+  },
+  "7-7-18-free-range-egg": {
+   "en": "Free-range eggs cost a little more, but they taste richer.",
+   "zh": "放山雞蛋貴一點，但吃起來比較香。"
+  },
+  "7-7-19-fish-paste-cake": {
+   "en": "I always pick out the fish paste cake from my ramen first.",
+   "zh": "我吃拉麵總是先把魚板挑出來吃。"
+  },
+  "7-7-20-shacha-sauce": {
+   "en": "Shacha sauce is the soul of Taiwanese hot pot.",
+   "zh": "沙茶醬是台式火鍋的靈魂。"
+  },
+  "7-7-21-fish-dumpling": {
+   "en": "Fish dumplings float when they're cooked.",
+   "zh": "魚餃煮熟就會浮起來。"
+  },
+  "7-7-22-water-spinach": {
+   "en": "Stir-fried water spinach with garlic is quick and easy.",
+   "zh": "蒜炒空心菜又快又簡單。"
+  },
+  "7-7-23-taro": {
+   "en": "Taro gets soft and makes the soup thick.",
+   "zh": "芋頭會變軟，讓湯變濃。"
+  },
+  "7-7-24-lotus-root": {
+   "en": "Lotus root stays crunchy even after cooking.",
+   "zh": "蓮藕煮過還是脆脆的。"
+  },
+  "7-7-25-pork-shoulder": {
+   "en": "Pork shoulder slices are tender and juicy.",
+   "zh": "梅花豬肉片又嫩又多汁。"
+  },
+  "7-7-26-crab-stick": {
+   "en": "Crab sticks are made of fish, not real crab.",
+   "zh": "蟹肉棒是用魚做的，不是真的螃蟹。"
+  },
+  "7-7-27-napa-cabbage-chinese-cabbage": {
+   "en": "Napa cabbage makes the soup sweet.",
+   "zh": "大白菜會讓湯變甜。"
+  },
+  "7-8-01-baby-corn": {
+   "en": "Baby corn adds a nice crunch to stir-fries.",
+   "zh": "玉米筍讓熱炒多了脆脆的口感。"
+  },
+  "7-8-02-basting-brush": {
+   "en": "Use a basting brush to spread the sauce evenly.",
+   "zh": "用醬料刷把醬刷均勻。"
+  },
+  "7-8-03-barbecue-sauce": {
+   "en": "Our family barbecue sauce recipe is a secret.",
+   "zh": "我們家的烤肉醬配方是祕密。"
+  },
+  "7-8-04-button-mushroom": {
+   "en": "I put button mushrooms on the skewers.",
+   "zh": "我把洋菇串到竹籤上。"
+  },
+  "7-8-05-spareribs": {
+   "en": "These spareribs are so tender that the meat falls off the bone.",
+   "zh": "這些豬肋排嫩到肉一下就跟骨頭分開。"
+  },
+  "7-8-06-skewer": {
+   "en": "Soak the wooden skewers in water so they don't burn.",
+   "zh": "竹籤要先泡水才不會烤焦。"
+  },
+  "7-8-07-grill-grate": {
+   "en": "Brush some oil on the grill grate so the meat won't stick.",
+   "zh": "在烤肉網上刷點油，肉才不會黏住。"
+  },
+  "7-8-08-chicken-drumstick": {
+   "en": "The kids each grabbed a chicken drumstick.",
+   "zh": "小孩們每人抓了一支棒腿。"
+  },
+  "7-8-09-chicken-wing": {
+   "en": "I can eat ten chicken wings at once.",
+   "zh": "我一次可以吃十支雞翅。"
+  },
+  "7-8-10-ayu": {
+   "en": "Salt-grilled ayu is a summer favorite in Japan.",
+   "zh": "鹽烤香魚是日本夏天受歡迎的料理。"
+  },
+  "7-8-11-corn-on-the-cob": {
+   "en": "Corn on the cob with butter is perfect for a barbecue.",
+   "zh": "抹奶油的整穗玉米最適合烤肉。"
+  },
+  "7-8-12-lamb-chop": {
+   "en": "The lamb chop was cooked medium-rare.",
+   "zh": "羊排烤到三分熟。"
+  },
+  "7-8-13-water-bamboo-shoot": {
+   "en": "Water bamboo shoots are sweet when grilled with their skin on.",
+   "zh": "帶殼烤的茭白筍很甜。"
+  },
+  "7-8-14-king-oyster-mushroom": {
+   "en": "Sliced king oyster mushroom tastes a little like scallops.",
+   "zh": "杏鮑菇切片吃起來有點像干貝。"
+  },
+  "7-8-15-marbling": {
+   "en": "Good beef has fine marbling all through the meat.",
+   "zh": "好的牛肉整塊都有細細的油花。"
+  },
+  "7-8-16-sliced-beef-flank": {
+   "en": "Sliced beef flank cooks in less than a minute on the grill.",
+   "zh": "牛五花肉片在烤架上不到一分鐘就熟了。"
+  },
+  "7-8-17-lighter": {
+   "en": "Do you have a lighter? The charcoal won't start.",
+   "zh": "妳有打火機嗎？木炭點不起來。"
+  },
+  "7-8-18-fire-starter": {
+   "en": "Put a fire starter under the charcoal to light it.",
+   "zh": "把火種放在木炭下面來點火。"
+  },
+  "7-8-19-marshmallow": {
+   "en": "We toasted marshmallows over the fire after dinner.",
+   "zh": "晚餐後我們在火上烤棉花糖。"
+  },
+  "7-8-20-charcoal": {
+   "en": "We need two bags of charcoal for the barbecue.",
+   "zh": "烤肉需要兩袋木炭。"
+  },
+  "d-70-definitely": {
+   "en": "I'm definitely going to that concert next month.",
+   "zh": "下個月那場演唱會我一定會去。"
+  },
+  "d-71-thigh": {
+   "en": "Chicken thigh is juicier than chicken breast.",
+   "zh": "雞腿肉比雞胸肉多汁。"
+  },
+  "d-72-floret": {
+   "en": "Cut the broccoli into small florets before you steam it.",
+   "zh": "蒸之前先把青花菜切成小朵。"
+  },
+  "d-73-soak": {
+   "en": "Let the beans soak in water overnight.",
+   "zh": "讓豆子在水裡泡一整晚。"
+  },
+  "d-74-recipe": {
+   "en": "I got this cake recipe from my grandma.",
+   "zh": "這個蛋糕食譜是我阿嬤給我的。"
+  },
+  "7-9-01-sunflower": {
+   "en": "Sunflowers always turn to face the sun.",
+   "zh": "向日葵總是朝著太陽。"
+  },
+  "7-9-02-hyacinth": {
+   "en": "Hyacinths have a very strong, sweet smell.",
+   "zh": "風信子的香味又濃又甜。"
+  },
+  "7-9-03-tulip": {
+   "en": "The Netherlands is famous for its tulip fields.",
+   "zh": "荷蘭以鬱金香花田聞名。"
+  },
+  "7-9-04-rose": {
+   "en": "He gave me one red rose on our first date.",
+   "zh": "我們第一次約會時，他送我一朵紅玫瑰。"
+  },
+  "7-9-05-orchid": {
+   "en": "Taiwan exports a lot of orchids to other countries.",
+   "zh": "台灣出口很多蘭花到其他國家。"
+  },
+  "7-9-06-iris": {
+   "en": "The iris in my garden blooms in early spring.",
+   "zh": "我花園裡的鳶尾花在初春開花。"
+  },
+  "7-9-07-jasmine": {
+   "en": "I love the smell of jasmine tea.",
+   "zh": "我喜歡茉莉花茶的香味。"
+  },
+  "7-9-08-violet": {
+   "en": "Violets are small but very pretty.",
+   "zh": "紫羅蘭小小的，但很漂亮。"
+  },
+  "7-9-09-gardenia": {
+   "en": "You can smell the gardenia before you see it.",
+   "zh": "還沒看到梔子花就先聞到它的香味。"
+  },
+  "7-9-10-carnation": {
+   "en": "I gave my mom a bunch of carnations on Mother's Day.",
+   "zh": "母親節我送了媽媽一束康乃馨。"
+  },
+  "7-9-11-azalea": {
+   "en": "National Taiwan University is famous for its azalea festival.",
+   "zh": "台大以杜鵑花節出名。"
+  },
+  "7-9-12-marigold": {
+   "en": "Marigolds are easy to grow on a balcony.",
+   "zh": "萬壽菊很容易在陽台種。"
+  },
+  "7-9-13-lilac": {
+   "en": "The lilac outside the window smells lovely in spring.",
+   "zh": "窗外的紫丁香春天聞起來好香。"
+  },
+  "7-9-14-hibiscus": {
+   "en": "Hibiscus tea has a beautiful red color.",
+   "zh": "洛神花茶有漂亮的紅色。"
+  },
+  "7-9-15-chrysanthemum": {
+   "en": "Chrysanthemum tea is good for your eyes.",
+   "zh": "菊花茶對眼睛很好。"
+  },
+  "7-9-16-daisy": {
+   "en": "A daisy can grow almost anywhere.",
+   "zh": "雛菊幾乎在哪裡都能長。"
+  },
+  "7-9-17-stamen": {
+   "en": "Bees pick up pollen from the stamen.",
+   "zh": "蜜蜂從雄蕊上沾到花粉。"
+  },
+  "7-9-18-bud": {
+   "en": "The rose bud will open in a few days.",
+   "zh": "這個玫瑰花苞過幾天就會開。"
+  },
+  "7-9-19-stalk": {
+   "en": "Cut the stalk at an angle before you put it in water.",
+   "zh": "把花梗斜斜地剪，再放進水裡。"
+  },
+  "7-9-20-petal": {
+   "en": "The wind blew the petals all over the street.",
+   "zh": "風把花瓣吹得滿街都是。"
+  },
+  "7-9-21-cosmos": {
+   "en": "Fields of cosmos are a beautiful sight in winter.",
+   "zh": "一片大波斯菊花海是冬天的美景。"
+  },
+  "7-9-22-dahlia": {
+   "en": "A dahlia can be as big as a dinner plate.",
+   "zh": "大理花可以跟餐盤一樣大。"
+  },
+  "7-9-23-baby-s-breath": {
+   "en": "Baby's breath is often added to rose bouquets.",
+   "zh": "滿天星常常加在玫瑰花束裡。"
+  },
+  "7-9-24-stem": {
+   "en": "This flower has a long, strong stem.",
+   "zh": "這朵花的莖又長又強壯。"
+  },
+  "7-9-25-hydrangea": {
+   "en": "The color of a hydrangea depends on the soil.",
+   "zh": "繡球花的顏色由土壤決定。"
+  },
+  "7-9-26-peony": {
+   "en": "The peony is a symbol of wealth in Chinese culture.",
+   "zh": "在中華文化裡，牡丹是富貴的象徵。"
+  },
+  "7-9-27-dandelion": {
+   "en": "Children love blowing on dandelion seeds.",
+   "zh": "小孩很喜歡吹蒲公英的種子。"
+  },
+  "7-9-28-morning-glory": {
+   "en": "Morning glory flowers close in the afternoon.",
+   "zh": "牽牛花到了下午就會合起來。"
+  },
+  "7-9-29-water-lily": {
+   "en": "A water lily floats on the pond like a little boat.",
+   "zh": "睡蓮像一艘小船浮在池塘上。"
+  },
+  "7-9-30-lavender": {
+   "en": "A little bag of lavender helps me sleep.",
+   "zh": "一小包薰衣草幫助我入睡。"
+  },
+  "7-10-01-bougainvillea": {
+   "en": "Bougainvillea covers the wall of the old house.",
+   "zh": "九重葛爬滿了那間老房子的牆。"
+  },
+  "7-10-02-cherry-blossom": {
+   "en": "We went to Alishan to see the cherry blossoms.",
+   "zh": "我們去阿里山看櫻花。"
+  },
+  "7-10-03-plum-blossom": {
+   "en": "The plum blossom is the national flower of Taiwan.",
+   "zh": "梅花是台灣的國花。"
+  },
+  "7-10-04-pussy-willow": {
+   "en": "Pussy willow is a popular decoration for Lunar New Year.",
+   "zh": "銀柳是很受歡迎的過年擺飾。"
+  },
+  "7-10-05-crane-flower": {
+   "en": "The crane flower looks just like a colorful bird.",
+   "zh": "天堂鳥看起來就像一隻彩色的鳥。"
+  },
+  "7-10-06-flamingo-flower-flamingo-lily": {
+   "en": "The red flamingo flower lasts for weeks in a vase.",
+   "zh": "紅色火鶴花插在花瓶裡可以放好幾個禮拜。"
+  },
+  "7-10-07-lily": {
+   "en": "This lily smells strong, so don't put it in the bedroom.",
+   "zh": "這朵百合花味道很重，不要放在臥室。"
+  },
+  "7-10-08-narcissus": {
+   "en": "People in Taiwan grow narcissus in water for the New Year.",
+   "zh": "台灣人過年會用水養水仙。"
+  },
+  "7-10-09-camellia": {
+   "en": "Camellia flowers bloom in the middle of winter.",
+   "zh": "山茶花在隆冬時開花。"
+  },
+  "7-10-10-pansy": {
+   "en": "This pansy looks like it has a little face.",
+   "zh": "這朵三色堇看起來好像有張小臉。"
+  },
+  "7-10-11-calla-lily-arum-lily": {
+   "en": "Yangmingshan has a calla lily festival every spring.",
+   "zh": "陽明山每年春天都有海芋季。"
+  },
+  "7-10-12-lotus-seedpod": {
+   "en": "A lotus seedpod looks like a shower head.",
+   "zh": "蓮蓬看起來像一個蓮蓬頭。"
+  },
+  "7-10-13-lotus": {
+   "en": "The lotus pond is full of flowers in summer.",
+   "zh": "夏天的荷花池開滿了花。"
+  },
+  "7-11-01-monkey-cups": {
+   "en": "Monkey cups catch insects in their pitchers.",
+   "zh": "豬籠草用它的捕蟲籠抓昆蟲。"
+  },
+  "7-11-02-pothos": {
+   "en": "Pothos can grow well even without much sunlight.",
+   "zh": "黃金葛就算沒什麼陽光也長得很好。"
+  },
+  "7-11-03-ivy": {
+   "en": "Ivy is climbing up the side of the building.",
+   "zh": "常春藤爬滿了大樓的側面。"
+  },
+  "7-11-04-aloe-vera": {
+   "en": "I put aloe vera gel on my sunburn.",
+   "zh": "我在曬傷的地方塗蘆薈膠。"
+  },
+  "7-11-05-jade-plant": {
+   "en": "My boss keeps a jade plant on his desk for good luck.",
+   "zh": "我老闆在桌上放一盆發財樹求好運。"
+  },
+  "7-11-06-fern": {
+   "en": "Ferns like shady and wet places.",
+   "zh": "蕨類喜歡陰暗潮濕的地方。"
+  },
+  "7-11-07-monstera": {
+   "en": "A monstera makes the living room look like a jungle.",
+   "zh": "一盆龜背芋讓客廳看起來像叢林。"
+  },
+  "7-11-08-snake-plant": {
+   "en": "A snake plant hardly needs any water.",
+   "zh": "虎尾蘭幾乎不用澆水。"
+  },
+  "7-11-09-zz-plant": {
+   "en": "The ZZ plant in our office is still alive after a year.",
+   "zh": "我們辦公室的金錢樹一年了還活著。"
+  },
+  "7-11-10-ghost-plant": {
+   "en": "A ghost plant looks like a little stone rose.",
+   "zh": "石蓮花看起來像一朵小小的石頭玫瑰。"
+  },
+  "7-11-11-succulent-plants": {
+   "en": "Succulent plants are perfect for people who forget to water.",
+   "zh": "多肉植物很適合會忘記澆水的人。"
+  },
+  "7-11-12-cactus": {
+   "en": "Be careful, that cactus has sharp spines.",
+   "zh": "小心，那個仙人掌有尖刺。"
+  },
+  "d-75-represent": {
+   "en": "In flower language, red roses represent love.",
+   "zh": "在花語裡，紅玫瑰代表愛情。"
+  },
+  "d-76-everlasting": {
+   "en": "They promised each other everlasting love.",
+   "zh": "他們向彼此承諾永恆的愛。"
+  },
+  "d-77-purity": {
+   "en": "White flowers often stand for purity.",
+   "zh": "白色的花常常象徵純潔。"
+  },
+  "d-78-shopkeeper": {
+   "en": "The shopkeeper wrapped the flowers in pink paper for me.",
+   "zh": "老闆幫我把花包在粉紅色的紙裡。"
+  },
+  "d-79-determined": {
+   "en": "She is determined to run a full marathon this year.",
+   "zh": "她下定決心今年要跑全馬。"
+  },
+  "d-80-suit": {
+   "en": "That color really suits you.",
+   "zh": "那個顏色真的很適合妳。"
+  },
+  "d-81-wilt": {
+   "en": "The flowers will wilt if you don't put them in water.",
+   "zh": "花不放進水裡就會枯萎。"
   }
  },
  "dialogues": [
@@ -5490,6 +6483,481 @@
      "d7"
     ]
    }
+  },
+  {
+   "unit": "d11",
+   "title": "The Fruit Haggler",
+   "titleZh": "殺價高手",
+   "lines": [
+    {
+     "narr": true,
+     "en": "Lara walks up to a fruit vendor to buy some fresh fruit.",
+     "zh": "Lara 走向一名水果攤販去買些新鮮水果。",
+     "blank": [
+      {
+       "t": "vendor",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Good afternoon! Do you have anything that's on sale right now?",
+     "zh": "午安！現在有什麼水果在特價嗎？",
+     "who": "Lara",
+     "blank": null
+    },
+    {
+     "en": "The apples are three for NT$100.",
+     "zh": "這些蘋果三顆一百。",
+     "who": "Vendor",
+     "blank": null
+    },
+    {
+     "en": "Hmm. That sounds a little steep to me. Can I get four or five apples for NT$100, but I'll only pick ones that are bruised?",
+     "zh": "嗯。聽起來有點貴。我可以買四顆或五顆算一百嗎？不過我只會挑有碰傷的蘋果。",
+     "who": "Lara",
+     "blank": [
+      {
+       "t": "steep",
+       "k": "w"
+      },
+      {
+       "t": "bruised",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Five is too many. I guess I could do four, though.",
+     "zh": "五顆太多了。不過我想我可以接受四顆一百。",
+     "who": "Vendor",
+     "blank": null
+    },
+    {
+     "en": "How about these four? Each one of them has a slight bruise on it. I don't mind, but other customers might.",
+     "zh": "這四顆怎麼樣？它們每顆都有輕微的碰傷。我是不介意啦，不過其他客人可能會哦。",
+     "who": "Lara",
+     "blank": [
+      {
+       "t": "slight",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "OK, I can do that.",
+     "zh": "好吧，我可以那樣賣。",
+     "who": "Vendor",
+     "blank": null
+    },
+    {
+     "en": "How much for a small bunch of bananas? Can I get them for less if I buy the ones that aren't ripe yet?",
+     "zh": "一小串香蕉要多少錢？如果我買還沒熟的，可以算我便宜一點嗎？",
+     "who": "Lara",
+     "blank": [
+      {
+       "t": "ripe",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Actually, those are more expensive. This bunch is very ripe, and I'll give you a discount on it.",
+     "zh": "其實還沒熟的比較貴。這串已經熟透了，我可以給妳折扣。",
+     "who": "Vendor",
+     "blank": [
+      {
+       "t": "discount",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "I don't know if I can eat that many bananas so quickly. Can you break the bunch apart and still give me the discount?",
+     "zh": "我不知道能不能那麼快吃完這麼多香蕉。你可以把那串拆開賣我，同時給我折扣嗎？",
+     "who": "Lara",
+     "blank": null
+    },
+    {
+     "en": "I guess so. (Weighs the bananas) It will be NT$27 for these three bananas.",
+     "zh": "我想是可以啦。（秤香蕉）這三根香蕉總共二十七塊。",
+     "who": "Vendor",
+     "blank": null
+    },
+    {
+     "en": "You can't make it NT$20?",
+     "zh": "你不能算我二十塊嗎？",
+     "who": "Lara",
+     "blank": null
+    },
+    {
+     "en": "Sorry, but that's too low.",
+     "zh": "抱歉，二十塊太便宜了。",
+     "who": "Vendor",
+     "blank": null
+    },
+    {
+     "en": "OK, how about this? I'll give you NT$125 for the four apples and three bananas. Do we have a deal?",
+     "zh": "好吧，那這樣如何？我給你一百二十五塊買這四顆蘋果和這三根香蕉。成交嗎？",
+     "who": "Lara",
+     "blank": null
+    },
+    {
+     "en": "Oh, I guess so. You sure drive a hard bargain!",
+     "zh": "噢，好啦。妳還真會殺價！",
+     "who": "Vendor",
+     "blank": [
+      {
+       "t": "drive a hard bargain",
+       "k": "p",
+       "id": "ph-d11-1"
+      }
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "id": "ph-d11-1",
+     "en": "drive/strike a hard bargain",
+     "say": "drive a hard bargain",
+     "zh": "極力討價還價",
+     "note": "bargain [ˋbɑrgən] 在此作名詞用，指「（划算的）買賣或交易」。drive a hard bargain 是指協商時要求很多對自己有利的條件或不太願意讓步；用在買賣時則表示「極力討價還價；拚命殺價」。",
+     "hit": "drive a hard bargain",
+     "ex": "Oh, I guess so. You sure drive a hard bargain!",
+     "exZh": "噢，好啦。妳還真會殺價！"
+    }
+   ]
+  },
+  {
+   "unit": "d12",
+   "title": "Stocking Up on Supplies",
+   "titleZh": "儲備食材",
+   "lines": [
+    {
+     "narr": true,
+     "en": "Zach and Lara are in the meat section of their local supermarket.",
+     "zh": "札克和 Lara 正在當地超市的肉品區。",
+     "blank": null
+    },
+    {
+     "en": "Yeah, we should definitely get some chicken wings. And what about thighs or drumsticks?",
+     "zh": "對啊，我們一定要買一些雞翅。還有要雞大腿或棒腿嗎？",
+     "who": "Zach",
+     "blank": [
+      {
+       "t": "definitely",
+       "k": "w"
+      },
+      {
+       "t": "thighs",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "I think drumsticks are better for barbecuing. Here, these ones look good.",
+     "zh": "我認為棒腿比較適合烤肉。瞧，這些看起來不錯。",
+     "who": "Lara",
+     "blank": null
+    },
+    {
+     "en": "I'd like some beef slices too. Hmm, these ones have some nice marbling.",
+     "zh": "我也想買一些牛肉片。嗯，這些有很棒的油花。",
+     "who": "Zach",
+     "blank": null
+    },
+    {
+     "en": "Yeah, they look nice. Should we get some pork belly? Oh! We also need pork tenderloin for kebabs. I almost forgot!",
+     "zh": "對，它們看起來不錯。我們應該買些五花肉嗎？喔！我們也需要豬里脊用於烤肉串。我差點忘了！",
+     "who": "Lara",
+     "blank": [
+      {
+       "t": "tenderloin",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Good thing you remembered. It wouldn't be a barbecue without kebabs.",
+     "zh": "還好妳有想起來。沒有烤肉串就不是烤肉了。",
+     "who": "Zach",
+     "blank": null
+    },
+    {
+     "en": "The two friends load up their shopping cart.",
+     "zh": "這兩個朋友在他們的購物推車推滿商品。",
+     "narr": true,
+     "blank": null
+    },
+    {
+     "en": "That should be enough meat. Now, on to the vegetables. We need some green peppers and onions for the kebabs. Maybe some king oyster mushrooms too.",
+     "zh": "肉應該夠了。現在，來買蔬菜吧。我們需要一些青椒和洋蔥來做烤肉串。或許也要買些杏鮑菇。",
+     "who": "Lara",
+     "blank": null
+    },
+    {
+     "en": "Good call. How do you feel about grilled broccoli?",
+     "zh": "贊成。妳覺得烤青花菜怎麼樣？",
+     "who": "Zach",
+     "blank": [
+      {
+       "t": "Good call",
+       "k": "p",
+       "id": "ph-d12-2"
+      },
+      {
+       "t": "grilled",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "I love it. The florets soak up the barbecue sauce. Oh—speaking of, I'm going to make some from scratch using my secret recipe, so we won't need to buy any.",
+     "zh": "我很喜歡。青花菜的小花會吸滿烤肉醬。喔——說到這個，我要用我的祕方從頭開始做烤肉醬，所以我們不用買。",
+     "who": "Lara",
+     "blank": [
+      {
+       "t": "florets",
+       "k": "w"
+      },
+      {
+       "t": "soak",
+       "k": "w"
+      },
+      {
+       "t": "speaking of",
+       "k": "p",
+       "id": "ph-d12-3"
+      },
+      {
+       "t": "from scratch",
+       "k": "p",
+       "id": "ph-d12-4"
+      },
+      {
+       "t": "recipe",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Yum! I can't wait. All right then, let's head to the vegetable section.",
+     "zh": "真好吃！我等不及了。那好，我們去蔬菜區吧。",
+     "who": "Zach",
+     "blank": null
+    }
+   ],
+   "phrases": [
+    {
+     "id": "ph-d12-1",
+     "en": "stock up",
+     "say": "stock up",
+     "zh": "大量購買；囤積",
+     "note": "stock up 作不及物用，之後常接 on sth 來表示「囤積某物」。",
+     "hit": "Stocking Up",
+     "ex": "Stocking Up on Supplies",
+     "exZh": "儲備食材"
+    },
+    {
+     "id": "ph-d12-2",
+     "en": "Good call.",
+     "say": "Good call.",
+     "zh": "贊成。",
+     "note": "good call 的字面意思為「好決定」，用來表示贊同對方的決定或建議。",
+     "hit": "Good call",
+     "ex": "Good call. How do you feel about grilled broccoli?",
+     "exZh": "贊成。妳覺得烤青花菜怎麼樣？"
+    },
+    {
+     "id": "ph-d12-3",
+     "en": "speaking of (sth)",
+     "say": "speaking of",
+     "zh": "說到……",
+     "note": "speaking of 是用來承接前一句話提到的某個話題，speak of which 則指「說到這個」。",
+     "hit": "speaking of",
+     "ex": "I love it. The florets soak up the barbecue sauce. Oh—speaking of, I'm going to make some from scratch using my secret recipe, so we won't need to buy any.",
+     "exZh": "我很喜歡。青花菜的小花會吸滿烤肉醬。喔——說到這個，我要用我的祕方從頭開始做烤肉醬，所以我們不用買。"
+    },
+    {
+     "id": "ph-d12-4",
+     "en": "from scratch",
+     "say": "from scratch",
+     "zh": "從頭做起；從零開始",
+     "note": "",
+     "hit": "from scratch",
+     "ex": "I love it. The florets soak up the barbecue sauce. Oh—speaking of, I'm going to make some from scratch using my secret recipe, so we won't need to buy any.",
+     "exZh": "我很喜歡。青花菜的小花會吸滿烤肉醬。喔——說到這個，我要用我的祕方從頭開始做烤肉醬，所以我們不用買。"
+    }
+   ]
+  },
+  {
+   "unit": "d13",
+   "title": "Visiting a Flower Shop",
+   "titleZh": "逛花店",
+   "lines": [
+    {
+     "section": "Buying Flowers for Someone Special",
+     "zh": "買花送給特別的人"
+    },
+    {
+     "en": "Ray is browsing in a flower shop.",
+     "zh": "雷在逛一間花店。",
+     "narr": true,
+     "blank": null
+    },
+    {
+     "en": "That's a Casablanca lily. If you're familiar with the language of flowers, it represents beauty, class, and style.",
+     "zh": "那是香水百合。如果你熟悉花語，它代表美麗、優雅和風格。",
+     "who": "Shopkeeper",
+     "blank": [
+      {
+       "t": "represents",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "That's perfect.",
+     "zh": "太好了。",
+     "who": "Ray",
+     "blank": null
+    },
+    {
+     "en": "However, it is one of my more expensive flowers . . . Is this for your wife?",
+     "zh": "然而，它是我店裡比較昂貴的其中一種花……是送你太太的嗎？",
+     "who": "Shopkeeper",
+     "blank": null
+    },
+    {
+     "en": "Wife? No, no, no! It's for a girl I like.",
+     "zh": "太太？不、不、不。是送我喜歡的女孩。",
+     "who": "Ray",
+     "blank": null
+    },
+    {
+     "en": "How about a rose or a tulip? Tulips represent perfect love.",
+     "zh": "玫瑰或鬱金香如何？鬱金香代表完美的愛情。",
+     "who": "Shopkeeper",
+     "blank": null
+    },
+    {
+     "en": "Everyone gives roses. And there's no such thing as perfect love.",
+     "zh": "每個人都送玫瑰。而且根本沒有完美的愛情這回事。",
+     "who": "Ray",
+     "blank": null
+    },
+    {
+     "en": "Hmm . . . How about baby's breath? It represents everlasting love and purity.",
+     "zh": "嗯……滿天星怎麼樣？它代表永恆的愛和純潔。",
+     "who": "Shopkeeper",
+     "blank": [
+      {
+       "t": "everlasting",
+       "k": "w"
+      },
+      {
+       "t": "purity",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "It's beautiful. I think that's the one.",
+     "zh": "很漂亮。我想就是這個了。",
+     "who": "Ray",
+     "blank": null
+    },
+    {
+     "section": "Buying a Plant for an Office Desk",
+     "zh": "買植物裝飾辦公桌"
+    },
+    {
+     "en": "Lara is in a flower shop. Lara heads straight for the shopkeeper.",
+     "zh": "Lara 在一家花店。Lara 直接走向老闆。",
+     "narr": true,
+     "blank": [
+      {
+       "t": "shopkeeper",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Hi, I'd like a cactus, please.",
+     "zh": "嗨，我要一株仙人掌，謝謝。",
+     "who": "Lara",
+     "blank": null
+    },
+    {
+     "en": "And you seem determined to get one!",
+     "zh": "妳似乎決定好要買了！",
+     "who": "Shopkeeper",
+     "blank": [
+      {
+       "t": "determined",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "I've done my homework. I'm getting a cactus for my office desk to clean the air and cheer me up at work.",
+     "zh": "我做了功課。我要替我的辦公桌買一株仙人掌來清淨空氣，讓我工作時打起精神。",
+     "who": "Lara",
+     "blank": [
+      {
+       "t": "cheer me up",
+       "k": "p",
+       "id": "ph-d13-1"
+      }
+     ]
+    },
+    {
+     "en": "Right, one cactus coming up. This one is well suited to an office environment.",
+     "zh": "好的，一株仙人掌來了。這個很適合辦公環境。",
+     "who": "Shopkeeper",
+     "blank": [
+      {
+       "t": "suited",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "I'll take it.",
+     "zh": "我就買這個。",
+     "who": "Lara",
+     "blank": null
+    },
+    {
+     "en": "Now, it's important not to give cacti too much water. Water it every couple of weeks or when it starts to wilt.",
+     "zh": "嗯，重要的是不要給仙人掌太多水。每隔幾週或當它開始枯萎時澆水就可以。",
+     "who": "Shopkeeper",
+     "blank": [
+      {
+       "t": "wilt",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "I understand.",
+     "zh": "我了解。",
+     "who": "Lara",
+     "blank": null
+    }
+   ],
+   "phrases": [
+    {
+     "id": "ph-d13-1",
+     "en": "cheer up …",
+     "say": "cheer up",
+     "zh": "使……振作起來",
+     "note": "cheer up 可作及物或不及物動詞，指「（使）高興起來；（使）打起精神、振作起來」。受詞為代名詞時，須放在 cheer 與 up 中間，如對話中用法。",
+     "hit": "cheer me up",
+     "ex": "I've done my homework. I'm getting a cactus for my office desk to clean the air and cheer me up at work.",
+     "exZh": "我做了功課。我要替我的辦公桌買一株仙人掌來清淨空氣，讓我工作時打起精神。"
+    }
+   ]
   }
  ]
 }

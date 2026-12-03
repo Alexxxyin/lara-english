@@ -5890,5 +5890,1605 @@
     "pos": "n. 名詞"
    }
   ]
+ },
+ {
+  "id": "7-1",
+  "zh": "露天市場",
+  "en": "At an Outdoor Market",
+  "ch": 7,
+  "words": [
+   {
+    "f": "7-1-01-a-container-of-strawberry-yogurt",
+    "en": "a container of strawberry yogurt",
+    "zh": "一盒草莓優格",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-1-02-a-carton-of-cranberry-juice",
+    "en": "a carton of cranberry juice",
+    "zh": "一盒蔓越莓汁",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-1-03-a-jar-of-marmalade",
+    "en": "a jar of marmalade",
+    "zh": "一罐橘子果醬",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-1-04-a-tray-of-pastries",
+    "en": "a tray of pastries",
+    "zh": "一盤糕點",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-1-05-a-loaf-of-bread",
+    "en": "a loaf of bread",
+    "zh": "一條麵包",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-1-06-a-bunch-of-turnips",
+    "en": "a bunch of turnips",
+    "zh": "一把蕪菁",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-1-07-an-ear-of-corn",
+    "en": "an ear of corn",
+    "zh": "一穗玉米",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-1-08-a-pot-of-herbs",
+    "en": "a pot of herbs",
+    "zh": "一盆香草",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-1-09-a-bouquet-of-lilies",
+    "en": "a bouquet of lilies",
+    "zh": "一束百合花",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-1-10-a-pound-of-cherries",
+    "en": "a pound of cherries",
+    "zh": "一磅櫻桃",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-1-11-a-crate-of-melons",
+    "en": "a crate of melons",
+    "zh": "一箱甜瓜",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-1-12-a-gallon-of-apple-cider",
+    "en": "a gallon of apple cider",
+    "zh": "一加侖蘋果汁",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-1-13-a-basket-of-pears",
+    "en": "a basket of pears",
+    "zh": "一籃梨子",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-1-14-a-box-of-blueberries",
+    "en": "a box of blueberries",
+    "zh": "一盒藍莓",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "d11",
+  "zh": "殺價高手",
+  "en": "The Fruit Haggler",
+  "ch": 7,
+  "words": [
+   {
+    "f": "d-62-haggler",
+    "en": "haggler",
+    "zh": "很會殺價的人",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "d-63-haggle",
+    "en": "haggle",
+    "zh": "討價還價；殺價",
+    "pos": "v. 動詞"
+   },
+   {
+    "f": "d-64-vendor",
+    "en": "vendor",
+    "zh": "小販、攤販",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "d-65-steep",
+    "en": "steep",
+    "zh": "（價格）昂貴的；陡峭的",
+    "pos": "adj. 形容詞"
+   },
+   {
+    "f": "d-66-bruise",
+    "en": "bruise",
+    "zh": "碰傷（水果等）；使瘀傷；碰傷；青腫",
+    "pos": "v. 動詞"
+   },
+   {
+    "f": "d-67-slight",
+    "en": "slight",
+    "zh": "輕微的；微小的",
+    "pos": "adj. 形容詞"
+   },
+   {
+    "f": "d-68-ripe",
+    "en": "ripe",
+    "zh": "（水果、穀物）成熟的",
+    "pos": "adj. 形容詞"
+   },
+   {
+    "f": "d-69-discount",
+    "en": "discount",
+    "zh": "折扣；打折",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "7-2",
+  "zh": "蔬菜",
+  "en": "Vegetables",
+  "ch": 7,
+  "words": [
+   {
+    "f": "7-2-01-eggplant",
+    "en": "eggplant",
+    "zh": "茄子",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-02-cauliflower",
+    "en": "cauliflower",
+    "zh": "花椰菜",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-03-cabbage",
+    "en": "cabbage",
+    "zh": "高麗菜、甘藍",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-04-portobello-mushroom",
+    "en": "portobello mushroom",
+    "zh": "波特菇",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-05-yellow-onion",
+    "en": "yellow onion",
+    "zh": "黃洋蔥",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-06-red-garlic",
+    "en": "red garlic",
+    "zh": "紅蒜頭",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-07-cremini-mushroom",
+    "en": "cremini mushroom",
+    "zh": "棕色蘑菇",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-08-shiitake-mushroom",
+    "en": "shiitake mushroom",
+    "zh": "香菇",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-09-straw-mushroom",
+    "en": "straw mushroom",
+    "zh": "草菇",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-10-shallot",
+    "en": "shallot",
+    "zh": "紅蔥頭",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-11-green-onion",
+    "en": "green onion",
+    "zh": "青蔥（亦稱為 scallion）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-12-pumpkin",
+    "en": "pumpkin",
+    "zh": "南瓜、金瓜",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-13-loofah",
+    "en": "loofah",
+    "zh": "絲瓜",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-14-asparagus",
+    "en": "asparagus",
+    "zh": "蘆筍",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-15-zucchini",
+    "en": "zucchini",
+    "zh": "櫛瓜",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-16-yellow-squash",
+    "en": "yellow squash",
+    "zh": "夏南瓜；黃櫛瓜",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-17-leek",
+    "en": "leek",
+    "zh": "韭蔥、大蔥",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-18-okra",
+    "en": "okra",
+    "zh": "秋葵",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-19-green-bean",
+    "en": "green bean",
+    "zh": "四季豆",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-20-bean-sprouts",
+    "en": "bean sprouts",
+    "zh": "豆芽",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-21-garden-peas",
+    "en": "garden peas",
+    "zh": "甜豆",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-22-pod",
+    "en": "pod",
+    "zh": "豆莢",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-23-beet",
+    "en": "beet",
+    "zh": "甜菜、甜菜根",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-24-brussels-sprout",
+    "en": "brussels sprout",
+    "zh": "抱子甘藍",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-25-watercress",
+    "en": "watercress",
+    "zh": "西洋菜",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-26-artichoke",
+    "en": "artichoke",
+    "zh": "朝鮮薊",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-27-bitter-gourd",
+    "en": "bitter gourd",
+    "zh": "苦瓜",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-28-sweet-potato",
+    "en": "sweet potato",
+    "zh": "甘薯、番薯",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-29-wax-gourd",
+    "en": "wax gourd",
+    "zh": "冬瓜",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-30-carrot",
+    "en": "carrot",
+    "zh": "紅蘿蔔",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-31-spinach",
+    "en": "spinach",
+    "zh": "菠菜",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-32-broccoli",
+    "en": "broccoli",
+    "zh": "青花菜、綠花椰",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-2-33-celery",
+    "en": "celery",
+    "zh": "西洋芹、芹菜",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "7-3",
+  "zh": "水果（一）",
+  "en": "Fruits I",
+  "ch": 7,
+  "words": [
+   {
+    "f": "7-3-01-rambutan",
+    "en": "rambutan",
+    "zh": "紅毛丹",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-3-02-durian",
+    "en": "durian",
+    "zh": "榴槤",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-3-03-kiwi-kiwifruit",
+    "en": "kiwi/kiwifruit",
+    "zh": "奇異果",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-3-04-cherry",
+    "en": "cherry",
+    "zh": "櫻桃",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-3-05-strawberry",
+    "en": "strawberry",
+    "zh": "草莓",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-3-06-blackberry",
+    "en": "blackberry",
+    "zh": "黑莓",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-3-07-mulberry",
+    "en": "mulberry",
+    "zh": "桑葚",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-3-08-raspberry",
+    "en": "raspberry",
+    "zh": "覆盆莓",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-3-09-grape",
+    "en": "grape",
+    "zh": "葡萄",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-3-10-cantaloupe",
+    "en": "cantaloupe",
+    "zh": "哈密瓜",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-3-11-tangerine",
+    "en": "tangerine",
+    "zh": "柑橘",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-3-12-peach",
+    "en": "peach",
+    "zh": "桃子；水蜜桃",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-3-13-persimmon",
+    "en": "persimmon",
+    "zh": "柿子",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-3-14-mangosteen",
+    "en": "mangosteen",
+    "zh": "山竹",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-3-15-watermelon",
+    "en": "watermelon",
+    "zh": "西瓜",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-3-16-asian-pear",
+    "en": "Asian pear",
+    "zh": "水梨",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-3-17-jujube",
+    "en": "jujube",
+    "zh": "棗子",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-3-18-passion-fruit",
+    "en": "passion fruit",
+    "zh": "百香果",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-3-19-orange",
+    "en": "orange",
+    "zh": "柳橙；柳丁",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-3-20-plum",
+    "en": "plum",
+    "zh": "李子；梅子",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-3-21-lemon",
+    "en": "lemon",
+    "zh": "檸檬",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-3-22-grapefruit",
+    "en": "grapefruit",
+    "zh": "葡萄柚",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-3-23-pear",
+    "en": "pear",
+    "zh": "梨；西洋梨",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-3-24-apple",
+    "en": "apple",
+    "zh": "蘋果",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-3-25-guava",
+    "en": "guava",
+    "zh": "芭樂",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-3-26-mango",
+    "en": "mango",
+    "zh": "芒果",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-3-27-papaya",
+    "en": "papaya",
+    "zh": "木瓜",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "7-4",
+  "zh": "水果（二）",
+  "en": "Fruits II",
+  "ch": 7,
+  "words": [
+   {
+    "f": "7-4-01-banana",
+    "en": "banana",
+    "zh": "香蕉",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-4-02-lychee-litchi",
+    "en": "lychee/litchi",
+    "zh": "荔枝",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-4-03-kumquat",
+    "en": "kumquat",
+    "zh": "金桔",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-4-04-loquat",
+    "en": "loquat",
+    "zh": "枇杷",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-4-05-wax-apple",
+    "en": "wax apple",
+    "zh": "蓮霧（亦稱為 bell fruit）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-4-06-sugar-apple",
+    "en": "sugar apple",
+    "zh": "釋迦",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-4-07-longan",
+    "en": "longan",
+    "zh": "龍眼",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-4-08-carambola",
+    "en": "carambola",
+    "zh": "楊桃（亦稱為 star fruit）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-4-09-pitahaya",
+    "en": "pitahaya",
+    "zh": "火龍果（亦稱為 dragon fruit）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-4-10-pineapple",
+    "en": "pineapple",
+    "zh": "鳳梨",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-4-11-pomelo",
+    "en": "pomelo",
+    "zh": "柚子；文旦",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "7-5",
+  "zh": "魚類與海鮮（一）",
+  "en": "Fish and Seafood I",
+  "ch": 7,
+  "words": [
+   {
+    "f": "7-5-01-white-shrimp",
+    "en": "white shrimp",
+    "zh": "白蝦",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-5-02-geoduck",
+    "en": "geoduck",
+    "zh": "象拔蚌",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-5-03-sea-snail",
+    "en": "sea snail",
+    "zh": "海螺",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-5-04-razor-clam",
+    "en": "razor clam",
+    "zh": "竹蟶",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-5-05-northern-shrimp-sweet-shrimp",
+    "en": "northern shrimp/sweet shrimp",
+    "zh": "北極蝦、甜蝦",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-5-06-king-crab",
+    "en": "king crab",
+    "zh": "帝王蟹",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-5-07-lobster",
+    "en": "lobster",
+    "zh": "龍蝦",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-5-08-red-snapper",
+    "en": "red snapper",
+    "zh": "紅鯛",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-5-09-silver-pomfret",
+    "en": "silver pomfret",
+    "zh": "鯧魚（俗稱「白鯧」）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-5-10-horsehead-tilefish",
+    "en": "horsehead tilefish",
+    "zh": "馬頭魚",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-5-11-cuttlefish",
+    "en": "cuttlefish",
+    "zh": "墨魚；烏賊；花枝",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-5-12-squid",
+    "en": "squid",
+    "zh": "魷魚",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-5-13-neritic-squid",
+    "en": "neritic squid",
+    "zh": "透抽；鎖管（小於 15 公分稱為「小卷」，大於 15 公分稱為「中卷」）",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "7-6",
+  "zh": "魚類與海鮮（二）",
+  "en": "Fish and Seafood II",
+  "ch": 7,
+  "words": [
+   {
+    "f": "7-6-01-gilthead-bream",
+    "en": "gilthead bream",
+    "zh": "金頭鯛；大西洋鯛",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-6-02-crayfish",
+    "en": "crayfish",
+    "zh": "螯蝦；小龍蝦",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-6-03-scallop",
+    "en": "scallop",
+    "zh": "扇貝",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-6-04-boston-lobster",
+    "en": "Boston lobster",
+    "zh": "波士頓龍蝦",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-6-05-oyster",
+    "en": "oyster",
+    "zh": "牡蠣",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-6-06-octopus",
+    "en": "octopus",
+    "zh": "章魚",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-6-07-sardine",
+    "en": "sardine",
+    "zh": "沙丁魚",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-6-08-mackerel",
+    "en": "mackerel",
+    "zh": "鯖魚",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-6-09-prawn",
+    "en": "prawn",
+    "zh": "明蝦、大蝦",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-6-10-crab",
+    "en": "crab",
+    "zh": "螃蟹",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-6-11-swordfish",
+    "en": "swordfish",
+    "zh": "劍魚；劍旗魚",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-6-12-mola",
+    "en": "mola",
+    "zh": "曼波魚、翻車魚（亦稱為 ocean sunfish）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-6-13-grouper",
+    "en": "grouper",
+    "zh": "石斑",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-6-14-cod-codfish",
+    "en": "cod/codfish",
+    "zh": "鱈魚",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-6-15-yellow-croaker",
+    "en": "yellow croaker",
+    "zh": "黃魚",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-6-16-sea-bass",
+    "en": "sea bass",
+    "zh": "海鱸",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-6-17-cobia",
+    "en": "cobia",
+    "zh": "海鱺",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-6-18-milkfish",
+    "en": "milkfish",
+    "zh": "虱目魚",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-6-19-herring",
+    "en": "herring",
+    "zh": "鯡魚",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-6-20-pacific-saury",
+    "en": "Pacific saury",
+    "zh": "秋刀魚",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-6-21-anchovy",
+    "en": "anchovy",
+    "zh": "鯷魚",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-6-22-tilapia",
+    "en": "tilapia",
+    "zh": "非洲鯽魚；吳郭魚",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-6-23-flounder",
+    "en": "flounder",
+    "zh": "比目魚；扁魚",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-6-24-greenland-halibut",
+    "en": "Greenland halibut",
+    "zh": "格陵蘭大比目魚（俗稱「扁鱈」）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-6-25-sakura-shrimp",
+    "en": "sakura shrimp",
+    "zh": "櫻花蝦；正櫻蝦",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-6-26-hairtail",
+    "en": "hairtail",
+    "zh": "白帶魚",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-6-27-clam",
+    "en": "clam",
+    "zh": "蛤蜊；文蛤；蚌",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-6-28-abalone",
+    "en": "abalone",
+    "zh": "鮑魚",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "7-7",
+  "zh": "火鍋食材",
+  "en": "Hot Pot Ingredients",
+  "ch": 7,
+  "words": [
+   {
+    "f": "7-7-01-chopped-garlic",
+    "en": "chopped garlic",
+    "zh": "蒜末",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-7-02-dipping-sauce",
+    "en": "dipping sauce",
+    "zh": "沾醬",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-7-03-chopped-green-onion",
+    "en": "chopped green onion",
+    "zh": "蔥花",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-7-04-chili-paste",
+    "en": "chili paste",
+    "zh": "辣椒醬",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-7-05-spicy-broth",
+    "en": "spicy broth",
+    "zh": "麻辣高湯",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-7-06-beef-slice",
+    "en": "beef slice",
+    "zh": "牛肉片",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-7-07-frozen-tofu",
+    "en": "frozen tofu",
+    "zh": "凍豆腐",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-7-08-duck-blood",
+    "en": "duck blood",
+    "zh": "鴨血",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-7-09-induction-cooker",
+    "en": "induction cooker",
+    "zh": "電磁爐",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-7-10-chinese-medicine-broth",
+    "en": "Chinese medicine broth",
+    "zh": "養生高湯",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-7-11-ladle",
+    "en": "ladle",
+    "zh": "湯勺；長柄勺",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-7-12-egg-dumpling",
+    "en": "egg dumpling",
+    "zh": "蛋餃",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-7-13-fish-ball",
+    "en": "fish ball",
+    "zh": "魚丸",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-7-14-white-vinegar",
+    "en": "white vinegar",
+    "zh": "白醋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-7-15-wagyu-beef",
+    "en": "Wagyu beef",
+    "zh": "和牛",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-7-16-glass-noodles-cellophane-noodles",
+    "en": "glass noodles/cellophane noodles",
+    "zh": "冬粉",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-7-17-bok-choy",
+    "en": "bok choy",
+    "zh": "青江菜",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-7-18-free-range-egg",
+    "en": "free-range egg",
+    "zh": "放山雞蛋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-7-19-fish-paste-cake",
+    "en": "fish paste cake",
+    "zh": "魚板",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-7-20-shacha-sauce",
+    "en": "shacha sauce",
+    "zh": "沙茶醬",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-7-21-fish-dumpling",
+    "en": "fish dumpling",
+    "zh": "魚餃",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-7-22-water-spinach",
+    "en": "water spinach",
+    "zh": "空心菜",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-7-23-taro",
+    "en": "taro",
+    "zh": "芋頭",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-7-24-lotus-root",
+    "en": "lotus root",
+    "zh": "蓮藕",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-7-25-pork-shoulder",
+    "en": "pork shoulder",
+    "zh": "梅花豬肉",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-7-26-crab-stick",
+    "en": "crab stick",
+    "zh": "蟹味棒；蟳味棒（亦稱為 imitation crab meat）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-7-27-napa-cabbage-chinese-cabbage",
+    "en": "napa cabbage/Chinese cabbage",
+    "zh": "大白菜",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "7-8",
+  "zh": "烤肉用品",
+  "en": "Grilling Supplies",
+  "ch": 7,
+  "words": [
+   {
+    "f": "7-8-01-baby-corn",
+    "en": "baby corn",
+    "zh": "玉米筍",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-8-02-basting-brush",
+    "en": "basting brush",
+    "zh": "醬料刷",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-8-03-barbecue-sauce",
+    "en": "barbecue sauce",
+    "zh": "烤肉醬",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-8-04-button-mushroom",
+    "en": "button mushroom",
+    "zh": "洋菇",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-8-05-spareribs",
+    "en": "spareribs",
+    "zh": "豬肋排",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-8-06-skewer",
+    "en": "skewer",
+    "zh": "串；串肉籤",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-8-07-grill-grate",
+    "en": "grill grate",
+    "zh": "烤肉網",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-8-08-chicken-drumstick",
+    "en": "chicken drumstick",
+    "zh": "棒腿",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-8-09-chicken-wing",
+    "en": "chicken wing",
+    "zh": "雞翅",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-8-10-ayu",
+    "en": "ayu",
+    "zh": "香魚",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-8-11-corn-on-the-cob",
+    "en": "corn on the cob",
+    "zh": "一整穗玉米",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-8-12-lamb-chop",
+    "en": "lamb chop",
+    "zh": "羊排",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-8-13-water-bamboo-shoot",
+    "en": "water bamboo shoot",
+    "zh": "茭白筍",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-8-14-king-oyster-mushroom",
+    "en": "king oyster mushroom",
+    "zh": "杏鮑菇",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-8-15-marbling",
+    "en": "marbling",
+    "zh": "油花",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-8-16-sliced-beef-flank",
+    "en": "sliced beef flank",
+    "zh": "牛五花肉片",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-8-17-lighter",
+    "en": "lighter",
+    "zh": "點火器；打火機",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-8-18-fire-starter",
+    "en": "fire starter",
+    "zh": "火種",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-8-19-marshmallow",
+    "en": "marshmallow",
+    "zh": "棉花軟糖",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-8-20-charcoal",
+    "en": "charcoal",
+    "zh": "木炭",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "d12",
+  "zh": "儲備食材",
+  "en": "Stocking Up on Supplies",
+  "ch": 7,
+  "words": [
+   {
+    "f": "d-70-definitely",
+    "en": "definitely",
+    "zh": "絕對；一定",
+    "pos": "adv. 副詞"
+   },
+   {
+    "f": "d-71-thigh",
+    "en": "thigh",
+    "zh": "大腿",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "d-72-floret",
+    "en": "floret",
+    "zh": "（蔬菜的）花部；小花",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "d-73-soak",
+    "en": "soak",
+    "zh": "吸收（液體）；曬（太陽）；充分體驗",
+    "pos": "v. 動詞"
+   },
+   {
+    "f": "d-74-recipe",
+    "en": "recipe",
+    "zh": "食譜；烹飪法",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "7-9",
+  "zh": "花卉（一）",
+  "en": "Flowers I",
+  "ch": 7,
+  "words": [
+   {
+    "f": "7-9-01-sunflower",
+    "en": "sunflower",
+    "zh": "向日葵",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-9-02-hyacinth",
+    "en": "hyacinth",
+    "zh": "風信子",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-9-03-tulip",
+    "en": "tulip",
+    "zh": "鬱金香",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-9-04-rose",
+    "en": "rose",
+    "zh": "玫瑰",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-9-05-orchid",
+    "en": "orchid",
+    "zh": "蘭花",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-9-06-iris",
+    "en": "iris",
+    "zh": "鳶尾花",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-9-07-jasmine",
+    "en": "jasmine",
+    "zh": "茉莉",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-9-08-violet",
+    "en": "violet",
+    "zh": "紫羅蘭",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-9-09-gardenia",
+    "en": "gardenia",
+    "zh": "梔子花",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-9-10-carnation",
+    "en": "carnation",
+    "zh": "康乃馨",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-9-11-azalea",
+    "en": "azalea",
+    "zh": "杜鵑花",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-9-12-marigold",
+    "en": "marigold",
+    "zh": "萬壽菊；金盞花",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-9-13-lilac",
+    "en": "lilac",
+    "zh": "紫丁香",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-9-14-hibiscus",
+    "en": "hibiscus",
+    "zh": "木槿",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-9-15-chrysanthemum",
+    "en": "chrysanthemum",
+    "zh": "菊花（可簡稱為 mum）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-9-16-daisy",
+    "en": "daisy",
+    "zh": "雛菊",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-9-17-stamen",
+    "en": "stamen",
+    "zh": "雄蕊",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-9-18-bud",
+    "en": "bud",
+    "zh": "花苞",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-9-19-stalk",
+    "en": "stalk",
+    "zh": "花梗",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-9-20-petal",
+    "en": "petal",
+    "zh": "花瓣",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-9-21-cosmos",
+    "en": "cosmos",
+    "zh": "大波斯菊",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-9-22-dahlia",
+    "en": "dahlia",
+    "zh": "大麗菊；大理花",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-9-23-baby-s-breath",
+    "en": "baby's breath",
+    "zh": "滿天星",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-9-24-stem",
+    "en": "stem",
+    "zh": "莖",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-9-25-hydrangea",
+    "en": "hydrangea",
+    "zh": "繡球花",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-9-26-peony",
+    "en": "peony",
+    "zh": "牡丹；芍藥",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-9-27-dandelion",
+    "en": "dandelion",
+    "zh": "蒲公英",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-9-28-morning-glory",
+    "en": "morning glory",
+    "zh": "牽牛花",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-9-29-water-lily",
+    "en": "water lily",
+    "zh": "睡蓮",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-9-30-lavender",
+    "en": "lavender",
+    "zh": "薰衣草",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "7-10",
+  "zh": "花卉（二）",
+  "en": "Flowers II",
+  "ch": 7,
+  "words": [
+   {
+    "f": "7-10-01-bougainvillea",
+    "en": "bougainvillea",
+    "zh": "九重葛",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-10-02-cherry-blossom",
+    "en": "cherry blossom",
+    "zh": "櫻花",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-10-03-plum-blossom",
+    "en": "plum blossom",
+    "zh": "梅花",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-10-04-pussy-willow",
+    "en": "pussy willow",
+    "zh": "銀柳",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-10-05-crane-flower",
+    "en": "crane flower",
+    "zh": "天堂鳥（亦稱為 bird-of-paradise）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-10-06-flamingo-flower-flamingo-lily",
+    "en": "flamingo flower/flamingo lily",
+    "zh": "火鶴花",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-10-07-lily",
+    "en": "lily",
+    "zh": "百合花",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-10-08-narcissus",
+    "en": "narcissus",
+    "zh": "水仙（亦稱為 daffodil）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-10-09-camellia",
+    "en": "camellia",
+    "zh": "山茶花",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-10-10-pansy",
+    "en": "pansy",
+    "zh": "三色堇",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-10-11-calla-lily-arum-lily",
+    "en": "calla lily/arum lily",
+    "zh": "海芋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-10-12-lotus-seedpod",
+    "en": "lotus seedpod",
+    "zh": "蓮蓬",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-10-13-lotus",
+    "en": "lotus",
+    "zh": "蓮花；荷花",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "7-11",
+  "zh": "盆栽",
+  "en": "Potted Plants",
+  "ch": 7,
+  "words": [
+   {
+    "f": "7-11-01-monkey-cups",
+    "en": "monkey cups",
+    "zh": "豬籠草",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-11-02-pothos",
+    "en": "pothos",
+    "zh": "黃金葛；萬年青",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-11-03-ivy",
+    "en": "ivy",
+    "zh": "常春藤",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-11-04-aloe-vera",
+    "en": "aloe vera",
+    "zh": "蘆薈",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-11-05-jade-plant",
+    "en": "jade plant",
+    "zh": "玉樹；發財樹",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-11-06-fern",
+    "en": "fern",
+    "zh": "蕨類",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-11-07-monstera",
+    "en": "monstera",
+    "zh": "龜背芋（亦稱為 Swiss cheese plant）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-11-08-snake-plant",
+    "en": "snake plant",
+    "zh": "虎尾蘭",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-11-09-zz-plant",
+    "en": "ZZ plant",
+    "zh": "金錢樹",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-11-10-ghost-plant",
+    "en": "ghost plant",
+    "zh": "石蓮花",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-11-11-succulent-plants",
+    "en": "succulent plants",
+    "zh": "多肉植物",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "7-11-12-cactus",
+    "en": "cactus",
+    "zh": "仙人掌（複數形為 cacti）",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "d13",
+  "zh": "逛花店",
+  "en": "Visiting a Flower Shop",
+  "ch": 7,
+  "words": [
+   {
+    "f": "d-75-represent",
+    "en": "represent",
+    "zh": "象徵；代表",
+    "pos": "v. 動詞"
+   },
+   {
+    "f": "d-76-everlasting",
+    "en": "everlasting",
+    "zh": "永恆的；永垂不朽的",
+    "pos": "adj. 形容詞"
+   },
+   {
+    "f": "d-77-purity",
+    "en": "purity",
+    "zh": "純潔；純淨",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "d-78-shopkeeper",
+    "en": "shopkeeper",
+    "zh": "老闆；店主",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "d-79-determined",
+    "en": "determined",
+    "zh": "下定決心的；堅決的",
+    "pos": "adj. 形容詞"
+   },
+   {
+    "f": "d-80-suit",
+    "en": "suit",
+    "zh": "適合；與……相配",
+    "pos": "v. 動詞"
+   },
+   {
+    "f": "d-81-wilt",
+    "en": "wilt",
+    "zh": "（使）凋謝；枯萎",
+    "pos": "v. 動詞"
+   }
+  ]
  }
 ]
