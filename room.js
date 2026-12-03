@@ -48,11 +48,13 @@
   const TABLE_TOP = { 'bedside-table': 0.92, 'round-table': 0.96, 'tablecloth-table': 0.86, 'log-table': 0.68, 'candy-cane-table': 0.9 };
   // 公仔櫃下面的地上放兩組盆栽，一組 3 個同款，兩組可以選不同款（Alex 2026-12-03）：plant2＝左組、plant3＝右組，選的是「盆栽」那一類的東西，大小跟原本的盆栽一樣、站在同一條線上
   const PGROUP = { plant2: [64, 128, 192], plant3: [296, 360, 424] }, SRC = { plant2: 'plant', plant3: 'plant' }, srcSlot = k => SRC[k] || k;
-  const SHOP_ONLY = { plant: 1 }, useSlot = k => SHOP_ONLY[k] ? 'plant2' : k;
-  const putSlot = it => it.slot !== 'plant' ? it.slot : !R().eq.plant2 ? 'plant2' : !R().eq.plant3 ? 'plant3' : 'plant2'; // 買了（或在商店點已經有的）盆栽：先放空的那一組 // 盆栽只在商店買，房間裡放在左組、右組（單獨一盆拿掉了）
+  const SHOP_ONLY = { plant: 1, pot: 1 }, useSlot = k => SHOP_ONLY[k] ? 'plant2' : k; // 盆栽、花盆圖案只在商店買，房間裡在「盆栽左組／右組」裡面選
+  const POTKEY = { plant2: 'pot2', plant3: 'pot3' }; // 花盆圖案每一組各自選（Alex 2026-12-03：不然不知道換的是左邊還右邊）
+  const POTABLE = new Set(['potted-plant', 'cactus']); // 可以換花盆的盆栽（聖誕盆栽的盆子固定）
+  const putSlot = it => it.slot === 'pot' ? (!R().eq.pot2 ? 'pot2' : !R().eq.pot3 ? 'pot3' : 'pot2') : it.slot !== 'plant' ? it.slot : !R().eq.plant2 ? 'plant2' : !R().eq.plant3 ? 'plant3' : 'plant2'; // 買了（或在商店點已經有的）盆栽：先放空的那一組 // 盆栽只在商店買，房間裡放在左組、右組（單獨一盆拿掉了）
   const DRAW = ['rug', 'curtain', 'lamp', 'walldeco', 'cattree', 'figshelf', 'plant2', 'plant3', 'cabinet', 'table', 'deco', 'catbed']; // 床不畫了（Alex 2026-12-02：貓咪睡貓窩就好） // 由後往前畫
   // 「我的家具」的分類（slot＝放在哪個位置）
-  const CATS = [['wall', '壁紙'], ['floor', '地板'], ['window', '窗戶'], ['view', '窗外'], ['curtain', '窗簾'], ['lamp', '燈'], ['cabinet', '櫃子'], ['cattree', '貓跳台'], ['table', '桌子'], ['deco', '桌上擺設'], ['walldeco', '牆上裝飾'], ['figshelf', '展示櫃'], ['rug', '地毯'], ['plant', '盆栽'], ['plant2', '盆栽左組'], ['plant3', '盆栽右組'], ['pot', '盆子'], ['catbed', '貓窩'], ['toy', '貓咪玩具']]; // 頭上配件 acc 先拿掉（Alex 2026-12-03：玩玩具時配件不會跟著動，先簡單一點），資料和畫格頭位置留著，之後要再開加回這裡
+  const CATS = [['wall', '壁紙'], ['floor', '地板'], ['window', '窗戶'], ['view', '窗外'], ['curtain', '窗簾'], ['lamp', '燈'], ['cabinet', '櫃子'], ['cattree', '貓跳台'], ['table', '桌子'], ['deco', '桌上擺設'], ['walldeco', '牆上裝飾'], ['figshelf', '展示櫃'], ['rug', '地毯'], ['plant', '盆栽'], ['plant2', '盆栽左組'], ['plant3', '盆栽右組'], ['pot', '花盆圖案'], ['catbed', '貓窩'], ['toy', '貓咪玩具']]; // 頭上配件 acc 先拿掉（Alex 2026-12-03：玩玩具時配件不會跟著動，先簡單一點），資料和畫格頭位置留著，之後要再開加回這裡
   const CAT_NAME = Object.fromEntries(CATS);
   const DEFAULT = { wall: 'plain-wallpaper', floor: 'wooden-floor', window: 'square-window', view: 'garden-view', curtain: 'white-curtain', lamp: 'pendant-lamp', bed: 'single-bed', cabinet: 'wardrobe', table: 'bedside-table', rug: 'striped-rug', catbed: 'cardboard-box' };
 
@@ -70,6 +72,7 @@
     r.rooms.forEach((x, i) => { if (!x.toys) x.toys = i ? [] : D.items.filter(t => t.slot === 'toy' && r.own.includes(t.id) && !(r.hideToys || []).includes(t.id)).map(t => t.id); });
     if (!r.toy2) { r.rooms.forEach(x => { const k = x.toys.filter(id => r.own.includes(id)).slice(0, TOYPOS.length); x.toys.splice(0, x.toys.length, ...k); }); r.toy2 = 1; } // 2026-12-03 玩具位置剩 2 個：舊存檔擺了 3、4 個的留前兩個（只整理一次，陣列原地改，別的地方拿著的參照才不會失效）
     const acc = r.rooms[r.cur].eq.acc; r.rooms.forEach(x => { if (acc) x.eq.acc = acc; else delete x.eq.acc; }); // 頭上配件每間都一樣
+    r.rooms.forEach(x => { if (x.eq.pot) { x.eq.pot2 = x.eq.pot2 || x.eq.pot; x.eq.pot3 = x.eq.pot3 || x.eq.pot; delete x.eq.pot; } }); // 花盆圖案改成每組各選（舊的一個套到兩組）
     r.rooms.forEach(x => { if (x.eq.plant) { if (!x.eq.plant2) x.eq.plant2 = x.eq.plant; delete x.eq.plant; } }); // 2026-12-03 單獨一盆的盆栽拿掉（Alex），放過的搬到「盆栽左組」
     r.own = [...new Set(r.own)]; // 不重複（曾經出現同一件買兩次）
     D.items.filter(i => i.free).forEach(i => { if (!r.own.includes(i.id)) r.own.push(i.id); });
@@ -157,7 +160,7 @@
     DRAW.forEach(slot => {
       const id = eq[slot]; if (!id) return;
       if (slot === 'figshelf') return h.push(shelfHtml(id, t));
-      if (PGROUP[slot]) { const pot = eq.pot, src = pot && READY.has(id + '--' + pot) ? id + '--' + pot : id; return PGROUP[slot].forEach((cx, n) => h.push(`<img class="mr-it${t}" data-k="pg-${slot}-${n}" data-it="${id}" data-slot="${slot}" style="${place(Object.assign(geo(id, 'plant'), { cx }))}" src="${IMG(src)}" alt="">`)); } // 盆子：選了花樣就用那張圖（聖誕盆栽沒有，維持原本的盆子）
+      if (PGROUP[slot]) { const pot = eq[POTKEY[slot]], src = pot && READY.has(id + '--' + pot) ? id + '--' + pot : id; return PGROUP[slot].forEach((cx, n) => h.push(`<img class="mr-it${t}" data-k="pg-${slot}-${n}" data-it="${id}" data-slot="${slot}" style="${place(Object.assign(geo(id, 'plant'), { cx }))}" src="${IMG(src)}" alt="">`)); } // 盆子：選了花樣就用那張圖（聖誕盆栽沒有，維持原本的盆子）
       const g = geo(id, slot);
       if (g.sh && g.bottom != null) h.push(`<i class="mr-sh" data-k="sh-${slot}" style="left:${pct(g.cx, 900)};top:${pct(g.bottom - 9, 600)};width:${pct(g.sh, 900)}"></i>`);
       h.push(`<img class="mr-it${t}" data-k="it-${slot}" data-it="${id}" data-slot="${slot}" style="${place(g)}" src="${IMG(id)}" alt="">`);
@@ -477,6 +480,14 @@
       <div class="mr-figgrid">${mine.map(f => `<button class="mr-fc pick${on.includes(f.id) ? ' sel' : ''}" data-show="${f.id}"><img src="${IMG(f.id)}" alt=""><b>${esc(f.zh)}</b>${on.includes(f.id) ? '<small>展示中</small>' : ''}</button>`).join('')}</div>`
       : '<p class="muted" style="font-size:13px;text-align:center">還沒有公仔，去「盲盒」抽一個吧</p>'}`;
   }
+  // 盆栽左組／右組裡面選這一組的花盆圖案：原本的米白盆＋買過的花盆圖案
+  function potPicker() {
+    const r = R(), k = POTKEY[cat], id = r.eq[cat], mine = D.items.filter(i => i.slot === 'pot' && r.own.includes(i.id)), cur = r.eq[k] || '';
+    const head = `<div class="collect-unit" style="margin-top:6px"><b>這一組的花盆圖案</b></div>`;
+    if (id && !POTABLE.has(id)) return head + '<p class="muted" style="font-size:13px;margin:0">這一組是聖誕盆栽，花盆是固定的，不能換</p>';
+    return head + `<div class="mr-grid">${[{ id: '', en: 'plain pot', zh: '原本的米白盆' }].concat(mine).map(p => `<button class="mr-opt${cur === p.id ? ' on' : ''}" data-pot="${p.id}"><img src="${IMG(p.id || 'pot-plain')}" alt=""><b>${esc(p.en)}</b><small>${cur === p.id ? '使用中' : esc(p.zh)}</small></button>`).join('')}</div>
+      ${mine.length ? '' : '<p class="muted" style="font-size:12px;margin:0">商店的「花盆圖案」可以買可愛的花盆</p>'}`;
+  }
   function inventoryHtml() {
     const r = R(), L = D.items.filter(i => i.slot === srcSlot(cat)), mine = L.filter(i => r.own.includes(i.id)), more = L.filter(i => !r.own.includes(i.id) && !i.free && !i.season).length;
     return `<div class="mr-inv card">
@@ -487,6 +498,7 @@
       </div>
       ${mine.length ? '' : '<p class="muted" style="font-size:13px;text-align:center">這一類還沒有東西</p>'}
       ${cat === 'figshelf' ? showPicker() : ''}
+      ${POTKEY[cat] ? potPicker() : ''}
       ${more ? `<button class="btn ghost" data-shop="${srcSlot(cat)}" style="width:100%">商店還有 ${more} 件${esc(CAT_NAME[srcSlot(cat)])}</button>` : ''}
     </div>`;
   }
@@ -700,6 +712,11 @@
       }
       if (r.eq[cat] === id) delete r.eq[cat]; else { r.eq[cat] = id; A().say(item(id).en, false, true); }
       if (cat === 'acc') window.CAT_ACC = r.eq.acc || ''; // 換上／拿下頭上配件，所有貓咪馬上跟著換
+      A().save(); refresh();
+    });
+    v.querySelectorAll('[data-pot]').forEach(b => b.onclick = () => {
+      const k = POTKEY[cat], id = b.dataset.pot; if (!k) return;
+      if (id) { r.eq[k] = id; A().say(item(id).en, false, true); } else delete r.eq[k];
       A().save(); refresh();
     });
     v.querySelectorAll('[data-show]').forEach(b => b.onclick = () => {

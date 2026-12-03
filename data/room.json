@@ -609,7 +609,7 @@
 "id": "pot-dots",
 "slot": "pot",
 "en": "polka dot pot",
-"zh": "圓點盆子",
+"zh": "圓點花盆",
 "pos": "n. 名詞",
 "kk": "[ˋpolkə] [dɑt] [pɑt]",
 "price": 30
@@ -618,7 +618,7 @@
 "id": "pot-stripes",
 "slot": "pot",
 "en": "striped pot",
-"zh": "條紋盆子",
+"zh": "條紋花盆",
 "pos": "n. 名詞",
 "kk": "[straɪpt] [pɑt]",
 "price": 30
@@ -627,7 +627,7 @@
 "id": "pot-strawberry",
 "slot": "pot",
 "en": "strawberry pot",
-"zh": "草莓盆子",
+"zh": "草莓花盆",
 "pos": "n. 名詞",
 "kk": "[ˋstrɔˌbɛrɪ] [pɑt]",
 "price": 30
@@ -636,7 +636,7 @@
 "id": "pot-daisy",
 "slot": "pot",
 "en": "daisy pot",
-"zh": "小雛菊盆子",
+"zh": "小雛菊花盆",
 "pos": "n. 名詞",
 "kk": "[ˋdezɪ] [pɑt]",
 "price": 30
@@ -645,7 +645,7 @@
 "id": "pot-heart",
 "slot": "pot",
 "en": "heart pot",
-"zh": "愛心盆子",
+"zh": "愛心花盆",
 "pos": "n. 名詞",
 "kk": "[hɑrt] [pɑt]",
 "price": 30
@@ -654,7 +654,7 @@
 "id": "pot-gingham",
 "slot": "pot",
 "en": "gingham pot",
-"zh": "格紋盆子",
+"zh": "格紋花盆",
 "pos": "n. 名詞",
 "kk": "[ˋgɪŋəm] [pɑt]",
 "price": 30
@@ -663,7 +663,7 @@
 "id": "pot-lemon",
 "slot": "pot",
 "en": "lemon pot",
-"zh": "檸檬盆子",
+"zh": "檸檬花盆",
 "pos": "n. 名詞",
 "kk": "[ˋlɛmən] [pɑt]",
 "price": 30
@@ -672,7 +672,7 @@
 "id": "pot-star",
 "slot": "pot",
 "en": "star pot",
-"zh": "星星盆子",
+"zh": "星星花盆",
 "pos": "n. 名詞",
 "kk": "[stɑr] [pɑt]",
 "price": 30
@@ -681,7 +681,7 @@
 "id": "pot-cherry",
 "slot": "pot",
 "en": "cherry pot",
-"zh": "櫻桃盆子",
+"zh": "櫻桃花盆",
 "pos": "n. 名詞",
 "kk": "[ˋtʃɛrɪ] [pɑt]",
 "price": 30
