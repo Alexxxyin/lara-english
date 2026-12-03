@@ -23,9 +23,13 @@
     { id: 'pwand', name: '玩逗貓棒', hidden: true },
     { id: 'pfish', name: '吃小魚乾零食', hidden: true },
     { id: 'pblanket', name: '在小毯子上踩奶', hidden: true },
+    { id: 'pbell', name: '玩鈴鐺球', hidden: true }, // 聖誕玩具（2026-12-03），畫格裡是聖誕版的玩具
+    { id: 'pcane', name: '玩拐杖糖逗貓棒', hidden: true },
+    { id: 'pginger', name: '咬薑餅人', hidden: true },
+    { id: 'pxblanket', name: '在聖誕小毯子上踩奶', hidden: true },
     { id: 'kneadrug', name: '在地毯上踩踩', hidden: true }
   ];
-  window.CAT_HAVE = ['walk', 'hop', 'pyarn', 'pwand', 'pfish', 'pblanket', 'kneadrug']; // 已經畫好的房間專用動作（ChatGPT 畫完一組就加進來）
+  window.CAT_HAVE = ['walk', 'hop', 'pyarn', 'pwand', 'pfish', 'pblanket', 'kneadrug', 'pbell', 'pcane', 'pginger', 'pxblanket']; // 已經畫好的房間專用動作（ChatGPT 畫完一組就加進來）
   const FPS = 6;
   const sheets = {};
   // 頭上配件（2026-12-02）：window.CAT_ACC = 'acc-bow' 之類，所有貓咪都戴。
