@@ -3,7 +3,7 @@
   'use strict';
   const KEY = 'lara-english-v1';
   // 網站版本：每次更新要同時改這裡和 version.json（數字一樣），手機才會自動換新版
-  const APP_VERSION = 60;
+  const APP_VERSION = 61;
   const DAY = 86400000;
   const INTERVAL = [0, 1, 2, 4, 7, 15]; // 答對後隔幾天再出現（依熟練程度）
   const ROUND = 10;
@@ -1494,6 +1494,9 @@
   // ---------- 更新日誌 ----------
   // 每次更新網站，在最上面加一筆（id 要比上一筆大），用白話寫給 Lara 看
   const CHANGELOG = [
+    { id: 33, date: '12/4', items: [
+      '第 1、2 章有些字的發音改成照書上的音標唸，像 linguine、penne、focaccia、croissant、burrito、congee，例句裡的同一個字也一起改了。',
+    ] },
     { id: 32, date: '12/4', items: [
       '商店開了「聖誕節專區」！壁紙、地板、窗戶、窗簾、燈、地毯、盆栽、貓窩、玩具……每個分類都有 3 款以上的聖誕版，一共 47 件，比一般家具便宜一點。',
       '聖誕樹有 3 款（經典、白雪、糖果），壁爐也有 3 款，放在原本衣櫃的位置，選一個擺。三花貓還可以坐進禮物盒裡。',
