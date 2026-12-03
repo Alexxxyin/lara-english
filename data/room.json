@@ -606,6 +606,114 @@
 "price": 150
 },
 {
+"id": "pot-dots",
+"slot": "pot",
+"en": "polka dot pot",
+"zh": "圓點盆子",
+"pos": "n. 名詞",
+"kk": "[ˋpolkə] [dɑt] [pɑt]",
+"price": 30
+},
+{
+"id": "pot-stripes",
+"slot": "pot",
+"en": "striped pot",
+"zh": "條紋盆子",
+"pos": "n. 名詞",
+"kk": "[straɪpt] [pɑt]",
+"price": 30
+},
+{
+"id": "pot-strawberry",
+"slot": "pot",
+"en": "strawberry pot",
+"zh": "草莓盆子",
+"pos": "n. 名詞",
+"kk": "[ˋstrɔˌbɛrɪ] [pɑt]",
+"price": 30
+},
+{
+"id": "pot-daisy",
+"slot": "pot",
+"en": "daisy pot",
+"zh": "小雛菊盆子",
+"pos": "n. 名詞",
+"kk": "[ˋdezɪ] [pɑt]",
+"price": 30
+},
+{
+"id": "pot-heart",
+"slot": "pot",
+"en": "heart pot",
+"zh": "愛心盆子",
+"pos": "n. 名詞",
+"kk": "[hɑrt] [pɑt]",
+"price": 30
+},
+{
+"id": "pot-gingham",
+"slot": "pot",
+"en": "gingham pot",
+"zh": "格紋盆子",
+"pos": "n. 名詞",
+"kk": "[ˋgɪŋəm] [pɑt]",
+"price": 30
+},
+{
+"id": "pot-lemon",
+"slot": "pot",
+"en": "lemon pot",
+"zh": "檸檬盆子",
+"pos": "n. 名詞",
+"kk": "[ˋlɛmən] [pɑt]",
+"price": 30
+},
+{
+"id": "pot-star",
+"slot": "pot",
+"en": "star pot",
+"zh": "星星盆子",
+"pos": "n. 名詞",
+"kk": "[stɑr] [pɑt]",
+"price": 30
+},
+{
+"id": "pot-cherry",
+"slot": "pot",
+"en": "cherry pot",
+"zh": "櫻桃盆子",
+"pos": "n. 名詞",
+"kk": "[ˋtʃɛrɪ] [pɑt]",
+"price": 30
+},
+{
+"id": "classic-cat-tree",
+"slot": "cattree",
+"en": "classic cat tree",
+"zh": "經典貓跳台",
+"pos": "n. 名詞",
+"kk": "[ˋklæsɪk] [kæt] [tri]",
+"price": 150
+},
+{
+"id": "cloud-cat-tree",
+"slot": "cattree",
+"en": "cloud cat tree",
+"zh": "雲朵貓跳台",
+"pos": "n. 名詞",
+"kk": "[klaʊd] [kæt] [tri]",
+"price": 168
+},
+{
+"id": "wooden-cat-tree",
+"slot": "cattree",
+"en": "wooden cat tree",
+"zh": "木頭貓跳台",
+"pos": "n. 名詞",
+"kk": "[ˋwʊdn̩] [kæt] [tri]",
+"price": 150
+},
+{
 "id": "snowflake-wallpaper",
 "slot": "wall",
 "en": "snowflake wallpaper",
