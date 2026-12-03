@@ -20,7 +20,7 @@
     table: { cx: 766, bottom: 546, h: 120, sh: 140 }, // 2026-12-03 小桌從靠牆搬到紙箱右邊、櫃子前面（Alex：桌子矮，擋到聖誕樹也沒關係）
     deco: { cx: 766, bottom: 450, h: 68 }, // 桌上擺設跟著小桌走（實際高度看 geo() 依桌子算）
     plant: { cx: 548, bottom: 358, h: 96 },
-    cattree: { cx: 612, bottom: 362, h: 148 }, // 貓跳台放在原本單獨那盆盆栽的位置、衣櫃左邊（Alex 2026-12-03）；矮一點，頂端在牆上裝飾（底 192）下面，不擋到畫 // 盆栽下面不畫陰影（Alex 2026-12-03：不要盆栽下面那圈咖啡色）
+    cattree: { cx: 612, bottom: 362, h: 140 }, // 貓跳台放在原本單獨那盆盆栽的位置、衣櫃左邊（Alex 2026-12-03）；畫成只有兩層的矮款（不是整個縮小），頂端在牆上裝飾（底 192）下面，不擋到畫 // 盆栽下面不畫陰影（Alex 2026-12-03：不要盆栽下面那圈咖啡色）
     rug: { cx: 200, bottom: 505, h: 128 }, // 床拿掉了，原本床的位置改放地毯，三花貓會自己走去上面休息（Alex 2026-12-02）
     catbed: { cx: 470, bottom: 548, h: 140, sh: 210 } // 貓窩在房間中間偏後，三花貓坐在裡面（Alex 2026-12-02）
   };
@@ -47,7 +47,7 @@
   // 桌面在桌子圖的多高（從底往上算的比例），桌上擺設放在桌面上
   const TABLE_TOP = { 'bedside-table': 0.92, 'round-table': 0.96, 'tablecloth-table': 0.86, 'log-table': 0.68, 'candy-cane-table': 0.9 };
   // 公仔櫃下面的地上放兩組盆栽，一組 3 個同款，兩組可以選不同款（Alex 2026-12-03）：plant2＝左組、plant3＝右組，選的是「盆栽」那一類的東西，大小跟原本的盆栽一樣、站在同一條線上
-  const PGROUP = { plant2: [40, 104, 168], plant3: [272, 336, 400] }, SRC = { plant2: 'plant', plant3: 'plant' }, srcSlot = k => SRC[k] || k;
+  const PGROUP = { plant2: [64, 128, 192], plant3: [296, 360, 424] }, SRC = { plant2: 'plant', plant3: 'plant' }, srcSlot = k => SRC[k] || k;
   const SHOP_ONLY = { plant: 1 }, useSlot = k => SHOP_ONLY[k] ? 'plant2' : k;
   const putSlot = it => it.slot !== 'plant' ? it.slot : !R().eq.plant2 ? 'plant2' : !R().eq.plant3 ? 'plant3' : 'plant2'; // 買了（或在商店點已經有的）盆栽：先放空的那一組 // 盆栽只在商店買，房間裡放在左組、右組（單獨一盆拿掉了）
   const DRAW = ['rug', 'curtain', 'lamp', 'walldeco', 'cattree', 'figshelf', 'plant2', 'plant3', 'cabinet', 'table', 'deco', 'catbed']; // 床不畫了（Alex 2026-12-02：貓咪睡貓窩就好） // 由後往前畫
