@@ -3,7 +3,7 @@
   'use strict';
   const KEY = 'lara-english-v1';
   // 網站版本：每次更新要同時改這裡和 version.json（數字一樣），手機才會自動換新版
-  const APP_VERSION = 63;
+  const APP_VERSION = 65;
   const DAY = 86400000;
   const INTERVAL = [0, 1, 2, 4, 7, 15]; // 答對後隔幾天再出現（依熟練程度）
   const ROUND = 10;
@@ -80,10 +80,200 @@
   function streakFx() { setTimeout(() => { FX.visual('streak', null, document.querySelector('[data-streak]') || document.body, S.streak.count); if (S.settings.sound) FX.sound('complete'); }, 600); }
   // 連續天數改成「有打開網站、點了畫面任何地方」就算今天有來（Alex 2026-12-04：不一定要學單字）；原本的紀錄照舊接著算
   function touchVisit() {
+    stampVisit();
     if (S.streak.last === today()) return;
     const fx = touchDay();
     const b = document.querySelector('#streakBtn b'); if (b) b.textContent = streakNow(); // 首頁的數字馬上跟著變
     if (fx) streakFx();
+  }
+  // ---------- 三花貓集點卡（Alex 2026-12-04）----------
+  // 要連續來：每天第一次點畫面，貓咪腳印自動蓋在今天那一格；中間斷一天就從 Day1 重來；蓋滿 30 格換新的一張。
+  // 每天 15 隻小魚乾；Day5／10／15／20／25 送角色抱枕（room.json 的 stamp: 5…25），已經有的換 60 隻小魚乾；
+  // Day30 大禮包＝盲抽（stamp: 30 的五個抱枕，抽過的不再放進去），五個都有了就換 100 隻小魚乾。抱枕放房間衣櫃旁邊（room.js 的 pillow 位置）。
+  // 集點卡上不露出 Day5～25 送什麼（只有右下角一個小禮包）；Day30 下面那排抱枕第一次抽之前是剪影，抽過之後就一直是彩色（Alex 2026-12-04）。
+  const STAMP_FISH = 15, STAMP_DUP = 60, STAMP_ALL = 100;
+  function stampN() { // 現在這張卡蓋到第幾格（今天或昨天有蓋才算；斷掉或昨天剛蓋滿＝0）
+    const s = S.stamp; if (!s || !s.n) return 0;
+    if (s.last === today()) return s.n;
+    if (s.last === today(Date.now() - DAY) && s.n < 30) return s.n;
+    return 0;
+  }
+  function stampVisit() {
+    S.stamp = S.stamp || { n: 0, last: '' };
+    if (S.stamp.last === today()) return;
+    if (!window.LaraRoom || !LaraRoom.ready()) return; // 房間資料還沒好，下次點畫面再蓋
+    const n = stampN() + 1, L = LaraRoom.stampItems(), res = { n, fresh: true, fish: STAMP_FISH, newCard: S.stamp.n >= 30 }; // newCard：上一張集滿了，換新卡要有過場
+    S.stamp.n = n; S.stamp.last = today();
+    if (n % 5 === 0 && n < 30) {
+      const it = L.find(i => i.stamp === n);
+      if (it && LaraRoom.grantPillow(it.id)) res.gift = it; else { res.dup = it; res.fish += STAMP_DUP; }
+    }
+    if (n === 30) {
+      S.stamp.cards = (S.stamp.cards || 0) + 1;
+      if (L.some(i => i.stamp === 30 && !LaraRoom.ownsItem(i.id))) S.stamp.pick = 1; else { res.all = 1; res.fish += STAMP_ALL; }
+    }
+    addFish(res.fish); // 也會存檔
+    // 連續天數小卡（0.6 秒後跳出）先看，按「好」關掉後才出現集點卡，兩個不要疊在一起
+    const show = () => document.querySelector('.fx-modal') ? setTimeout(show, 300) : stampCard(res);
+    setTimeout(show, 800);
+  }
+  function stampCells(n, fresh) {
+    let h = '';
+    for (let i = 1; i <= 30; i++) {
+      if (i === 30) { h += `<div class="st-cell last${n === 30 ? ' got' : ''}"><span class="day">Day30</span><div class="in"><img class="gift" src="img/stamp/gift.webp" alt="">${n === 30 ? `<img class="paw gold${fresh ? ' new' : ''}" src="img/paw/paw-gold.webp" alt="">` : ''}</div></div>`; break; }
+      const got = i <= n, box = i % 5 === 0;
+      h += `<div class="st-cell r${Math.ceil(i / 6)}${got ? ' got' : ''}${i === n && fresh ? ' today' : ''}"><span class="day">Day${i}</span><div class="in">` +
+        (got ? `<img class="paw${i === n && fresh ? ' new' : ''}" src="img/paw/paw-2.webp" alt="">` : `<small>+${STAMP_FISH}</small>`) +
+        (box ? '<img class="mini" src="img/stamp/gift-small.webp" alt="">' : '') + '</div></div>';
+    }
+    return h;
+  }
+  function stampMsg(r, n) {
+    const pick = S.stamp && S.stamp.pick ? '<p class="st-msg">集滿 30 天了！打開大禮包抽一個抱枕吧</p>' : '';
+    if (!r.fresh) {
+      if (pick) return pick;
+      if (n >= 30) return '<p class="st-msg">這張集點卡集滿了！明天開始新的一張</p>';
+      const nx = [5, 10, 15, 20, 25].find(d => d > n);
+      if (nx) return `<p class="st-msg">再 ${nx - n} 天，就能打開<b>下一個小禮包</b></p>`;
+      return `<p class="st-msg">再 ${30 - n} 天，就能打開<b>大禮包</b></p>`;
+    }
+    let h = `<p class="st-msg">今天的腳印蓋好了！拿到小魚乾 <b>${STAMP_FISH}</b> 隻</p>`;
+    if (r.gift) h += `<div class="st-gift"><img src="img/myroom/${r.gift.id}.webp" alt=""><b>小禮包裡是${esc(r.gift.zh)}！</b><span>放進房間的「抱枕」了，在衣櫃旁邊</span></div>`;
+    if (r.dup) h += `<p class="st-msg">${esc(r.dup.zh)}已經有了，換成小魚乾 <b>${STAMP_DUP}</b> 隻</p>`;
+    if (r.all) h += `<p class="st-msg">五個抱枕都有了，大禮包換成小魚乾 <b>${STAMP_ALL}</b> 隻</p>`;
+    return h + pick;
+  }
+  // 集點卡畫面（自動跳出，或點首頁「連續天數」打開）
+  function stampCard(r) {
+    r = r || {};
+    document.querySelectorAll('.st-bg').forEach(x => x.remove());
+    const n = r.n || stampN(), m = document.createElement('div');
+    m.className = 'mr-sheet-bg st-bg';
+    const big = (window.LaraRoom ? LaraRoom.stampItems() : []).filter(i => i.stamp === 30), seen = S.stamp && S.stamp.seen;
+    // 換新卡的過場（Alex 2026-12-04）：舊的那張蓋上「集滿」印章 → 往左飛走 → 新的一張從右邊滑進來 → 蓋 Day1
+    const old = r.newCard ? `<div class="st-card st-old"><div class="st-top"><b>三花貓集點卡</b><span>連續 30 天</span></div><div class="st-grid">${stampCells(30, false)}</div><i class="st-done">集滿</i></div>` : '';
+    m.innerHTML = `<div class="mr-sheet st-sheet"><i class="grab"></i>
+      <div class="st-flip${r.newCard ? ' nc' : ''}">${old}<div class="st-card st-new">
+        <div class="st-top"><b>三花貓集點卡</b><span>${r.newCard ? '新的一張！' : n ? `連續 ${n} 天` : '今天點一下就蓋 Day1'}</span></div>
+        <div class="st-grid">${stampCells(n, r.fresh)}</div>
+        ${stampMsg(r, n)}
+        <div class="st-cap">Day30 大禮包：五個抱枕抽一個</div>
+        <div class="st-pls${seen ? ' seen' : ''}">${big.map(i => `<span class="${LaraRoom.ownsItem(i.id) ? 'own' : ''}"><img src="img/myroom/${i.id}.webp" alt=""></span>`).join('')}</div>
+        <p class="st-note">要連續來喔，中間斷一天會從 Day1 重新開始</p>
+      </div></div>
+      ${S.stamp && S.stamp.pick ? '<button class="btn" data-open style="width:100%">打開大禮包</button>' : ''}
+      <button class="btn ghost" data-close style="width:100%">好</button></div>`;
+    document.body.appendChild(m);
+    m.onclick = e => { if (e.target === m) m.remove(); };
+    m.querySelector('[data-close]').onclick = () => m.remove();
+    const op = m.querySelector('[data-open]'); if (op) op.onclick = () => { m.remove(); stampDraw(); };
+    if (r.newCard) { setTimeout(() => { if (S.settings.sound) FX.pop(1); }, 450); setTimeout(() => snd('complete'), 500); } // 「集滿」印章
+    if (r.fresh) setTimeout(() => { if (S.settings.sound) FX.stamp(n === 30); }, r.newCard ? 2750 : n === 30 ? 650 : 380); // 腳印蓋下去：平常 Dry pop up，Day30 金色掌印 Fantasy game success
+    if (r.gift) setTimeout(() => snd('complete'), 1100);
+    // Day30 蓋好：看一下卡片，接著自動跳出大禮包動畫
+    if (r.fresh && n === 30 && S.stamp.pick) setTimeout(() => { if (m.isConnected) { m.remove(); stampDraw(); } }, STAMP_FAST ? 100 : 2200);
+  }
+  // Day30 大禮包盲抽（Alex 2026-12-04）：剪影 → 變彩色 → 掉進大禮包 → 禮包交換位置、越換越快 → 點一個打開
+  const STAMP_FAST = /selftest/.test(location.search); // 自我檢查跑快一點
+  function stampDraw() {
+    const pool = LaraRoom.stampItems().filter(i => i.stamp === 30 && !LaraRoom.ownsItem(i.id));
+    if (!pool.length) { delete S.stamp.pick; save(); return; }
+    const k = pool.length, sleep = ms => new Promise(res => setTimeout(res, STAMP_FAST ? 5 : ms));
+    const pop = i => { if (S.settings.sound) FX.pop(i); };
+    const order = pool.map(i => i.id).sort(() => Math.random() - 0.5); // 第幾個禮包裝哪一個
+    const slotX = i => ((i + 0.5) / k * 100).toFixed(2) + '%';
+    const m = document.createElement('div'); m.className = 'mr-sheet-bg st-bg st-draw-bg';
+    m.innerHTML = `<div class="mr-sheet st-sheet st-draw"><i class="grab"></i>
+      <div class="st-dhead"><b data-t>大禮包打開了！</b><span data-s>裡面有 ${k} 個抱枕</span></div>
+      <div class="st-stage">
+        <div class="st-dcat"></div>
+        ${order.map((id, i) => `<img class="st-dp sil" data-dp="${i}" src="img/myroom/${id}.webp" alt="" style="left:${slotX(i)}">`).join('')}
+        ${order.map((id, i) => `<button class="st-db" data-db="${i}" style="left:${slotX(i)}" disabled><img src="img/stamp/gift.webp" alt=""></button>`).join('')}
+      </div>
+      <button class="btn" data-ok style="width:100%;visibility:hidden">好</button></div>`;
+    document.body.appendChild(m);
+    const $t = m.querySelector('[data-t]'), $s = m.querySelector('[data-s]'), stage = m.querySelector('.st-stage'), $cat = m.querySelector('.st-dcat');
+    const P = [...m.querySelectorAll('.st-dp')], B = [...m.querySelectorAll('.st-db')];
+    const pos = order.map((_, i) => i); // 第 i 個禮包現在在哪一格
+    let cat = null;
+    const once = (el, c) => { el.classList.remove(c); void el.offsetWidth; el.classList.add(c); };
+    (async () => {
+      await sleep(400);
+      // 1. 剪影一個一個彈出來（啵啵啵，一個比一個高）
+      for (let i = 0; i < k; i++) { P[i].classList.add('on'); pop(i); await sleep(160); }
+      await sleep(500);
+      $t.textContent = '是誰呢？'; $s.textContent = '';
+      await sleep(700);
+      // 2. 一個一個變彩色，變的時候跳一下
+      for (let i = 0; i < k; i++) { P[i].classList.remove('sil'); once(P[i], 'jump'); pop(i + 3); await sleep(330); }
+      S.stamp.seen = 1; save();
+      $t.textContent = '抱枕都出來了！'; $s.textContent = '看清楚它們跑進哪一個禮包';
+      await sleep(1100);
+      // 3. 禮包從下面彈上來，抱枕一個一個跳進去，禮包被壓扁一下
+      B.forEach((b, i) => setTimeout(() => b.classList.add('show'), STAMP_FAST ? 0 : i * 90));
+      await sleep(700);
+      for (let i = 0; i < k; i++) {
+        P[i].classList.add('in'); await sleep(420); once(B[i], 'land'); pop(6 - i);
+      }
+      $t.textContent = '放進禮包了'; $s.textContent = '三花貓也來看';
+      if (window.CatPlayer) { $cat.classList.add('on'); cat = addCat($cat, { actions: ['tilt'] }); }
+      await sleep(1300);
+      // 4. 交換位置，越換越快
+      if (k > 1) {
+        $t.textContent = '眼睛跟好喔'; $s.textContent = '';
+        const N = 40; // 越換越快，最後 0.055 秒換一次、同時兩組在換，眼睛追不上（Alex 2026-12-04）
+        for (let s = 0; s < N; s++) {
+          const dur = Math.max(55, Math.round(560 * Math.pow(0.88, s)));
+          if (s === 10) $t.textContent = '越來越快！';
+          if (s === 26) $t.textContent = '快到看不清楚了！';
+          const slots = [...Array(k).keys()].sort(() => Math.random() - 0.5), pairs = s >= 20 && k >= 4 ? 2 : 1;
+          for (let q = 0; q < pairs; q++) {
+            const a = slots[q * 2], b = slots[q * 2 + 1];
+            const ia = pos.indexOf(a), ib = pos.indexOf(b); pos[ia] = b; pos[ib] = a;
+            [[ia, -1], [ib, 1]].forEach(([i, up]) => { const el = B[i]; el.style.transitionDuration = dur + 'ms'; el.style.left = slotX(pos[i]); el.style.setProperty('--dy', (up * 18) + 'px'); once(el, 'hop'); el.style.animationDuration = dur + 'ms'; el.style.zIndex = up < 0 ? 3 : 2; });
+          }
+          await sleep(dur + 15);
+        }
+      }
+      $t.textContent = '挑一個禮包！'; $s.textContent = '點一下打開';
+      B.forEach(b => { b.disabled = false; b.classList.add('ready'); b.style.animationDuration = ''; });
+    })();
+    B.forEach((b, i) => b.onclick = async () => {
+      if (!b.classList.contains('ready')) return;
+      B.forEach(x => { x.disabled = true; x.classList.remove('ready'); if (x !== b) x.classList.add('fade'); });
+      const it = pool.find(x => x.id === order[i]);
+      LaraRoom.grantPillow(it.id); delete S.stamp.pick; save();
+      $t.textContent = '打開囉⋯'; $s.textContent = '';
+      // 5. 禮包搖三下（越搖越大力），啵一聲打開、腳印往外噴
+      once(b, 'pick'); pop(2); await sleep(400); pop(4); await sleep(400); pop(6); await sleep(450);
+      b.classList.add('gone'); B.forEach(x => x.classList.add('gone'));
+      const r = b.getBoundingClientRect(), sr = stage.getBoundingClientRect(), cx = r.left + r.width / 2 - sr.left, cy = r.top + r.height / 2 - sr.top;
+      for (let j = 0; j < 10; j++) {
+        const p = document.createElement('img'); p.className = 'st-burst'; p.src = 'img/paw/paw-2.webp'; p.alt = '';
+        const ang = j / 10 * Math.PI * 2 + Math.random() * 0.4, dist = 70 + Math.random() * 60;
+        p.style.left = cx + 'px'; p.style.top = cy + 'px';
+        p.style.setProperty('--x', Math.cos(ang) * dist + 'px'); p.style.setProperty('--y', Math.sin(ang) * dist + 'px'); p.style.setProperty('--r', (Math.random() * 120 - 60) + 'deg');
+        stage.appendChild(p); setTimeout(() => p.remove(), 1100);
+      }
+      // 6. 背景放射狀光芒轉起來，抱枕從禮包蹦到正中間、搖晃幾下，彩帶往外噴（Alex 2026-12-04）
+      const rays = document.createElement('i'); rays.className = 'st-rays'; stage.appendChild(rays);
+      const COLORS = ['#F7A9C2', '#FFD66B', '#9FD8B5', '#9CCBF0', '#C9B3EE', '#FFB38A'];
+      for (let j = 0; j < 26; j++) {
+        const c = document.createElement('i'); c.className = 'st-ribbon' + (j % 3 ? '' : ' curl');
+        const ang = -Math.PI / 2 + (Math.random() - 0.5) * Math.PI * 1.6, dist = 110 + Math.random() * 90;
+        c.style.background = COLORS[j % COLORS.length];
+        c.style.setProperty('--x', Math.cos(ang) * dist + 'px'); c.style.setProperty('--y', Math.sin(ang) * dist + 'px');
+        c.style.setProperty('--r', (Math.random() * 720 - 360) + 'deg'); c.style.animationDelay = (0.35 + Math.random() * 0.15) + 's';
+        stage.appendChild(c); setTimeout(() => c.remove(), 2600);
+      }
+      const w = document.createElement('img'); w.className = 'st-dwin'; w.src = `img/myroom/${it.id}.webp`; w.alt = '';
+      w.style.setProperty('--fx', (cx - sr.width / 2) + 'px'); w.style.setProperty('--fy', (cy - 95) + 'px');
+      stage.appendChild(w);
+      snd('complete');
+      $t.textContent = `抽到${it.zh}！`; $s.textContent = '放在房間衣櫃旁邊了';
+      if (cat) { $cat.classList.add('end'); cat.play('wave', true); }
+      const ok = m.querySelector('[data-ok]'); ok.style.visibility = 'visible'; ok.onclick = () => { if (cat) cat.stop(); m.remove(); };
+    });
   }
   // 練習中答對的小魚乾先記著，結算畫面再一次放進碗裡
   // ---------- 收藏與解鎖 ----------
@@ -105,7 +295,8 @@
   // 結算畫面、我的碗的房間背景：舊的 5 間是一張圖；「我的房間」是一層層疊起來的家具
   // 2026-12-02 起只用 Lara 自己佈置、現在住的那一間（Alex：畫死的 5 間房間背景拿掉）
   function roomStage(cls, id) {
-    if (window.LaraRoom && LaraRoom.ready()) return `<div class="room ${cls} my"${id ? ` id="${id}"` : ''}>${LaraRoom.layers()}`;
+    // nobed：結算畫面、我的碗有三花貓和碗站在前面，不畫貓窩（不然疊在一起很雜，Alex 2026-12-04 選）；房間頁和收藏小圖照常有貓窩
+    if (window.LaraRoom && LaraRoom.ready()) return `<div class="room ${cls} my nobed"${id ? ` id="${id}"` : ''}>${LaraRoom.layers()}`;
     return `<div class="room ${cls} my"${id ? ` id="${id}"` : ''}>`;
   }
   function roomNow() {
@@ -473,7 +664,7 @@
         <h1>${greet()}，Lara</h1><p class="muted" style="font-size:14px">今天也來學一點英文</p>
       </div>
       <div class="home-chips">
-        <button class="chip-btn streak" data-streak id="streakBtn"><b>${st}</b><span>連續天數</span></button>
+        <button class="chip-btn streak" data-streak id="streakBtn"><b>${st}</b><span>連續天數/集點卡</span></button>
         <button class="chip-btn fish" data-fish data-go="#collect/bowl"><span class="chip-top"><img src="img/fish/fish.webp" alt=""><b data-count="${S.fish}">${S.fish}</b></span><span>小魚乾</span></button>
         <button class="chip-btn set" data-go="#settings">${hasNewLog() ? '<span class="bang">!</span>' : ''}<b>設定</b><span>${hasNewLog() ? '有新的更新' : '聲音、備份'}</span></button>
       </div>
@@ -514,7 +705,7 @@
     `, 'home');
     bindGo();
     addCat(view.querySelector('#heroCat'));
-    const sb = view.querySelector('#streakBtn'); if (sb) sb.onclick = () => toast(streakNow() ? `已經連續來了 ${streakNow()} 天，好棒！` : '今天來看看，就會開始累積天數喔');
+    const sb = view.querySelector('#streakBtn'); if (sb) sb.onclick = () => stampCard(); // 點「連續天數」打開集點卡（2026-12-04）
     // 點貓咪：頭上出現手寫小字（iPhone 剛打開時要點幾下才會喵，先告訴 Lara）
     const catCv = view.querySelector('#heroCat canvas'), bubble = view.querySelector('#catSay');
     if (catCv && bubble) catCv.addEventListener('click', () => {
@@ -1502,6 +1693,13 @@
   // ---------- 更新日誌 ----------
   // 每次更新網站，在最上面加一筆（id 要比上一筆大），用白話寫給 Lara 看
   const CHANGELOG = [
+    { id: 36, date: '12/4', items: [
+      '新的「三花貓集點卡」！每天第一次點畫面，貓咪腳印會自動蓋在今天那一格，每天送小魚乾 15 隻。點首頁的「連續天數」也可以打開來看。',
+      'Day5、Day10、Day15、Day20、Day25 各有一個小禮包，裡面是可愛的抱枕；Day30 是大禮包，五個抱枕放進禮包裡交換位置，妳挑一個打開！',
+      '要連續來喔，中間斷一天集點卡會從 Day1 重新開始。',
+      '拿到的抱枕會放在房間衣櫃旁邊，佈置裡多了「抱枕」這一類，可以換。',
+      '結算畫面和「我的碗」不再畫貓窩，三花貓跑出來吃小魚乾，畫面比較清爽。',
+    ] },
     { id: 35, date: '12/4', items: [
       '連續來了幾天，現在只要打開網站、點一下畫面就算今天有來，不一定要練習單字。之前累積的天數都還在，會接著算。',
     ] },
@@ -1885,6 +2083,10 @@
     window.LaraApp = { get S() { return S; }, get WORDS() { return WORDS; }, APP_VERSION, save, render, toast, snd, say, esc, myGoal, chUnits, addCat: (el, o) => addCat(el, o), hearts };
     try { if (window.LaraRoom) await LaraRoom.load(); } catch (e) {}
     window.addEventListener('hashchange', route);
+    // 本機測試：網址加 ?stampdemo → 當成昨天蓋到 Day29，點一下畫面就看到 Day30 大禮包盲抽（只在電腦／同 Wi-Fi 的測試網址有用）
+    if (/^(localhost|127\.0\.0\.1|192\.168\.)/.test(location.hostname) && /[?&]stampdemo\b/.test(location.search)) { S.stamp = { n: 29, last: today(Date.now() - DAY) }; const big = window.LaraRoom ? LaraRoom.stampItems().filter(i => i.stamp === 30).map(i => i.id) : []; if (S.myroom) S.myroom.own = S.myroom.own.filter(id => !big.includes(id)); save(); }
+    // 本機測試：網址加 ?carddemo → 當成昨天剛蓋滿 30 格，點一下畫面就看到換新卡的過場
+    if (/^(localhost|127\.0\.0\.1|192\.168\.)/.test(location.hostname) && /[?&]carddemo\b/.test(location.search)) { S.stamp = Object.assign({}, S.stamp, { n: 30, last: today(Date.now() - DAY) }); delete S.stamp.pick; save(); }
     document.addEventListener('pointerdown', touchVisit, true);
     window.addEventListener('hashchange', () => setTimeout(tryNews, 400));
     route();

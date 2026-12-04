@@ -414,7 +414,7 @@ h1, h2, h3, p { margin: 0; }
 .chip-btn { position: relative; background: #FFFFFF; border: 2px solid var(--line); border-radius: 18px; padding: 8px 6px; display: flex; flex-direction: column; align-items: center; gap: 1px; box-shadow: 0 3px 0 #F3DCE5; }
 .chip-btn:active { transform: translateY(2px); box-shadow: 0 1px 0 #F3DCE5; }
 .chip-btn b { font-size: 20px; font-weight: 900; line-height: 1.2; }
-.chip-btn > span:last-child { font-size: 11px; font-weight: 800; color: var(--muted); }
+.chip-btn > span:last-child { font-size: 11px; font-weight: 800; color: var(--muted); white-space: nowrap; }
 .chip-btn.streak { background: #FFF3E3; border-color: #FFE0B8; box-shadow: 0 3px 0 #F7D9B0; }
 .chip-btn.streak b { color: #B4600A; }
 .chip-btn.fish { background: #FFF0F5; border-color: var(--primary-soft); }
@@ -794,3 +794,120 @@ h1, h2, h3, p { margin: 0; }
 .xm-sec.r .xm-tag { background: #C8384A; }
 .xm-sec .mr-opt small { color: #9E2636; }
 .mr-opt.off img { filter: grayscale(1) opacity(0.45); }
+
+/* ---------- 三花貓集點卡（2026-12-04）---------- */
+.st-sheet { gap: 10px; }
+.st-card { background: #FFF6E6; border: 3px solid #F2B8C9; border-radius: 22px; padding: 14px 10px 12px; box-shadow: 0 4px 0 #F3DCE5; outline: 2px dashed #F5C9D6; outline-offset: -9px; }
+.st-top { display: flex; justify-content: space-between; align-items: baseline; margin: 2px 6px 10px; }
+.st-top b { font-size: 17px; font-weight: 900; white-space: nowrap; }
+.st-top span { font-size: 13px; font-weight: 800; color: var(--muted); white-space: nowrap; }
+.st-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 5px; }
+.st-cell { --c: #F2B8C9; --t: #FFE3EC; aspect-ratio: 1 / 1.12; min-width: 0; border-radius: 12px; border: 2px dashed var(--c); background: #fff; position: relative; display: flex; flex-direction: column; align-items: center; }
+.st-cell.r2 { --c: #F3BE96; --t: #FFE9D8; } .st-cell.r3 { --c: #E6C766; --t: #FFF3C9; } .st-cell.r4 { --c: #9ACFA9; --t: #DFF3E5; } .st-cell.r5 { --c: #93C2E6; --t: #DFEFFB; }
+.st-cell .day { font-size: 10px; font-weight: 900; white-space: nowrap; color: var(--c); filter: brightness(0.78); margin-top: 2px; line-height: 1.2; }
+.st-cell .in { flex: 1; width: 100%; display: grid; place-items: center; position: relative; min-height: 0; }
+.st-cell .in small { font-size: 10px; font-weight: 900; white-space: nowrap; color: var(--c); filter: brightness(0.8); }
+.st-cell .in img.gift { width: 74%; max-height: 92%; object-fit: contain; }
+.st-cell.got { border-style: solid; background: var(--t); }
+.st-cell.got img.gift { position: absolute; right: -5px; bottom: -5px; width: 46%; }
+.st-cell img.paw { position: absolute; width: 78%; left: 11%; top: 2%; transform: rotate(-12deg); }
+.st-cell img.paw.new { animation: stStamp 0.45s 0.35s cubic-bezier(.3, 1.6, .5, 1) both; }
+@keyframes stStamp { from { opacity: 0; transform: scale(2.4) rotate(-30deg); } to { opacity: 1; transform: scale(1) rotate(-12deg); } }
+.st-cell.today { animation: stToday 0.5s 0.75s ease-out; }
+@keyframes stToday { 40% { transform: scale(1.14); } }
+.st-cell.last { border: 2.5px solid #F27BA0; background: #FFF0F5; overflow: hidden; }
+.st-cell.last .day { color: #D6507F; filter: none; }
+.st-cell.last img.gift { position: static; width: 84%; max-height: 92%; transform-origin: 50% 90%; animation: stWig 2.8s ease-in-out infinite; }
+/* Day30 大禮包每隔一下搖一搖、跳一下 */
+@keyframes stWig { 0%, 58%, 100% { transform: none; } 63% { transform: rotate(-9deg); } 68% { transform: rotate(8deg); } 73% { transform: rotate(-6deg); }
+  78% { transform: rotate(3deg); } 84% { transform: translateY(-14%); } 90% { transform: translateY(0) scale(1.06, 0.94); } 95% { transform: none; } }
+.st-msg { margin: 10px 4px 0; font-size: 14px; font-weight: 800; text-align: center; line-height: 1.5; }
+.st-msg b { color: #D6507F; }
+.st-gift { margin-top: 10px; display: flex; flex-direction: column; align-items: center; gap: 2px; text-align: center; }
+.st-gift img { width: 120px; height: 110px; object-fit: contain; animation: stStamp 0.5s 0.9s cubic-bezier(.3, 1.6, .5, 1) both; }
+.st-gift b { font-size: 16px; font-weight: 900; color: #D6507F; }
+.st-gift span { font-size: 12px; font-weight: 700; color: var(--muted); }
+.st-cap { margin-top: 12px; padding-top: 10px; border-top: 2px dashed #F5C9D6; font-size: 13px; font-weight: 800; text-align: center; }
+.st-pls { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; margin-top: 8px; }
+.st-pls span { background: #fff; border: 2px solid var(--line); border-radius: 12px; padding: 4px; display: grid; place-items: center; }
+.st-pls img { width: 100%; height: 40px; object-fit: contain; filter: brightness(0) opacity(0.72); }
+.st-pls.seen img { filter: none; } /* 第一次抽過之後就一直是彩色 */
+.st-pls .own { background: #F4F1F3; }
+.st-pls .own img, .st-pls.seen .own img { filter: grayscale(1) opacity(0.4); } /* 已經抽到的反灰（Alex 2026-12-04） */
+.st-note { margin: 8px 0 0; font-size: 11.5px; font-weight: 700; color: var(--muted); text-align: center; }
+.mr-catgrid img.sil { filter: brightness(0) opacity(0.6); }
+.st-cell img.mini { position: absolute; right: -6px; bottom: -6px; width: 46%; z-index: 1; }
+/* Day30 盲抽 */
+.st-draw { gap: 8px; background: #FFF0F5; } /* 盲抽畫面淡粉紅底（Alex：不要白色） */
+.st-dhead { display: flex; flex-direction: column; align-items: center; gap: 2px; text-align: center; min-height: 52px; }
+.st-dhead b { font-size: 19px; font-weight: 900; }
+.st-dhead span { font-size: 13px; font-weight: 700; color: var(--muted); min-height: 18px; }
+.st-stage { position: relative; height: 270px; margin: 0 -6px; }
+.st-dp { position: absolute; top: 14px; width: 17%; max-height: 78px; object-fit: contain; transform: translateX(-50%) scale(0); transition: filter 0.35s ease; z-index: 1; }
+.st-dp.on { animation: stPopIn 0.45s cubic-bezier(.3, 1.7, .5, 1) both; transform: translateX(-50%); }
+@keyframes stPopIn { from { transform: translateX(-50%) scale(0); } to { transform: translateX(-50%) scale(1); } }
+.st-dp.sil { filter: brightness(0) opacity(0.72); }
+.st-dp.jump { animation: stJump 0.5s ease-out; }
+@keyframes stJump { 0% { transform: translateX(-50%); } 35% { transform: translateX(-50%) translateY(-26px) scale(1.15) rotate(-8deg); } 70% { transform: translateX(-50%) translateY(0) scale(0.95, 1.05); } 100% { transform: translateX(-50%); } }
+/* 跳進禮包：先往上跳，再掉進禮包裡變小消失 */
+.st-dp.in { animation: stIntoBox 0.5s ease-in both; }
+@keyframes stIntoBox { 0% { transform: translateX(-50%); opacity: 1; } 35% { transform: translateX(-50%) translateY(-34px) rotate(10deg); } 85% { transform: translateX(-50%) translateY(150px) scale(0.45); opacity: 1; } 100% { transform: translateX(-50%) translateY(165px) scale(0.3); opacity: 0; } }
+.st-db { position: absolute; top: 150px; width: 18%; aspect-ratio: 1; padding: 0; border: 0; background: none; transform: translateX(-50%) translateY(120px); opacity: 0; transition-property: left, opacity, transform; transition-duration: 0.45s; transition-timing-function: cubic-bezier(.3, 1.5, .5, 1); z-index: 2; }
+.st-db img { width: 100%; height: 100%; object-fit: contain; display: block; pointer-events: none; transform-origin: 50% 100%; }
+.st-db.show { opacity: 1; transform: translateX(-50%); }
+.st-db.land img { animation: stLand 0.35s ease-out; }
+@keyframes stLand { 30% { transform: scale(1.15, 0.8); } 65% { transform: scale(0.95, 1.08); } }
+.st-db.hop img { animation: stHop ease-in-out both; animation-duration: inherit; }
+@keyframes stHop { 50% { transform: translateY(var(--dy, -18px)) scale(1.06); } }
+.st-db.ready img { animation: stReady 1.2s ease-in-out infinite; }
+@keyframes stReady { 0%, 100% { transform: none; } 50% { transform: translateY(-6px); } }
+.st-db.fade { opacity: 0.3; }
+.st-db.pick img { animation: stShake3 1.25s ease-in-out; }
+@keyframes stShake3 { 8% { transform: rotate(-6deg); } 16% { transform: rotate(6deg); } 24% { transform: none; }
+  40% { transform: rotate(-10deg) scale(1.05); } 48% { transform: rotate(10deg) scale(1.05); } 56% { transform: none; }
+  72% { transform: rotate(-15deg) scale(1.12); } 80% { transform: rotate(15deg) scale(1.12); } 88% { transform: rotate(-8deg) scale(1.2, 0.85); } 100% { transform: scale(1.25); } }
+.st-db.gone { opacity: 0; transition-duration: 0.25s; }
+/* 打開時往外噴的腳印 */
+.st-burst { position: absolute; width: 30px; height: 30px; margin: -15px 0 0 -15px; pointer-events: none; z-index: 5; animation: stBurst 1s ease-out forwards; }
+@keyframes stBurst { from { transform: translate(0, 0) scale(0.4) rotate(0); opacity: 1; } 70% { opacity: 1; } to { transform: translate(var(--x), var(--y)) scale(1) rotate(var(--r)); opacity: 0; } }
+/* 抽到的抱枕：從禮包飛到正中間變大，搖晃幾下，之後輕輕上下浮 */
+.st-dwin { position: absolute; left: 50%; top: 20px; width: 42%; max-height: 170px; object-fit: contain; margin-left: -21%; z-index: 4;
+  animation: stFly 0.7s cubic-bezier(.3, 1.4, .5, 1) both, stWiggle 0.45s 0.75s ease-in-out 3, stBob 2.4s 2.2s ease-in-out infinite; }
+@keyframes stFly { from { transform: translate(var(--fx), var(--fy)) scale(0.2); opacity: 0; } 25% { opacity: 1; } 60% { transform: translateY(-14px) scale(1.3); } 78% { transform: scale(0.9, 1.08); } 90% { transform: scale(1.05, 0.96); } to { transform: none; } }
+@keyframes stWiggle { 25% { transform: rotate(-10deg); } 75% { transform: rotate(10deg); } }
+@keyframes stBob { 50% { transform: translateY(-8px); } }
+/* 三花貓：交換時在上面歪頭看，抽到後跑到右下角揮手 */
+.st-dcat { position: absolute; left: 50%; top: 0; width: 140px; height: 140px; margin-left: -70px; opacity: 0; transform: scale(0.6); transition: opacity 0.4s, transform 0.4s cubic-bezier(.3, 1.6, .5, 1), left 0.6s ease, top 0.6s ease; z-index: 0; pointer-events: none; }
+.st-dcat.on { opacity: 1; transform: none; }
+.st-dcat.end { left: 84%; top: 150px; width: 110px; height: 110px; margin-left: -55px; }
+/* 換新卡過場 */
+.st-flip { position: relative; }
+.st-flip .st-old { position: absolute; left: 0; right: 0; top: 0; z-index: 3; animation: stOut 0.75s 1.6s cubic-bezier(.55, 0, .8, .3) forwards; }
+.st-done { position: absolute; left: 50%; top: 42%; width: 140px; height: 140px; margin: -70px 0 0 -70px; border-radius: 50%; border: 6px solid #E0517F; color: #E0517F; background: rgba(255, 246, 230, 0.85);
+  display: grid; place-items: center; font-style: normal; font-size: 40px; font-weight: 900; letter-spacing: 4px; white-space: nowrap; animation: stDone 0.45s 0.35s cubic-bezier(.3, 1.5, .5, 1) both; }
+@keyframes stDone { from { opacity: 0; transform: scale(2.6) rotate(-35deg); } to { opacity: 1; transform: scale(1) rotate(-14deg); } }
+@keyframes stOut { to { transform: translateX(-125%) rotate(-12deg); opacity: 0; } }
+.st-flip.nc .st-new { animation: stIn 0.7s 1.95s cubic-bezier(.3, 1.3, .5, 1) both; }
+@keyframes stIn { from { transform: translateX(120%) rotate(8deg); opacity: 0; } to { transform: none; opacity: 1; } }
+.st-flip.nc .st-cell img.paw.new { animation-delay: 2.7s; }
+.st-flip.nc .st-cell.today { animation-delay: 3.1s; }
+.st-sheet { overflow-x: hidden; }
+/* 抽中時：背後放射狀光芒慢慢轉、彩帶往外噴 */
+.st-rays { position: absolute; left: 50%; top: 105px; width: 330px; height: 330px; margin: -165px 0 0 -165px; border-radius: 50%; z-index: 3; pointer-events: none;
+  background: repeating-conic-gradient(#FFD3E2 0 9deg, #FFF0F5 9deg 18deg);
+  -webkit-mask-image: radial-gradient(circle, #000 35%, transparent 70%); mask-image: radial-gradient(circle, #000 35%, transparent 70%);
+  animation: stRaysIn 0.5s 0.2s cubic-bezier(.3, 1.4, .5, 1) both, stSpin 14s linear infinite; }
+@keyframes stRaysIn { from { opacity: 0; scale: 0.2; } to { opacity: 1; scale: 1; } }
+@keyframes stSpin { to { rotate: 360deg; } }
+.st-ribbon { position: absolute; left: 50%; top: 105px; width: 7px; height: 16px; margin: -8px 0 0 -3.5px; border-radius: 2px; z-index: 5; pointer-events: none; opacity: 0;
+  animation: stRibbon 2s cubic-bezier(.2, .7, .4, 1) both; }
+.st-ribbon.curl { width: 5px; height: 22px; border-radius: 3px; }
+@keyframes stRibbon { 0% { opacity: 1; transform: translate(0, 0) rotate(0) scale(0.4); } 45% { opacity: 1; transform: translate(var(--x), var(--y)) rotate(calc(var(--r) / 2)) scale(1); }
+  100% { opacity: 0; transform: translate(calc(var(--x) * 1.15), calc(var(--y) + 140px)) rotate(var(--r)) scale(1); } }
+.st-dcat.end { z-index: 4; }
+.st-dhead { position: relative; z-index: 6; }
+/* Day30 金色掌印：蓋得大一點、慢一點 */
+.st-cell img.paw.gold { width: 92%; left: 4%; top: 4%; z-index: 2; }
+.st-cell img.paw.gold.new { animation: stGold 0.7s 0.35s cubic-bezier(.3, 1.5, .5, 1) both; }
+@keyframes stGold { 0% { opacity: 0; transform: scale(3.2) rotate(-40deg); } 60% { opacity: 1; transform: scale(0.85) rotate(-8deg); } 100% { opacity: 1; transform: scale(1) rotate(-12deg); } }
+.room.nobed [data-k="it-catbed"], .room.nobed .mr-front, .room.nobed [data-k="sh-catbed"] { display: none; } /* 結算畫面、我的碗不畫貓窩 */

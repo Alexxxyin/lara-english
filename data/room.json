@@ -1186,6 +1186,96 @@
 "kk": "[ˋkændɪ] [ken] [flor]",
 "price": 86,
 "season": "xmas"
+},
+{
+"id": "pillow-luckycat",
+"slot": "pillow",
+"en": "lucky cat pillow",
+"zh": "招財貓抱枕",
+"pos": "n. 名詞",
+"kk": "[ˋlʌkɪ] [kæt] [ˋpɪlo]",
+"stamp": 5
+},
+{
+"id": "pillow-kitty-red",
+"slot": "pillow",
+"en": "red kitty pillow",
+"zh": "紅色開運 Kitty 抱枕",
+"pos": "n. 名詞",
+"kk": "[rɛd] [ˋkɪtɪ] [ˋpɪlo]",
+"stamp": 10
+},
+{
+"id": "pillow-kitty-pink",
+"slot": "pillow",
+"en": "pink kitty pillow",
+"zh": "粉紅開運 Kitty 抱枕",
+"pos": "n. 名詞",
+"kk": "[pɪŋk] [ˋkɪtɪ] [ˋpɪlo]",
+"stamp": 15
+},
+{
+"id": "pillow-bread",
+"slot": "pillow",
+"en": "bread pillow",
+"zh": "麵包抱枕",
+"pos": "n. 名詞",
+"kk": "[brɛd] [ˋpɪlo]",
+"stamp": 20
+},
+{
+"id": "pillow-nyanko",
+"slot": "pillow",
+"en": "cat teacher pillow",
+"zh": "貓咪老師抱枕",
+"pos": "n. 名詞",
+"kk": "[kæt] [ˋtitʃɚ] [ˋpɪlo]",
+"stamp": 25
+},
+{
+"id": "pillow-pink",
+"slot": "pillow",
+"en": "pink pillow",
+"zh": "主唱大人抱枕",
+"pos": "n. 名詞",
+"kk": "[pɪŋk] [ˋpɪlo]",
+"stamp": 30
+},
+{
+"id": "pillow-yellow",
+"slot": "pillow",
+"en": "yellow pillow",
+"zh": "瑪莎抱枕",
+"pos": "n. 名詞",
+"kk": "[ˋjɛlo] [ˋpɪlo]",
+"stamp": 30
+},
+{
+"id": "pillow-blue",
+"slot": "pillow",
+"en": "glasses pillow",
+"zh": "冠佑抱枕",
+"pos": "n. 名詞",
+"kk": "[ˋglæsɪz] [ˋpɪlo]",
+"stamp": 30
+},
+{
+"id": "pillow-heart",
+"slot": "pillow",
+"en": "heart pillow",
+"zh": "怪獸抱枕",
+"pos": "n. 名詞",
+"kk": "[hɑrt] [ˋpɪlo]",
+"stamp": 30
+},
+{
+"id": "pillow-green",
+"slot": "pillow",
+"en": "square pillow",
+"zh": "石頭抱枕",
+"pos": "n. 名詞",
+"kk": "[skwɛr] [ˋpɪlo]",
+"stamp": 30
 }
 ],
 "figures": [

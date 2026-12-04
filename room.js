@@ -22,6 +22,7 @@
     plant: { cx: 548, bottom: 358, h: 96 },
     cattree: { cx: 612, bottom: 362, h: 140 }, // 貓跳台放在原本單獨那盆盆栽的位置、衣櫃左邊（Alex 2026-12-03）；畫成只有兩層的矮款（不是整個縮小），頂端在牆上裝飾（底 192）下面，不擋到畫 // 盆栽下面不畫陰影（Alex 2026-12-03：不要盆栽下面那圈咖啡色）
     rug: { cx: 200, bottom: 505, h: 128 }, // 床拿掉了，原本床的位置改放地毯，三花貓會自己走去上面休息（Alex 2026-12-02）
+    pillow: { cx: 842, bottom: 398, h: 104 }, // 抱枕放衣櫃右邊（Alex 2026-12-04，集點卡送的）
     catbed: { cx: 470, bottom: 548, h: 140, sh: 210 } // 貓窩在房間中間偏後，三花貓坐在裡面（Alex 2026-12-02）
   };
   // 貓窩：前片疊在貓咪前面（紙箱、坐墊切下半、貓屋挖掉門洞）。cut＝前片從圖的多高開始（比例），cat＝貓咪大小（貓窩寬的幾倍）、feet＝貓腳在貓窩的多高（比例）
@@ -52,10 +53,11 @@
   const POTKEY = { plant2: 'pot2', plant3: 'pot3' }; // 花盆圖案每一組各自選（Alex 2026-12-03：不然不知道換的是左邊還右邊）
   const POTABLE = new Set(['potted-plant', 'cactus']); // 可以換花盆的盆栽（聖誕盆栽的盆子固定）
   const putSlot = it => it.slot === 'pot' ? (!R().eq.pot2 ? 'pot2' : !R().eq.pot3 ? 'pot3' : 'pot2') : it.slot !== 'plant' ? it.slot : !R().eq.plant2 ? 'plant2' : !R().eq.plant3 ? 'plant3' : 'plant2'; // 買了（或在商店點已經有的）盆栽：先放空的那一組 // 盆栽只在商店買，房間裡放在左組、右組（單獨一盆拿掉了）
-  const DRAW = ['rug', 'curtain', 'lamp', 'walldeco', 'cattree', 'figshelf', 'plant2', 'plant3', 'cabinet', 'table', 'deco', 'catbed']; // 床不畫了（Alex 2026-12-02：貓咪睡貓窩就好） // 由後往前畫
+  const DRAW = ['rug', 'curtain', 'lamp', 'walldeco', 'cattree', 'figshelf', 'plant2', 'plant3', 'cabinet', 'pillow', 'table', 'deco', 'catbed']; // 床不畫了（Alex 2026-12-02：貓咪睡貓窩就好） // 由後往前畫
   // 「我的家具」的分類（slot＝放在哪個位置）
-  const CATS = [['wall', '壁紙'], ['floor', '地板'], ['window', '窗戶'], ['view', '窗外'], ['curtain', '窗簾'], ['lamp', '燈'], ['cabinet', '櫃子'], ['cattree', '貓跳台'], ['table', '桌子'], ['deco', '桌上擺設'], ['walldeco', '牆上裝飾'], ['figshelf', '展示櫃'], ['rug', '地毯'], ['plant', '盆栽'], ['plant2', '盆栽左組'], ['plant3', '盆栽右組'], ['pot', '花盆圖案'], ['catbed', '貓窩'], ['toy', '貓咪玩具']]; // 頭上配件 acc 先拿掉（Alex 2026-12-03：玩玩具時配件不會跟著動，先簡單一點），資料和畫格頭位置留著，之後要再開加回這裡
+  const CATS = [['wall', '壁紙'], ['floor', '地板'], ['window', '窗戶'], ['view', '窗外'], ['curtain', '窗簾'], ['lamp', '燈'], ['cabinet', '櫃子'], ['cattree', '貓跳台'], ['table', '桌子'], ['deco', '桌上擺設'], ['walldeco', '牆上裝飾'], ['figshelf', '展示櫃'], ['rug', '地毯'], ['plant', '盆栽'], ['plant2', '盆栽左組'], ['plant3', '盆栽右組'], ['pot', '花盆圖案'], ['catbed', '貓窩'], ['toy', '貓咪玩具'], ['pillow', '抱枕']]; // 頭上配件 acc 先拿掉（Alex 2026-12-03：玩玩具時配件不會跟著動，先簡單一點），資料和畫格頭位置留著，之後要再開加回這裡
   const CAT_NAME = Object.fromEntries(CATS);
+  const STAMP_ONLY = { pillow: 1 }; // 只能從集點卡拿到的分類，商店不列
   const DEFAULT = { wall: 'plain-wallpaper', floor: 'wooden-floor', window: 'square-window', view: 'garden-view', curtain: 'white-curtain', lamp: 'pendant-lamp', bed: 'single-bed', cabinet: 'wardrobe', table: 'bedside-table', rug: 'striped-rug', catbed: 'cardboard-box' };
 
   function R() {
@@ -102,7 +104,7 @@
   }
   const xmasOpen = () => xmasLeft() >= 0;
   const xmasLeftText = () => { const n = xmasLeft(); return n > 0 ? `還有 ${n} 天` : '今天是最後一天'; };
-  const sellable = i => !i.free && (!i.season || xmasOpen()); // 現在商店買得到的
+  const sellable = i => !i.free && !i.stamp && (!i.season || xmasOpen()); // 現在商店買得到的（抱枕是集點卡送的，不賣）
 
   // 很熟的字（錯題本「已經很熟」：box ≥ 4）
   function box4() { const S = A().S, W = A().WORDS; return Object.keys(W).filter(f => S.words[f] && S.words[f].box >= 4).length; }
@@ -467,10 +469,14 @@
     const r = R(), L = D.items.filter(i => i.slot === srcSlot(k));
     const toyOwn = k === 'toy' && L.find(i => r.own.includes(i.id)); // 玩具不用換上，有買就亮
     const id = forShop ? (L.find(i => !i.free) || L[0]).id : (toyOwn ? toyOwn.id : (r.eq[k] || L[0].id)), dim = !forShop && !r.eq[k] && !toyOwn;
+    if (k === 'pillow' && !forShop) { // 抱枕：只用拿到的當小圖；一個都沒有就是剪影，不露出還沒拿到的樣子
+      const got = r.eq.pillow || (L.find(i => r.own.includes(i.id)) || {}).id;
+      return got ? `<img class="${r.eq.pillow ? '' : 'dim'}" src="${IMG(got)}" alt="">` : `<img class="sil" src="${IMG(L[0].id)}" alt="">`;
+    }
     return SWATCH.includes(k) ? `<i class="th${dim ? ' dim' : ''}" style="background-image:url(${IMG(id)})"></i>` : `<img class="${dim ? 'dim' : ''}" src="${IMG(id)}" alt="">`;
   }
   function catsHtml(attr, cur, forShop) {
-    return `<div class="mr-catgrid">${CATS.filter(([k]) => forShop ? !SRC[k] : !SHOP_ONLY[k]).map(([k, n]) => `<button ${attr}="${k}" class="${cur === k ? 'on' : ''}">${catThumb(k, forShop)}<span>${n}</span></button>`).join('')}</div>`;
+    return `<div class="mr-catgrid">${CATS.filter(([k]) => forShop ? !SRC[k] && !STAMP_ONLY[k] : !SHOP_ONLY[k]).map(([k, n]) => `<button ${attr}="${k}" class="${cur === k ? 'on' : ''}">${catThumb(k, forShop)}<span>${n}</span></button>`).join('')}</div>`;
   }
   // 展示櫃裡要放哪 3 隻：從已經有的公仔裡挑，點一下放進去、再點一下拿出來
   function showPicker() {
@@ -489,14 +495,15 @@
       ${mine.length ? '' : '<p class="muted" style="font-size:12px;margin:0">商店的「花盆圖案」可以買可愛的花盆</p>'}`;
   }
   function inventoryHtml() {
-    const r = R(), L = D.items.filter(i => i.slot === srcSlot(cat)), mine = L.filter(i => r.own.includes(i.id)), more = L.filter(i => !r.own.includes(i.id) && !i.free && !i.season).length;
+    const r = R(), L = D.items.filter(i => i.slot === srcSlot(cat)), mine = L.filter(i => r.own.includes(i.id)), more = L.filter(i => !r.own.includes(i.id) && !i.free && !i.season && !i.stamp).length;
     return `<div class="mr-inv card">
       ${catsHtml('data-cat', cat)}
       <p class="muted" style="font-size:12px;margin:0">點一下換上，再點一次就收起來</p>
       <div class="mr-grid">
         ${mine.map(i => { const on = cat === 'toy' ? toysHere().includes(i.id) : r.eq[cat] === i.id; return `<button class="mr-opt${on ? ' on' : ''}" data-use="${i.id}"><img src="${IMG(i.id)}" alt=""><b>${esc(i.en)}</b><small>${on ? (cat === 'toy' ? '在房間裡' : '使用中') : esc(i.zh)}</small></button>`; }).join('')}
       </div>
-      ${mine.length ? '' : '<p class="muted" style="font-size:13px;text-align:center">這一類還沒有東西</p>'}
+      ${mine.length ? '' : `<p class="muted" style="font-size:13px;text-align:center">${cat === 'pillow' ? '集點卡蓋到 Day5、Day10…就會拿到抱枕' : '這一類還沒有東西'}</p>`}
+      ${cat === 'pillow' && L.length > mine.length ? `<p class="muted" style="font-size:12px;margin:0;text-align:center">還有 ${L.length - mine.length} 個抱枕，集點卡會送</p>` : ''}
       ${cat === 'figshelf' ? showPicker() : ''}
       ${POTKEY[cat] ? potPicker() : ''}
       ${more ? `<button class="btn ghost" data-shop="${srcSlot(cat)}" style="width:100%">商店還有 ${more} 件${esc(CAT_NAME[srcSlot(cat)])}</button>` : ''}
@@ -773,7 +780,7 @@
       body = `<p class="muted" style="font-size:13px">買了會直接放進房間，每一件都是英文單字。</p>
         ${xmasOpen() ? xmasBanner() : ''}
         ${catsHtml('data-scat', shopCat, true)}` +
-        (shopCat ? [shopCat] : ks).map(k => { const L = D.items.filter(i => i.slot === k && !i.free && !i.season); return L.length ? `
+        (shopCat ? [shopCat] : ks).map(k => { const L = D.items.filter(i => i.slot === k && !i.free && !i.season && !i.stamp); return L.length ? `
         <div class="card" id="shop-${k}"><div class="collect-unit"><b>${CAT_NAME[k]}</b></div><div class="mr-grid">${L.map(shopCard).join('')}</div></div>` : ''; }).join('');
     } else if (tab === 'xmas') {
       body = xmasPage();
@@ -846,8 +853,18 @@
     if (!isLocal() || !/[?&]testall\b/.test(location.search)) return;
     const S = A().S, r = R();
     S.fish = Math.max(S.fish || 0, 9999);
-    D.items.forEach(i => { if (!r.own.includes(i.id)) r.own.push(i.id); });
+    D.items.forEach(i => { if (!i.stamp && !r.own.includes(i.id)) r.own.push(i.id); }); // 抱枕是集點卡送的，不放
     A().save();
   }
-  window.LaraRoom = { _route: (a, b, skip) => route(a, b, skip), _blocked: blocked, _xmasLeft: xmasLeft, _geo: geo, _toypos: TOYPOS, page, layers: () => (D ? layers(false) : ''), load, ready: () => !!D };
+  // 集點卡送抱枕（app.js 呼叫）：放進 own，直接換上新的（舊的在佈置「抱枕」可以換回來）。回傳 false＝已經有了
+  function grantPillow(id) {
+    if (!D) return false;
+    const r = R(), it = item(id); if (!it) return false;
+    if (r.own.includes(id)) return false;
+    r.own.push(id); r.eq.pillow = id;
+    A().save(); return true;
+  }
+  const stampItems = () => (D ? D.items.filter(i => i.stamp) : []);
+  const ownsItem = id => !!D && R().own.includes(id);
+  window.LaraRoom = { grantPillow, stampItems, ownsItem, _route: (a, b, skip) => route(a, b, skip), _blocked: blocked, _xmasLeft: xmasLeft, _geo: geo, _toypos: TOYPOS, page, layers: () => (D ? layers(false) : ''), load, ready: () => !!D };
 })();
