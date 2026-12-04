@@ -3,7 +3,7 @@
   'use strict';
   const KEY = 'lara-english-v1';
   // 網站版本：每次更新要同時改這裡和 version.json（數字一樣），手機才會自動換新版
-  const APP_VERSION = 62;
+  const APP_VERSION = 63;
   const DAY = 86400000;
   const INTERVAL = [0, 1, 2, 4, 7, 15]; // 答對後隔幾天再出現（依熟練程度）
   const ROUND = 10;
@@ -1502,6 +1502,9 @@
   // ---------- 更新日誌 ----------
   // 每次更新網站，在最上面加一筆（id 要比上一筆大），用白話寫給 Lara 看
   const CHANGELOG = [
+    { id: 35, date: '12/4', items: [
+      '連續來了幾天，現在只要打開網站、點一下畫面就算今天有來，不一定要練習單字。之前累積的天數都還在，會接著算。',
+    ] },
     { id: 34, date: '12/4', items: [
       '第 5、6 章有些字的發音改成照書上的音標唸，像 buffet、sauna、python、capsule、painkiller，例句裡的同一個字也一起改了。',
       'onigiri（飯糰）的重音改到前面，唸起來更自然。',
