@@ -916,3 +916,59 @@ h1, h2, h3, p { margin: 0; }
 .st-retro span { display: flex; flex-direction: column; align-items: center; gap: 2px; width: 74px; }
 .st-retro img { width: 64px; height: 56px; object-fit: contain; animation: stStamp 0.5s 0.6s cubic-bezier(.3, 1.6, .5, 1) both; }
 .st-retro b { font-size: 11px; font-weight: 900; text-align: center; line-height: 1.3; }
+
+/* ---------- 一次性快遞：愛慕者的小魚乾禮包（2026-12-04）---------- */
+.dl-bg { position: fixed; inset: 0; z-index: 300; background: #FFF0F5; display: flex; justify-content: center; align-items: center; animation: fxFade 0.35s ease; overflow: hidden; }
+.dl-bg.bye { animation: dlBye 0.6s ease forwards; }
+@keyframes dlBye { to { opacity: 0; transform: scale(1.04); } }
+.dl-scene { position: relative; width: 100%; max-width: 480px; height: 100%; display: flex; flex-direction: column; padding: calc(28px + env(safe-area-inset-top)) 14px 0; }
+.dl-head { display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; min-height: 64px; position: relative; z-index: 6; }
+.dl-head b { font-size: 22px; font-weight: 900; color: var(--ink); white-space: nowrap; }
+.dl-head span { font-size: 14px; font-weight: 800; color: var(--muted); }
+.dl-stage { position: relative; flex: 1; min-height: 420px; max-height: 640px; margin-top: auto; }
+.dl-ground { position: absolute; left: -40px; right: -40px; bottom: -200px; height: calc(36% + 200px); background: #F6E3C8; border-top: 3px solid #E9CDA6; border-radius: 40px 40px 0 0; }
+.dl-door { position: absolute; left: -2%; bottom: 33%; width: 56%; transform-origin: 50% 100%; }
+.dl-door.shake { animation: dlShake 0.6s ease-in-out 2; }
+@keyframes dlShake { 25% { transform: rotate(-1.5deg); } 75% { transform: rotate(1.5deg); } }
+.dl-bell { position: absolute; display: block; height: auto; line-height: 1.3; left: 40%; bottom: 76%; font-style: normal; font-size: 20px; font-weight: 900; color: #D6507F; background: #fff; border: 3px solid #F2B8C9; border-radius: 18px; padding: 4px 12px; white-space: nowrap; opacity: 0; transform: scale(0.4); z-index: 5; }
+.dl-bell.ring { animation: dlRing 1.6s cubic-bezier(.3, 1.6, .5, 1) both; }
+@keyframes dlRing { 0% { opacity: 0; transform: scale(0.4) rotate(-10deg); } 15% { opacity: 1; transform: scale(1.15) rotate(6deg); } 25% { transform: scale(1) rotate(-4deg); } 35% { transform: rotate(3deg); } 45%, 80% { opacity: 1; transform: none; } 100% { opacity: 0; transform: translateY(-14px); } }
+/* 外送機車：從右邊騎進來，邊騎邊上下晃 */
+.dl-scooter { position: absolute; left: 110%; bottom: 28%; width: 60%; transition: left 1.9s cubic-bezier(.25, .8, .35, 1); z-index: 2; }
+.dl-scooter.in { left: 44%; animation: dlBump 0.22s ease-in-out infinite alternate; }
+.dl-scooter.stop { animation: dlStop 0.4s ease-out; }
+@keyframes dlBump { to { transform: translateY(-3px) rotate(-1deg); } }
+@keyframes dlStop { 40% { transform: rotate(-4deg) translateX(-6px); } 100% { transform: none; } }
+/* 小豬快遞員：從機車上跳下來，抱著箱子走到前面，再讓到旁邊 */
+.dl-pig { position: absolute; left: 60%; bottom: 32%; width: 32%; opacity: 0; transform: scale(0.6); z-index: 3; transition: left 1s ease-in-out, bottom 1s ease-in-out, width 1s ease-in-out; }
+.dl-pig.out { opacity: 1; animation: dlHopOff 0.6s cubic-bezier(.3, 1.4, .5, 1) forwards; }
+@keyframes dlHopOff { 0% { opacity: 0; transform: translateY(-10px) scale(0.6); } 45% { opacity: 1; transform: translateY(-50px) scale(0.95); } 100% { opacity: 1; transform: none; } }
+.dl-pig.walk { left: 28%; bottom: 10%; width: 46%; animation: dlWalk 0.25s ease-in-out 4 alternate; transform: none; opacity: 1; }
+@keyframes dlWalk { from { transform: rotate(-4deg) translateY(0); } to { transform: rotate(4deg) translateY(-6px); } }
+.dl-pig.aside { left: -2%; bottom: 8%; width: 40%; }
+.dl-pig.cheer { animation: dlCheer 0.5s ease-out 3; }
+@keyframes dlCheer { 50% { transform: translateY(-22px) rotate(-6deg); } }
+.dl-say { position: absolute; display: block; line-height: 1.3; left: 50%; bottom: 62%; transform: translateX(-50%) scale(0.5); font-style: normal; font-size: 16px; font-weight: 900; background: #fff; border: 3px solid #9ACFA9; color: #2E7D57; border-radius: 18px; padding: 8px 14px; white-space: nowrap; opacity: 0; z-index: 5; transition: opacity 0.3s, transform 0.4s cubic-bezier(.3, 1.6, .5, 1); }
+.dl-say.on { opacity: 1; transform: translateX(-50%) scale(1); }
+/* 箱子：放下 → 輕輕跳等她點 → 搖三下打開 */
+.dl-box { position: absolute; left: 68%; bottom: 9%; width: 44%; padding: 0; border: 0; background: none; transform: translateX(-50%) translateY(-40px); opacity: 0; z-index: 4; transition: opacity 0.3s, transform 0.5s cubic-bezier(.3, 1.6, .5, 1); }
+.dl-box img { width: 100%; display: block; transform-origin: 50% 100%; pointer-events: none; }
+.dl-box.put { opacity: 1; transform: translateX(-50%); }
+.dl-box.ready img { animation: stReady 1.1s ease-in-out infinite; }
+.dl-box.shake3 img { animation: stShake3 1.25s ease-in-out; }
+.dl-box.open img { animation: stLand 0.4s ease-out; }
+.dl-tip { position: absolute; left: 0; right: 0; bottom: calc(14px + env(safe-area-inset-bottom)); z-index: 6; min-height: 28px; text-align: center; font-size: 17px; font-weight: 900; color: #D6507F; margin: 0; animation: stReady 1.1s ease-in-out infinite; }
+/* 打開時：彩帶、小東西往上噴 */
+.dl-ribbon { position: absolute; width: 8px; height: 18px; margin: -9px 0 0 -4px; border-radius: 2px; z-index: 6; pointer-events: none; opacity: 0; animation: stRibbon 2.2s cubic-bezier(.2, .7, .4, 1) both; }
+.dl-ribbon.curl { width: 5px; height: 24px; border-radius: 3px; }
+.dl-stuff { position: absolute; width: 54px; height: 54px; margin: -27px 0 0 -27px; object-fit: contain; z-index: 6; pointer-events: none; opacity: 0; animation: dlStuff 2.2s cubic-bezier(.25, .7, .45, 1) both; }
+@keyframes dlStuff { 0% { opacity: 1; transform: translate(0, 0) scale(0.3); } 40% { opacity: 1; transform: translate(var(--x), var(--up)) rotate(calc(var(--r) / 2)) scale(1.1); } 85% { opacity: 1; } 100% { opacity: 0; transform: translate(calc(var(--x) * 1.2), 60px) rotate(var(--r)) scale(1); } }
+/* 愛慕者的信 */
+.dl-letter { position: absolute; left: 16px; right: 16px; top: 50%; transform: translateY(-50%); z-index: 10; background: #fff; border: 3px solid #F2B8C9; border-radius: 26px; box-shadow: 0 6px 0 #F3DCE5; padding: 20px 18px 18px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; animation: dlLetter 0.55s cubic-bezier(.3, 1.5, .5, 1) both; }
+@keyframes dlLetter { from { opacity: 0; transform: translateY(-50%) scale(0.3) rotate(-10deg); } to { opacity: 1; transform: translateY(-50%); } }
+.dl-letter > img { width: 120px; animation: stWiggle 0.45s 0.5s ease-in-out 3; }
+.dl-letter > b { font-size: 19px; font-weight: 900; line-height: 1.5; }
+.dl-gift { display: flex; align-items: center; gap: 8px; background: #FFF0F5; border-radius: 999px; padding: 6px 16px; }
+.dl-gift img { width: 36px; }
+.dl-gift span { font-size: 16px; font-weight: 900; white-space: nowrap; }
+.dl-gift b { color: #D6507F; font-size: 22px; }

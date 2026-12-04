@@ -3,7 +3,7 @@
   'use strict';
   const KEY = 'lara-english-v1';
   // 網站版本：每次更新要同時改這裡和 version.json（數字一樣），手機才會自動換新版
-  const APP_VERSION = 66;
+  const APP_VERSION = 67;
   const DAY = 86400000;
   const INTERVAL = [0, 1, 2, 4, 7, 15]; // 答對後隔幾天再出現（依熟練程度）
   const ROUND = 10;
@@ -80,6 +80,7 @@
   function streakFx() { setTimeout(() => { FX.visual('streak', null, document.querySelector('[data-streak]') || document.body, S.streak.count); if (S.settings.sound) FX.sound('complete'); }, 600); }
   // 連續天數改成「有打開網站、點了畫面任何地方」就算今天有來（Alex 2026-12-04：不一定要學單字）；原本的紀錄照舊接著算
   function touchVisit() {
+    if (document.querySelector('.dl-bg')) return; // 快遞動畫還在播：先不算，收下之後再接著跳連續天數和集點卡
     if (S.streak.last !== today()) {
       const fx = touchDay();
       const b = document.querySelector('#streakBtn b'); if (b) b.textContent = streakNow(); // 首頁的數字馬上跟著變
@@ -298,6 +299,94 @@
       if (cat) { $cat.classList.add('end'); cat.play('wave', true); }
       const ok = m.querySelector('[data-ok]'); ok.style.visibility = 'visible'; ok.onclick = () => { if (cat) cat.stop(); m.remove(); };
     });
+  }
+  // ---------- 一次性快遞：愛慕者送的小魚乾禮包（Alex 2026-12-04）----------
+  // 打開網站就跳出來：外送機車載滿小魚乾騎到家門口 → 叮咚 → 小豬快遞員下車把箱子放下 → 點箱子打開（彩帶、小東西噴出來）→ 愛慕者的信，收下 300 隻。
+  // 只送一次（S.events[id]），按「收下」才算領過；中途關掉，下次打開會再來一次。
+  const DELIVERY = { id: 'admirer-1', fish: 300 };
+  const DOORBELL = 110; // 電鈴聲 Cartoon door melodic bell（Mixkit 110，sounds/110.mp3，Alex 2026-12-04 選、同意下載）
+  function deliveryCheck() {
+    S.events = S.events || {};
+    if (S.events[DELIVERY.id]) return;
+    setTimeout(deliveryShow, 500);
+  }
+  function deliveryShow() {
+    if (document.querySelector('.dl-bg')) return;
+    const fast = /selftest/.test(location.search), sleep = ms => new Promise(r => setTimeout(r, fast ? 5 : ms));
+    const pop = i => { if (S.settings.sound) FX.pop(i); };
+    const m = document.createElement('div'); m.className = 'dl-bg';
+    m.innerHTML = `<div class="dl-scene">
+      <div class="dl-head"><b data-t>咦？好像有人來了⋯</b><span data-s></span></div>
+      <div class="dl-stage">
+        <i class="dl-ground"></i>
+        <img class="dl-door" src="img/delivery/door.webp" alt="">
+        <i class="dl-bell">叮咚～</i>
+        <img class="dl-scooter" src="img/delivery/scooter.webp" alt="">
+        <img class="dl-pig" src="img/delivery/pig.webp" alt="">
+        <i class="dl-say"></i>
+        <button class="dl-box" disabled><img src="img/delivery/box.webp" alt=""></button>
+      </div>
+      <p class="dl-tip" data-tip></p>
+    </div>`;
+    document.body.appendChild(m);
+    const $ = s => m.querySelector(s), $t = $('[data-t]'), $s = $('[data-s]'), stage = $('.dl-stage'), sc = $('.dl-scooter'), pig = $('.dl-pig'), box = $('.dl-box'), say = $('.dl-say'), tip = $('[data-tip]');
+    const once = (el, c) => { el.classList.remove(c); void el.offsetWidth; el.classList.add(c); };
+    (async () => {
+      await sleep(600);
+      sc.classList.add('in'); $s.textContent = '噗噗噗——';                 // 1. 外送機車騎進來
+      await sleep(1900);
+      sc.classList.add('stop'); $t.textContent = '停在家門口了！'; $s.textContent = '';
+      await sleep(600);
+      once($('.dl-bell'), 'ring'); once($('.dl-door'), 'shake');           // 2. 按電鈴
+      if (S.settings.sound) FX.doorbell(DOORBELL);
+      $t.textContent = '叮咚～有妳的快遞！';
+      await sleep(1700);
+      sc.src = 'img/delivery/scooter-empty.webp'; pig.classList.add('out'); pop(3); // 3. 小豬下車
+      await sleep(700);
+      pig.classList.add('walk');                                            //    抱著箱子走到前面
+      await sleep(1100);
+      say.textContent = 'Lara 小姐，有妳的包裹！'; say.classList.add('on'); $t.textContent = '小豬快遞員來了'; pop(5);
+      await sleep(1800);
+      box.classList.add('put'); pig.classList.add('aside'); pig.src = 'img/delivery/pig-wave.webp'; say.classList.remove('on'); pop(2); // 4. 把箱子放下
+      await sleep(700);
+      $t.textContent = '是一箱神秘的包裹'; $s.textContent = '';
+      tip.textContent = '點一下箱子打開'; box.disabled = false; box.classList.add('ready');
+    })();
+    box.onclick = async () => {
+      if (!box.classList.contains('ready')) return;
+      box.classList.remove('ready'); box.disabled = true; tip.textContent = ''; $t.textContent = '打開囉⋯';
+      once(box, 'shake3'); pop(2); await sleep(400); pop(4); await sleep(400); pop(6); await sleep(450); // 5. 搖三下打開
+      box.querySelector('img').src = 'img/delivery/box-open.webp'; box.classList.add('open'); pig.src = 'img/delivery/pig-cheer.webp'; once(pig, 'cheer');
+      const r = box.getBoundingClientRect(), sr = stage.getBoundingClientRect(), cx = r.left + r.width / 2 - sr.left, cy = r.top + r.height * 0.35 - sr.top;
+      const COLORS = ['#F7A9C2', '#FFD66B', '#9FD8B5', '#9CCBF0', '#C9B3EE', '#FFB38A'];
+      for (let j = 0; j < 60; j++) { // 彩帶（分兩波）
+        const c = document.createElement('i'); c.className = 'dl-ribbon' + (j % 3 ? '' : ' curl');
+        const ang = -Math.PI / 2 + (Math.random() - 0.5) * Math.PI * 1.6, dist = 130 + Math.random() * 170;
+        c.style.background = COLORS[j % COLORS.length]; c.style.left = cx + 'px'; c.style.top = cy + 'px';
+        c.style.setProperty('--x', Math.cos(ang) * dist + 'px'); c.style.setProperty('--y', Math.sin(ang) * dist + 'px'); c.style.setProperty('--r', (Math.random() * 720 - 360) + 'deg');
+        c.style.animationDelay = ((j >= 30 ? 0.35 : 0) + Math.random() * 0.15) + 's'; stage.appendChild(c); setTimeout(() => c.remove(), 3000);
+      }
+      const ONE = ['img/delivery/fish-bundle.webp', 'img/delivery/heart.webp', 'img/fish/fish.webp', 'img/paw/paw-2.webp', 'img/fish/fish.webp', 'img/delivery/heart.webp'], STUFF = [...Array(18)].map((_, j) => ONE[j % ONE.length]);
+      STUFF.forEach((src, j) => { // 小東西往上噴、再掉下來
+        const s = document.createElement('img'); s.className = 'dl-stuff'; s.src = src; s.alt = '';
+        const dx = (Math.random() - 0.5) * 320, up = 170 + Math.random() * 150;
+        s.style.left = cx + 'px'; s.style.top = cy + 'px'; s.style.setProperty('--x', dx + 'px'); s.style.setProperty('--up', -up + 'px'); s.style.setProperty('--r', (Math.random() * 300 - 150) + 'deg');
+        s.style.animationDelay = ((j % 2 ? 0.4 : 0.02) + Math.random() * 0.12) + 's'; stage.appendChild(s); setTimeout(() => s.remove(), 3000);
+      });
+      snd('complete'); $t.textContent = '哇——！';
+      await sleep(1500);
+      // 6. 愛慕者的信
+      const card = document.createElement('div'); card.className = 'dl-letter';
+      card.innerHTML = `<img src="img/delivery/letter.webp" alt=""><b>有一位神秘的愛慕者，<br>送妳一份小魚乾禮包！</b>
+        <div class="dl-gift"><img src="img/fish/fish.webp" alt=""><span>小魚乾 <b>+${DELIVERY.fish}</b></span></div>
+        <button class="btn" data-ok style="width:100%">收下</button>`;
+      m.querySelector('.dl-scene').appendChild(card); pop(4);
+      card.querySelector('[data-ok]').onclick = ev => {
+        S.events = S.events || {}; S.events[DELIVERY.id] = Date.now();
+        addFish(DELIVERY.fish, ev.currentTarget); snd('complete');
+        m.classList.add('bye'); setTimeout(() => { m.remove(); toast(`收到 ${DELIVERY.fish} 隻小魚乾！`); touchVisit(); }, 650);
+      };
+    };
   }
   // 練習中答對的小魚乾先記著，結算畫面再一次放進碗裡
   // ---------- 收藏與解鎖 ----------
@@ -1717,6 +1806,9 @@
   // ---------- 更新日誌 ----------
   // 每次更新網站，在最上面加一筆（id 要比上一筆大），用白話寫給 Lara 看
   const CHANGELOG = [
+    { id: 38, date: '12/4', items: [
+      '好像有人要來敲門⋯⋯',
+    ] },
     { id: 37, date: '12/4', items: [
       '集點卡會接著妳之前的連續天數算，不用從 Day1 重新開始；經過的小禮包也補送給妳。',
       '集點卡右上角的天數跟首頁「連續天數」一樣了。',
@@ -2116,11 +2208,14 @@
     if (/^(localhost|127\.0\.0\.1|192\.168\.)/.test(location.hostname) && /[?&]stampdemo\b/.test(location.search)) { S.stamp = { n: 29, last: today(Date.now() - DAY) }; const big = window.LaraRoom ? LaraRoom.stampItems().filter(i => i.stamp === 30).map(i => i.id) : []; if (S.myroom) S.myroom.own = S.myroom.own.filter(id => !big.includes(id)); save(); }
     // 本機測試：網址加 ?syncdemo → 當成已經連續 11 天、第一次打開有集點卡的版本，點一下畫面看補蓋＋補送（今天會變第 12 天）
     if (/^(localhost|127\.0\.0\.1|192\.168\.)/.test(location.hostname) && /[?&]syncdemo\b/.test(location.search)) { S.streak = { last: today(Date.now() - DAY), count: 11 }; delete S.stamp; const sm = window.LaraRoom ? LaraRoom.stampItems().filter(i => i.stamp < 30).map(i => i.id) : []; if (S.myroom) S.myroom.own = S.myroom.own.filter(id => !sm.includes(id)); save(); }
+    // 本機測試：網址加 ?deliverydemo → 快遞再來一次
+    if (/^(localhost|127\.0\.0\.1|192\.168\.)/.test(location.hostname) && /[?&]deliverydemo\b/.test(location.search) && S.events) { delete S.events[DELIVERY.id]; }
     // 本機測試：網址加 ?carddemo → 當成昨天剛蓋滿 30 格，點一下畫面就看到換新卡的過場
     if (/^(localhost|127\.0\.0\.1|192\.168\.)/.test(location.hostname) && /[?&]carddemo\b/.test(location.search)) { S.stamp = Object.assign({}, S.stamp, { n: 30, last: today(Date.now() - DAY) }); delete S.stamp.pick; save(); }
     document.addEventListener('pointerdown', touchVisit, true);
     window.addEventListener('hashchange', () => setTimeout(tryNews, 400));
     route();
+    deliveryCheck(); // 一次性快遞（愛慕者的小魚乾禮包）
     startCloud();
   }
   start();

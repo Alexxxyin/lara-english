@@ -69,7 +69,7 @@
 
   // Mixkit 免費音效（Mixkit Sound Effects Free License，可商用、免標註）。
   // 挑選時直接播放 Mixkit 網址；選定後下載到 sounds/，LOCAL 記錄已下載的。
-  const LOCAL = { correct: 'sounds/correct.mp3', 2569: 'sounds/2569.mp3', 86: 'sounds/86.mp3', 600: 'sounds/600.mp3', 1124: 'sounds/1124.mp3', 2356: 'sounds/2356.mp3', 270: 'sounds/270.mp3' }; // 已下載（Alex 2026-11-27 同意；2356、270 是集點卡蓋章，Alex 2026-12-04 選、同意下載）
+  const LOCAL = { correct: 'sounds/correct.mp3', 2569: 'sounds/2569.mp3', 86: 'sounds/86.mp3', 600: 'sounds/600.mp3', 1124: 'sounds/1124.mp3', 2356: 'sounds/2356.mp3', 270: 'sounds/270.mp3', 110: 'sounds/110.mp3' }; // 已下載（Alex 2026-11-27 同意；2356、270 是集點卡蓋章，110 是快遞電鈴，Alex 2026-12-04 選、同意下載）
   const cache = {};
   const NAMES = { correct: '答對', 2569: '答錯', 86: '喵', 600: '完成' }; // 寫進發音紀錄用（啵不記，太多）
   const pool = {};
@@ -318,6 +318,8 @@
     // 小魚乾掉進碗：泡泡「啵」，一隻比一隻高一點
     pop(i) { try { file('', 1124, { max: 0.3, vol: 0.45, rate: Math.min(1.6, 0.9 + i * 0.06) }).play(); } catch (e) {} },
     // 集點卡蓋章：平常 Dry pop up（2356），Day30 金色掌印 Fantasy game success（270）（Alex 2026-12-04 選）
+    // 快遞按電鈴（Alex 2026-12-04）：id 是 Mixkit 編號，還沒下載的先直接播 Mixkit 網址
+    doorbell(id) { try { file('', id, { max: 2.6, vol: 0.8 }).play(); } catch (e) {} },
     stamp(gold) { try { file('', gold ? 270 : 2356, gold ? { max: 3.2, vol: 0.8 } : { max: 0.6, vol: 0.8 }).play(); } catch (e) {} }
   };
   // 點螢幕時出現貓咪掌印
