@@ -3,7 +3,7 @@
   'use strict';
   const KEY = 'lara-english-v1';
   // 網站版本：每次更新要同時改這裡和 version.json（數字一樣），手機才會自動換新版
-  const APP_VERSION = 65;
+  const APP_VERSION = 66;
   const DAY = 86400000;
   const INTERVAL = [0, 1, 2, 4, 7, 15]; // 答對後隔幾天再出現（依熟練程度）
   const ROUND = 10;
@@ -80,11 +80,12 @@
   function streakFx() { setTimeout(() => { FX.visual('streak', null, document.querySelector('[data-streak]') || document.body, S.streak.count); if (S.settings.sound) FX.sound('complete'); }, 600); }
   // 連續天數改成「有打開網站、點了畫面任何地方」就算今天有來（Alex 2026-12-04：不一定要學單字）；原本的紀錄照舊接著算
   function touchVisit() {
-    stampVisit();
-    if (S.streak.last === today()) return;
-    const fx = touchDay();
-    const b = document.querySelector('#streakBtn b'); if (b) b.textContent = streakNow(); // 首頁的數字馬上跟著變
-    if (fx) streakFx();
+    if (S.streak.last !== today()) {
+      const fx = touchDay();
+      const b = document.querySelector('#streakBtn b'); if (b) b.textContent = streakNow(); // 首頁的數字馬上跟著變
+      if (fx) streakFx();
+    }
+    stampVisit(); // 連續天數先算好，集點卡才接得上
   }
   // ---------- 三花貓集點卡（Alex 2026-12-04）----------
   // 要連續來：每天第一次點畫面，貓咪腳印自動蓋在今天那一格；中間斷一天就從 Day1 重來；蓋滿 30 格換新的一張。
@@ -98,11 +99,29 @@
     if (s.last === today(Date.now() - DAY) && s.n < 30) return s.n;
     return 0;
   }
+  // 集點卡接上「連續天數」（Alex 2026-12-04）：上線前就累積的連續天數也算，只做一次（S.stamp.sync）。
+  // 例：已經連續 12 天 → 直接蓋到 Day12，經過的 Day5、Day10 小禮包抱枕補送（每天的 15 隻小魚乾不補）；
+  // 超過 30 天＝已經滿過一張卡：五個小禮包全補、再補一次大禮包盲抽。回傳補送的抱枕（沒有調整就回傳 null）
+  function stampSync() {
+    if (S.stamp.sync) return null;
+    S.stamp.sync = 1;
+    const k = streakNow(), stamped = S.stamp.last === today();
+    const want = ((k - 1) % 30) + 1, cur = stamped ? S.stamp.n : stampN() + 1; // want＝今天應該在第幾格
+    if (k <= 1 || want <= cur) { save(); return null; }
+    if (stamped) S.stamp.n = want; else { S.stamp.n = want - 1; S.stamp.last = today(Date.now() - DAY); }
+    const L = LaraRoom.stampItems(), full = k > 30, got = [];
+    [5, 10, 15, 20, 25].filter(d => full || (stamped ? d <= want : d < want)).forEach(d => { const it = L.find(i => i.stamp === d); if (it && LaraRoom.grantPillow(it.id)) got.push(it); });
+    if (full) S.stamp.cards = Math.floor((k - 1) / 30);
+    if ((full || (stamped && want === 30)) && L.some(i => i.stamp === 30 && !LaraRoom.ownsItem(i.id))) S.stamp.pick = 1;
+    save();
+    return { days: k, items: got };
+  }
   function stampVisit() {
     S.stamp = S.stamp || { n: 0, last: '' };
-    if (S.stamp.last === today()) return;
     if (!window.LaraRoom || !LaraRoom.ready()) return; // 房間資料還沒好，下次點畫面再蓋
-    const n = stampN() + 1, L = LaraRoom.stampItems(), res = { n, fresh: true, fish: STAMP_FISH, newCard: S.stamp.n >= 30 }; // newCard：上一張集滿了，換新卡要有過場
+    const retro = stampSync();
+    if (S.stamp.last === today()) { if (retro) setTimeout(() => stampCard({ retro }), 800); return; } // 今天已經蓋過（上線當天先蓋了 Day1）：補好再給她看一次
+    const n = stampN() + 1, L = LaraRoom.stampItems(), res = { n, fresh: true, fish: STAMP_FISH, newCard: S.stamp.n >= 30, retro }; // newCard：上一張集滿了，換新卡要有過場
     S.stamp.n = n; S.stamp.last = today();
     if (n % 5 === 0 && n < 30) {
       const it = L.find(i => i.stamp === n);
@@ -128,8 +147,13 @@
     }
     return h;
   }
+  function stampRetro(r) {
+    if (!r.retro) return '';
+    return `<p class="st-msg">妳已經連續來了 <b>${r.retro.days}</b> 天，集點卡也接著算！</p>` + (r.retro.items.length ? `<p class="st-msg">補送經過的小禮包：</p><div class="st-retro">${r.retro.items.map(i => `<span><img src="img/myroom/${i.id}.webp" alt=""><b>${esc(i.zh)}</b></span>`).join('')}</div><p class="st-note" style="margin-top:4px">都放進房間的「抱枕」了</p>` : '');
+  }
   function stampMsg(r, n) {
     const pick = S.stamp && S.stamp.pick ? '<p class="st-msg">集滿 30 天了！打開大禮包抽一個抱枕吧</p>' : '';
+    if (r.retro && !r.fresh) return stampRetro(r) + pick;
     if (!r.fresh) {
       if (pick) return pick;
       if (n >= 30) return '<p class="st-msg">這張集點卡集滿了！明天開始新的一張</p>';
@@ -137,7 +161,7 @@
       if (nx) return `<p class="st-msg">再 ${nx - n} 天，就能打開<b>下一個小禮包</b></p>`;
       return `<p class="st-msg">再 ${30 - n} 天，就能打開<b>大禮包</b></p>`;
     }
-    let h = `<p class="st-msg">今天的腳印蓋好了！拿到小魚乾 <b>${STAMP_FISH}</b> 隻</p>`;
+    let h = stampRetro(r) + `<p class="st-msg">今天的腳印蓋好了！拿到小魚乾 <b>${STAMP_FISH}</b> 隻</p>`;
     if (r.gift) h += `<div class="st-gift"><img src="img/myroom/${r.gift.id}.webp" alt=""><b>小禮包裡是${esc(r.gift.zh)}！</b><span>放進房間的「抱枕」了，在衣櫃旁邊</span></div>`;
     if (r.dup) h += `<p class="st-msg">${esc(r.dup.zh)}已經有了，換成小魚乾 <b>${STAMP_DUP}</b> 隻</p>`;
     if (r.all) h += `<p class="st-msg">五個抱枕都有了，大禮包換成小魚乾 <b>${STAMP_ALL}</b> 隻</p>`;
@@ -154,7 +178,7 @@
     const old = r.newCard ? `<div class="st-card st-old"><div class="st-top"><b>三花貓集點卡</b><span>連續 30 天</span></div><div class="st-grid">${stampCells(30, false)}</div><i class="st-done">集滿</i></div>` : '';
     m.innerHTML = `<div class="mr-sheet st-sheet"><i class="grab"></i>
       <div class="st-flip${r.newCard ? ' nc' : ''}">${old}<div class="st-card st-new">
-        <div class="st-top"><b>三花貓集點卡</b><span>${r.newCard ? '新的一張！' : n ? `連續 ${n} 天` : '今天點一下就蓋 Day1'}</span></div>
+        <div class="st-top"><b>三花貓集點卡</b><span>${r.newCard ? '新的一張！' : streakNow() ? `連續 ${streakNow()} 天` : '今天點一下就蓋 Day1'}</span></div>
         <div class="st-grid">${stampCells(n, r.fresh)}</div>
         ${stampMsg(r, n)}
         <div class="st-cap">Day30 大禮包：五個抱枕抽一個</div>
@@ -1693,6 +1717,11 @@
   // ---------- 更新日誌 ----------
   // 每次更新網站，在最上面加一筆（id 要比上一筆大），用白話寫給 Lara 看
   const CHANGELOG = [
+    { id: 37, date: '12/4', items: [
+      '集點卡會接著妳之前的連續天數算，不用從 Day1 重新開始；經過的小禮包也補送給妳。',
+      '集點卡右上角的天數跟首頁「連續天數」一樣了。',
+      '集點卡上的小禮包拿掉了白色的框。',
+    ] },
     { id: 36, date: '12/4', items: [
       '新的「三花貓集點卡」！每天第一次點畫面，貓咪腳印會自動蓋在今天那一格，每天送小魚乾 15 隻。點首頁的「連續天數」也可以打開來看。',
       'Day5、Day10、Day15、Day20、Day25 各有一個小禮包，裡面是可愛的抱枕；Day30 是大禮包，五個抱枕放進禮包裡交換位置，妳挑一個打開！',
@@ -2085,6 +2114,8 @@
     window.addEventListener('hashchange', route);
     // 本機測試：網址加 ?stampdemo → 當成昨天蓋到 Day29，點一下畫面就看到 Day30 大禮包盲抽（只在電腦／同 Wi-Fi 的測試網址有用）
     if (/^(localhost|127\.0\.0\.1|192\.168\.)/.test(location.hostname) && /[?&]stampdemo\b/.test(location.search)) { S.stamp = { n: 29, last: today(Date.now() - DAY) }; const big = window.LaraRoom ? LaraRoom.stampItems().filter(i => i.stamp === 30).map(i => i.id) : []; if (S.myroom) S.myroom.own = S.myroom.own.filter(id => !big.includes(id)); save(); }
+    // 本機測試：網址加 ?syncdemo → 當成已經連續 11 天、第一次打開有集點卡的版本，點一下畫面看補蓋＋補送（今天會變第 12 天）
+    if (/^(localhost|127\.0\.0\.1|192\.168\.)/.test(location.hostname) && /[?&]syncdemo\b/.test(location.search)) { S.streak = { last: today(Date.now() - DAY), count: 11 }; delete S.stamp; const sm = window.LaraRoom ? LaraRoom.stampItems().filter(i => i.stamp < 30).map(i => i.id) : []; if (S.myroom) S.myroom.own = S.myroom.own.filter(id => !sm.includes(id)); save(); }
     // 本機測試：網址加 ?carddemo → 當成昨天剛蓋滿 30 格，點一下畫面就看到換新卡的過場
     if (/^(localhost|127\.0\.0\.1|192\.168\.)/.test(location.hostname) && /[?&]carddemo\b/.test(location.search)) { S.stamp = Object.assign({}, S.stamp, { n: 30, last: today(Date.now() - DAY) }); delete S.stamp.pick; save(); }
     document.addEventListener('pointerdown', touchVisit, true);

@@ -911,3 +911,8 @@ h1, h2, h3, p { margin: 0; }
 .st-cell img.paw.gold.new { animation: stGold 0.7s 0.35s cubic-bezier(.3, 1.5, .5, 1) both; }
 @keyframes stGold { 0% { opacity: 0; transform: scale(3.2) rotate(-40deg); } 60% { opacity: 1; transform: scale(0.85) rotate(-8deg); } 100% { opacity: 1; transform: scale(1) rotate(-12deg); } }
 .room.nobed [data-k="it-catbed"], .room.nobed .mr-front, .room.nobed [data-k="sh-catbed"] { display: none; } /* 結算畫面、我的碗不畫貓窩 */
+/* 集點卡接上連續天數：補送的抱枕 */
+.st-retro { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 6px; }
+.st-retro span { display: flex; flex-direction: column; align-items: center; gap: 2px; width: 74px; }
+.st-retro img { width: 64px; height: 56px; object-fit: contain; animation: stStamp 0.5s 0.6s cubic-bezier(.3, 1.6, .5, 1) both; }
+.st-retro b { font-size: 11px; font-weight: 900; text-align: center; line-height: 1.3; }
