@@ -109,11 +109,14 @@
     // 最近 14 天：S.days（v50 起才有）；更早的用每個字最後練習的時間推估
     const days = S.days || {}, guess = {};
     Object.values(W).forEach(w => { if (w && w.last) { const d = ymd(w.last); guess[d] = (guess[d] || 0) + 1; } });
+    // 連續天數算到的日子都算有簽到（12/4～12/9 曾經是點畫面就算，那幾天可能沒答題）
+    const signed = {}; if (streak) { const L = new Date(st.last + 'T12:00:00').getTime(); for (let i = 0; i < streak; i++) signed[ymd(L - i * DAY)] = 1; }
     let dayCells = '', active = 0;
     for (let i = 13; i >= 0; i--) {
       const d = ymd(now - i * DAY), n = days[d], g = guess[d], dt = new Date(now - i * DAY);
-      if (n || g) active++;
-      dayCells += `<div class="${n ? 'on' : g ? 'guess' : ''}"><b>${dt.getDate()}</b>${n ? n + ' 題' : g ? '有練' : '—'}</div>`;
+      const sg = signed[d];
+      if (n || g || sg) active++;
+      dayCells += `<div class="${n ? 'on' : g || sg ? 'guess' : ''}"><b>${dt.getDate()}</b>${n ? n + ' 題' : g ? '有練' : sg ? '簽到' : '—'}</div>`;
     }
     // 錯題本（跟網站同一套算法）
     const weak = Object.keys(W).filter(f => wordInfo[f] && (W[f].miss > 0 || W[f].unsure > 0) && W[f].box < 4);
@@ -150,9 +153,9 @@
       <div class="grid2">
         <div class="col">${UNITS ? unitHtml : '<p class="empty">單元資料載入中⋯</p>'}</div>
         <div class="col side">
-          <div class="card item"><div class="sec">最近 14 天（有練 ${active} 天）</div>
+          <div class="card item"><div class="sec">最近 14 天（有來 ${active} 天）</div>
             <div class="days">${dayCells}</div>
-            <p class="sub">深粉紅＝有練、數字是那天答了幾題；淺粉紅＝從單字紀錄推估有練（11/29 之前沒有逐日紀錄）。</p></div>
+            <p class="sub">深粉紅＝有練、數字是那天答了幾題；淺粉紅＝有練（從單字紀錄推估，11/29 之前沒有逐日紀錄）或有簽到（算進連續天數，但那天沒答題）。</p></div>
           <div class="card item"><div class="sec">兌換過的兌換券（${red.length}）</div>
             ${red.length ? red.map(r => `<div class="item-top"><img src="img/reward/${esc(r.img || 'wish')}.webp" alt=""><span><b>${esc(r.name)}</b><small>${esc(r.date)}・用了 ${r.cost} 隻</small></span></div>`).join('') : '<p class="empty">還沒有兌換過。</p>'}</div>
           <div class="card item"><div class="sec">最常錯的字</div>
