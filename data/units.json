@@ -7490,5 +7490,1791 @@
     "pos": "v. 動詞"
    }
   ]
+ },
+ {
+  "id": "8-1",
+  "zh": "秋冬服飾",
+  "en": "Fall and Winter Wardrobe",
+  "ch": 8,
+  "words": [
+   {
+    "f": "8-1-01-down-vest",
+    "en": "down vest",
+    "zh": "羽絨背心",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-1-02-turtleneck-sweater",
+    "en": "turtleneck sweater",
+    "zh": "高領毛衣；套頭衫",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-1-03-v-neck-sweater",
+    "en": "V-neck sweater",
+    "zh": "V 領毛衣",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-1-04-crewneck-sweater",
+    "en": "crewneck sweater",
+    "zh": "圓領毛衣",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-1-05-cardigan",
+    "en": "cardigan",
+    "zh": "開襟羊毛衫",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-1-06-thermal-underwear",
+    "en": "thermal underwear",
+    "zh": "發熱衣；保暖內衣",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-1-07-windbreaker",
+    "en": "windbreaker",
+    "zh": "防風外套",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-1-08-hoodie",
+    "en": "hoodie",
+    "zh": "帽 T；連帽衫",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-1-09-fleece-jacket",
+    "en": "fleece jacket",
+    "zh": "抓毛絨外套",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-1-10-denim-jacket",
+    "en": "denim jacket",
+    "zh": "牛仔外套；丹寧外套",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-1-11-parka",
+    "en": "parka",
+    "zh": "連帽禦寒外套",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-1-12-trench-coat",
+    "en": "trench coat",
+    "zh": "風衣",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-1-13-chinos",
+    "en": "chinos",
+    "zh": "斜紋棉布褲",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-1-14-duffle-coat",
+    "en": "duffle coat",
+    "zh": "牛角扣外套",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-1-15-sweater-vest",
+    "en": "sweater vest",
+    "zh": "毛衣背心",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-1-16-wrap-coat",
+    "en": "wrap coat",
+    "zh": "裹式大衣",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-1-17-corduroy-pants",
+    "en": "corduroy pants",
+    "zh": "燈芯絨褲",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-1-18-bobble-hat",
+    "en": "bobble hat",
+    "zh": "絨球帽",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-1-19-wool-socks",
+    "en": "wool socks",
+    "zh": "羊毛襪",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-1-20-earmuffs",
+    "en": "earmuffs",
+    "zh": "耳罩",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-1-21-peruvian-hat",
+    "en": "Peruvian hat",
+    "zh": "保暖護耳帽",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-1-22-gloves",
+    "en": "gloves",
+    "zh": "分指手套",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-1-23-infinity-scarf",
+    "en": "infinity scarf",
+    "zh": "圍脖",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-1-24-mittens",
+    "en": "mittens",
+    "zh": "連指手套",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-1-25-scarf",
+    "en": "scarf",
+    "zh": "圍巾",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-1-26-cashmere",
+    "en": "cashmere",
+    "zh": "喀什米爾羊毛",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-1-27-cotton",
+    "en": "cotton",
+    "zh": "棉",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-1-28-leather",
+    "en": "leather",
+    "zh": "皮革",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-1-29-silk",
+    "en": "silk",
+    "zh": "絲（綢）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-1-30-suede",
+    "en": "suede",
+    "zh": "絨面革；（仿）麂皮",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-1-31-wool",
+    "en": "wool",
+    "zh": "羊毛",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "8-2",
+  "zh": "春夏服飾",
+  "en": "Spring and Summer Wardrobe",
+  "ch": 8,
+  "words": [
+   {
+    "f": "8-2-01-hair-clip",
+    "en": "hair clip",
+    "zh": "髮夾",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-02-headband",
+    "en": "headband",
+    "zh": "髮箍；束髮帶",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-03-sunglasses",
+    "en": "sunglasses",
+    "zh": "太陽眼鏡",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-04-tank-top",
+    "en": "tank top",
+    "zh": "無袖背心上衣",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-05-palazzo-pants",
+    "en": "palazzo pants",
+    "zh": "寬褲",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-06-crop-top",
+    "en": "crop top",
+    "zh": "露腹短上衣",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-07-off-the-shoulder-blouse",
+    "en": "off-the-shoulder blouse",
+    "zh": "露肩平口罩衫",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-08-polo-shirt",
+    "en": "polo shirt",
+    "zh": "polo 衫；馬球衫",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-09-sandals",
+    "en": "sandals",
+    "zh": "涼鞋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-10-tassel-earrings",
+    "en": "tassel earrings",
+    "zh": "流蘇耳環",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-11-floral-embroidered-shirt",
+    "en": "floral-embroidered shirt",
+    "zh": "繡花襯衫",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-12-distressed-jeans",
+    "en": "distressed jeans",
+    "zh": "刷破牛仔褲；破褲",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-13-straight-leg-jeans",
+    "en": "straight-leg jeans",
+    "zh": "直筒牛仔褲",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-14-low-rise-skinny-jeans",
+    "en": "low-rise skinny jeans",
+    "zh": "低腰窄版牛仔褲",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-15-boyfriend-jeans",
+    "en": "boyfriend jeans",
+    "zh": "男朋友牛仔褲（腰身和剪裁較為寬鬆）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-16-tunic",
+    "en": "tunic",
+    "zh": "長版上衣",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-17-halter-top",
+    "en": "halter top",
+    "zh": "露背上衣",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-18-romper",
+    "en": "romper",
+    "zh": "連身短褲",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-19-sundress",
+    "en": "sundress",
+    "zh": "夏日洋裝；吊帶裙",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-20-wrap-dress",
+    "en": "wrap dress",
+    "zh": "（V 領）裹身式洋裝",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-21-maxi-dress",
+    "en": "maxi dress",
+    "zh": "長洋裝",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-22-button-down-shirt",
+    "en": "button-down shirt",
+    "zh": "扣領襯衫（領口有鈕扣的襯衫）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-23-cargo-shorts",
+    "en": "cargo shorts",
+    "zh": "工作短褲",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-24-canvas-shoes",
+    "en": "canvas shoes",
+    "zh": "帆布鞋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-25-straw-hat",
+    "en": "straw hat",
+    "zh": "草帽",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-26-t-shirt",
+    "en": "T-shirt",
+    "zh": "T 恤",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-27-beach-trunks",
+    "en": "beach trunks",
+    "zh": "海灘褲",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-28-flip-flops",
+    "en": "flip-flops",
+    "zh": "夾腳拖、人字拖",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-29-hawaiian-shirt-bold-print-shirt",
+    "en": "Hawaiian shirt/bold-print shirt",
+    "zh": "夏威夷衫",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-30-pleated-skirt",
+    "en": "pleated skirt",
+    "zh": "百褶裙",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-31-cutoff-shorts",
+    "en": "cutoff shorts",
+    "zh": "抽鬚短褲、不修邊短褲",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-32-miniskirt",
+    "en": "miniskirt",
+    "zh": "迷你裙",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-33-a-line-skirt",
+    "en": "A-line skirt",
+    "zh": "A 字裙",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-34-denim-skirt",
+    "en": "denim skirt",
+    "zh": "牛仔裙",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-2-35-hand-wash",
+    "en": "hand wash",
+    "zh": "手洗",
+    "pos": "phr. 片語"
+   },
+   {
+    "f": "8-2-36-machine-wash",
+    "en": "machine wash",
+    "zh": "機洗",
+    "pos": "phr. 片語"
+   },
+   {
+    "f": "8-2-37-tumble-dry",
+    "en": "tumble dry",
+    "zh": "可翻轉烘乾",
+    "pos": "phr. 片語"
+   },
+   {
+    "f": "8-2-38-hang-to-dry",
+    "en": "hang to dry",
+    "zh": "懸掛晾乾",
+    "pos": "phr. 片語"
+   },
+   {
+    "f": "8-2-39-iron-low",
+    "en": "iron low",
+    "zh": "低溫熨燙",
+    "pos": "phr. 片語"
+   },
+   {
+    "f": "8-2-40-do-not-wash",
+    "en": "do not wash",
+    "zh": "不可水洗",
+    "pos": "phr. 片語"
+   },
+   {
+    "f": "8-2-41-do-not-bleach",
+    "en": "do not bleach",
+    "zh": "不可漂白",
+    "pos": "phr. 片語"
+   },
+   {
+    "f": "8-2-42-low-heat",
+    "en": "low heat",
+    "zh": "低溫烘乾",
+    "pos": "phr. 片語"
+   },
+   {
+    "f": "8-2-43-dry-flat",
+    "en": "dry flat",
+    "zh": "平攤晾乾",
+    "pos": "phr. 片語"
+   },
+   {
+    "f": "8-2-44-do-not-iron",
+    "en": "do not iron",
+    "zh": "不可熨燙",
+    "pos": "phr. 片語"
+   },
+   {
+    "f": "8-2-45-wash-at-or-below-30-degrees",
+    "en": "wash at or below 30 degrees",
+    "zh": "最高水溫 30°C",
+    "pos": "phr. 片語"
+   },
+   {
+    "f": "8-2-46-dry-clean-only",
+    "en": "dry clean only",
+    "zh": "只能乾洗",
+    "pos": "phr. 片語"
+   },
+   {
+    "f": "8-2-47-medium-heat",
+    "en": "medium heat",
+    "zh": "中溫烘乾",
+    "pos": "phr. 片語"
+   },
+   {
+    "f": "8-2-48-do-not-wring",
+    "en": "do not wring",
+    "zh": "不可擰乾",
+    "pos": "phr. 片語"
+   },
+   {
+    "f": "8-2-49-no-steam",
+    "en": "no steam",
+    "zh": "不可蒸氣熨燙",
+    "pos": "phr. 片語"
+   }
+  ]
+ },
+ {
+  "id": "d14",
+  "zh": "逛街購物",
+  "en": "Going Shopping",
+  "ch": 8,
+  "words": [
+   {
+    "f": "d-82-accessory",
+    "en": "accessory",
+    "zh": "配件；飾品",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "d-83-associate",
+    "en": "associate",
+    "zh": "員工；同事、合夥人（sales associate 指「銷售人員」）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "d-84-medium",
+    "en": "medium",
+    "zh": "（尺寸）中號 adj. 中號的；中等的",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "d-85-floral",
+    "en": "floral",
+    "zh": "有花卉圖案的；以花朵裝飾的",
+    "pos": "adj. 形容詞"
+   },
+   {
+    "f": "d-86-wedges",
+    "en": "wedges",
+    "zh": "楔型鞋；坡跟鞋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "d-87-awesome",
+    "en": "awesome",
+    "zh": "（口語）極棒的；令人敬畏的",
+    "pos": "adj. 形容詞"
+   }
+  ]
+ },
+ {
+  "id": "8-3",
+  "zh": "穿衣風格",
+  "en": "Fashion Styles",
+  "ch": 8,
+  "words": [
+   {
+    "f": "8-3-01-harem-pants",
+    "en": "harem pants",
+    "zh": "哈倫褲；燈籠褲",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-3-02-fringe-coat",
+    "en": "fringe coat",
+    "zh": "流蘇外套",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-3-03-bracelet",
+    "en": "bracelet",
+    "zh": "手鐲、手鍊",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-3-04-flat-sandals",
+    "en": "flat sandals",
+    "zh": "平底涼鞋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-3-05-floral-print-dress",
+    "en": "floral print dress",
+    "zh": "印花洋裝",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-3-06-oversized-v-neck",
+    "en": "oversized V-neck",
+    "zh": "寬鬆版 V 領衫",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-3-07-varsity-jacket",
+    "en": "varsity jacket",
+    "zh": "棒球夾克",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-3-08-flannel-shirt",
+    "en": "flannel shirt",
+    "zh": "法蘭絨衫",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-3-09-sweatpants",
+    "en": "sweatpants",
+    "zh": "運動長褲",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-3-10-silk-tie",
+    "en": "silk tie",
+    "zh": "絲綢領帶",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-3-11-sheath-dress",
+    "en": "sheath dress",
+    "zh": "緊身連衣裙",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-3-12-pencil-skirt",
+    "en": "pencil skirt",
+    "zh": "鉛筆裙；緊身窄裙",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-3-13-dark-suit",
+    "en": "dark suit",
+    "zh": "深色西裝",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-3-14-navy-blue-blazer",
+    "en": "navy blue blazer",
+    "zh": "深藍色休閒西裝外套",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-3-15-beret",
+    "en": "beret",
+    "zh": "貝雷帽",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-3-16-oxford-shirt",
+    "en": "oxford shirt",
+    "zh": "牛津襯衫",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-3-17-plaid-skirt",
+    "en": "plaid skirt",
+    "zh": "花呢格紋裙",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-3-18-camisole",
+    "en": "camisole",
+    "zh": "吊帶背心；細肩帶背心",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-3-19-chiffon-skirt",
+    "en": "chiffon skirt",
+    "zh": "紗裙",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-3-20-floaty-blouse",
+    "en": "floaty blouse",
+    "zh": "飄逸襯衫",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-3-21-lace-dress",
+    "en": "lace dress",
+    "zh": "蕾絲洋裝",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "8-4",
+  "zh": "穿搭配色指南",
+  "en": "Color Guide for Outfits",
+  "ch": 8,
+  "words": [
+   {
+    "f": "8-4-01-warm-colors",
+    "en": "warm colors",
+    "zh": "暖色系",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-02-cool-colors",
+    "en": "cool colors",
+    "zh": "冷色系",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-03-red",
+    "en": "red",
+    "zh": "紅色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-04-red-orange",
+    "en": "red-orange",
+    "zh": "橘紅色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-05-orange",
+    "en": "orange",
+    "zh": "橘色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-06-yellow-orange",
+    "en": "yellow-orange",
+    "zh": "橘黃色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-07-yellow",
+    "en": "yellow",
+    "zh": "黃色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-08-yellow-green",
+    "en": "yellow-green",
+    "zh": "黃綠色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-09-green",
+    "en": "green",
+    "zh": "綠色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-10-blue-green",
+    "en": "blue-green",
+    "zh": "藍綠色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-11-blue",
+    "en": "blue",
+    "zh": "藍色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-12-blue-violet",
+    "en": "blue-violet",
+    "zh": "藍紫色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-13-violet",
+    "en": "violet",
+    "zh": "紫羅蘭色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-14-red-violet",
+    "en": "red-violet",
+    "zh": "紫紅色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-15-color-wheel",
+    "en": "color wheel",
+    "zh": "色輪、色環",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-16-monochromatic-colors",
+    "en": "monochromatic colors",
+    "zh": "單色系的顏色（指由相同色調的不同深淺或明暗度組成的顏色）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-17-analogous-colors",
+    "en": "analogous colors",
+    "zh": "類似色、相似色（指色環上九十度內的鄰近色彩）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-18-complementary-colors",
+    "en": "complementary colors",
+    "zh": "互補色、對比色（指位在色輪上相對位置的兩種顏色）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-19-achromatic-colors",
+    "en": "achromatic colors",
+    "zh": "無彩色；無色（指黑、白、灰三種顏色）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-20-scarlet",
+    "en": "scarlet",
+    "zh": "猩紅色、鮮紅色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-21-burgundy",
+    "en": "burgundy",
+    "zh": "勃艮第酒紅；酒紅色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-22-lavender",
+    "en": "lavender",
+    "zh": "薰衣草色、淡紫色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-23-pink",
+    "en": "pink",
+    "zh": "粉紅",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-24-lilac",
+    "en": "lilac",
+    "zh": "丁香紫色、淡紫色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-25-camel",
+    "en": "camel",
+    "zh": "駝色、淺黃褐色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-26-navy-blue",
+    "en": "navy blue",
+    "zh": "海軍藍、藏青",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-27-coral",
+    "en": "coral",
+    "zh": "珊瑚色、橘紅色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-28-tiffany-blue",
+    "en": "Tiffany blue",
+    "zh": "蒂芙尼藍",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-29-khaki",
+    "en": "khaki",
+    "zh": "卡其色、土黃色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-30-olive-drab",
+    "en": "olive drab",
+    "zh": "橄欖綠、淡綠褐色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-31-denim",
+    "en": "denim",
+    "zh": "丹寧布色、靛藍",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-32-coyote",
+    "en": "coyote",
+    "zh": "狼棕色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-33-sand-beige",
+    "en": "sand beige",
+    "zh": "沙棕色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-34-lime-green",
+    "en": "lime green",
+    "zh": "萊姆綠、淡黃綠色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-4-35-sky-blue",
+    "en": "sky blue",
+    "zh": "天藍色",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "8-5",
+  "zh": "各式鞋子",
+  "en": "A Collection of Shoes",
+  "ch": 8,
+  "words": [
+   {
+    "f": "8-5-01-high-heels",
+    "en": "high heels",
+    "zh": "高跟鞋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-5-02-kitten-heels",
+    "en": "kitten heels",
+    "zh": "短跟鞋、低跟鞋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-5-03-tongue",
+    "en": "tongue",
+    "zh": "鞋舌",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-5-04-eyelet",
+    "en": "eyelet",
+    "zh": "鞋帶孔（穿繩線用的孔眼）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-5-05-shoelace",
+    "en": "shoelace",
+    "zh": "鞋帶",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-5-06-heel",
+    "en": "heel",
+    "zh": "鞋跟",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-5-07-sole",
+    "en": "sole",
+    "zh": "鞋底",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-5-08-oxford-shoes",
+    "en": "oxford shoes",
+    "zh": "牛津鞋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-5-09-mules",
+    "en": "mules",
+    "zh": "穆勒鞋；裸跟鞋（露出後腳跟的鞋）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-5-10-block-heel-pumps",
+    "en": "block-heel pumps",
+    "zh": "粗跟鞋（亦稱為 block heels [blɑk][hilz]）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-5-11-platforms",
+    "en": "platforms",
+    "zh": "厚底鞋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-5-12-thigh-high-boots",
+    "en": "thigh-high boots",
+    "zh": "過膝長靴（「及膝長靴」則稱為 knee-high boots）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-5-13-cowboy-boots",
+    "en": "cowboy boots",
+    "zh": "牛仔靴",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-5-14-ballet-flats",
+    "en": "ballet flats",
+    "zh": "芭蕾平底鞋、娃娃鞋（亦稱為 dolly shoes [ˋdɑli]）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-5-15-snow-boots-ugg-boots",
+    "en": "snow boots/ugg boots",
+    "zh": "雪靴",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-5-16-loafers",
+    "en": "loafers",
+    "zh": "樂福鞋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-5-17-tuxedo-shoes",
+    "en": "tuxedo shoes",
+    "zh": "燕尾服鞋（通常為漆皮、尖頭的簡潔設計）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-5-18-boat-shoes",
+    "en": "boat shoes",
+    "zh": "帆船鞋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-5-19-moccasins",
+    "en": "moccasins",
+    "zh": "莫卡辛鞋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-5-20-crocs",
+    "en": "Crocs",
+    "zh": "鱷魚鞋；布希鞋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-5-21-hiking-shoes",
+    "en": "hiking shoes",
+    "zh": "登山鞋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-5-22-basketball-shoes",
+    "en": "basketball shoes",
+    "zh": "籃球鞋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-5-23-running-shoes",
+    "en": "running shoes",
+    "zh": "慢跑鞋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-5-24-soccer-shoes",
+    "en": "soccer shoes",
+    "zh": "足球鞋（亦稱為 cleats [klits] 或 football boots；「田徑用釘鞋」則稱為 spikes [spaɪks]）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-5-25-slides",
+    "en": "slides",
+    "zh": "運動拖鞋（亦稱為 sports slippers [spɔrts][ˋslɪpɚz]）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-5-26-sneakers",
+    "en": "sneakers",
+    "zh": "運動鞋",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "d15",
+  "zh": "選購鞋子",
+  "en": "Shopping for Shoes",
+  "ch": 8,
+  "words": [
+   {
+    "f": "d-88-tourist",
+    "en": "tourist",
+    "zh": "觀光客、遊客",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "d-89-device",
+    "en": "device",
+    "zh": "器具、儀器；裝置",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "d-90-measure",
+    "en": "measure",
+    "zh": "測量",
+    "pos": "v. 動詞"
+   },
+   {
+    "f": "d-91-rack",
+    "en": "rack",
+    "zh": "架子",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "d-92-casual",
+    "en": "casual",
+    "zh": "（服裝）非正式的、休閒的；隨意的",
+    "pos": "adj. 形容詞"
+   },
+   {
+    "f": "d-93-stylish",
+    "en": "stylish",
+    "zh": "格調優雅的；時尚的",
+    "pos": "adj. 形容詞"
+   }
+  ]
+ },
+ {
+  "id": "8-6",
+  "zh": "各式各樣的包包",
+  "en": "A Variety of Bags",
+  "ch": 8,
+  "words": [
+   {
+    "f": "8-6-01-tote-bag",
+    "en": "tote bag",
+    "zh": "托特包",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-6-02-fringe-bag",
+    "en": "fringe bag",
+    "zh": "流蘇包",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-6-03-hobo-bag",
+    "en": "hobo bag",
+    "zh": "流浪包；水餃包",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-6-04-basket-bag",
+    "en": "basket bag",
+    "zh": "竹籐包；籐籃包",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-6-05-baguette-bag",
+    "en": "baguette bag",
+    "zh": "法棍包",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-6-06-messenger-bag-courier-bag",
+    "en": "messenger bag/courier bag",
+    "zh": "郵差包",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-6-07-dopp-kit",
+    "en": "Dopp kit",
+    "zh": "盥洗包；收納包（源自商標名，亦稱為 toiletry bag [ˋtɔɪlətri][bæg]）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-6-08-fanny-pack",
+    "en": "fanny pack",
+    "zh": "霹靂腰包",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-6-09-luggage-with-wheels",
+    "en": "luggage with wheels",
+    "zh": "滾輪行李箱",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-6-10-duffel-bag",
+    "en": "duffel bag",
+    "zh": "圓筒旅行包",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-6-11-bowling-bag",
+    "en": "bowling bag",
+    "zh": "保齡球包",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-6-12-wristlet",
+    "en": "wristlet",
+    "zh": "手腕包",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-6-13-minaudiere",
+    "en": "minaudiere",
+    "zh": "晚宴包",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-6-14-kiss-lock-clutch",
+    "en": "kiss lock clutch",
+    "zh": "吻鎖包",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-6-15-clutch-bag",
+    "en": "clutch bag",
+    "zh": "手拿包",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-6-16-satchel",
+    "en": "satchel",
+    "zh": "劍橋包",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-6-17-hat-box-bag",
+    "en": "hat box bag",
+    "zh": "帽盒包",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-6-18-doctor-bag",
+    "en": "doctor bag",
+    "zh": "醫生包",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-6-19-saddle-bag",
+    "en": "saddle bag",
+    "zh": "馬鞍包",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-6-20-briefcase",
+    "en": "briefcase",
+    "zh": "公事包",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-6-21-weekender-backpack",
+    "en": "weekender backpack",
+    "zh": "旅行背包（亦稱為 weekender (bag) [ˋwikˋɛndɚ][bæg] 或 weekend case [ˋwikˏɛnd][kes]）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-6-22-bucket-bag",
+    "en": "bucket bag",
+    "zh": "水桶包",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-6-23-drawstring-bag",
+    "en": "drawstring bag",
+    "zh": "束口袋",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "8-7",
+  "zh": "美妝用品",
+  "en": "Beauty Products",
+  "ch": 8,
+  "words": [
+   {
+    "f": "8-7-01-setting-spray",
+    "en": "setting spray",
+    "zh": "定妝噴霧",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-02-cotton-pad",
+    "en": "cotton pad",
+    "zh": "化妝棉",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-03-bb-cream",
+    "en": "BB cream",
+    "zh": "BB 霜（blemish balm cream [ˋblɛmɪʃ][bɑm][krim] 的簡稱）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-04-liquid-foundation",
+    "en": "liquid foundation",
+    "zh": "粉底液",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-05-makeup-sponge",
+    "en": "makeup sponge",
+    "zh": "美妝海綿",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-06-powder-puff",
+    "en": "powder puff",
+    "zh": "粉撲",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-07-loose-powder",
+    "en": "loose powder",
+    "zh": "蜜粉",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-08-blush",
+    "en": "blush",
+    "zh": "腮紅",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-09-lip-gloss",
+    "en": "lip gloss",
+    "zh": "唇蜜",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-10-lipstick",
+    "en": "lipstick",
+    "zh": "口紅",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-11-eyelash-curler",
+    "en": "eyelash curler",
+    "zh": "睫毛夾",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-12-mascara-wand",
+    "en": "mascara wand",
+    "zh": "睫毛刷",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-13-eyebrow-powder",
+    "en": "eyebrow powder",
+    "zh": "眉粉",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-14-eye-shadow",
+    "en": "eye shadow",
+    "zh": "眼影",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-15-contour-palette",
+    "en": "contour palette",
+    "zh": "修容餅",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-16-liquid-eyeliner",
+    "en": "liquid eyeliner",
+    "zh": "眼線液",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-17-gel-eyeliner",
+    "en": "gel eyeliner",
+    "zh": "眼線膠筆",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-18-lip-liner",
+    "en": "lip liner",
+    "zh": "唇線筆",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-19-eye-shadow-brush",
+    "en": "eye shadow brush",
+    "zh": "眼影刷",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-20-powder-brush",
+    "en": "powder brush",
+    "zh": "蜜粉刷",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-21-cosmetic-pencil-sharpener",
+    "en": "cosmetic pencil sharpener",
+    "zh": "彩妝削筆器",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-22-eyebrow-spoolie",
+    "en": "eyebrow spoolie",
+    "zh": "眉毛捲刷",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-23-angled-makeup-brush",
+    "en": "angled makeup brush",
+    "zh": "斜角刷",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-24-foundation-brush",
+    "en": "foundation brush",
+    "zh": "粉底刷",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-25-toner",
+    "en": "toner",
+    "zh": "化妝水",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-26-makeup-remover",
+    "en": "makeup remover",
+    "zh": "卸妝產品",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-27-lotion",
+    "en": "lotion",
+    "zh": "乳液",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-28-face-mask",
+    "en": "face mask",
+    "zh": "面膜",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-29-facial-cleanser",
+    "en": "facial cleanser",
+    "zh": "洗臉用品",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-30-exfoliator-scrub",
+    "en": "exfoliator/scrub",
+    "zh": "去角質產品",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-31-moisturizer",
+    "en": "moisturizer",
+    "zh": "保濕霜",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-32-eyebrow-razor",
+    "en": "eyebrow razor",
+    "zh": "修眉刀",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-33-razor",
+    "en": "razor",
+    "zh": "刮鬍刀、除毛刀",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-34-tweezers",
+    "en": "tweezers",
+    "zh": "拔眉夾",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-35-false-eyelashes",
+    "en": "false eyelashes",
+    "zh": "假睫毛",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-36-aftershave",
+    "en": "aftershave",
+    "zh": "鬍後水",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-37-cologne",
+    "en": "cologne",
+    "zh": "古龍水",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-38-perfume",
+    "en": "perfume",
+    "zh": "香水",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-39-deodorant",
+    "en": "deodorant",
+    "zh": "體香劑、除臭劑",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-40-dry-shampoo",
+    "en": "dry shampoo",
+    "zh": "乾洗髮",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-41-makeup-mirror",
+    "en": "makeup mirror",
+    "zh": "化妝鏡",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-7-42-cosmetic-bag",
+    "en": "cosmetic bag",
+    "zh": "化妝包",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "8-8",
+  "zh": "美髮沙龍",
+  "en": "At a Hair Salon",
+  "ch": 8,
+  "words": [
+   {
+    "f": "8-8-01-hairstylist",
+    "en": "hairstylist",
+    "zh": "髮型師",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-8-02-barber",
+    "en": "barber",
+    "zh": "理髮師",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-8-03-hair-salon",
+    "en": "hair salon",
+    "zh": "髮廊",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-8-04-barber-shop",
+    "en": "barber shop",
+    "zh": "理髮廳",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-8-05-get-a-haircut",
+    "en": "get a haircut",
+    "zh": "理髮、剪髮",
+    "pos": "v. 動詞片語"
+   },
+   {
+    "f": "8-8-06-trim",
+    "en": "trim",
+    "zh": "修剪",
+    "pos": "v. 動詞"
+   },
+   {
+    "f": "8-8-07-roller",
+    "en": "roller",
+    "zh": "髮捲",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-8-08-get-a-perm",
+    "en": "get a perm",
+    "zh": "燙髮",
+    "pos": "v. 動詞片語"
+   },
+   {
+    "f": "8-8-09-wavy-hair",
+    "en": "wavy hair",
+    "zh": "大波浪",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-8-10-afro",
+    "en": "Afro",
+    "zh": "爆炸頭",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-8-11-pixie-cut",
+    "en": "pixie cut",
+    "zh": "精靈系短髮",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-8-12-straight-hair",
+    "en": "straight hair",
+    "zh": "直髮",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-8-13-bob",
+    "en": "bob",
+    "zh": "鮑伯頭",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-8-14-bangs",
+    "en": "bangs",
+    "zh": "瀏海",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-8-15-electric-clippers",
+    "en": "electric clippers",
+    "zh": "電動剪、電推剪",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-8-16-thinning-scissors",
+    "en": "thinning scissors",
+    "zh": "打薄剪刀",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-8-17-curling-iron",
+    "en": "curling iron",
+    "zh": "捲髮器、電棒捲",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-8-18-straightening-iron",
+    "en": "straightening iron",
+    "zh": "離子夾；直髮器",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-8-19-duck-bill-clip",
+    "en": "duck bill clip",
+    "zh": "鴨嘴夾",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-8-20-hair-dye-brush",
+    "en": "hair dye brush",
+    "zh": "染髮刷",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-8-21-rat-tail-comb",
+    "en": "rat tail comb",
+    "zh": "尖尾梳",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-8-22-hair-dye",
+    "en": "hair dye",
+    "zh": "染髮劑",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-8-23-round-brush",
+    "en": "round brush",
+    "zh": "圓梳",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-8-24-hair-spray",
+    "en": "hair spray",
+    "zh": "定型噴霧",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-8-25-hair-mousse",
+    "en": "hair mousse",
+    "zh": "定型慕斯",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-8-26-claw-clip",
+    "en": "claw clip",
+    "zh": "鯊魚夾",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-8-27-nozzle",
+    "en": "nozzle",
+    "zh": "吹嘴",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-8-28-add-highlights",
+    "en": "add highlights",
+    "zh": "挑染",
+    "pos": "v. 動詞片語"
+   },
+   {
+    "f": "8-8-29-shampoo",
+    "en": "shampoo",
+    "zh": "洗髮",
+    "pos": "v. 動詞"
+   },
+   {
+    "f": "8-8-30-blow-dry",
+    "en": "blow-dry",
+    "zh": "吹乾頭髮",
+    "pos": "v. 動詞"
+   },
+   {
+    "f": "8-8-31-blow-dryer",
+    "en": "blow-dryer",
+    "zh": "吹風機（亦稱為 hair dryer [hɛr][ˋdraɪɚ]）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-8-32-buzz-cut",
+    "en": "buzz cut",
+    "zh": "平頭",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-8-33-crew-cut",
+    "en": "crew cut",
+    "zh": "小平頭（側削漸層）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-8-34-high-and-tight",
+    "en": "high and tight",
+    "zh": "沃克頭、戰士寸頭",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-8-35-mohawk",
+    "en": "Mohawk",
+    "zh": "莫霍克頭、雞冠頭",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "8-8-36-undercut",
+    "en": "undercut",
+    "zh": "削邊頭（側分線上梳）",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "d16",
+  "zh": "上髮廊",
+  "en": "The Hair Salon Experience",
+  "ch": 8,
+  "words": [
+   {
+    "f": "d-94-hip",
+    "en": "hip",
+    "zh": "時髦的、流行的",
+    "pos": "adj. 形容詞"
+   },
+   {
+    "f": "d-95-wrap",
+    "en": "wrap",
+    "zh": "用……圍繞著；包；裹",
+    "pos": "v. 動詞"
+   },
+   {
+    "f": "d-96-cape",
+    "en": "cape",
+    "zh": "披肩、披風（在此指「髮廊用的圍布」）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "d-97-dye",
+    "en": "dye",
+    "zh": "染髮 n. 染劑",
+    "pos": "v. 動詞"
+   },
+   {
+    "f": "d-98-allergic",
+    "en": "allergic",
+    "zh": "過敏的（be allergic to N. 表示「對……過敏」）",
+    "pos": "adj. 形容詞"
+   },
+   {
+    "f": "d-99-reaction",
+    "en": "reaction",
+    "zh": "（對藥物、食物等的）不良反應；反應、回應",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "d-100-bleach",
+    "en": "bleach",
+    "zh": "漂白、使色彩變淡、使褪色",
+    "pos": "v. 動詞"
+   },
+   {
+    "f": "d-101-capable",
+    "en": "capable",
+    "zh": "有能力的、能幹的（in sb's capable hands 指「由某人來處理」）",
+    "pos": "adj. 形容詞"
+   }
+  ]
  }
 ]

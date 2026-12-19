@@ -4802,5 +4802,1137 @@
 "d-81-wilt": {
 "kk": "[wɪlt]",
 "src": "book"
+},
+"8-1-01-down-vest": {
+"kk": "[daʊn] [vɛst]",
+"src": "book"
+},
+"8-1-02-turtleneck-sweater": {
+"kk": "[ˋtɝtḷˏnɛk] [ˋswɛtɚ]",
+"src": "book"
+},
+"8-1-03-v-neck-sweater": {
+"kk": "[ˋviˏnɛk] [ˋswɛtɚ]",
+"src": "book"
+},
+"8-1-04-crewneck-sweater": {
+"kk": "[ˋkruˏnɛk] [ˋswɛtɚ]",
+"src": "book"
+},
+"8-1-05-cardigan": {
+"kk": "[ˋkɑrdɪgən]",
+"src": "book"
+},
+"8-1-06-thermal-underwear": {
+"kk": "[ˋθɝməl] [ˋʌndɚˏwɛr]",
+"src": "book"
+},
+"8-1-07-windbreaker": {
+"kk": "[ˋwɪndˏbrekɚ]",
+"src": "book"
+},
+"8-1-08-hoodie": {
+"kk": "[ˋhʊdi]",
+"src": "book"
+},
+"8-1-09-fleece-jacket": {
+"kk": "[flis] [ˋdʒækət]",
+"src": "book"
+},
+"8-1-10-denim-jacket": {
+"kk": "[ˋdɛnəm] [ˋdʒækət]",
+"src": "book"
+},
+"8-1-11-parka": {
+"kk": "[ˋpɑrkə]",
+"src": "book"
+},
+"8-1-12-trench-coat": {
+"kk": "[trɛntʃ] [kot]",
+"src": "book"
+},
+"8-1-13-chinos": {
+"kk": "[ˋtʃinoz]",
+"src": "book"
+},
+"8-1-14-duffle-coat": {
+"kk": "[ˋdʌfəl] [kot]",
+"src": "book"
+},
+"8-1-15-sweater-vest": {
+"kk": "[ˋswɛtɚ] [vɛst]",
+"src": "book"
+},
+"8-1-16-wrap-coat": {
+"kk": "[ræp] [kot]",
+"src": "book"
+},
+"8-1-17-corduroy-pants": {
+"kk": "[ˋkɔrdəˏrɔɪ] [pænts]",
+"src": "book"
+},
+"8-1-18-bobble-hat": {
+"kk": "[ˋbɑbəl] [hæt]",
+"src": "book"
+},
+"8-1-19-wool-socks": {
+"kk": "[wʊl] [sɑks]",
+"src": "book"
+},
+"8-1-20-earmuffs": {
+"kk": "[ˋɪrˏmʌfs]",
+"src": "book"
+},
+"8-1-21-peruvian-hat": {
+"kk": "[pəˋruviən] [hæt]",
+"src": "book"
+},
+"8-1-22-gloves": {
+"kk": "[glʌvz]",
+"src": "book"
+},
+"8-1-23-infinity-scarf": {
+"kk": "[ɪnˋfɪnəti] [skɑrf]",
+"src": "book"
+},
+"8-1-24-mittens": {
+"kk": "[ˋmɪtn̩z]",
+"src": "book"
+},
+"8-1-25-scarf": {
+"kk": "[skɑrf]",
+"src": "book"
+},
+"8-1-26-cashmere": {
+"kk": "[ˋkæʃˏmɪr]",
+"src": "book"
+},
+"8-1-27-cotton": {
+"kk": "[ˋkɑtn̩]",
+"src": "book"
+},
+"8-1-28-leather": {
+"kk": "[ˋlɛðɚ]",
+"src": "book"
+},
+"8-1-29-silk": {
+"kk": "[sɪlk]",
+"src": "book"
+},
+"8-1-30-suede": {
+"kk": "[swed]",
+"src": "book"
+},
+"8-1-31-wool": {
+"kk": "[wʊl]",
+"src": "book"
+},
+"8-2-01-hair-clip": {
+"kk": "[hɛr] [klɪp]",
+"src": "book"
+},
+"8-2-02-headband": {
+"kk": "[ˋhɛdˏbænd]",
+"src": "book"
+},
+"8-2-03-sunglasses": {
+"kk": "[ˋsʌnˏglæsɪz]",
+"src": "book"
+},
+"8-2-04-tank-top": {
+"kk": "[tæŋk] [tɑp]",
+"src": "book"
+},
+"8-2-05-palazzo-pants": {
+"kk": "[pəˋlɑtso] [pænts]",
+"src": "book"
+},
+"8-2-06-crop-top": {
+"kk": "[krɑp] [tɑp]",
+"src": "book"
+},
+"8-2-07-off-the-shoulder-blouse": {
+"kk": "[ˏɔfðəˋʃoldɚ] [blaʊs]",
+"src": "book"
+},
+"8-2-08-polo-shirt": {
+"kk": "[ˋpolo] [ʃɝt]",
+"src": "book"
+},
+"8-2-09-sandals": {
+"kk": "[ˋsændḷz]",
+"src": "book"
+},
+"8-2-10-tassel-earrings": {
+"kk": "[ˋtæsəl] [ˋɪrˏrɪŋz]",
+"src": "book"
+},
+"8-2-11-floral-embroidered-shirt": {
+"kk": "[ˋflɔrəlˏɪmˋbrɔɪdəd] [ʃɝt]",
+"src": "book"
+},
+"8-2-12-distressed-jeans": {
+"kk": "[dɪˋstrɛst] [dʒinz]",
+"src": "book"
+},
+"8-2-13-straight-leg-jeans": {
+"kk": "[ˋstretˋlɛg] [dʒinz]",
+"src": "book"
+},
+"8-2-14-low-rise-skinny-jeans": {
+"kk": "[ˋloˋraɪz] [ˋskɪni] [dʒinz]",
+"src": "book"
+},
+"8-2-15-boyfriend-jeans": {
+"kk": "[ˋbɔɪˏfrɛnd] [dʒinz]",
+"src": "book"
+},
+"8-2-16-tunic": {
+"kk": "[ˋtunɪk]",
+"src": "book"
+},
+"8-2-17-halter-top": {
+"kk": "[ˋhɔltɚ] [tɑp]",
+"src": "book"
+},
+"8-2-18-romper": {
+"kk": "[ˋrɑmpɚ]",
+"src": "book"
+},
+"8-2-19-sundress": {
+"kk": "[ˋsʌnˏdrɛs]",
+"src": "book"
+},
+"8-2-20-wrap-dress": {
+"kk": "[ræp] [drɛs]",
+"src": "book"
+},
+"8-2-21-maxi-dress": {
+"kk": "[ˋmæksi] [drɛs]",
+"src": "book"
+},
+"8-2-22-button-down-shirt": {
+"kk": "[ˋbʌtn̩ˏdaʊn] [ʃɝt]",
+"src": "book"
+},
+"8-2-23-cargo-shorts": {
+"kk": "[ˋkɑrgo] [ʃɔrts]",
+"src": "book"
+},
+"8-2-24-canvas-shoes": {
+"kk": "[ˋkænvəs] [ʃuz]",
+"src": "book"
+},
+"8-2-25-straw-hat": {
+"kk": "[strɔ] [hæt]",
+"src": "book"
+},
+"8-2-26-t-shirt": {
+"kk": "[ˋtiˏʃɝt]",
+"src": "book"
+},
+"8-2-27-beach-trunks": {
+"kk": "[bitʃ] [trʌŋks]",
+"src": "book"
+},
+"8-2-28-flip-flops": {
+"kk": "[ˋflɪpˏflɑps]",
+"src": "book"
+},
+"8-2-29-hawaiian-shirt-bold-print-shirt": {
+"kk": "[həˋwɑjən] [ˋboldˋprɪnt] [ʃɝt]",
+"src": "book"
+},
+"8-2-30-pleated-skirt": {
+"kk": "[ˋplitɪd] [skɝt]",
+"src": "book"
+},
+"8-2-31-cutoff-shorts": {
+"kk": "[ˋkʌtˏɔf] [ʃɔrts]",
+"src": "book"
+},
+"8-2-32-miniskirt": {
+"kk": "[ˋmɪniˏskɝt]",
+"src": "book"
+},
+"8-2-33-a-line-skirt": {
+"kk": "[ˋeˏlaɪn] [skɝt]",
+"src": "book"
+},
+"8-2-34-denim-skirt": {
+"kk": "[ˋdɛnəm] [skɝt]",
+"src": "book"
+},
+"8-2-35-hand-wash": {
+"kk": "[hænd] [wɑʃ]",
+"src": "dict"
+},
+"8-2-36-machine-wash": {
+"kk": "[məˋʃin] [wɑʃ]",
+"src": "dict"
+},
+"8-2-37-tumble-dry": {
+"kk": "[ˋtʌmbḷ] [draɪ]",
+"src": "dict"
+},
+"8-2-38-hang-to-dry": {
+"kk": "[hæŋ] [tu] [draɪ]",
+"src": "dict"
+},
+"8-2-39-iron-low": {
+"kk": "[ˋaɪɚn] [lo]",
+"src": "dict"
+},
+"8-2-40-do-not-wash": {
+"kk": "[du] [nɑt] [wɑʃ]",
+"src": "dict"
+},
+"8-2-41-do-not-bleach": {
+"kk": "[du] [nɑt] [blitʃ]",
+"src": "dict"
+},
+"8-2-42-low-heat": {
+"kk": "[lo] [hit]",
+"src": "dict"
+},
+"8-2-43-dry-flat": {
+"kk": "[draɪ] [flæt]",
+"src": "dict"
+},
+"8-2-44-do-not-iron": {
+"kk": "[du] [nɑt] [ˋaɪɚn]",
+"src": "dict"
+},
+"8-2-45-wash-at-or-below-30-degrees": {
+"kk": "[wɑʃ] [æt] [ɔr] [bəˋlo] [ˋθɝti] [dɪˋgriz]",
+"src": "dict"
+},
+"8-2-46-dry-clean-only": {
+"kk": "[draɪ] [klin] [ˋonli]",
+"src": "dict"
+},
+"8-2-47-medium-heat": {
+"kk": "[ˋmidiəm] [hit]",
+"src": "dict"
+},
+"8-2-48-do-not-wring": {
+"kk": "[du] [nɑt] [rɪŋ]",
+"src": "dict"
+},
+"8-2-49-no-steam": {
+"kk": "[no] [stim]",
+"src": "dict"
+},
+"d-82-accessory": {
+"kk": "[ɪkˋsɛsəri]",
+"src": "book"
+},
+"d-83-associate": {
+"kk": "[əˋsosiət]",
+"src": "book"
+},
+"d-84-medium": {
+"kk": "[ˋmidiəm]",
+"src": "book"
+},
+"d-85-floral": {
+"kk": "[ˋflɔrəl]",
+"src": "book"
+},
+"d-86-wedges": {
+"kk": "[ˋwɛdʒəs]",
+"src": "book"
+},
+"d-87-awesome": {
+"kk": "[ˋɔsəm]",
+"src": "book"
+},
+"8-3-01-harem-pants": {
+"kk": "[ˋhɛrəm] [pænts]",
+"src": "book"
+},
+"8-3-02-fringe-coat": {
+"kk": "[frɪndʒ] [kot]",
+"src": "book"
+},
+"8-3-03-bracelet": {
+"kk": "[ˋbreslət]",
+"src": "book"
+},
+"8-3-04-flat-sandals": {
+"kk": "[flæt] [ˋsændḷz]",
+"src": "book"
+},
+"8-3-05-floral-print-dress": {
+"kk": "[ˋflɔrəl] [prɪnt] [drɛs]",
+"src": "book"
+},
+"8-3-06-oversized-v-neck": {
+"kk": "[ˏovɚˋsaɪzd] [ˋviˏnɛk]",
+"src": "book"
+},
+"8-3-07-varsity-jacket": {
+"kk": "[ˋvɑrsəti] [ˋdʒækət]",
+"src": "book"
+},
+"8-3-08-flannel-shirt": {
+"kk": "[ˋflænḷ] [ʃɝt]",
+"src": "book"
+},
+"8-3-09-sweatpants": {
+"kk": "[ˋswɛtˏpænts]",
+"src": "book"
+},
+"8-3-10-silk-tie": {
+"kk": "[sɪlk] [taɪ]",
+"src": "book"
+},
+"8-3-11-sheath-dress": {
+"kk": "[ʃiθ] [drɛs]",
+"src": "book"
+},
+"8-3-12-pencil-skirt": {
+"kk": "[ˋpɛnsəl] [skɝt]",
+"src": "book"
+},
+"8-3-13-dark-suit": {
+"kk": "[dɑrk] [sut]",
+"src": "book"
+},
+"8-3-14-navy-blue-blazer": {
+"kk": "[ˋnevi] [blu] [ˋblezɚ]",
+"src": "book"
+},
+"8-3-15-beret": {
+"kk": "[bəˋre]",
+"src": "book"
+},
+"8-3-16-oxford-shirt": {
+"kk": "[ˋɑksfɚd] [ʃɝt]",
+"src": "book"
+},
+"8-3-17-plaid-skirt": {
+"kk": "[plæd] [skɝt]",
+"src": "book"
+},
+"8-3-18-camisole": {
+"kk": "[ˋkæməˏsol]",
+"src": "book"
+},
+"8-3-19-chiffon-skirt": {
+"kk": "[ʃɪˋfɑn] [skɝt]",
+"src": "book"
+},
+"8-3-20-floaty-blouse": {
+"kk": "[ˋfloti] [blaʊs]",
+"src": "book"
+},
+"8-3-21-lace-dress": {
+"kk": "[les] [drɛs]",
+"src": "book"
+},
+"8-4-01-warm-colors": {
+"kk": "[wɔrm] [ˋkʌlɚz]",
+"src": "dict"
+},
+"8-4-02-cool-colors": {
+"kk": "[kul] [ˋkʌlɚz]",
+"src": "dict"
+},
+"8-4-03-red": {
+"kk": "[rɛd]",
+"src": "book"
+},
+"8-4-04-red-orange": {
+"kk": "[rɛd] [ˋɔrɪndʒ]",
+"src": "dict"
+},
+"8-4-05-orange": {
+"kk": "[ˋɔrɪndʒ]",
+"src": "book"
+},
+"8-4-06-yellow-orange": {
+"kk": "[ˋjɛlo] [ˋɔrɪndʒ]",
+"src": "dict"
+},
+"8-4-07-yellow": {
+"kk": "[ˋjɛlo]",
+"src": "book"
+},
+"8-4-08-yellow-green": {
+"kk": "[ˋjɛlo] [grin]",
+"src": "dict"
+},
+"8-4-09-green": {
+"kk": "[grin]",
+"src": "book"
+},
+"8-4-10-blue-green": {
+"kk": "[blu] [grin]",
+"src": "dict"
+},
+"8-4-11-blue": {
+"kk": "[blu]",
+"src": "book"
+},
+"8-4-12-blue-violet": {
+"kk": "[blu] [ˋvaɪələt]",
+"src": "dict"
+},
+"8-4-13-violet": {
+"kk": "[ˋvaɪələt]",
+"src": "book"
+},
+"8-4-14-red-violet": {
+"kk": "[rɛd] [ˋvaɪələt]",
+"src": "dict"
+},
+"8-4-15-color-wheel": {
+"kk": "[ˋkʌlɚ] [wil]",
+"src": "book"
+},
+"8-4-16-monochromatic-colors": {
+"kk": "[ˏmɑnəkroˋmætɪk]",
+"src": "book"
+},
+"8-4-17-analogous-colors": {
+"kk": "[əˋnæləgəs]",
+"src": "book"
+},
+"8-4-18-complementary-colors": {
+"kk": "[ˏkɑmpləˋmɛntəri]",
+"src": "book"
+},
+"8-4-19-achromatic-colors": {
+"kk": "[ˏekrəˋmætɪk]",
+"src": "book"
+},
+"8-4-20-scarlet": {
+"kk": "[ˋskɑrlət]",
+"src": "book"
+},
+"8-4-21-burgundy": {
+"kk": "[ˋbɝgəndi]",
+"src": "book"
+},
+"8-4-22-lavender": {
+"kk": "[ˋlævəndɚ]",
+"src": "book"
+},
+"8-4-23-pink": {
+"kk": "[pɪŋk]",
+"src": "book"
+},
+"8-4-24-lilac": {
+"kk": "[ˋlaɪˏlɑk]",
+"src": "book"
+},
+"8-4-25-camel": {
+"kk": "[ˋkæməl]",
+"src": "book"
+},
+"8-4-26-navy-blue": {
+"kk": "[ˋnevi] [blu]",
+"src": "book"
+},
+"8-4-27-coral": {
+"kk": "[ˋkɔrəl]",
+"src": "book"
+},
+"8-4-28-tiffany-blue": {
+"kk": "[ˋtɪfəni] [blu]",
+"src": "book"
+},
+"8-4-29-khaki": {
+"kk": "[ˋkæki]",
+"src": "book"
+},
+"8-4-30-olive-drab": {
+"kk": "[ˋɑlɪv] [dræb]",
+"src": "book"
+},
+"8-4-31-denim": {
+"kk": "[ˋdɛnəm]",
+"src": "book"
+},
+"8-4-32-coyote": {
+"kk": "[kaɪˋoti]",
+"src": "book"
+},
+"8-4-33-sand-beige": {
+"kk": "[sænd] [beʒ]",
+"src": "book"
+},
+"8-4-34-lime-green": {
+"kk": "[laɪm] [grin]",
+"src": "book"
+},
+"8-4-35-sky-blue": {
+"kk": "[skaɪ] [blu]",
+"src": "book"
+},
+"8-5-01-high-heels": {
+"kk": "[haɪ] [hilz]",
+"src": "book"
+},
+"8-5-02-kitten-heels": {
+"kk": "[ˋkɪtn̩] [hilz]",
+"src": "book"
+},
+"8-5-03-tongue": {
+"kk": "[tʌŋ]",
+"src": "book"
+},
+"8-5-04-eyelet": {
+"kk": "[ˋaɪlət]",
+"src": "book"
+},
+"8-5-05-shoelace": {
+"kk": "[ˋʃuˏles]",
+"src": "book"
+},
+"8-5-06-heel": {
+"kk": "[hil]",
+"src": "book"
+},
+"8-5-07-sole": {
+"kk": "[sol]",
+"src": "book"
+},
+"8-5-08-oxford-shoes": {
+"kk": "[ˋɑksfɚd] [ʃuz]",
+"src": "book"
+},
+"8-5-09-mules": {
+"kk": "[mjulz]",
+"src": "book"
+},
+"8-5-10-block-heel-pumps": {
+"kk": "[ˏblɑkˋhil] [pʌmps]",
+"src": "book"
+},
+"8-5-11-platforms": {
+"kk": "[ˋplætˏfɔrmz]",
+"src": "book"
+},
+"8-5-12-thigh-high-boots": {
+"kk": "[ˋθaɪˋhaɪ] [buts]",
+"src": "book"
+},
+"8-5-13-cowboy-boots": {
+"kk": "[ˋkaʊˏbɔɪ] [buts]",
+"src": "book"
+},
+"8-5-14-ballet-flats": {
+"kk": "[bæˋle] [flæts]",
+"src": "book"
+},
+"8-5-15-snow-boots-ugg-boots": {
+"kk": "[sno] [ʌg] [buts]",
+"src": "book"
+},
+"8-5-16-loafers": {
+"kk": "[ˋlofɚz]",
+"src": "book"
+},
+"8-5-17-tuxedo-shoes": {
+"kk": "[ˏtʌkˋsido] [ʃuz]",
+"src": "book"
+},
+"8-5-18-boat-shoes": {
+"kk": "[bot] [ʃuz]",
+"src": "book"
+},
+"8-5-19-moccasins": {
+"kk": "[ˋmɑkəsənz]",
+"src": "book"
+},
+"8-5-20-crocs": {
+"kk": "[krɑks]",
+"src": "book"
+},
+"8-5-21-hiking-shoes": {
+"kk": "[ˋhaɪkɪŋ] [ʃuz]",
+"src": "book"
+},
+"8-5-22-basketball-shoes": {
+"kk": "[ˋbæskɪtˏbɔl] [ʃuz]",
+"src": "book"
+},
+"8-5-23-running-shoes": {
+"kk": "[ˋrʌnɪŋ] [ʃuz]",
+"src": "book"
+},
+"8-5-24-soccer-shoes": {
+"kk": "[ˋsɑkɚ]",
+"src": "book"
+},
+"8-5-25-slides": {
+"kk": "[slaɪdz]",
+"src": "book"
+},
+"8-5-26-sneakers": {
+"kk": "[ˋsnikɚz]",
+"src": "book"
+},
+"d-88-tourist": {
+"kk": "[ˋtʊrɪst]",
+"src": "book"
+},
+"d-89-device": {
+"kk": "[dɪˋvaɪs]",
+"src": "book"
+},
+"d-90-measure": {
+"kk": "[ˋmɛʒɚ]",
+"src": "book"
+},
+"d-91-rack": {
+"kk": "[ræk]",
+"src": "book"
+},
+"d-92-casual": {
+"kk": "[ˋkæʒʊəl]",
+"src": "book"
+},
+"d-93-stylish": {
+"kk": "[ˋstaɪlɪʃ]",
+"src": "book"
+},
+"8-6-01-tote-bag": {
+"kk": "[tot] [bæg]",
+"src": "book"
+},
+"8-6-02-fringe-bag": {
+"kk": "[frɪndʒ] [bæg]",
+"src": "book"
+},
+"8-6-03-hobo-bag": {
+"kk": "[ˋhobo] [bæg]",
+"src": "book"
+},
+"8-6-04-basket-bag": {
+"kk": "[ˋbæskɪt] [bæg]",
+"src": "book"
+},
+"8-6-05-baguette-bag": {
+"kk": "[bæˋgɛt] [bæg]",
+"src": "book"
+},
+"8-6-06-messenger-bag-courier-bag": {
+"kk": "[ˋmɛsn̩dʒɚ] [ˋkʊriɚ] [bæg]",
+"src": "book"
+},
+"8-6-07-dopp-kit": {
+"kk": "[dɑp] [kɪt]",
+"src": "book"
+},
+"8-6-08-fanny-pack": {
+"kk": "[ˋfæni] [pæk]",
+"src": "book"
+},
+"8-6-09-luggage-with-wheels": {
+"kk": "[ˋlʌgɪdʒ] [wɪθ] [wilz]",
+"src": "book"
+},
+"8-6-10-duffel-bag": {
+"kk": "[ˋdʌfəl] [bæg]",
+"src": "book"
+},
+"8-6-11-bowling-bag": {
+"kk": "[ˋbolɪŋ] [bæg]",
+"src": "book"
+},
+"8-6-12-wristlet": {
+"kk": "[ˋrɪslət]",
+"src": "book"
+},
+"8-6-13-minaudiere": {
+"kk": "[ˏminodˋjɛr]",
+"src": "book"
+},
+"8-6-14-kiss-lock-clutch": {
+"kk": "[kɪs] [lɑk] [klʌtʃ]",
+"src": "book"
+},
+"8-6-15-clutch-bag": {
+"kk": "[klʌtʃ] [bæg]",
+"src": "book"
+},
+"8-6-16-satchel": {
+"kk": "[ˋsætʃəl]",
+"src": "book"
+},
+"8-6-17-hat-box-bag": {
+"kk": "[hæt] [bɑks] [bæg]",
+"src": "book"
+},
+"8-6-18-doctor-bag": {
+"kk": "[ˋdɑktɚ] [bæg]",
+"src": "book"
+},
+"8-6-19-saddle-bag": {
+"kk": "[ˋsædḷ] [bæg]",
+"src": "book"
+},
+"8-6-20-briefcase": {
+"kk": "[ˋbrifˏkes]",
+"src": "book"
+},
+"8-6-21-weekender-backpack": {
+"kk": "[ˋwikˋɛndɚ] [ˋbækˏpæk]",
+"src": "book"
+},
+"8-6-22-bucket-bag": {
+"kk": "[ˋbʌkət] [bæg]",
+"src": "book"
+},
+"8-6-23-drawstring-bag": {
+"kk": "[ˋdrɔˏstrɪŋ] [bæg]",
+"src": "book"
+},
+"8-7-01-setting-spray": {
+"kk": "[ˋsɛtɪŋ] [spre]",
+"src": "book"
+},
+"8-7-02-cotton-pad": {
+"kk": "[ˋkɑtn̩] [pæd]",
+"src": "book"
+},
+"8-7-03-bb-cream": {
+"kk": "[ˋbibi] [krim]",
+"src": "book"
+},
+"8-7-04-liquid-foundation": {
+"kk": "[ˋlɪkwəd] [faʊnˋdeʃən]",
+"src": "book"
+},
+"8-7-05-makeup-sponge": {
+"kk": "[ˋmekˏʌp] [spʌndʒ]",
+"src": "book"
+},
+"8-7-06-powder-puff": {
+"kk": "[ˋpaʊdɚ] [pʌf]",
+"src": "book"
+},
+"8-7-07-loose-powder": {
+"kk": "[lus] [ˋpaʊdɚ]",
+"src": "book"
+},
+"8-7-08-blush": {
+"kk": "[blʌʃ]",
+"src": "book"
+},
+"8-7-09-lip-gloss": {
+"kk": "[lɪp] [glɔs]",
+"src": "book"
+},
+"8-7-10-lipstick": {
+"kk": "[ˋlɪpˏstɪk]",
+"src": "book"
+},
+"8-7-11-eyelash-curler": {
+"kk": "[ˋaɪˏlæʃ] [ˋkɝlɚ]",
+"src": "book"
+},
+"8-7-12-mascara-wand": {
+"kk": "[mæsˋkɛrə] [wɑnd]",
+"src": "book"
+},
+"8-7-13-eyebrow-powder": {
+"kk": "[ˋaɪˏbraʊ] [ˋpaʊdɚ]",
+"src": "book"
+},
+"8-7-14-eye-shadow": {
+"kk": "[aɪ] [ˋʃædo]",
+"src": "book"
+},
+"8-7-15-contour-palette": {
+"kk": "[ˋkɑnˏtʊr] [ˋpælət]",
+"src": "book"
+},
+"8-7-16-liquid-eyeliner": {
+"kk": "[ˋlɪkwəd] [ˋaɪˏlaɪnɚ]",
+"src": "book"
+},
+"8-7-17-gel-eyeliner": {
+"kk": "[dʒɛl] [ˋaɪˏlaɪnɚ]",
+"src": "book"
+},
+"8-7-18-lip-liner": {
+"kk": "[lɪp] [ˋlaɪnɚ]",
+"src": "book"
+},
+"8-7-19-eye-shadow-brush": {
+"kk": "[aɪ] [ˋʃædo] [brʌʃ]",
+"src": "book"
+},
+"8-7-20-powder-brush": {
+"kk": "[ˋpaʊdɚ] [brʌʃ]",
+"src": "book"
+},
+"8-7-21-cosmetic-pencil-sharpener": {
+"kk": "[kɑzˋmɛtɪk] [ˋpɛnsəl] [ˋʃɑrpənɚ]",
+"src": "book"
+},
+"8-7-22-eyebrow-spoolie": {
+"kk": "[ˋaɪˏbraʊ] [ˋspuli]",
+"src": "book"
+},
+"8-7-23-angled-makeup-brush": {
+"kk": "[ˋæŋgəld] [ˋmekˏʌp] [brʌʃ]",
+"src": "book"
+},
+"8-7-24-foundation-brush": {
+"kk": "[faʊnˋdeʃən] [brʌʃ]",
+"src": "book"
+},
+"8-7-25-toner": {
+"kk": "[ˋtonɚ]",
+"src": "book"
+},
+"8-7-26-makeup-remover": {
+"kk": "[ˋmekˏʌp] [rɪˋmuvɚ]",
+"src": "book"
+},
+"8-7-27-lotion": {
+"kk": "[ˋloʃən]",
+"src": "book"
+},
+"8-7-28-face-mask": {
+"kk": "[fes] [mæsk]",
+"src": "book"
+},
+"8-7-29-facial-cleanser": {
+"kk": "[ˋfeʃəl] [ˋklɛnzɚ]",
+"src": "book"
+},
+"8-7-30-exfoliator-scrub": {
+"kk": "[ɛksˋfoliˏetɚ] [skrʌb]",
+"src": "book"
+},
+"8-7-31-moisturizer": {
+"kk": "[ˋmɔɪstʃəˏraɪzɚ]",
+"src": "book"
+},
+"8-7-32-eyebrow-razor": {
+"kk": "[ˋaɪˏbraʊ] [ˋrezɚ]",
+"src": "book"
+},
+"8-7-33-razor": {
+"kk": "[ˋrezɚ]",
+"src": "book"
+},
+"8-7-34-tweezers": {
+"kk": "[ˋtwizɚz]",
+"src": "book"
+},
+"8-7-35-false-eyelashes": {
+"kk": "[fɔls] [ˋaɪˏlæʃɪz]",
+"src": "book"
+},
+"8-7-36-aftershave": {
+"kk": "[ˋæftɚˏʃev]",
+"src": "book"
+},
+"8-7-37-cologne": {
+"kk": "[kəˋlon]",
+"src": "book"
+},
+"8-7-38-perfume": {
+"kk": "[pɚˋfjum]",
+"src": "book"
+},
+"8-7-39-deodorant": {
+"kk": "[diˋodərənt]",
+"src": "book"
+},
+"8-7-40-dry-shampoo": {
+"kk": "[draɪ] [ʃæmˋpu]",
+"src": "book"
+},
+"8-7-41-makeup-mirror": {
+"kk": "[ˋmekˏʌp] [ˋmɪrɚ]",
+"src": "book"
+},
+"8-7-42-cosmetic-bag": {
+"kk": "[kɑzˋmɛtɪk] [bæg]",
+"src": "book"
+},
+"8-8-01-hairstylist": {
+"kk": "[ˋhɛrˏstaɪlɪst]",
+"src": "book"
+},
+"8-8-02-barber": {
+"kk": "[ˋbɑrbɚ]",
+"src": "book"
+},
+"8-8-03-hair-salon": {
+"kk": "[hɛr] [səˋlɑn]",
+"src": "book"
+},
+"8-8-04-barber-shop": {
+"kk": "[ˋbɑrbɚ] [ʃɑp]",
+"src": "book"
+},
+"8-8-05-get-a-haircut": {
+"kk": "[ˋhɛrˏkʌt]",
+"src": "book"
+},
+"8-8-06-trim": {
+"kk": "[trɪm]",
+"src": "book"
+},
+"8-8-07-roller": {
+"kk": "[ˋrolɚ]",
+"src": "book"
+},
+"8-8-08-get-a-perm": {
+"kk": "[pɝm]",
+"src": "book"
+},
+"8-8-09-wavy-hair": {
+"kk": "[ˋwevi] [hɛr]",
+"src": "book"
+},
+"8-8-10-afro": {
+"kk": "[ˋæfro]",
+"src": "book"
+},
+"8-8-11-pixie-cut": {
+"kk": "[ˋpɪksi] [kʌt]",
+"src": "book"
+},
+"8-8-12-straight-hair": {
+"kk": "[stret]",
+"src": "book"
+},
+"8-8-13-bob": {
+"kk": "[bɑb]",
+"src": "book"
+},
+"8-8-14-bangs": {
+"kk": "[bæŋz]",
+"src": "book"
+},
+"8-8-15-electric-clippers": {
+"kk": "[ɪˋlɛktrɪk] [ˋklɪpɚz]",
+"src": "book"
+},
+"8-8-16-thinning-scissors": {
+"kk": "[ˋθɪnɪŋ] [ˋsɪzɚz]",
+"src": "book"
+},
+"8-8-17-curling-iron": {
+"kk": "[ˋkɝlɪŋ] [ˋaɪɚn]",
+"src": "book"
+},
+"8-8-18-straightening-iron": {
+"kk": "[ˋstretnɪŋ] [ˋaɪɚn]",
+"src": "book"
+},
+"8-8-19-duck-bill-clip": {
+"kk": "[dʌk] [bɪl] [klɪp]",
+"src": "book"
+},
+"8-8-20-hair-dye-brush": {
+"kk": "[hɛr] [daɪ] [brʌʃ]",
+"src": "book"
+},
+"8-8-21-rat-tail-comb": {
+"kk": "[ræt] [tel] [kom]",
+"src": "book"
+},
+"8-8-22-hair-dye": {
+"kk": "[hɛr] [daɪ]",
+"src": "book"
+},
+"8-8-23-round-brush": {
+"kk": "[raʊnd] [brʌʃ]",
+"src": "book"
+},
+"8-8-24-hair-spray": {
+"kk": "[hɛr] [spre]",
+"src": "book"
+},
+"8-8-25-hair-mousse": {
+"kk": "[hɛr] [mus]",
+"src": "book"
+},
+"8-8-26-claw-clip": {
+"kk": "[klɔ] [klɪp]",
+"src": "book"
+},
+"8-8-27-nozzle": {
+"kk": "[ˋnɑzəl]",
+"src": "book"
+},
+"8-8-28-add-highlights": {
+"kk": "[ˋhaɪˏlaɪts]",
+"src": "book"
+},
+"8-8-29-shampoo": {
+"kk": "[ʃæmˋpu]",
+"src": "book"
+},
+"8-8-30-blow-dry": {
+"kk": "[ˋbloˏdraɪ]",
+"src": "book"
+},
+"8-8-31-blow-dryer": {
+"kk": "[ˋbloˏdraɪɚ]",
+"src": "book"
+},
+"8-8-32-buzz-cut": {
+"kk": "[bʌz] [kʌt]",
+"src": "book"
+},
+"8-8-33-crew-cut": {
+"kk": "[kru]",
+"src": "book"
+},
+"8-8-34-high-and-tight": {
+"kk": "[haɪ] [taɪt]",
+"src": "book"
+},
+"8-8-35-mohawk": {
+"kk": "[ˋmoˏhɔk]",
+"src": "book"
+},
+"8-8-36-undercut": {
+"kk": "[ˏʌndɚˋkʌt]",
+"src": "book"
+},
+"d-94-hip": {
+"kk": "[hɪp]",
+"src": "book"
+},
+"d-95-wrap": {
+"kk": "[ræp]",
+"src": "book"
+},
+"d-96-cape": {
+"kk": "[kep]",
+"src": "book"
+},
+"d-97-dye": {
+"kk": "[daɪ]",
+"src": "book"
+},
+"d-98-allergic": {
+"kk": "[əˋlɝdʒɪk]",
+"src": "book"
+},
+"d-99-reaction": {
+"kk": "[rɪˋækʃən]",
+"src": "book"
+},
+"d-100-bleach": {
+"kk": "[blitʃ]",
+"src": "book"
+},
+"d-101-capable": {
+"kk": "[ˋkepəbəl]",
+"src": "book"
 }
 }

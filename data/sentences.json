@@ -4817,6 +4817,1139 @@
   "d-81-wilt": {
    "en": "The flowers will wilt if you don't put them in water.",
    "zh": "花不放進水裡就會枯萎。"
+  },
+  "8-1-01-down-vest": {
+   "en": "I wear a down vest over my sweater when I ride my scooter in winter.",
+   "zh": "冬天騎機車的時候，我會在毛衣外面加一件羽絨背心。"
+  },
+  "8-1-02-turtleneck-sweater": {
+   "en": "My sister looks really elegant in her black turtleneck sweater.",
+   "zh": "我姊姊穿那件黑色高領毛衣看起來很有氣質。"
+  },
+  "8-1-03-v-neck-sweater": {
+   "en": "He wore a V-neck sweater over a white shirt to the meeting.",
+   "zh": "他穿了一件 V 領毛衣搭白襯衫去開會。"
+  },
+  "8-1-04-crewneck-sweater": {
+   "en": "A plain crewneck sweater goes with almost everything in my closet.",
+   "zh": "一件素色圓領毛衣幾乎可以搭我衣櫃裡所有的衣服。"
+  },
+  "8-1-05-cardigan": {
+   "en": "I always keep a cardigan at my desk because the office air conditioning is so cold.",
+   "zh": "辦公室冷氣很冷，所以我座位上一定放一件開襟毛衣。"
+  },
+  "8-1-06-thermal-underwear": {
+   "en": "Lara wears thermal underwear under her clothes when she goes to Hokkaido.",
+   "zh": "Lara 去北海道的時候會在衣服裡面穿發熱衣。"
+  },
+  "8-1-07-windbreaker": {
+   "en": "Bring a windbreaker, because it gets really windy on the mountain.",
+   "zh": "帶一件防風外套吧，山上風很大。"
+  },
+  "8-1-08-hoodie": {
+   "en": "On weekends I just throw on a hoodie and jeans.",
+   "zh": "週末我就隨便套件帽 T 配牛仔褲。"
+  },
+  "8-1-09-fleece-jacket": {
+   "en": "My dad wears his old fleece jacket every morning when he walks the dog.",
+   "zh": "我爸每天早上遛狗都穿他那件舊的刷毛外套。"
+  },
+  "8-1-10-denim-jacket": {
+   "en": "A denim jacket is perfect for cool spring evenings.",
+   "zh": "牛仔外套很適合涼涼的春天晚上穿。"
+  },
+  "8-1-11-parka": {
+   "en": "You'll need a warm parka if you visit Korea in January.",
+   "zh": "妳一月去韓國的話，會需要一件保暖的連帽大衣。"
+  },
+  "8-1-12-trench-coat": {
+   "en": "She looks so stylish in her beige trench coat.",
+   "zh": "她穿那件米色風衣看起來好有型。"
+  },
+  "8-1-13-chinos": {
+   "en": "My coworker wears chinos and a polo shirt to work every Friday.",
+   "zh": "我同事每個星期五都穿卡其褲配 polo 衫上班。"
+  },
+  "8-1-14-duffle-coat": {
+   "en": "My mom bought me a duffle coat with wooden toggles when I was in high school.",
+   "zh": "我高中的時候，我媽買了一件有木頭扣子的牛角扣外套給我。"
+  },
+  "8-1-15-sweater-vest": {
+   "en": "He wore a sweater vest over his shirt and looked like a college professor.",
+   "zh": "他在襯衫外面套了一件毛衣背心，看起來像大學教授。"
+  },
+  "8-1-16-wrap-coat": {
+   "en": "This wrap coat is easy to wear because it has no buttons.",
+   "zh": "這件裹式大衣沒有扣子，很好穿。"
+  },
+  "8-1-17-corduroy-pants": {
+   "en": "Corduroy pants keep my legs warm in the winter.",
+   "zh": "燈芯絨褲冬天可以讓我的腿很保暖。"
+  },
+  "8-1-18-bobble-hat": {
+   "en": "My niece looks so cute in her pink bobble hat.",
+   "zh": "我姪女戴那頂粉紅色毛球帽好可愛。"
+  },
+  "8-1-19-wool-socks": {
+   "en": "I sleep in wool socks because my feet are always cold.",
+   "zh": "我的腳一直都很冰，所以我都穿羊毛襪睡覺。"
+  },
+  "8-1-20-earmuffs": {
+   "en": "It was so windy that I was glad I brought my earmuffs.",
+   "zh": "風好大，還好我有帶耳罩。"
+  },
+  "8-1-21-peruvian-hat": {
+   "en": "He bought a Peruvian hat with long ear flaps for his ski trip.",
+   "zh": "他買了一頂有長護耳的保暖護耳帽要去滑雪。"
+  },
+  "8-1-22-gloves": {
+   "en": "I can't use my phone with these gloves on.",
+   "zh": "戴著這副手套我沒辦法滑手機。"
+  },
+  "8-1-23-infinity-scarf": {
+   "en": "An infinity scarf is easy because you don't have to tie it.",
+   "zh": "圍脖很方便，因為不用打結。"
+  },
+  "8-1-24-mittens": {
+   "en": "My grandma knitted these mittens for me last winter.",
+   "zh": "這雙連指手套是我阿嬤去年冬天幫我織的。"
+  },
+  "8-1-25-scarf": {
+   "en": "Don't forget to bring your scarf, it's freezing outside today.",
+   "zh": "別忘了帶圍巾，今天外面超冷的。"
+  },
+  "8-1-26-cashmere": {
+   "en": "This cashmere scarf was expensive, but it's so soft and warm.",
+   "zh": "這條喀什米爾圍巾很貴，但是好軟又好暖。"
+  },
+  "8-1-27-cotton": {
+   "en": "I prefer cotton shirts in summer because they're cool and comfortable.",
+   "zh": "夏天我比較喜歡穿棉質襯衫，又涼又舒服。"
+  },
+  "8-1-28-leather": {
+   "en": "My brother saved for months to buy a real leather jacket.",
+   "zh": "我弟存了好幾個月的錢才買了一件真皮夾克。"
+  },
+  "8-1-29-silk": {
+   "en": "She wore a silk blouse to her friend's wedding.",
+   "zh": "她穿了一件絲質襯衫去參加朋友的婚禮。"
+  },
+  "8-1-30-suede": {
+   "en": "Suede shoes get ruined easily if you wear them in the rain.",
+   "zh": "麂皮鞋穿去淋雨很容易就壞掉了。"
+  },
+  "8-1-31-wool": {
+   "en": "This sweater is made of wool, so you have to wash it by hand.",
+   "zh": "這件毛衣是羊毛做的，所以要用手洗。"
+  },
+  "8-2-01-hair-clip": {
+   "en": "I always put my hair up with a hair clip when I cook.",
+   "zh": "我煮飯的時候都會用髮夾把頭髮夾起來。"
+  },
+  "8-2-02-headband": {
+   "en": "She wears a headband to keep her hair out of her face at the gym.",
+   "zh": "她去健身房會戴束髮帶，不讓頭髮擋到臉。"
+  },
+  "8-2-03-sunglasses": {
+   "en": "The sun is so strong today, don't forget your sunglasses.",
+   "zh": "今天太陽好大，別忘了戴太陽眼鏡。"
+  },
+  "8-2-04-tank-top": {
+   "en": "I just wear a tank top and shorts at home in summer.",
+   "zh": "夏天我在家只穿無袖背心和短褲。"
+  },
+  "8-2-05-palazzo-pants": {
+   "en": "Palazzo pants are comfortable and still look nice for work.",
+   "zh": "寬褲穿起來很舒服，上班穿也很好看。"
+  },
+  "8-2-06-crop-top": {
+   "en": "My cousin wore a crop top with high-waisted jeans to the concert.",
+   "zh": "我表妹穿露腹短上衣配高腰牛仔褲去看演唱會。"
+  },
+  "8-2-07-off-the-shoulder-blouse": {
+   "en": "Lara bought an off-the-shoulder blouse for her trip to the beach.",
+   "zh": "Lara 買了一件露肩上衣要去海邊玩的時候穿。"
+  },
+  "8-2-08-polo-shirt": {
+   "en": "My boss wears a polo shirt when he plays golf.",
+   "zh": "我老闆打高爾夫球的時候會穿 polo 衫。"
+  },
+  "8-2-09-sandals": {
+   "en": "I need a new pair of sandals for my summer trip.",
+   "zh": "我夏天出去玩需要一雙新涼鞋。"
+  },
+  "8-2-10-tassel-earrings": {
+   "en": "These tassel earrings swing back and forth when I walk.",
+   "zh": "我走路的時候這對流蘇耳環會晃來晃去。"
+  },
+  "8-2-11-floral-embroidered-shirt": {
+   "en": "My aunt wore a floral-embroidered shirt to the family dinner.",
+   "zh": "我阿姨穿了一件繡花襯衫去家庭聚餐。"
+  },
+  "8-2-12-distressed-jeans": {
+   "en": "My mom thinks my distressed jeans look like they need to be fixed.",
+   "zh": "我媽覺得我的刷破牛仔褲看起來需要拿去補。"
+  },
+  "8-2-13-straight-leg-jeans": {
+   "en": "Straight-leg jeans are a classic style that never goes out of fashion.",
+   "zh": "直筒牛仔褲是永遠不退流行的經典款。"
+  },
+  "8-2-14-low-rise-skinny-jeans": {
+   "en": "Low-rise skinny jeans were really popular when I was in college.",
+   "zh": "我讀大學的時候，低腰窄版牛仔褲超流行。"
+  },
+  "8-2-15-boyfriend-jeans": {
+   "en": "I love boyfriend jeans because they're loose and comfortable.",
+   "zh": "我很喜歡男友褲，因為寬鬆又舒服。"
+  },
+  "8-2-16-tunic": {
+   "en": "She wears a long tunic with leggings on her days off.",
+   "zh": "她休假的時候會穿長版上衣配內搭褲。"
+  },
+  "8-2-17-halter-top": {
+   "en": "My friend wore a halter top to the summer barbecue.",
+   "zh": "我朋友穿了一件露背上衣去參加夏天的烤肉。"
+  },
+  "8-2-18-romper": {
+   "en": "A romper is easy to wear because it's a top and shorts in one.",
+   "zh": "連身短褲很好穿，因為上衣和短褲是一件的。"
+  },
+  "8-2-19-sundress": {
+   "en": "I wore a sundress and a straw hat to the summer market.",
+   "zh": "我穿吊帶洋裝戴草帽去逛夏日市集。"
+  },
+  "8-2-20-wrap-dress": {
+   "en": "A wrap dress looks good on almost every body type.",
+   "zh": "裹身洋裝幾乎什麼身材穿都好看。"
+  },
+  "8-2-21-maxi-dress": {
+   "en": "She wore a long maxi dress for photos on the beach.",
+   "zh": "她穿了一件長洋裝在海邊拍照。"
+  },
+  "8-2-22-button-down-shirt": {
+   "en": "My husband wears a button-down shirt to work every day.",
+   "zh": "我先生每天都穿扣領襯衫上班。"
+  },
+  "8-2-23-cargo-shorts": {
+   "en": "My dad's cargo shorts have so many pockets that he never needs a bag.",
+   "zh": "我爸的工作短褲口袋多到他根本不用帶包包。"
+  },
+  "8-2-24-canvas-shoes": {
+   "en": "Canvas shoes are light and great for walking around the city.",
+   "zh": "帆布鞋很輕，很適合在城市裡走來走去。"
+  },
+  "8-2-25-straw-hat": {
+   "en": "I always bring a straw hat to the beach to protect my face.",
+   "zh": "我去海邊都會帶草帽，保護臉不要曬到。"
+  },
+  "8-2-26-t-shirt": {
+   "en": "I got a free T-shirt for finishing the charity run.",
+   "zh": "我跑完公益路跑拿到一件免費的 T 恤。"
+  },
+  "8-2-27-beach-trunks": {
+   "en": "He changed into his beach trunks and ran straight into the sea.",
+   "zh": "他換上海灘褲就直接衝進海裡。"
+  },
+  "8-2-28-flip-flops": {
+   "en": "You can't wear flip-flops if we're going hiking.",
+   "zh": "如果我們要去爬山，就不能穿夾腳拖喔。"
+  },
+  "8-2-29-hawaiian-shirt-bold-print-shirt": {
+   "en": "Everyone at the office party wore a Hawaiian shirt.",
+   "zh": "辦公室派對上每個人都穿了夏威夷衫。"
+  },
+  "8-2-30-pleated-skirt": {
+   "en": "My old school uniform had a pleated skirt.",
+   "zh": "我以前的學校制服是百褶裙。"
+  },
+  "8-2-31-cutoff-shorts": {
+   "en": "I made cutoff shorts from an old pair of jeans.",
+   "zh": "我用一條舊牛仔褲剪成了不修邊短褲。"
+  },
+  "8-2-32-miniskirt": {
+   "en": "She paired a black miniskirt with tall boots and a big sweater.",
+   "zh": "她把黑色迷你裙搭配長靴和寬大的毛衣。"
+  },
+  "8-2-33-a-line-skirt": {
+   "en": "An A-line skirt is a safe choice for a job interview.",
+   "zh": "面試穿 A 字裙是很保險的選擇。"
+  },
+  "8-2-34-denim-skirt": {
+   "en": "I wear my denim skirt with a white T-shirt all summer.",
+   "zh": "我整個夏天都穿牛仔裙配白 T 恤。"
+  },
+  "8-2-35-hand-wash": {
+   "en": "This blouse says hand wash only, so don't put it in the machine.",
+   "zh": "這件上衣寫只能手洗，所以不要丟洗衣機。"
+  },
+  "8-2-36-machine-wash": {
+   "en": "The label says machine wash, so I can just toss it in the washer.",
+   "zh": "標籤寫可以機洗，所以我直接丟洗衣機就好。"
+  },
+  "8-2-37-tumble-dry": {
+   "en": "I always check the label before I tumble dry anything new.",
+   "zh": "新衣服要丟烘衣機之前，我都會先看標籤。"
+  },
+  "8-2-38-hang-to-dry": {
+   "en": "Most of my shirts say hang to dry on the label.",
+   "zh": "我大部分的襯衫標籤上都寫著要懸掛晾乾。"
+  },
+  "8-2-39-iron-low": {
+   "en": "The label says iron low, so turn down the heat first.",
+   "zh": "標籤寫要低溫熨燙，所以先把溫度調低。"
+  },
+  "8-2-40-do-not-wash": {
+   "en": "This jacket says do not wash, so I'll take it to the cleaners.",
+   "zh": "這件外套寫不可水洗，所以我會拿去洗衣店。"
+  },
+  "8-2-41-do-not-bleach": {
+   "en": "Do not bleach this shirt, or the color will fade.",
+   "zh": "這件襯衫不要用漂白水，不然會褪色。"
+  },
+  "8-2-42-low-heat": {
+   "en": "Dry your leggings on low heat so they don't shrink.",
+   "zh": "內搭褲要用低溫烘，才不會縮水。"
+  },
+  "8-2-43-dry-flat": {
+   "en": "Wool sweaters should dry flat so they keep their shape.",
+   "zh": "羊毛衣要平攤晾乾，才不會變形。"
+  },
+  "8-2-44-do-not-iron": {
+   "en": "The tag says do not iron, because the print might melt.",
+   "zh": "標籤寫不可熨燙，因為印花可能會融化。"
+  },
+  "8-2-45-wash-at-or-below-30-degrees": {
+   "en": "Always wash at or below 30 degrees to keep the colors bright.",
+   "zh": "水溫一定要在 30 度以下，顏色才不會變暗。"
+  },
+  "8-2-46-dry-clean-only": {
+   "en": "My suit is dry clean only, so I never wash it at home.",
+   "zh": "我的西裝只能乾洗，所以從來不在家洗。"
+  },
+  "8-2-47-medium-heat": {
+   "en": "You can dry these towels on medium heat.",
+   "zh": "這些毛巾可以用中溫烘乾。"
+  },
+  "8-2-48-do-not-wring": {
+   "en": "Do not wring your silk scarf, just press the water out gently.",
+   "zh": "絲巾不要擰，輕輕把水壓出來就好。"
+  },
+  "8-2-49-no-steam": {
+   "en": "The label says no steam, so turn off the steam on your iron.",
+   "zh": "標籤寫不可蒸氣熨燙，所以要把熨斗的蒸氣關掉。"
+  },
+  "d-82-accessory": {
+   "en": "A simple necklace is the only accessory I wear to work.",
+   "zh": "一條簡單的項鍊是我上班唯一戴的飾品。"
+  },
+  "d-83-associate": {
+   "en": "The sales associate helped me find a dress in my size.",
+   "zh": "店員幫我找到一件我穿得下的洋裝。"
+  },
+  "d-84-medium": {
+   "en": "I usually wear a medium, but this brand runs big.",
+   "zh": "我通常穿 M 號，不過這個牌子的尺寸偏大。"
+  },
+  "d-85-floral": {
+   "en": "Lara picked a floral dress for her friend's garden wedding.",
+   "zh": "Lara 挑了一件碎花洋裝去參加朋友的花園婚禮。"
+  },
+  "d-86-wedges": {
+   "en": "Wedges are easier to walk in than high heels.",
+   "zh": "坡跟鞋比高跟鞋好走。"
+  },
+  "d-87-awesome": {
+   "en": "You look awesome in that jacket, you should buy it!",
+   "zh": "妳穿那件外套超好看，買下去啦！"
+  },
+  "8-3-01-harem-pants": {
+   "en": "These harem pants are so comfortable that I wear them at home all the time.",
+   "zh": "這件哈倫褲超舒服，我在家一直穿。"
+  },
+  "8-3-02-fringe-coat": {
+   "en": "She wore a fringe coat to the music festival last summer.",
+   "zh": "她去年夏天穿了一件流蘇外套去音樂祭。"
+  },
+  "8-3-03-bracelet": {
+   "en": "My sister gave me a silver bracelet for my birthday.",
+   "zh": "我妹妹送我一條銀手鍊當生日禮物。"
+  },
+  "8-3-04-flat-sandals": {
+   "en": "Flat sandals are the best choice for walking around the old town.",
+   "zh": "在老街走來走去，穿平底涼鞋最適合。"
+  },
+  "8-3-05-floral-print-dress": {
+   "en": "I bought a floral print dress for my friend's garden wedding.",
+   "zh": "我買了一件印花洋裝要去參加朋友的花園婚禮。"
+  },
+  "8-3-06-oversized-v-neck": {
+   "en": "I like wearing an oversized V-neck with skinny jeans on weekends.",
+   "zh": "週末我喜歡穿寬鬆版 V 領衫配窄管牛仔褲。"
+  },
+  "8-3-07-varsity-jacket": {
+   "en": "My brother still keeps the varsity jacket from his college days.",
+   "zh": "我哥還留著他大學時的那件棒球夾克。"
+  },
+  "8-3-08-flannel-shirt": {
+   "en": "A warm flannel shirt is perfect for a camping trip in the mountains.",
+   "zh": "去山上露營，穿一件保暖的法蘭絨衫剛剛好。"
+  },
+  "8-3-09-sweatpants": {
+   "en": "On rainy Sundays I stay home in my sweatpants all day.",
+   "zh": "下雨的星期天我整天穿著運動長褲待在家。"
+  },
+  "8-3-10-silk-tie": {
+   "en": "I picked out a silk tie for my dad's birthday.",
+   "zh": "我挑了一條絲綢領帶要送爸爸當生日禮物。"
+  },
+  "8-3-11-sheath-dress": {
+   "en": "A black sheath dress works for both the office and dinner.",
+   "zh": "一件黑色緊身連衣裙上班和吃晚餐都適合。"
+  },
+  "8-3-12-pencil-skirt": {
+   "en": "She paired a pencil skirt with a white blouse for her job interview.",
+   "zh": "她面試的時候穿鉛筆裙配白襯衫。"
+  },
+  "8-3-13-dark-suit": {
+   "en": "He wore a dark suit to his best friend's wedding.",
+   "zh": "他穿了一套深色西裝去參加好朋友的婚禮。"
+  },
+  "8-3-14-navy-blue-blazer": {
+   "en": "A navy blue blazer makes even a simple T-shirt look smart.",
+   "zh": "一件深藍色休閒西裝外套就算配簡單的 T 恤也很有型。"
+  },
+  "8-3-15-beret": {
+   "en": "I bought a beret in Paris, but I rarely wear it here.",
+   "zh": "我在巴黎買了一頂貝雷帽，可是在這裡很少戴。"
+  },
+  "8-3-16-oxford-shirt": {
+   "en": "An oxford shirt is easy to wear with jeans or chinos.",
+   "zh": "牛津襯衫配牛仔褲或卡其褲都很好搭。"
+  },
+  "8-3-17-plaid-skirt": {
+   "en": "She wore a plaid skirt and knee socks to the costume party.",
+   "zh": "她穿格紋裙配及膝襪去參加變裝派對。"
+  },
+  "8-3-18-camisole": {
+   "en": "I wear a camisole under my sheer blouse.",
+   "zh": "我會在透膚襯衫裡面穿一件細肩帶背心。"
+  },
+  "8-3-19-chiffon-skirt": {
+   "en": "Her chiffon skirt moved gently in the wind.",
+   "zh": "她的紗裙在風中輕輕飄動。"
+  },
+  "8-3-20-floaty-blouse": {
+   "en": "A floaty blouse keeps you cool on hot summer days.",
+   "zh": "飄逸襯衫在炎熱的夏天穿起來很涼爽。"
+  },
+  "8-3-21-lace-dress": {
+   "en": "My mom wore a lace dress at her own wedding.",
+   "zh": "我媽媽在她自己的婚禮上穿了一件蕾絲洋裝。"
+  },
+  "8-4-01-warm-colors": {
+   "en": "Warm colors like red and orange make a room feel cozy.",
+   "zh": "紅色、橘色這種暖色系會讓房間感覺很溫馨。"
+  },
+  "8-4-02-cool-colors": {
+   "en": "I usually wear cool colors because they look good with my skin.",
+   "zh": "我通常穿冷色系，因為跟我的膚色很搭。"
+  },
+  "8-4-03-red": {
+   "en": "Red is a great color for a holiday party outfit.",
+   "zh": "紅色很適合當節日派對的穿搭。"
+  },
+  "8-4-04-red-orange": {
+   "en": "Her red-orange lipstick matched the scarf she wore to dinner perfectly.",
+   "zh": "她的橘紅色口紅跟她去吃晚餐圍的圍巾超搭。"
+  },
+  "8-4-05-orange": {
+   "en": "I never thought orange would look so good on me.",
+   "zh": "我從沒想過橘色穿在我身上會這麼好看。"
+  },
+  "8-4-06-yellow-orange": {
+   "en": "The living room walls are painted a soft yellow-orange.",
+   "zh": "客廳的牆漆成柔和的橘黃色。"
+  },
+  "8-4-07-yellow": {
+   "en": "She carried a yellow umbrella, so I spotted her right away.",
+   "zh": "她撐著一把黃色的傘，所以我一眼就看到她。"
+  },
+  "8-4-08-yellow-green": {
+   "en": "The new leaves in spring are a light yellow-green.",
+   "zh": "春天的新葉是淡淡的黃綠色。"
+  },
+  "8-4-09-green": {
+   "en": "Green is my favorite color because it reminds me of nature.",
+   "zh": "綠色是我最喜歡的顏色，因為它讓我想到大自然。"
+  },
+  "8-4-10-blue-green": {
+   "en": "The sea near the island was a beautiful blue-green.",
+   "zh": "那座島附近的海是很美的藍綠色。"
+  },
+  "8-4-11-blue": {
+   "en": "He always wears a blue shirt on Mondays.",
+   "zh": "他每個星期一都穿藍色襯衫。"
+  },
+  "8-4-12-blue-violet": {
+   "en": "The sky turned blue-violet just after the sun went down.",
+   "zh": "太陽一下山，天空就變成了藍紫色。"
+  },
+  "8-4-13-violet": {
+   "en": "I painted my nails violet to match my new dress.",
+   "zh": "我把指甲擦成紫羅蘭色，配我的新洋裝。"
+  },
+  "8-4-14-red-violet": {
+   "en": "She chose a red-violet scarf to brighten up her grey coat.",
+   "zh": "她挑了一條紫紅色圍巾，讓灰色大衣看起來亮一點。"
+  },
+  "8-4-15-color-wheel": {
+   "en": "The stylist used a color wheel to show me which colors match.",
+   "zh": "造型師用色輪告訴我哪些顏色好搭。"
+  },
+  "8-4-16-monochromatic-colors": {
+   "en": "An outfit in monochromatic colors looks simple but stylish.",
+   "zh": "用單色系的顏色來穿搭，看起來簡單又有型。"
+  },
+  "8-4-17-analogous-colors": {
+   "en": "Analogous colors like yellow and green look calm together.",
+   "zh": "黃色和綠色這種相似色放在一起很和諧。"
+  },
+  "8-4-18-complementary-colors": {
+   "en": "Blue and orange are complementary colors, so they really stand out together.",
+   "zh": "藍色和橘色是互補色，所以搭在一起非常顯眼。"
+  },
+  "8-4-19-achromatic-colors": {
+   "en": "I like achromatic colors because they're easy to mix and match.",
+   "zh": "我喜歡無彩色，因為很好混搭。"
+  },
+  "8-4-20-scarlet": {
+   "en": "She wore a scarlet coat that stood out in the snow.",
+   "zh": "她穿了一件猩紅色的大衣，在雪地裡很搶眼。"
+  },
+  "8-4-21-burgundy": {
+   "en": "Burgundy is a popular color for autumn sweaters.",
+   "zh": "酒紅色是秋天毛衣很受歡迎的顏色。"
+  },
+  "8-4-22-lavender": {
+   "en": "I painted my bedroom lavender to make it feel calm.",
+   "zh": "我把臥室漆成淡紫色，讓它感覺很平靜。"
+  },
+  "8-4-23-pink": {
+   "en": "My friend looks great in pink, so I bought her a pink scarf.",
+   "zh": "我朋友穿粉紅色很好看，所以我買了一條粉紅圍巾送她。"
+  },
+  "8-4-24-lilac": {
+   "en": "She wore a lilac dress to the spring picnic.",
+   "zh": "她穿了一件丁香紫的洋裝去春天的野餐。"
+  },
+  "8-4-25-camel": {
+   "en": "A camel coat never goes out of style.",
+   "zh": "駝色大衣永遠不會退流行。"
+  },
+  "8-4-26-navy-blue": {
+   "en": "He looks really sharp when he wears navy blue to work.",
+   "zh": "他穿海軍藍去上班的時候看起來很帥氣。"
+  },
+  "8-4-27-coral": {
+   "en": "Coral is a cheerful color for summer dresses.",
+   "zh": "珊瑚色很適合夏天的洋裝，看起來很有活力。"
+  },
+  "8-4-28-tiffany-blue": {
+   "en": "She wanted her wedding flowers to match the Tiffany blue ribbons.",
+   "zh": "她想讓婚禮的花跟蒂芙尼藍的緞帶搭配。"
+  },
+  "8-4-29-khaki": {
+   "en": "Khaki pants go well with almost any shirt.",
+   "zh": "卡其褲幾乎跟什麼上衣都好搭。"
+  },
+  "8-4-30-olive-drab": {
+   "en": "My uncle's old army jacket is olive drab.",
+   "zh": "我叔叔那件舊的軍用夾克是橄欖綠的。"
+  },
+  "8-4-31-denim": {
+   "en": "A denim jacket goes well with almost everything.",
+   "zh": "丹寧外套幾乎跟什麼都很搭。"
+  },
+  "8-4-32-coyote": {
+   "en": "He bought a backpack in coyote for his hiking trip.",
+   "zh": "他買了一個狼棕色的背包要去登山。"
+  },
+  "8-4-33-sand-beige": {
+   "en": "Sand beige linen pants feel light and cool in summer.",
+   "zh": "沙棕色的亞麻褲在夏天穿起來輕盈又涼快。"
+  },
+  "8-4-34-lime-green": {
+   "en": "My lime green sneakers always get compliments from people at the gym.",
+   "zh": "我那雙萊姆綠的運動鞋總是被健身房的人稱讚。"
+  },
+  "8-4-35-sky-blue": {
+   "en": "She painted the baby's room sky blue before he was born.",
+   "zh": "寶寶出生前，她把寶寶的房間漆成天藍色。"
+  },
+  "8-5-01-high-heels": {
+   "en": "My feet hurt after wearing high heels all day at the wedding.",
+   "zh": "在婚禮上穿了一整天高跟鞋，我的腳好痛。"
+  },
+  "8-5-02-kitten-heels": {
+   "en": "Kitten heels are much easier to walk in than high heels.",
+   "zh": "短跟鞋比高跟鞋好走多了。"
+  },
+  "8-5-03-tongue": {
+   "en": "The tongue of my new sneaker keeps sliding to one side.",
+   "zh": "我新運動鞋的鞋舌一直往旁邊滑。"
+  },
+  "8-5-04-eyelet": {
+   "en": "One eyelet on my boot broke, so the lace keeps slipping out.",
+   "zh": "我靴子上有一個鞋帶孔壞了，所以鞋帶一直滑出來。"
+  },
+  "8-5-05-shoelace": {
+   "en": "Your shoelace is untied, so be careful not to trip.",
+   "zh": "妳的鞋帶鬆了，小心別絆倒。"
+  },
+  "8-5-06-heel": {
+   "en": "The heel of my boot came off while I was walking to work.",
+   "zh": "我走路去上班的時候，靴子的鞋跟掉了。"
+  },
+  "8-5-07-sole": {
+   "en": "These running shoes have a thick sole, so they're good for long walks.",
+   "zh": "這雙慢跑鞋的鞋底很厚，很適合走長路。"
+  },
+  "8-5-08-oxford-shoes": {
+   "en": "He polished his oxford shoes before the job interview.",
+   "zh": "他在面試前把牛津鞋擦得亮亮的。"
+  },
+  "8-5-09-mules": {
+   "en": "Mules are easy to slip on when I'm in a hurry.",
+   "zh": "趕時間的時候，穆勒鞋一套就能穿上。"
+  },
+  "8-5-10-block-heel-pumps": {
+   "en": "I wear block-heel pumps to work because they're steady and comfortable.",
+   "zh": "我上班穿粗跟鞋，因為穿起來很穩又舒服。"
+  },
+  "8-5-11-platforms": {
+   "en": "She wore platforms to look taller in the group photo.",
+   "zh": "她穿了厚底鞋，在團體照裡看起來比較高。"
+  },
+  "8-5-12-thigh-high-boots": {
+   "en": "She paired thigh-high boots with a short sweater dress.",
+   "zh": "她用過膝長靴搭配一件短毛衣洋裝。"
+  },
+  "8-5-13-cowboy-boots": {
+   "en": "We bought matching cowboy boots for the country music concert.",
+   "zh": "我們買了一樣的牛仔靴要去聽鄉村音樂演唱會。"
+  },
+  "8-5-14-ballet-flats": {
+   "en": "Ballet flats are my go-to shoes for long days at work.",
+   "zh": "上班很長的日子，我一定穿芭蕾平底鞋。"
+  },
+  "8-5-15-snow-boots-ugg-boots": {
+   "en": "I packed my snow boots for our ski trip to Hokkaido.",
+   "zh": "我們去北海道滑雪，我把雪靴裝進行李了。"
+  },
+  "8-5-16-loafers": {
+   "en": "He wears loafers without socks in the summer.",
+   "zh": "他夏天穿樂福鞋不穿襪子。"
+  },
+  "8-5-17-tuxedo-shoes": {
+   "en": "The groom wore black tuxedo shoes that matched his bow tie.",
+   "zh": "新郎穿了一雙黑色燕尾服鞋，跟他的領結很搭。"
+  },
+  "8-5-18-boat-shoes": {
+   "en": "Boat shoes look great with shorts on a summer trip.",
+   "zh": "夏天出遊時，帆船鞋配短褲很好看。"
+  },
+  "8-5-19-moccasins": {
+   "en": "These moccasins are as comfortable as the slippers I wear at home.",
+   "zh": "這雙莫卡辛鞋跟我在家穿的拖鞋一樣舒服。"
+  },
+  "8-5-20-crocs": {
+   "en": "My dad wears Crocs when he waters the garden.",
+   "zh": "我爸澆花的時候穿鱷魚鞋。"
+  },
+  "8-5-21-hiking-shoes": {
+   "en": "You'll need good hiking shoes for that mountain trail.",
+   "zh": "走那條山路，妳需要一雙好的登山鞋。"
+  },
+  "8-5-22-basketball-shoes": {
+   "en": "My nephew wants new basketball shoes for his birthday.",
+   "zh": "我姪子生日想要一雙新的籃球鞋。"
+  },
+  "8-5-23-running-shoes": {
+   "en": "I bought new running shoes because I started jogging again.",
+   "zh": "我又開始慢跑了，所以買了新的慢跑鞋。"
+  },
+  "8-5-24-soccer-shoes": {
+   "en": "He forgot his soccer shoes, so he had to play in sneakers.",
+   "zh": "他忘了帶足球鞋，只好穿運動鞋踢球。"
+  },
+  "8-5-25-slides": {
+   "en": "I always bring a pair of slides for the shower at the gym.",
+   "zh": "我都會帶一雙運動拖鞋去健身房淋浴時穿。"
+  },
+  "8-5-26-sneakers": {
+   "en": "White sneakers go with almost any outfit, from dresses to jeans.",
+   "zh": "白色運動鞋幾乎什麼衣服都能搭，洋裝、牛仔褲都可以。"
+  },
+  "d-88-tourist": {
+   "en": "The tourist asked me how to get to the night market.",
+   "zh": "那位觀光客問我怎麼去夜市。"
+  },
+  "d-89-device": {
+   "en": "This small device can measure your heart rate.",
+   "zh": "這個小裝置可以測量妳的心跳。"
+  },
+  "d-90-measure": {
+   "en": "The salesperson will measure your foot before you try on shoes.",
+   "zh": "試穿鞋子之前，店員會先幫妳量腳的尺寸。"
+  },
+  "d-91-rack": {
+   "en": "Please put your shoes on the rack by the door.",
+   "zh": "請把鞋子放在門邊的架子上。"
+  },
+  "d-92-casual": {
+   "en": "Our office is pretty casual, so I can wear jeans on Fridays.",
+   "zh": "我們公司滿休閒的，所以星期五可以穿牛仔褲。"
+  },
+  "d-93-stylish": {
+   "en": "My aunt is always stylish, even when she just goes to the market.",
+   "zh": "我阿姨就算只是去市場，也總是穿得很時髦。"
+  },
+  "8-6-01-tote-bag": {
+   "en": "I carry my laptop and lunch in a big tote bag.",
+   "zh": "我用一個大托特包裝筆電和午餐。"
+  },
+  "8-6-02-fringe-bag": {
+   "en": "She bought a fringe bag to wear to the music festival.",
+   "zh": "她買了一個流蘇包要背去音樂祭。"
+  },
+  "8-6-03-hobo-bag": {
+   "en": "A hobo bag is comfortable because it's soft and roomy.",
+   "zh": "水餃包很好背，因為又軟又能裝。"
+  },
+  "8-6-04-basket-bag": {
+   "en": "I take my basket bag to the beach every summer.",
+   "zh": "我每年夏天都帶我的籐籃包去海邊。"
+  },
+  "8-6-05-baguette-bag": {
+   "en": "Her little baguette bag only fits a phone and a lipstick.",
+   "zh": "她那個小小的法棍包只放得下手機和一支口紅。"
+  },
+  "8-6-06-messenger-bag-courier-bag": {
+   "en": "He rides his bike to work with a messenger bag on his back.",
+   "zh": "他背著郵差包騎腳踏車去上班。"
+  },
+  "8-6-07-dopp-kit": {
+   "en": "My husband packs his razor and toothbrush in a Dopp kit.",
+   "zh": "我先生把刮鬍刀和牙刷放在盥洗包裡。"
+  },
+  "8-6-08-fanny-pack": {
+   "en": "A fanny pack keeps my phone and keys safe when I go jogging.",
+   "zh": "我去慢跑時用霹靂腰包放手機和鑰匙，很安全。"
+  },
+  "8-6-09-luggage-with-wheels": {
+   "en": "Luggage with wheels makes traveling so much easier.",
+   "zh": "有輪子的行李箱讓旅行輕鬆多了。"
+  },
+  "8-6-10-duffel-bag": {
+   "en": "I threw my gym clothes into a duffel bag and left.",
+   "zh": "我把運動服丟進圓筒旅行包就出門了。"
+  },
+  "8-6-11-bowling-bag": {
+   "en": "She uses an old bowling bag as her everyday handbag.",
+   "zh": "她把一個舊的保齡球包當作日常手提包。"
+  },
+  "8-6-12-wristlet": {
+   "en": "I just need a wristlet for my cards and phone tonight.",
+   "zh": "我今晚只需要一個手腕包裝卡片和手機。"
+  },
+  "8-6-13-minaudiere": {
+   "en": "She held a shiny minaudiere at the wedding dinner.",
+   "zh": "她在婚宴上拿著一個亮晶晶的晚宴包。"
+  },
+  "8-6-14-kiss-lock-clutch": {
+   "en": "My grandmother gave me her old kiss lock clutch.",
+   "zh": "我外婆把她的舊吻鎖包送給我。"
+  },
+  "8-6-15-clutch-bag": {
+   "en": "A simple clutch bag goes well with almost any dress.",
+   "zh": "一個簡單的手拿包幾乎跟任何洋裝都很搭。"
+  },
+  "8-6-16-satchel": {
+   "en": "He keeps his notebooks and pens in a leather satchel.",
+   "zh": "他把筆記本和筆放在一個皮製劍橋包裡。"
+  },
+  "8-6-17-hat-box-bag": {
+   "en": "That round hat box bag looks like a little cake.",
+   "zh": "那個圓圓的帽盒包看起來像個小蛋糕。"
+  },
+  "8-6-18-doctor-bag": {
+   "en": "She carries a vintage doctor bag to the office.",
+   "zh": "她背一個復古的醫生包去上班。"
+  },
+  "8-6-19-saddle-bag": {
+   "en": "Her saddle bag has a unique curved shape.",
+   "zh": "她的馬鞍包有很特別的弧形。"
+  },
+  "8-6-20-briefcase": {
+   "en": "My dad always carries a briefcase to his meetings.",
+   "zh": "我爸開會時總是提著公事包。"
+  },
+  "8-6-21-weekender-backpack": {
+   "en": "A weekender backpack is all I need for a two-day trip.",
+   "zh": "兩天的旅行我只要一個旅行背包就夠了。"
+  },
+  "8-6-22-bucket-bag": {
+   "en": "I love my bucket bag because I can just toss things in.",
+   "zh": "我很愛我的水桶包，東西直接丟進去就好。"
+  },
+  "8-6-23-drawstring-bag": {
+   "en": "I put my shoes in a drawstring bag when I travel.",
+   "zh": "旅行時我會把鞋子放進束口袋。"
+  },
+  "8-7-01-setting-spray": {
+   "en": "A little setting spray keeps my makeup on all day.",
+   "zh": "噴一點定妝噴霧，我的妝可以維持一整天。"
+  },
+  "8-7-02-cotton-pad": {
+   "en": "She put some toner on a cotton pad and wiped her face.",
+   "zh": "她把化妝水倒在化妝棉上擦臉。"
+  },
+  "8-7-03-bb-cream": {
+   "en": "On lazy weekends, I only wear a little BB cream.",
+   "zh": "週末懶得化妝時，我只擦一點 BB 霜。"
+  },
+  "8-7-04-liquid-foundation": {
+   "en": "This liquid foundation matches my skin tone perfectly.",
+   "zh": "這款粉底液跟我的膚色完全一樣。"
+  },
+  "8-7-05-makeup-sponge": {
+   "en": "Use a damp makeup sponge to blend your foundation.",
+   "zh": "用沾濕的美妝海綿把粉底推勻。"
+  },
+  "8-7-06-powder-puff": {
+   "en": "She pressed the powder puff gently on her nose.",
+   "zh": "她用粉撲輕輕按在鼻子上。"
+  },
+  "8-7-07-loose-powder": {
+   "en": "A little loose powder stops my face from looking shiny.",
+   "zh": "一點蜜粉就能讓我的臉不油亮。"
+  },
+  "8-7-08-blush": {
+   "en": "This peach blush makes me look healthy and fresh.",
+   "zh": "這個蜜桃色腮紅讓我看起來氣色很好。"
+  },
+  "8-7-09-lip-gloss": {
+   "en": "I keep a lip gloss in every bag I own.",
+   "zh": "我每個包包裡都放一支唇蜜。"
+  },
+  "8-7-10-lipstick": {
+   "en": "She put on red lipstick before the dinner party.",
+   "zh": "晚宴前她擦上了紅色口紅。"
+  },
+  "8-7-11-eyelash-curler": {
+   "en": "I always use an eyelash curler before mascara.",
+   "zh": "擦睫毛膏之前我一定會先用睫毛夾。"
+  },
+  "8-7-12-mascara-wand": {
+   "en": "She gently brushed her lashes with the mascara wand.",
+   "zh": "她用睫毛刷輕輕刷她的睫毛。"
+  },
+  "8-7-13-eyebrow-powder": {
+   "en": "Eyebrow powder looks more natural than a pencil.",
+   "zh": "眉粉看起來比眉筆自然。"
+  },
+  "8-7-14-eye-shadow": {
+   "en": "I usually wear light brown eye shadow when I go to work.",
+   "zh": "我上班通常擦淺咖啡色的眼影。"
+  },
+  "8-7-15-contour-palette": {
+   "en": "A contour palette can make your face look slimmer.",
+   "zh": "修容餅可以讓臉看起來比較小。"
+  },
+  "8-7-16-liquid-eyeliner": {
+   "en": "Drawing a perfect line with liquid eyeliner takes practice.",
+   "zh": "要用眼線液畫出完美的線條需要練習。"
+  },
+  "8-7-17-gel-eyeliner": {
+   "en": "Gel eyeliner is easier for me than liquid eyeliner.",
+   "zh": "對我來說眼線膠筆比眼線液好畫。"
+  },
+  "8-7-18-lip-liner": {
+   "en": "She uses a lip liner to keep her lipstick in place.",
+   "zh": "她用唇線筆讓口紅不會暈開。"
+  },
+  "8-7-19-eye-shadow-brush": {
+   "en": "Clean your eye shadow brush once a week.",
+   "zh": "眼影刷要每週清洗一次。"
+  },
+  "8-7-20-powder-brush": {
+   "en": "I sweep a powder brush lightly over my face.",
+   "zh": "我用蜜粉刷輕輕掃過臉。"
+  },
+  "8-7-21-cosmetic-pencil-sharpener": {
+   "en": "My eyeliner is dull, so I need a cosmetic pencil sharpener.",
+   "zh": "我的眼線筆鈍了，需要一個彩妝削筆器。"
+  },
+  "8-7-22-eyebrow-spoolie": {
+   "en": "Comb your brows with an eyebrow spoolie after you fill them in.",
+   "zh": "眉毛畫好後用眉毛捲刷梳一梳。"
+  },
+  "8-7-23-angled-makeup-brush": {
+   "en": "An angled makeup brush is great for contouring your cheeks.",
+   "zh": "斜角刷很適合用來修容。"
+  },
+  "8-7-24-foundation-brush": {
+   "en": "A foundation brush gives me a smooth finish.",
+   "zh": "粉底刷可以讓我的妝很服貼。"
+  },
+  "8-7-25-toner": {
+   "en": "I use toner right after I wash my face.",
+   "zh": "我洗完臉就馬上擦化妝水。"
+  },
+  "8-7-26-makeup-remover": {
+   "en": "Never go to bed without using makeup remover.",
+   "zh": "一定要卸完妝才能睡覺。"
+  },
+  "8-7-27-lotion": {
+   "en": "My skin gets dry in winter, so I use lotion every night.",
+   "zh": "冬天我的皮膚會變乾，所以每天晚上都擦乳液。"
+  },
+  "8-7-28-face-mask": {
+   "en": "I put on a face mask and watched a movie.",
+   "zh": "我敷了面膜，一邊看電影。"
+  },
+  "8-7-29-facial-cleanser": {
+   "en": "This facial cleanser is gentle on sensitive skin.",
+   "zh": "這款洗面乳對敏感肌很溫和。"
+  },
+  "8-7-30-exfoliator-scrub": {
+   "en": "I use a scrub once a week to make my skin smooth.",
+   "zh": "我一週用一次去角質產品讓皮膚變光滑。",
+   "key": "scrub"
+  },
+  "8-7-31-moisturizer": {
+   "en": "A good moisturizer helps a lot in dry weather.",
+   "zh": "天氣乾燥時，好的保濕霜很有幫助。"
+  },
+  "8-7-32-eyebrow-razor": {
+   "en": "She uses an eyebrow razor to shape her brows.",
+   "zh": "她用修眉刀修出眉型。"
+  },
+  "8-7-33-razor": {
+   "en": "He forgot his razor, so he couldn't shave this morning.",
+   "zh": "他忘了帶刮鬍刀，所以今天早上沒辦法刮鬍子。"
+  },
+  "8-7-34-tweezers": {
+   "en": "I keep tweezers in my bag in case I need them.",
+   "zh": "我包包裡放著拔眉夾以防萬一。"
+  },
+  "8-7-35-false-eyelashes": {
+   "en": "She wore false eyelashes for the wedding photos.",
+   "zh": "她拍婚紗照時戴了假睫毛。"
+  },
+  "8-7-36-aftershave": {
+   "en": "My dad's aftershave smells fresh and woody, like a forest.",
+   "zh": "我爸的鬍後水聞起來清新又有木頭香，像森林一樣。"
+  },
+  "8-7-37-cologne": {
+   "en": "He wears a little cologne on special occasions.",
+   "zh": "他在特別的場合會擦一點古龍水。"
+  },
+  "8-7-38-perfume": {
+   "en": "My sister gave me a perfume that smells like roses and vanilla.",
+   "zh": "我姊姊送我一瓶聞起來有玫瑰和香草味的香水。"
+  },
+  "8-7-39-deodorant": {
+   "en": "Don't forget to put on deodorant before the gym.",
+   "zh": "去健身房前別忘了擦體香劑。"
+  },
+  "8-7-40-dry-shampoo": {
+   "en": "When I'm late, dry shampoo saves my hair.",
+   "zh": "我快遲到的時候，乾洗髮救了我的頭髮。"
+  },
+  "8-7-41-makeup-mirror": {
+   "en": "I bought a makeup mirror with lights for my desk.",
+   "zh": "我買了一面有燈的化妝鏡放在書桌上。"
+  },
+  "8-7-42-cosmetic-bag": {
+   "en": "Everything I need fits in one small cosmetic bag.",
+   "zh": "我需要的東西一個小化妝包就裝得下。"
+  },
+  "8-8-01-hairstylist": {
+   "en": "My hairstylist always knows what looks good on me.",
+   "zh": "我的髮型師總是知道什麼樣子適合我。"
+  },
+  "8-8-02-barber": {
+   "en": "The barber has been cutting my grandpa's hair for thirty years.",
+   "zh": "那位理髮師幫我爺爺剪頭髮剪了三十年。"
+  },
+  "8-8-03-hair-salon": {
+   "en": "There's a new hair salon near my office.",
+   "zh": "我公司附近開了一家新的髮廊。"
+  },
+  "8-8-04-barber-shop": {
+   "en": "My brother goes to the same barber shop every month.",
+   "zh": "我弟每個月都去同一家理髮廳。"
+  },
+  "8-8-05-get-a-haircut": {
+   "en": "My hair is too long, so I need to get a haircut.",
+   "zh": "我頭髮太長了，需要去剪頭髮。"
+  },
+  "8-8-06-trim": {
+   "en": "Could you just trim the ends a little?",
+   "zh": "可以幫我稍微修一下髮尾就好嗎？"
+  },
+  "8-8-07-roller": {
+   "en": "She slept with a roller in her bangs.",
+   "zh": "她睡覺時在瀏海上捲了一個髮捲。"
+  },
+  "8-8-08-get-a-perm": {
+   "en": "I want to get a perm to give my hair some volume.",
+   "zh": "我想去燙髮，讓頭髮蓬一點。"
+  },
+  "8-8-09-wavy-hair": {
+   "en": "Her wavy hair looks so natural and pretty.",
+   "zh": "她的大波浪看起來好自然、好漂亮。"
+  },
+  "8-8-10-afro": {
+   "en": "He grew his hair out into a big Afro.",
+   "zh": "他把頭髮留長變成一個大爆炸頭。"
+  },
+  "8-8-11-pixie-cut": {
+   "en": "The hairstylist said a pixie cut would suit my face.",
+   "zh": "髮型師說精靈系短髮會很適合我的臉型。"
+  },
+  "8-8-12-straight-hair": {
+   "en": "My hair is curly, but I've always wanted smooth, straight hair.",
+   "zh": "我的頭髮是捲的，但我一直都很想要柔順的直髮。"
+  },
+  "8-8-13-bob": {
+   "en": "She cut her long hair into a short bob.",
+   "zh": "她把長髮剪成短短的鮑伯頭。"
+  },
+  "8-8-14-bangs": {
+   "en": "I'm thinking about getting bangs for a fresh look this summer.",
+   "zh": "我在考慮今年夏天剪個瀏海換換心情。"
+  },
+  "8-8-15-electric-clippers": {
+   "en": "The barber used electric clippers on the sides of my head.",
+   "zh": "理髮師用電推剪推我兩側的頭髮。"
+  },
+  "8-8-16-thinning-scissors": {
+   "en": "She used thinning scissors to make my thick hair lighter.",
+   "zh": "她用打薄剪刀讓我厚厚的頭髮變輕盈。"
+  },
+  "8-8-17-curling-iron": {
+   "en": "I use a curling iron to add soft curls before a party.",
+   "zh": "派對前我用電棒捲捲出柔柔的捲度。"
+  },
+  "8-8-18-straightening-iron": {
+   "en": "My hair gets frizzy, so I use a straightening iron.",
+   "zh": "我的頭髮很容易毛躁，所以我用離子夾。"
+  },
+  "8-8-19-duck-bill-clip": {
+   "en": "The hairstylist held my hair up with a duck bill clip.",
+   "zh": "髮型師用鴨嘴夾把我的頭髮夾起來。"
+  },
+  "8-8-20-hair-dye-brush": {
+   "en": "She painted the color onto my roots with a hair dye brush.",
+   "zh": "她用染髮刷把顏色刷在我的髮根上。"
+  },
+  "8-8-21-rat-tail-comb": {
+   "en": "A rat tail comb helps you make a neat part.",
+   "zh": "尖尾梳可以幫妳分出整齊的髮線。"
+  },
+  "8-8-22-hair-dye": {
+   "en": "I bought a box of hair dye to color my hair at home.",
+   "zh": "我買了一盒染髮劑在家自己染頭髮。"
+  },
+  "8-8-23-round-brush": {
+   "en": "A round brush gives my hair more volume when I blow-dry it.",
+   "zh": "吹頭髮時用圓梳可以讓頭髮更蓬。"
+  },
+  "8-8-24-hair-spray": {
+   "en": "A little hair spray keeps my hair in place all day.",
+   "zh": "噴一點定型噴霧，頭髮整天都不會亂。"
+  },
+  "8-8-25-hair-mousse": {
+   "en": "He puts hair mousse in his hair every morning.",
+   "zh": "他每天早上都在頭髮上抹定型慕斯。"
+  },
+  "8-8-26-claw-clip": {
+   "en": "I put my hair up with a claw clip when I cook.",
+   "zh": "我煮飯時會用鯊魚夾把頭髮夾起來。"
+  },
+  "8-8-27-nozzle": {
+   "en": "Put the nozzle on the dryer to point the air at your hair.",
+   "zh": "把吹嘴裝到吹風機上，風才會集中吹到頭髮。"
+  },
+  "8-8-28-add-highlights": {
+   "en": "I want to add highlights to brighten up my dark hair.",
+   "zh": "我想挑染讓深色的頭髮亮一點。"
+  },
+  "8-8-29-shampoo": {
+   "en": "Have a seat, and the assistant will shampoo your hair first.",
+   "zh": "請坐，助理會先幫妳洗頭。"
+  },
+  "8-8-30-blow-dry": {
+   "en": "It takes me twenty minutes to blow-dry my long hair.",
+   "zh": "我吹乾長頭髮要花二十分鐘。"
+  },
+  "8-8-31-blow-dryer": {
+   "en": "My old blow-dryer is too loud, so I bought a new one.",
+   "zh": "我舊的吹風機太吵了，所以我買了一支新的。"
+  },
+  "8-8-32-buzz-cut": {
+   "en": "He got a buzz cut because summer is so hot.",
+   "zh": "夏天太熱了，所以他理了平頭。"
+  },
+  "8-8-33-crew-cut": {
+   "en": "My son looks neat with a crew cut.",
+   "zh": "我兒子理小平頭看起來很清爽。"
+  },
+  "8-8-34-high-and-tight": {
+   "en": "The soldier had a classic high and tight haircut.",
+   "zh": "那名士兵剪了經典的戰士寸頭。"
+  },
+  "8-8-35-mohawk": {
+   "en": "The guitarist in the band has a tall Mohawk.",
+   "zh": "那個樂團的吉他手留著高高的雞冠頭。"
+  },
+  "8-8-36-undercut": {
+   "en": "An undercut is popular with young men these days.",
+   "zh": "削邊頭最近在年輕男生之間很流行。"
+  },
+  "d-94-hip": {
+   "en": "This café is full of hip young people on weekends.",
+   "zh": "這家咖啡店週末都是時髦的年輕人。"
+  },
+  "d-95-wrap": {
+   "en": "The hairstylist will wrap a towel around your neck.",
+   "zh": "髮型師會用毛巾圍在妳的脖子上。"
+  },
+  "d-96-cape": {
+   "en": "Hair stuck all over the cape after my haircut.",
+   "zh": "剪完頭髮後，圍布上黏滿了頭髮。"
+  },
+  "d-97-dye": {
+   "en": "I want to dye my hair a warm brown color.",
+   "zh": "我想把頭髮染成暖暖的咖啡色。"
+  },
+  "d-98-allergic": {
+   "en": "I'm allergic to cats, so I can't visit her house.",
+   "zh": "我對貓過敏，所以沒辦法去她家。"
+  },
+  "d-99-reaction": {
+   "en": "She had a bad reaction to the new medicine.",
+   "zh": "她吃了新的藥之後出現不良反應。"
+  },
+  "d-100-bleach": {
+   "en": "You need to bleach your hair before you dye it blue.",
+   "zh": "要先漂頭髮才能染成藍色。"
+  },
+  "d-101-capable": {
+   "en": "Don't worry about your new hairstyle, you're in capable hands.",
+   "zh": "別擔心妳的新髮型，交給我就對了。"
   }
  },
  "dialogues": [
@@ -6956,6 +8089,505 @@
      "hit": "cheer me up",
      "ex": "I've done my homework. I'm getting a cactus for my office desk to clean the air and cheer me up at work.",
      "exZh": "我做了功課。我要替我的辦公桌買一株仙人掌來清淨空氣，讓我工作時打起精神。"
+    }
+   ]
+  },
+  {
+   "unit": "d14",
+   "title": "Going Shopping",
+   "titleZh": "逛街購物",
+   "lines": [
+    {
+     "narr": true,
+     "en": "With summer approaching, Lara and Ben decide to go to the department store and purchase some new warm-weather clothes and accessories.",
+     "zh": "隨著夏天的腳步近了，Lara 和班決定到百貨公司買些適合暖和天氣的新衣服和配件。",
+     "blank": [
+      {
+       "t": "accessories",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Hey, Ben. Looks like you found some hiking boots in that last shop.",
+     "zh": "嘿，班。看來你在上一間店找到登山靴了。",
+     "who": "Lara",
+     "blank": null
+    },
+    {
+     "en": "Yeah, finally! What about you? Find anything?",
+     "zh": "對啊，終於！妳呢？有找到什麼嗎？",
+     "who": "Ben",
+     "blank": null
+    },
+    {
+     "en": "Not yet. All of these dresses are too small.",
+     "zh": "還沒。這些洋裝全都太小了。",
+     "who": "Lara",
+     "blank": null
+    },
+    {
+     "en": "Hello! Do you need help finding anything today?",
+     "zh": "哈囉！請問今天需要幫妳找什麼嗎？",
+     "who": "Sales Associate",
+     "blank": null
+    },
+    {
+     "en": "Are there more of these sundresses in a larger size? I usually wear a medium or large.",
+     "zh": "這些吊帶裙有沒有大一點的尺寸？我通常要穿 M 號或 L 號的。",
+     "who": "Lara",
+     "blank": [
+      {
+       "t": "medium",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Oh, yes, the larger sizes are over here. I don't see any larges, but there are a few mediums left.",
+     "zh": "噢，有的，大一點的尺寸在這裡。我沒有看到 L 號的，不過還有剩一些 M 號的。",
+     "who": "Sales Associate",
+     "blank": null
+    },
+    {
+     "en": "Let's hope they run big here, then. Oh, I like this floral pattern a lot better, too. I think it'll look really good with the chestnut wedges I bought last week.",
+     "zh": "那希望它們的尺寸偏大。噢，我也比較喜歡這種花朵圖案。我想它和我上週買的栗色楔型鞋搭起來會很好看。",
+     "who": "Lara",
+     "blank": [
+      {
+       "t": "run big",
+       "k": "p",
+       "id": "ph-d14-1"
+      },
+      {
+       "t": "floral",
+       "k": "w"
+      },
+      {
+       "t": "chestnut",
+       "k": "w"
+      },
+      {
+       "t": "wedges",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "There are fitting rooms at the back if you'd like to try it on.",
+     "zh": "如果妳想試穿，後面有試衣間。",
+     "who": "Sales Associate",
+     "blank": null
+    },
+    {
+     "en": "OK, thanks.",
+     "zh": "好的，謝謝。",
+     "who": "Lara",
+     "blank": null
+    },
+    {
+     "en": "Lara tries on the sundress.",
+     "zh": "Lara 試穿那件吊帶裙。",
+     "narr": true,
+     "blank": null
+    },
+    {
+     "en": "Hey, it looks awesome! You should definitely buy it.",
+     "zh": "嘿，穿起來很好看！妳一定要買這件。",
+     "who": "Ben",
+     "blank": [
+      {
+       "t": "awesome",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Yeah, I like it a lot. I'm going to get it!",
+     "zh": "是啊，我很喜歡。我要買！",
+     "who": "Lara",
+     "blank": null
+    }
+   ],
+   "phrases": [
+    {
+     "id": "ph-d14-1",
+     "en": "run big",
+     "say": "run big",
+     "zh": "尺寸偏大",
+     "note": "run 在此指衣物的尺寸相較於標準尺寸的差異，常於購買衣物時，用 run big 或 run small（尺寸偏小）來描述衣物尺寸的說法。",
+     "hit": "run big",
+     "ex": "Let's hope they run big here, then. Oh, I like this floral pattern a lot better, too. I think it'll look really good with the chestnut wedges I bought last week.",
+     "exZh": "那希望它們的尺寸偏大。噢，我也比較喜歡這種花朵圖案。我想它和我上週買的栗色楔型鞋搭起來會很好看。"
+    }
+   ]
+  },
+  {
+   "unit": "d15",
+   "title": "Shopping for Shoes",
+   "titleZh": "選購鞋子",
+   "lines": [
+    {
+     "narr": true,
+     "en": "Lara is a Taiwanese tourist on vacation in America. She visits a shoe store to buy some shoes.",
+     "zh": "Lara 是一名在美國度假的臺灣遊客。她來到一間鞋店買鞋。",
+     "blank": [
+      {
+       "t": "tourist",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Hi, do you sell ballet flats in white?",
+     "zh": "嗨，你們有賣白色的芭蕾平底鞋嗎？",
+     "who": "Lara",
+     "blank": null
+    },
+    {
+     "en": "Yep. What size feet are you?",
+     "zh": "有。妳鞋子是穿什麼尺碼？",
+     "who": "Clerk",
+     "blank": null
+    },
+    {
+     "en": "I'm a size 24.",
+     "zh": "我穿二十四號。",
+     "who": "Lara",
+     "blank": null
+    },
+    {
+     "en": "That's definitely not right. Here, use this device to measure your foot.",
+     "zh": "那絕對不正確。來，用這個量腳器來量一下妳的腳。",
+     "who": "Clerk",
+     "blank": [
+      {
+       "t": "device",
+       "k": "w"
+      },
+      {
+       "t": "measure",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Whoops, I forgot that America uses a different system than Taiwan. Let's see . . . I'm a size 7.",
+     "zh": "哎呀，我忘了美國和臺灣用的是不同鞋碼系統。我們來看看……我是七號。",
+     "who": "Lara",
+     "blank": [
+      {
+       "t": "Whoops",
+       "k": "p",
+       "id": "ph-d15-1"
+      }
+     ]
+    },
+    {
+     "en": "OK. (Hands her a shoe from the rack) Try this on and see if it fits. If so, then I'll go in the back and find a pair for you.",
+     "zh": "好的。（從架上拿一隻鞋給她）試穿這隻鞋看看是否合適。如果合適的話，我會到後面找一雙給妳。",
+     "who": "Clerk",
+     "blank": [
+      {
+       "t": "rack",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "(Tries the shoe on) Hmm, can I try it in half a size larger?",
+     "zh": "（試穿那隻鞋）嗯，我可以試大半號的嗎？",
+     "who": "Lara",
+     "blank": null
+    },
+    {
+     "en": "After settling on the white ballet flats, Lara looks to buy another pair of shoes.",
+     "zh": "Lara 選好了白色的芭蕾平底鞋後，打算再買另一雙鞋。",
+     "narr": true,
+     "blank": [
+      {
+       "t": "settling on",
+       "k": "p",
+       "id": "ph-d15-2"
+      },
+      {
+       "t": "looks to",
+       "k": "p",
+       "id": "ph-d15-3"
+      }
+     ]
+    },
+    {
+     "en": "Do you also have something with heels that I can wear to a wedding?",
+     "zh": "你們也有我可以穿去參加婚禮的跟鞋嗎？",
+     "who": "Lara",
+     "blank": [
+      {
+       "t": "heels",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "How about some kitten heels?",
+     "zh": "低跟鞋怎麼樣呢？",
+     "who": "Clerk",
+     "blank": null
+    },
+    {
+     "en": "They look comfortable, but they're too casual for me. And they wouldn't go well with my dress.",
+     "zh": "它們看起來很舒服，但對我來說太休閒了。而且跟我的洋裝也不搭。",
+     "who": "Lara",
+     "blank": [
+      {
+       "t": "casual",
+       "k": "w"
+      },
+      {
+       "t": "go well with",
+       "k": "p",
+       "id": "ph-d15-4"
+      }
+     ]
+    },
+    {
+     "en": "What about these stylish, black block-heel pumps? (Hands Lara the shoes)",
+     "zh": "那這雙優雅、黑色的粗跟鞋如何？（把鞋子遞給 Lara）",
+     "who": "Clerk",
+     "blank": [
+      {
+       "t": "stylish",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "(Tries on the shoes) These feel amazing. I'll take a pair, but can I get them in red?",
+     "zh": "（試穿鞋子）這雙很好穿。我要買一雙，但可以拿紅色的嗎？",
+     "who": "Lara",
+     "blank": null
+    },
+    {
+     "en": "Sure, just a moment, please.",
+     "zh": "可以，請稍等一下。",
+     "who": "Clerk",
+     "blank": null
+    }
+   ],
+   "phrases": [
+    {
+     "id": "ph-d15-1",
+     "en": "whoops",
+     "say": "whoops",
+     "zh": "哎呀",
+     "note": "感嘆詞 whoops [wʊps] 常用於失誤、懊悔時。",
+     "hit": "Whoops",
+     "ex": "Whoops, I forgot that America uses a different system than Taiwan. Let's see . . . I'm a size 7.",
+     "exZh": "哎呀，我忘了美國和臺灣用的是不同鞋碼系統。我們來看看……我是七號。"
+    },
+    {
+     "id": "ph-d15-2",
+     "en": "settle on + N./V-ing",
+     "say": "settle on",
+     "zh": "選擇、決定要……",
+     "note": "",
+     "hit": "settling on",
+     "ex": "After settling on the white ballet flats, Lara looks to buy another pair of shoes.",
+     "exZh": "Lara 選好了白色的芭蕾平底鞋後，打算再買另一雙鞋。"
+    },
+    {
+     "id": "ph-d15-3",
+     "en": "look to + V.",
+     "say": "look to",
+     "zh": "計畫要……",
+     "note": "",
+     "hit": "looks to",
+     "ex": "After settling on the white ballet flats, Lara looks to buy another pair of shoes.",
+     "exZh": "Lara 選好了白色的芭蕾平底鞋後，打算再買另一雙鞋。"
+    },
+    {
+     "id": "ph-d15-4",
+     "en": "go (well) with + N.",
+     "say": "go well with",
+     "zh": "與……相配；與……協調",
+     "note": "",
+     "hit": "go well with",
+     "ex": "They look comfortable, but they're too casual for me. And they wouldn't go well with my dress.",
+     "exZh": "它們看起來很舒服，但對我來說太休閒了。而且跟我的洋裝也不搭。"
+    }
+   ]
+  },
+  {
+   "unit": "d16",
+   "title": "The Hair Salon Experience",
+   "titleZh": "上髮廊",
+   "lines": [
+    {
+     "section": "A Hip Look",
+     "zh": "時髦的髮型"
+    },
+    {
+     "en": "A hairdresser wraps a salon cape around Lara.",
+     "zh": "一位美髮師用髮廊圍布套在 Lara 身上。",
+     "narr": true,
+     "blank": [
+      {
+       "t": "wraps",
+       "k": "w"
+      },
+      {
+       "t": "cape",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Same as last time?",
+     "zh": "和上次一樣嗎？",
+     "who": "Hairdresser",
+     "blank": null
+    },
+    {
+     "en": "I liked what you did last time, but I feel like doing something different. (Shows the hairdresser a picture on her cell phone)",
+     "zh": "我喜歡妳上次弄的髮型，但我想要一點不一樣的。（給美髮師看了一張她手機上的照片）",
+     "who": "Lara",
+     "blank": [
+      {
+       "t": "feel like",
+       "k": "p",
+       "id": "ph-d16-1"
+      }
+     ]
+    },
+    {
+     "en": "Nice! Hmm . . . it's just that—a long bob cut might not be right for your face shape. I think a pixie cut would look good on you. But it would be a big change, obviously.",
+     "zh": "不錯！嗯……只是——長鮑伯頭髮型可能不適合妳的臉型。我認為妳剪精靈頭會很好看。但顯然會是個很大的改變。",
+     "who": "Hairdresser",
+     "blank": null
+    },
+    {
+     "en": "I'm not sure if I'm ready for something like that. Maybe I'll just get the usual today.",
+     "zh": "我不確定我是否準備好要剪那樣。也許我今天就跟平常一樣吧。",
+     "who": "Lara",
+     "blank": null
+    },
+    {
+     "en": "Of course.",
+     "zh": "沒問題。",
+     "who": "Hairdresser",
+     "blank": null
+    },
+    {
+     "section": "Getting Gray Hair",
+     "zh": "染成灰髮"
+    },
+    {
+     "en": "Tony is sitting in a salon chair.",
+     "zh": "東尼坐在髮廊的椅子上。",
+     "narr": true,
+     "blank": null
+    },
+    {
+     "en": "So, a cut and a wash?",
+     "zh": "所以，剪加洗嗎？",
+     "who": "Hairdresser",
+     "blank": null
+    },
+    {
+     "en": "Yeah. I'd like to dye my hair as well.",
+     "zh": "是啊。我還想要染髮。",
+     "who": "Tony",
+     "blank": [
+      {
+       "t": "dye",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Did you have a color in mind? Hang on, let me get the color chart. (Shows Tony a hair color chart)",
+     "zh": "你有想要哪個顏色嗎？等一下，讓我去拿色卡來。（拿色卡給東尼看）",
+     "who": "Hairdresser",
+     "blank": [
+      {
+       "t": "have a color in mind",
+       "k": "p",
+       "id": "ph-d16-2"
+      },
+      {
+       "t": "Hang on",
+       "k": "p",
+       "id": "ph-d16-3"
+      }
+     ]
+    },
+    {
+     "en": "I want to dye my hair gray. (Pointing) This one.",
+     "zh": "我想把頭髮染成灰色。（指著）這個顏色。",
+     "who": "Tony",
+     "blank": null
+    },
+    {
+     "en": "OK. First, I'm going to test to make sure that you're not allergic to the dye. I'll apply a bit of the dye behind your ear. If there's no reaction, I'll bleach your hair and then apply the rest of the dye.",
+     "zh": "好的。首先，我要測試一下確保你不會對染劑過敏。我會在你耳後塗一點染劑。如果沒有不良反應，我會把你的頭髮漂成淺色，然後再上剩下的染劑。",
+     "who": "Hairdresser",
+     "blank": [
+      {
+       "t": "allergic",
+       "k": "w"
+      },
+      {
+       "t": "reaction",
+       "k": "w"
+      },
+      {
+       "t": "bleach",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "I'll leave everything in your capable hands.",
+     "zh": "我把一切都交給妳處理。",
+     "who": "Tony",
+     "blank": [
+      {
+       "t": "capable",
+       "k": "w"
+      }
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "id": "ph-d16-1",
+     "en": "feel like + V-ing/N.",
+     "say": "feel like",
+     "zh": "想要……",
+     "note": "",
+     "hit": "feel like",
+     "ex": "I liked what you did last time, but I feel like doing something different. (Shows the hairdresser a picture on her cell phone)",
+     "exZh": "我喜歡妳上次弄的髮型，但我想要一點不一樣的。（給美髮師看了一張她手機上的照片）"
+    },
+    {
+     "id": "ph-d16-2",
+     "en": "have sth in mind",
+     "say": "have something in mind",
+     "zh": "想好、考慮到……",
+     "note": "",
+     "hit": "have a color in mind",
+     "ex": "Did you have a color in mind? Hang on, let me get the color chart. (Shows Tony a hair color chart)",
+     "exZh": "你有想要哪個顏色嗎？等一下，讓我去拿色卡來。（拿色卡給東尼看）"
+    },
+    {
+     "id": "ph-d16-3",
+     "en": "hang on",
+     "say": "hang on",
+     "zh": "稍等、等一下",
+     "note": "",
+     "hit": "Hang on",
+     "ex": "Did you have a color in mind? Hang on, let me get the color chart. (Shows Tony a hair color chart)",
+     "exZh": "你有想要哪個顏色嗎？等一下，讓我去拿色卡來。（拿色卡給東尼看）"
     }
    ]
   }
