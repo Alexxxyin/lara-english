@@ -3,7 +3,7 @@
   'use strict';
   const KEY = 'lara-english-v1';
   // 網站版本：每次更新要同時改這裡和 version.json（數字一樣），手機才會自動換新版
-  const APP_VERSION = 69;
+  const APP_VERSION = 70;
   const DAY = 86400000;
   const INTERVAL = [0, 1, 2, 4, 7, 15]; // 答對後隔幾天再出現（依熟練程度）
   const ROUND = 10;
@@ -1711,6 +1711,9 @@
   // ---------- 更新日誌 ----------
   // 每次更新網站，在最上面加一筆（id 要比上一筆大），用白話寫給 Lara 看
   const CHANGELOG = [
+    { id: 41, date: '12/20', items: [
+      '連續天數和集點卡接回來了！12/19 那天幫妳補上，今天（12/20）是連續第 24 天，集點卡也是 Day24。'
+    ] },
     { id: 40, date: '12/19', items: [
       '新的一章來了：第 8 章「流行時尚」！秋冬和春夏服飾、穿衣風格、穿搭配色、鞋子、包包、美妝用品、美髮沙龍，一共 283 個字，每個字都有新的圖、例句和發音。',
       '三段情境對話（逛街購物、選購鞋子、上髮廊）照書上的內容，主角換成妳，還有書上的片語可以練。',
@@ -2102,6 +2105,23 @@
   }
   document.addEventListener('visibilitychange', () => { if (!document.hidden) checkUpdate(); });
 
+  // 一次性補回（Alex 2026-12-20）：Lara 12/19 忘了來，連續 22 天斷掉、12/20 從 1 重算。把 12/19 當成有來：連續天數和集點卡都加回 23。
+  // 只在「這一輪連續是從 12/20 開始、12/18 有練、12/19 沒練」時補，補一次就記在 S.fix1219。
+  function fixStreak1219() {
+    if (S.fix1219) return;
+    const D = S.days || {}, ago = (last, n) => last && n ? today(new Date(last + 'T12:00:00').getTime() - (n - 1) * DAY) : '';
+    if (!D['2026-12-18'] || D['2026-12-19'] || ago(S.streak.last, S.streak.count) !== '2026-12-20') return;
+    if (S.stamp && S.stamp.n && !(window.LaraRoom && LaraRoom.ready())) return; // 房間資料還沒好，下次打開再補
+    S.streak.count += 23;
+    if (S.stamp && ago(S.stamp.last, S.stamp.n) === '2026-12-20') {
+      const n = S.stamp.n + 23, it = LaraRoom.stampItems().find(i => i.stamp === 25);
+      if (n >= 25 && it) LaraRoom.grantPillow(it.id); // 補的時候已經超過 Day25，小禮包也補給她
+      if (n >= 30) { S.stamp.cards = (S.stamp.cards || 0) + 1; if (LaraRoom.stampItems().some(i => i.stamp === 30 && !LaraRoom.ownsItem(i.id))) S.stamp.pick = 1; }
+      S.stamp.n = n > 30 ? n - 30 : n;
+    }
+    S.fix1219 = 1; save();
+  }
+
   async function start() {
     checkUpdate();
     load(); syncSound();
@@ -2124,6 +2144,7 @@
     if (/^(localhost|127\.0\.0\.1|192\.168\.)/.test(location.hostname) && /[?&]syncdemo\b/.test(location.search)) { S.streak = { last: today(Date.now() - DAY), count: 11 }; delete S.stamp; const sm = window.LaraRoom ? LaraRoom.stampItems().filter(i => i.stamp < 30).map(i => i.id) : []; if (S.myroom) S.myroom.own = S.myroom.own.filter(id => !sm.includes(id)); save(); }
     // 本機測試：網址加 ?carddemo → 當成昨天剛蓋滿 30 格，答一題就看到換新卡的過場
     if (/^(localhost|127\.0\.0\.1|192\.168\.)/.test(location.hostname) && /[?&]carddemo\b/.test(location.search)) { S.stamp = Object.assign({}, S.stamp, { n: 30, last: today(Date.now() - DAY) }); delete S.stamp.pick; save(); }
+    try { fixStreak1219(); } catch (e) {}
     window.addEventListener('hashchange', () => setTimeout(tryNews, 400));
     route();
     startCloud();
