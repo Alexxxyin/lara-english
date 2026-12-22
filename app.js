@@ -3,7 +3,7 @@
   'use strict';
   const KEY = 'lara-english-v1';
   // 網站版本：每次更新要同時改這裡和 version.json（數字一樣），手機才會自動換新版
-  const APP_VERSION = 71;
+  const APP_VERSION = 72;
   const DAY = 86400000;
   const INTERVAL = [0, 1, 2, 4, 7, 15]; // 答對後隔幾天再出現（依熟練程度）
   const ROUND = 10;
@@ -1711,6 +1711,9 @@
   // ---------- 更新日誌 ----------
   // 每次更新網站，在最上面加一筆（id 要比上一筆大），用白話寫給 Lara 看
   const CHANGELOG = [
+    { id: 43, date: '12/22', items: [
+      '連續天數斷掉的話，不會馬上回到第 1 天了：打開網站時會問妳要不要花小魚乾接回來（一天 300 隻）。'
+    ] },
     { id: 42, date: '12/22', items: [
       '連續天數和集點卡再幫妳接回來一次：12/21 也補上了，今天（12/22）是連續第 26 天，Day25 的小禮包也一起送給妳。',
       '小提醒：每天至少要答一題才算有來，只打開網站看不算喔。'
@@ -2107,7 +2110,7 @@
       location.replace(location.pathname + '?u=' + v + location.hash);
     } catch (e) {}
   }
-  document.addEventListener('visibilitychange', () => { if (!document.hidden) checkUpdate(); });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) { checkUpdate(); if (UNITS.length) setTimeout(repairAsk, 700); } }); // 從背景切回來（可能已經隔天）也問
 
   // 一次性補回（Alex 2026-12-20）：Lara 12/19 忘了來，連續 22 天斷掉、12/20 從 1 重算。把 12/19 當成有來：連續天數和集點卡都加回 23。
   // 只在「這一輪連續是從 12/20 開始、12/18 有練、12/19 沒練」時補，補一次就記在 S.fix1219。
@@ -2142,6 +2145,55 @@
     S.fix1221 = 1; save();
   }
 
+  // ---------- 補回連續天數（Alex 2026-12-22，參考多鄰國的連勝修復）----------
+  // 連續天數斷掉（中間有幾天沒答題）時，一打開網站就問要不要花小魚乾接回來：一天 300 隻，斷幾天都可以。
+  // 接回來＝沒來的那幾天算有來（連續天數、集點卡都接著算；集點卡補腳印，經過的小禮包照送，但沒有那幾天的 15 隻）。
+  // 按「不用了」或小魚乾不夠＝就決定了，下次答題從 Day1 開始，這次斷掉不會再問（S.repairNo 記住是哪一次）。原本只有 1 天的不問。
+  const REPAIR_FISH = 300;
+  const dayNum = s => Math.round(new Date(s + 'T12:00:00').getTime() / DAY);
+  function repairGap() { // 斷了幾天（0＝沒斷）
+    const L = S.streak && S.streak.last; if (!L || (S.streak.count || 0) < 2 || S.repairNo === L) return 0;
+    return Math.max(0, dayNum(today()) - dayNum(L) - 1);
+  }
+  function repairDo(gap) {
+    const L = S.streak.last, y = today(Date.now() - DAY);
+    S.fish -= gap * REPAIR_FISH;
+    S.streak.count += gap; S.streak.last = y;
+    S.stamp = S.stamp || { n: 0, last: '' };
+    if (S.stamp.last === L && window.LaraRoom && LaraRoom.ready()) { // 集點卡跟著接：一格一格補（不給每天的 15 隻，小禮包照送）
+      const items = LaraRoom.stampItems();
+      for (let i = 0; i < gap; i++) {
+        let n = S.stamp.n >= 30 ? 1 : S.stamp.n + 1; S.stamp.n = n;
+        if (n % 5 === 0 && n < 30) { const it = items.find(x => x.stamp === n); if (!(it && LaraRoom.grantPillow(it.id))) S.fish += STAMP_DUP; }
+        if (n === 30) { S.stamp.cards = (S.stamp.cards || 0) + 1; if (items.some(x => x.stamp === 30 && !LaraRoom.ownsItem(x.id))) S.stamp.pick = 1; else S.fish += STAMP_ALL; }
+      }
+      S.stamp.last = y;
+    }
+    (S.repairs = S.repairs || []).push({ at: today(), days: gap, fish: gap * REPAIR_FISH });
+    save();
+  }
+  function repairAsk() {
+    const gap = repairGap(); if (!gap || !UNITS.length) return;
+    if (document.querySelector('.fx-modal, .st-bg')) { setTimeout(repairAsk, 800); return; } // 別的小卡先看完
+    const cost = gap * REPAIR_FISH, enough = S.fish >= cost, n = S.streak.count, L = S.streak.last;
+    // 哭哭貓照斷掉前連續幾天換（Alex 2026-12-22）：1～10 天含淚、11～20 天捂臉哭、21 天以上大哭
+    const m = document.createElement('div'); m.className = 'fx-modal repair-modal';
+    m.innerHTML = `<div class="fx-modal-card repair-card">
+      <img src="img/cat/cry-${n <= 10 ? 1 : n <= 20 ? 2 : 3}.webp" alt="">
+      <b>連續 ${n} 天差點斷掉了</b>
+      <span>${enough ? `${gap === 1 ? '昨天' : `有 ${gap} 天`}沒有來答題。<br>要花 ${cost} 隻小魚乾，<br>把連續天數接回來嗎？` : `接回來要 ${cost} 隻小魚乾，<br>現在只有 ${S.fish} 隻，還差 ${cost - S.fish} 隻。`}</span>
+      <button class="repair-pay" data-pay ${enough ? '' : 'disabled'}>${enough ? `花 ${cost} 隻接回來` : '小魚乾不夠'}</button>
+      <button class="repair-skip" data-skip>${enough ? '不用，從 Day1 重新開始' : '好，從 Day1 重新開始'}</button>
+    </div>`;
+    document.body.appendChild(m);
+    m.querySelector('[data-skip]').onclick = () => { S.repairNo = L; save(); m.remove(); route(); };
+    m.querySelector('[data-pay]').onclick = () => {
+      if (S.fish < cost || S.streak.last !== L) { m.remove(); return; }
+      repairDo(gap); m.remove(); snd('complete'); route();
+      setTimeout(() => { toast(`接回來了！連續 ${S.streak.count} 天，今天答一題就是第 ${S.streak.count + 1} 天`); }, 300);
+    };
+  }
+
   async function start() {
     checkUpdate();
     load(); syncSound();
@@ -2162,12 +2214,15 @@
     if (/^(localhost|127\.0\.0\.1|192\.168\.)/.test(location.hostname) && /[?&]stampdemo\b/.test(location.search)) { S.stamp = { n: 29, last: today(Date.now() - DAY) }; const big = window.LaraRoom ? LaraRoom.stampItems().filter(i => i.stamp === 30).map(i => i.id) : []; if (S.myroom) S.myroom.own = S.myroom.own.filter(id => !big.includes(id)); save(); }
     // 本機測試：網址加 ?syncdemo → 當成已經連續 11 天、第一次打開有集點卡的版本，答一題看補蓋＋補送（今天會變第 12 天）
     if (/^(localhost|127\.0\.0\.1|192\.168\.)/.test(location.hostname) && /[?&]syncdemo\b/.test(location.search)) { S.streak = { last: today(Date.now() - DAY), count: 11 }; delete S.stamp; const sm = window.LaraRoom ? LaraRoom.stampItems().filter(i => i.stamp < 30).map(i => i.id) : []; if (S.myroom) S.myroom.own = S.myroom.own.filter(id => !sm.includes(id)); save(); }
+    // 本機測試：網址加 ?repairdemo → 當成連續 26 天、昨天沒來（&gap=2 斷兩天、&fish=120 小魚乾不夠、&n=15 改斷掉前連續幾天）
+    if (/^(localhost|127\.0\.0\.1|192\.168\.)/.test(location.hostname) && /[?&]repairdemo\b/.test(location.search)) { const q = new URLSearchParams(location.search), g = +(q.get('gap') || 1); const n = +(q.get('n') || 26); S.streak = { last: today(Date.now() - (g + 1) * DAY), count: n }; S.stamp = Object.assign({}, S.stamp, { n: n % 30 || 30, last: S.streak.last }); delete S.repairNo; S.fish = +(q.get('fish') || 864); save(); }
     // 本機測試：網址加 ?carddemo → 當成昨天剛蓋滿 30 格，答一題就看到換新卡的過場
     if (/^(localhost|127\.0\.0\.1|192\.168\.)/.test(location.hostname) && /[?&]carddemo\b/.test(location.search)) { S.stamp = Object.assign({}, S.stamp, { n: 30, last: today(Date.now() - DAY) }); delete S.stamp.pick; save(); }
     try { fixStreak1219(); } catch (e) {}
     try { fixStreak1221(); } catch (e) {}
     window.addEventListener('hashchange', () => setTimeout(tryNews, 400));
     route();
+    setTimeout(repairAsk, 700);
     startCloud();
   }
   start();
