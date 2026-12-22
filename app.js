@@ -3,7 +3,7 @@
   'use strict';
   const KEY = 'lara-english-v1';
   // 網站版本：每次更新要同時改這裡和 version.json（數字一樣），手機才會自動換新版
-  const APP_VERSION = 70;
+  const APP_VERSION = 71;
   const DAY = 86400000;
   const INTERVAL = [0, 1, 2, 4, 7, 15]; // 答對後隔幾天再出現（依熟練程度）
   const ROUND = 10;
@@ -1711,6 +1711,10 @@
   // ---------- 更新日誌 ----------
   // 每次更新網站，在最上面加一筆（id 要比上一筆大），用白話寫給 Lara 看
   const CHANGELOG = [
+    { id: 42, date: '12/22', items: [
+      '連續天數和集點卡再幫妳接回來一次：12/21 也補上了，今天（12/22）是連續第 26 天，Day25 的小禮包也一起送給妳。',
+      '小提醒：每天至少要答一題才算有來，只打開網站看不算喔。'
+    ] },
     { id: 41, date: '12/20', items: [
       '連續天數和集點卡接回來了！12/19 那天幫妳補上，今天（12/20）是連續第 24 天，集點卡也是 Day24。'
     ] },
@@ -2122,6 +2126,22 @@
     S.fix1219 = 1; save();
   }
 
+  // 第二次補回（Alex 2026-12-22）：v70 補到 24 天後，12/21 又沒答題，12/22 從 1 重算。把 12/21 也當成有來：連續天數和集點卡加 25（今天 26），Day25 小禮包補送。
+  function fixStreak1221() {
+    if (S.fix1221) return;
+    const D = S.days || {}, ago = (last, n) => last && n ? today(new Date(last + 'T12:00:00').getTime() - (n - 1) * DAY) : '';
+    if (!D['2026-12-20'] || D['2026-12-21'] || ago(S.streak.last, S.streak.count) !== '2026-12-22') return;
+    if (S.stamp && S.stamp.n && !(window.LaraRoom && LaraRoom.ready())) return; // 房間資料還沒好，下次打開再補
+    S.streak.count += 25;
+    if (S.stamp && ago(S.stamp.last, S.stamp.n) === '2026-12-22') {
+      const n = S.stamp.n + 25, it = LaraRoom.stampItems().find(i => i.stamp === 25);
+      if (n >= 25 && it) LaraRoom.grantPillow(it.id); // Day25 小禮包
+      if (n >= 30) { S.stamp.cards = (S.stamp.cards || 0) + 1; if (LaraRoom.stampItems().some(i => i.stamp === 30 && !LaraRoom.ownsItem(i.id))) S.stamp.pick = 1; }
+      S.stamp.n = n > 30 ? n - 30 : n;
+    }
+    S.fix1221 = 1; save();
+  }
+
   async function start() {
     checkUpdate();
     load(); syncSound();
@@ -2145,6 +2165,7 @@
     // 本機測試：網址加 ?carddemo → 當成昨天剛蓋滿 30 格，答一題就看到換新卡的過場
     if (/^(localhost|127\.0\.0\.1|192\.168\.)/.test(location.hostname) && /[?&]carddemo\b/.test(location.search)) { S.stamp = Object.assign({}, S.stamp, { n: 30, last: today(Date.now() - DAY) }); delete S.stamp.pick; save(); }
     try { fixStreak1219(); } catch (e) {}
+    try { fixStreak1221(); } catch (e) {}
     window.addEventListener('hashchange', () => setTimeout(tryNews, 400));
     route();
     startCloud();
