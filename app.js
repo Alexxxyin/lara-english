@@ -3,7 +3,7 @@
   'use strict';
   const KEY = 'lara-english-v1';
   // 網站版本：每次更新要同時改這裡和 version.json（數字一樣），手機才會自動換新版
-  const APP_VERSION = 72;
+  const APP_VERSION = 74;
   const DAY = 86400000;
   const INTERVAL = [0, 1, 2, 4, 7, 15]; // 答對後隔幾天再出現（依熟練程度）
   const ROUND = 10;
@@ -353,7 +353,8 @@
     { no: 5, zh: '觀光旅遊', talk: '旅行時說說看' },
     { no: 6, zh: '商店購物', talk: '購物時說說看' },
     { no: 7, zh: '市場採買', talk: '逛市場時說說看' },
-    { no: 8, zh: '流行時尚', talk: '逛街時說說看' }
+    { no: 8, zh: '流行時尚', talk: '逛街時說說看' },
+    { no: 9, zh: '生活環境', talk: '在家時說說看' }
   ];
   function chOf(u) { return u.ch || 1; }
   function chUnits(no) { return UNITS.filter(u => chOf(u) === no); }
@@ -379,6 +380,8 @@
 
   // ---------- 小工具 ----------
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  // 單字的中文：「（也可當作…）」整段一起換行，不會從中間斷開（第 9 章，2026-12-24）
+  const zhH = s => esc(s).replace(/（([^（）]*也可當作)([^（）]*)）/, '<span class="zh-also"><span>（$1</span><span>$2）</span></span>');
   const img = f => `img/words/${f}.webp`;
   const kk = f => (KK[f] && KK[f].kk) || '';
   function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
@@ -442,7 +445,7 @@
     const m = document.createElement('div'); m.className = 'word-sheet';
     m.innerHTML = `<div class="ws">
       <div class="ws-head">${pic ? `<img src="${pic}" alt="">` : ''}<span class="t"><b>${esc(head)}</b>${kkTxt ? `<span class="kk">${esc(kkTxt)}</span>` : ''}</span></div>
-      <div class="ws-row">${pos ? `<span class="ws-pos">${esc(pos)}</span>` : ''}<span class="ws-zh">${esc(zh)}</span></div>
+      <div class="ws-row">${pos ? `<span class="ws-pos">${esc(pos)}</span>` : ''}<span class="ws-zh">${zhH(zh)}</span></div>
       ${note ? `<span class="ws-note">${esc(note)}</span>` : ''}
       <div class="ws-btns"><button class="btn" data-ws="play" data-own-sound>播放</button><button class="btn ghost" data-ws="slow" data-own-sound>慢速</button><button class="btn soft" data-ws="close">關閉</button></div>
     </div>`;
@@ -780,7 +783,7 @@
         <button class="tile" style="--c:#FFF4CC" data-go="#fill/${u.id}"><b>${isDlg(u) ? '情境對話' : '例句填空'}</b><span>${isDlg(u) ? talkText(u) : '把字放進句子'}</span></button>
       </div>
       <div class="words">
-        ${u.words.map(w => `<button class="word ${S.words[w.f] && S.words[w.f].known ? 'known' : ''}" data-say="${esc(w.f)}"><img class="wimg" src="${img(w.f)}" alt="" loading="lazy"><b>${esc(w.en)}</b>${kk(w.f) ? `<i class="kk-s">${esc(kk(w.f))}</i>` : ''}<span>${esc(w.zh)}</span></button>`).join('')}
+        ${u.words.map(w => `<button class="word ${S.words[w.f] && S.words[w.f].known ? 'known' : ''}" data-say="${esc(w.f)}"><img class="wimg" src="${img(w.f)}" alt="" loading="lazy"><b>${esc(w.en)}</b>${kk(w.f) ? `<i class="kk-s">${esc(kk(w.f))}</i>` : ''}<span>${zhH(w.zh)}</span></button>`).join('')}
       </div>
       ${isDlg(u) ? dialogueExtrasHtml(u) : ''}
     `, 'units');
@@ -811,7 +814,7 @@
           ${kk(f) || w.pos ? `<div class="kk">${esc(kk(f))}${w.pos ? `<span class="pos-tag">${esc(w.pos)}</span>` : ''}</div>` : ''}
           <div class="play-row"><button class="btn" id="p1" data-own-sound>播放</button><button class="btn ghost" id="p2" data-own-sound>慢速</button></div>
           <div style="border-top:1px dashed #F6DDE7;padding-top:12px;display:flex;flex-direction:column;gap:10px;align-items:center">
-            ${flipped ? `<div class="zh-big">${esc(w.zh)}</div>${s ? `<div class="sent-box"><span class="e">${tapWords(s.en, f)}</span><span class="z">${esc(s.zh)}</span><div class="sent-tools"><span>點單字看意思</span><button class="play-pill" id="ps" data-own-sound>播放例句</button></div></div>` : ''}<button class="btn soft small" id="unflip">翻回正面</button>`
+            ${flipped ? `<div class="zh-big">${zhH(w.zh)}</div>${s ? `<div class="sent-box"><span class="e">${tapWords(s.en, f)}</span><span class="z">${esc(s.zh)}</span><div class="sent-tools"><span>點單字看意思</span><button class="play-pill" id="ps" data-own-sound>播放例句</button></div></div>` : ''}<button class="btn soft small" id="unflip">翻回正面</button>`
               : `<button class="btn soft" id="flip">翻面看中文</button>`}
           </div>
         </div>
@@ -878,7 +881,7 @@
         if (ok) earn(1);
         const w = itemOf(f);
         // 答對／答錯和「下一題」合成一顆按鈕，整題放得進一個畫面
-        view.querySelector('#fb').innerHTML = `<button class="next-btn ${ok ? 'ok' : 'no'}" id="next"><span class="nb-t"><b>${ok ? '答對了' : '答案是'}：${esc(w.en)}</b><small>${w.pos ? `<span class="nb-pos">${esc(w.pos)}</span>` : ''}${esc(w.zh)}</small></span><span class="nb-go">下一題 ›</span></button>`;
+        view.querySelector('#fb').innerHTML = `<button class="next-btn ${ok ? 'ok' : 'no'}" id="next"><span class="nb-t"><b>${ok ? '答對了' : '答案是'}：${esc(w.en)}</b><small>${w.pos ? `<span class="nb-pos">${esc(w.pos)}</span>` : ''}${zhH(w.zh)}</small></span><span class="nb-go">下一題 ›</span></button>`;
         const nb = view.querySelector('#next'); const r = nb.getBoundingClientRect();
         if (r.bottom > window.innerHeight) nb.scrollIntoView({ block: 'end', behavior: 'smooth' });
         say(q.sayAfter || sayOf(f));
@@ -895,7 +898,7 @@
       unit: u, title: '翻字測驗・' + unitLabel(u), back: '#unit/' + u.id, items: roundWords(u),
       build: f => ({
         kind: 'text',
-        html: `<img class="wimg" src="${img(f)}" alt=""><div class="q-prompt">${esc(WORDS[f].zh)}</div><span class="muted" style="font-size:13px">選出正確的英文</span>`,
+        html: `<img class="wimg" src="${img(f)}" alt=""><div class="q-prompt">${zhH(WORDS[f].zh)}</div><span class="muted" style="font-size:13px">選出正確的英文</span>`,
         choices: shuffle([f, ...pickOthers(f, pool, 3)]).map(x => ({ f: x, label: WORDS[x].en }))
       })
     });
@@ -954,7 +957,7 @@
         <div class="bar"><div style="width:${((i + 1) / items.length) * 100}%"></div></div>
         <div class="card q-card" id="qc">
           <img class="wimg" src="${img(f)}" alt="" style="width:52%">
-          <div class="q-prompt">${esc(w.zh)}</div>
+          <div class="q-prompt">${zhH(w.zh)}</div>
           ${w.pos ? `<span class="pos-tag spell-pos">${esc(w.pos)}</span>` : ''}
           <div class="hint">${hint}</div>
           <div class="play-row"><button class="btn small" id="p1">聽發音</button><button class="btn soft small" id="more">多給一個字母</button></div>
@@ -1011,7 +1014,7 @@
           <img class="wimg" src="${img(f)}" alt="" style="width:50%">
           <div class="word-big">${esc(w.en)}</div>
           ${kk(f) || w.pos ? `<div class="kk">${esc(kk(f))}${w.pos ? `<span class="pos-tag">${esc(w.pos)}</span>` : ''}</div>` : ''}
-          <span class="muted">${esc(w.zh)}</span>
+          <span class="muted">${zhH(w.zh)}</span>
           <div class="play-row"><button class="btn small" id="p1">先聽一次</button><button class="btn ghost small" id="p2">慢速</button></div>
         </div>
         ${SR ? `<button class="mic" id="mic">按我<br>開始唸</button>` : `<div class="card muted" style="font-size:14px">這個瀏覽器不能聽你唸。可以先聽一次，自己跟著唸，再按下面的按鈕。</div>`}
@@ -1416,7 +1419,7 @@
         ${r.seenN != null ? `<p class="muted" style="font-size:12px">這個單元已經看過 ${r.seenN} / ${r.unitN} 個字</p>` : ''}
         ${r.left ? `<p class="muted" style="font-size:12px">這一類還有 ${r.left} 個字沒練到</p>` : ''}
       </div>
-      ${r.wrongs && r.wrongs.length ? `<div class="card"><b style="font-weight:900">這輪答錯的字</b><p class="muted" style="font-size:12px;margin:2px 0 8px">已經放進錯題本，之後會再出現</p><div class="list">${[...new Set(r.wrongs)].map(f => `<div class="review-row" style="box-shadow:none;background:var(--bg)"><img src="${img(f)}" alt=""><div class="t"><b>${esc(WORDS[f].en)}</b><span>${esc(WORDS[f].zh)}</span></div></div>`).join('')}</div></div>` : ''}
+      ${r.wrongs && r.wrongs.length ? `<div class="card"><b style="font-weight:900">這輪答錯的字</b><p class="muted" style="font-size:12px;margin:2px 0 8px">已經放進錯題本，之後會再出現</p><div class="list">${[...new Set(r.wrongs)].map(f => `<div class="review-row" style="box-shadow:none;background:var(--bg)"><img src="${img(f)}" alt=""><div class="t"><b>${esc(WORDS[f].en)}</b><span>${zhH(WORDS[f].zh)}</span></div></div>`).join('')}</div></div>` : ''}
       <div class="card" style="text-align:center;display:flex;flex-direction:column;gap:12px">
         <b style="font-size:17px;font-weight:900">要不要${r.again ? r.again.replace('再來', '再') : '再來一輪'}？</b>
         <div class="pair"><button class="btn ghost" id="home">休息一下</button><button class="btn" id="again">${r.again || '再來 10 題'}</button></div>
@@ -1520,7 +1523,7 @@
       <div class="list">
         ${list.map(f => { const x = S.words[f]; const d = Math.ceil((x.due - Date.now()) / DAY); const tag = reviewTab === 'good' ? '<span class="pill" style="background:var(--good-bg);color:var(--good)">很熟了</span>' : (label(x) ? `<span class="miss">${label(x)}</span>` : '');
           const it = itemOf(f), pic = WORDS[f] ? `<img src="${img(f)}" alt="" loading="lazy">` : `<span class="extra-ico">${EXTRA[f].type === 'ph' ? '片語' : '一定<br>要會'}</span>`;
-          return `<button class="review-row" data-say="${f}" style="text-align:left">${pic}<div class="t"><b>${esc(it.en)}</b><span>${esc(it.zh)}${reviewTab === 'good' ? '' : '・' + (x.due <= Date.now() ? '現在複習' : d + ' 天後複習')}</span></div>${tag}</button>`; }).join('') || `<p class="muted" style="text-align:center;padding:20px">${empty}</p>`}
+          return `<button class="review-row" data-say="${f}" style="text-align:left">${pic}<div class="t"><b>${esc(it.en)}</b><span>${zhH(it.zh)}${reviewTab === 'good' ? '' : '・' + (x.due <= Date.now() ? '現在複習' : d + ' 天後複習')}</span></div>${tag}</button>`; }).join('') || `<p class="muted" style="text-align:center;padding:20px">${empty}</p>`}
       </div>
     `, 'review');
     view.querySelectorAll('.review-tabs button').forEach(b => b.onclick = () => pageReview(b.dataset.tab));
@@ -1616,7 +1619,7 @@
         const sameUnit = UNITS.find(u => u.words.some(w => w.f === f)).words.map(w => w.f);
         if (Math.random() < 0.5) return {
           kind: 'text',
-          html: `<img class="wimg" src="${img(f)}" alt=""><div class="q-prompt">${esc(WORDS[f].zh)}</div>`,
+          html: `<img class="wimg" src="${img(f)}" alt=""><div class="q-prompt">${zhH(WORDS[f].zh)}</div>`,
           choices: shuffle([f, ...pickOthers(f, sameUnit, 3)]).map(x => ({ f: x, label: WORDS[x].en }))
         };
         return {
@@ -1656,7 +1659,7 @@
         ${UNITS.map((u, i) => { const n = knownCount(u); return `${i === 0 || chOf(UNITS[i - 1]) !== chOf(u) ? `<div class="collect-ch">第 ${chOf(u)} 章 ${esc(chInfo(chOf(u)).zh)}</div>` : ''}
           <div class="card"><div class="collect-unit"><b>${esc(unitLabel(u))} ${esc(u.zh)}</b><span>${n} / ${u.words.length}</span></div>
           <div class="dex">${u.words.map(w => { const on = S.words[w.f] && S.words[w.f].known; return on
-            ? `<button class="dex-card on" data-say="${esc(w.f)}"><img src="${img(w.f)}" alt="" loading="lazy"><span>${esc(w.en)}</span><small>${esc(w.zh)}</small></button>`
+            ? `<button class="dex-card on" data-say="${esc(w.f)}"><img src="${img(w.f)}" alt="" loading="lazy"><span>${esc(w.en)}</span><small>${zhH(w.zh)}</small></button>`
             : `<button class="dex-card" data-locked><img src="${img(w.f)}" alt="" loading="lazy"><span>？</span></button>`; }).join('')}</div></div>`; }).join('')}`;
     } else if (collectTab === 'cats') {
       const all = CAT_BASE.concat(CAT_UNLOCK).map(id => (window.CAT_ACTIONS || []).find(a => a.id === id)).filter(Boolean);
@@ -1711,6 +1714,12 @@
   // ---------- 更新日誌 ----------
   // 每次更新網站，在最上面加一筆（id 要比上一筆大），用白話寫給 Lara 看
   const CHANGELOG = [
+    { id: 44, date: '12/24', items: [
+      '新的一章來了：第 9 章「生活環境」！住家周邊、公寓、居家裝潢、家電、冰箱、烹飪用具、家事、修繕工具、油漆顏色，一共 255 個字，每個字都有新的圖、例句和發音。',
+      '一段情境對話（挑選油漆顏色）照書上的內容，主角換成妳，還有書上的片語可以練。',
+      '到「單元」上面點「第 9 章」就能切換。',
+      '有些字前面學過別的意思（像 cherry 是櫻桃，這章是櫻桃色），中文後面會多寫「也可當作…」提醒妳。'
+    ] },
     { id: 43, date: '12/22', items: [
       '連續天數斷掉的話，不會馬上回到第 1 天了：打開網站時會問妳要不要花小魚乾接回來（一天 300 隻）。'
     ] },

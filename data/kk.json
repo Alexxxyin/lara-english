@@ -5934,5 +5934,1025 @@
 "d-101-capable": {
 "kk": "[ˋkepəbəl]",
 "src": "book"
+},
+"9-1-01-fire-hydrant": {
+"kk": "[faɪr] [ˋhaɪdrənt]",
+"src": "book"
+},
+"9-1-02-metro-station": {
+"kk": "[ˋmɛtro] [ˋsteʃən]",
+"src": "book"
+},
+"9-1-03-intersection": {
+"kk": "[ˋɪntɚˏsɛkʃən]",
+"src": "book"
+},
+"9-1-04-yard-sale": {
+"kk": "[jɑrd] [sel]",
+"src": "book"
+},
+"9-1-05-bike-path": {
+"kk": "[baɪk] [pæθ]",
+"src": "book"
+},
+"9-1-06-bike-rack": {
+"kk": "[baɪk] [ræk]",
+"src": "book"
+},
+"9-1-07-drugstore": {
+"kk": "[ˋdrʌgˏstɔr]",
+"src": "book"
+},
+"9-1-08-wheelchair-ramp": {
+"kk": "[ˋwilˏtʃɛr] [ræmp]",
+"src": "book"
+},
+"9-1-09-community-center": {
+"kk": "[kəˋmjunəti] [ˋsɛntɚ]",
+"src": "book"
+},
+"9-1-10-lawn": {
+"kk": "[lɔn]",
+"src": "book"
+},
+"9-1-11-lawn-mower": {
+"kk": "[ˋmoɚ]",
+"src": "book"
+},
+"9-1-12-shrub-bush": {
+"kk": "[ʃrʌb] [bʊʃ]",
+"src": "book"
+},
+"9-1-13-chimney": {
+"kk": "[ˋtʃɪmni]",
+"src": "book"
+},
+"9-1-14-attic": {
+"kk": "[ˋætɪk]",
+"src": "book"
+},
+"9-1-15-sprinkler": {
+"kk": "[ˋsprɪŋklɚ]",
+"src": "book"
+},
+"9-1-16-cottage": {
+"kk": "[ˋkɑtɪdʒ]",
+"src": "book"
+},
+"9-1-17-town-house": {
+"kk": "[taʊn] [haʊs]",
+"src": "book"
+},
+"9-1-18-apartment-building": {
+"kk": "[əˋpɑrtmənt] [ˋbɪldɪŋ]",
+"src": "book"
+},
+"9-1-19-swing-on-the-swing": {
+"kk": "[swɪŋ]",
+"src": "book"
+},
+"9-1-20-ride-the-seesaw": {
+"kk": "[raɪd] [ˋsiˏsɔ]",
+"src": "book"
+},
+"9-1-21-slide-down-the-slide": {
+"kk": "[slaɪd]",
+"src": "book"
+},
+"9-1-22-climb-on-the-jungle-gym": {
+"kk": "[klaɪm] [ˋdʒʌŋgəl] [dʒɪm]",
+"src": "book"
+},
+"9-1-23-ride-the-spring-rider": {
+"kk": "[raɪd] [sprɪŋ] [ˋraɪdɚ]",
+"src": "book"
+},
+"9-1-24-hang-on-the-chin-up-bar": {
+"kk": "[hæŋ] [ˋtʃɪnˏʌp] [bɑr]",
+"src": "book"
+},
+"9-2-01-furnished-apartment": {
+"kk": "[ˋfɝnɪʃt] [əˋpɑrtmənt]",
+"src": "book"
+},
+"9-2-02-doorbell": {
+"kk": "[ˋdɔrˏbɛl]",
+"src": "book"
+},
+"9-2-03-landlord": {
+"kk": "[ˋlændˏlɔrd]",
+"src": "book"
+},
+"9-2-04-intercom": {
+"kk": "[ˋɪntɚˏkɑm]",
+"src": "book"
+},
+"9-2-05-unfurnished-apartment": {
+"kk": "[ʌnˋfɝnɪʃt]",
+"src": "book"
+},
+"9-2-06-superintendent": {
+"kk": "[ˏsupərɪnˋtɛndənt]",
+"src": "book"
+},
+"9-2-07-radiator": {
+"kk": "[ˋrediˏetɚ]",
+"src": "book"
+},
+"9-2-08-tenant": {
+"kk": "[ˋtɛnənt]",
+"src": "book"
+},
+"9-2-09-studio-apartment": {
+"kk": "[ˋstudiˏo]",
+"src": "book"
+},
+"9-2-10-one-bedroom-apartment": {
+"kk": "[ˋwʌnˋbɛdˏrum]",
+"src": "book"
+},
+"9-2-11-workout-room": {
+"kk": "[ˋwɝkˏaʊt] [rum]",
+"src": "book"
+},
+"9-2-12-laundry-room": {
+"kk": "[ˋlɔndri]",
+"src": "book"
+},
+"9-2-13-garage": {
+"kk": "[gəˋrɑʒ]",
+"src": "book"
+},
+"9-2-14-building-janitor": {
+"kk": "[ˋdʒænətɚ]",
+"src": "book"
+},
+"9-2-15-garbage-bin": {
+"kk": "[ˋgɑrbɪdʒ] [bɪn]",
+"src": "book"
+},
+"9-2-16-basement": {
+"kk": "[ˋbesmənt]",
+"src": "book"
+},
+"9-2-17-water-heater": {
+"kk": "[ˋwɑtɚ] [ˋhitɚ]",
+"src": "book"
+},
+"9-2-18-boiler": {
+"kk": "[ˋbɔɪlɚ]",
+"src": "book"
+},
+"9-3-01-recessed-light": {
+"kk": "[ˋriˏsɛst] [laɪt]",
+"src": "book"
+},
+"9-3-02-ceiling-lamp": {
+"kk": "[ˋsilɪŋ] [læmp]",
+"src": "book"
+},
+"9-3-03-curtain": {
+"kk": "[ˋkɝtn̩]",
+"src": "book"
+},
+"9-3-04-floor-lamp": {
+"kk": "[flɔr] [læmp]",
+"src": "book"
+},
+"9-3-05-sofa-couch": {
+"kk": "[ˋsofə] [kaʊtʃ]",
+"src": "book"
+},
+"9-3-06-throw-pillow": {
+"kk": "[θro] [ˋpɪlo]",
+"src": "book"
+},
+"9-3-07-coffee-table": {
+"kk": "[ˋkɔfi] [ˋtebəl]",
+"src": "book"
+},
+"9-3-08-rug": {
+"kk": "[rʌg]",
+"src": "book"
+},
+"9-3-09-ottoman": {
+"kk": "[ˋɑtəmən]",
+"src": "book"
+},
+"9-3-10-shower-curtain-rod": {
+"kk": "[ʃaʊɚ] [ˋkɝtn̩] [rɑd]",
+"src": "book"
+},
+"9-3-11-showerhead": {
+"kk": "[ˋʃaʊɚˏhɛd]",
+"src": "book"
+},
+"9-3-12-shower-curtain": {
+"kk": "[ʃaʊɚ] [ˋkɝtn̩]",
+"src": "dict"
+},
+"9-3-13-towel-rack": {
+"kk": "[ˋtaʊəl] [ræk]",
+"src": "book"
+},
+"9-3-14-faucet": {
+"kk": "[ˋfɔsət]",
+"src": "book"
+},
+"9-3-15-washbasin": {
+"kk": "[ˋwɑʃˏbesn̩]",
+"src": "book"
+},
+"9-3-16-bathtub": {
+"kk": "[ˋbæθˏtʌb]",
+"src": "book"
+},
+"9-3-17-toilet": {
+"kk": "[ˋtɔɪlət]",
+"src": "book"
+},
+"9-3-18-toilet-tank": {
+"kk": "[ˋtɔɪlət] [tæŋk]",
+"src": "book"
+},
+"9-3-19-cabinet-cupboard": {
+"kk": "[ˋkæbnɪt] [ˋkʌbɚd]",
+"src": "book"
+},
+"9-3-20-counter": {
+"kk": "[ˋkaʊntɚ]",
+"src": "book"
+},
+"9-3-21-dishwasher": {
+"kk": "[ˋdɪʃˏwɑʃɚ]",
+"src": "book"
+},
+"9-3-22-sink": {
+"kk": "[sɪŋk]",
+"src": "book"
+},
+"9-3-23-kitchen-island": {
+"kk": "[ˋkɪtʃən] [ˋaɪlənd]",
+"src": "book"
+},
+"9-3-24-gas-stove": {
+"kk": "[gæs] [stov]",
+"src": "book"
+},
+"9-3-25-burner": {
+"kk": "[ˋbɝnɚ]",
+"src": "book"
+},
+"9-3-26-extractor-fan-extractor-hood": {
+"kk": "[ɪkˋstræktɚ] [fæn] [hʊd]",
+"src": "book"
+},
+"9-3-27-armchair": {
+"kk": "[ˋɑrmˏtʃɛr]",
+"src": "book"
+},
+"9-3-28-headboard": {
+"kk": "[ˋhɛdˏbɔrd]",
+"src": "book"
+},
+"9-3-29-pillow": {
+"kk": "[ˋpɪlo]",
+"src": "book"
+},
+"9-3-30-comforter": {
+"kk": "[ˋkʌmfɚtɚ]",
+"src": "book"
+},
+"9-3-31-mattress": {
+"kk": "[ˋmætrɪs]",
+"src": "book"
+},
+"9-3-32-drawer": {
+"kk": "[ˋdrɔɚ]",
+"src": "book"
+},
+"9-3-33-bed-frame": {
+"kk": "[bɛd] [frem]",
+"src": "book"
+},
+"9-3-34-dresser": {
+"kk": "[ˋdrɛsɚ]",
+"src": "book"
+},
+"9-4-01-toaster": {
+"kk": "[ˋtostɚ]",
+"src": "book"
+},
+"9-4-02-rice-cooker": {
+"kk": "[raɪs] [ˋkʊkɚ]",
+"src": "book"
+},
+"9-4-03-toaster-oven": {
+"kk": "[ˋtostɚ] [ˋʌvən]",
+"src": "book"
+},
+"9-4-04-sandwich-maker": {
+"kk": "[ˋsændˏwɪtʃ] [ˋmekɚ]",
+"src": "book"
+},
+"9-4-05-waffle-maker-waffle-iron": {
+"kk": "[ˋwɑfəl] [ˋmekɚ] [ˋaɪɚn]",
+"src": "book"
+},
+"9-4-06-electric-oven": {
+"kk": "[ɪˋlɛktrɪk] [ˋʌvən]",
+"src": "book"
+},
+"9-4-07-air-fryer": {
+"kk": "[ɛr] [ˋfraɪɚ]",
+"src": "book"
+},
+"9-4-08-coffee-maker": {
+"kk": "[ˋkɔfi] [ˋmekɚ]",
+"src": "book"
+},
+"9-4-09-blender": {
+"kk": "[ˋblɛndɚ]",
+"src": "book"
+},
+"9-4-10-food-processor": {
+"kk": "[fud] [ˋprɑˏsɛsɚ]",
+"src": "book"
+},
+"9-4-11-iron": {
+"kk": "[ˋaɪɚn]",
+"src": "book"
+},
+"9-4-12-handheld-garment-steamer": {
+"kk": "[ˋhænˏhɛld] [ˋgɑrmənt] [ˋstimɚ]",
+"src": "book"
+},
+"9-4-13-electric-razor": {
+"kk": "[ɪˋlɛktrɪk] [ˋrezɚ]",
+"src": "book"
+},
+"9-4-14-electric-toothbrush": {
+"kk": "[ɪˋlɛktrɪk] [ˋtuθˏbrʌʃ]",
+"src": "book"
+},
+"9-4-15-electric-fan": {
+"kk": "[ɪˋlɛktrɪk] [fæn]",
+"src": "book"
+},
+"9-4-16-refrigerator": {
+"kk": "[rɪˋfrɪdʒəˏretɚ]",
+"src": "book"
+},
+"9-4-17-energy-efficiency-rating-label": {
+"kk": "[ˋɛnɚdʒi] [ɪˋfɪʃənsi] [ˋretɪŋ] [ˋlebəl]",
+"src": "dict"
+},
+"9-4-18-use-most-energy": {
+"kk": "[juz] [most] [ˋɛnɚdʒi]",
+"src": "dict"
+},
+"9-4-19-use-least-energy": {
+"kk": "[juz] [list] [ˋɛnɚdʒi]",
+"src": "dict"
+},
+"9-4-20-front-loading-washing-machine": {
+"kk": "[ˋfrʌntˏlodɪŋ] [ˋwɑʃɪŋ] [məˋʃin]",
+"src": "book"
+},
+"9-4-21-top-loading-washing-machine": {
+"kk": "[ˋtɑpˏlodɪŋ] [ˋwɑʃɪŋ] [məˋʃin]",
+"src": "book"
+},
+"9-4-22-clothes-dryer-tumble-dryer": {
+"kk": "[kloz] [ˋtʌmbəl] [ˋdraɪɚ]",
+"src": "book"
+},
+"9-4-23-split-type-air-conditioner": {
+"kk": "[ˋsplɪtˏtaɪp] [ɛr] [kənˋdɪʃnɚ]",
+"src": "book"
+},
+"9-4-24-dehumidifier": {
+"kk": "[ˏdihjuˋmɪdəˏfaɪɚ]",
+"src": "book"
+},
+"9-4-25-air-purifier": {
+"kk": "[ɛr] [ˋpjʊrəˏfaɪɚ]",
+"src": "book"
+},
+"9-4-26-robot-vacuum-robotic-vacuum": {
+"kk": "[ˋroˏbɑt] [roˋbɑtɪk] [ˋvækjum]",
+"src": "book"
+},
+"9-4-27-vacuum-cleaner": {
+"kk": "[ˋvækjum] [ˋklinɚ]",
+"src": "book"
+},
+"9-5-01-sports-drink": {
+"kk": "[spɔrts] [drɪŋk]",
+"src": "book"
+},
+"9-5-02-chocolate-syrup": {
+"kk": "[ˋtʃɑklət] [ˋsɪrəp]",
+"src": "book"
+},
+"9-5-03-hot-sauce": {
+"kk": "[hɑt] [sɔs]",
+"src": "book"
+},
+"9-5-04-ice-cream-tub": {
+"kk": "[aɪs] [krim] [tʌb]",
+"src": "book"
+},
+"9-5-05-meat": {
+"kk": "[mit]",
+"src": "book"
+},
+"9-5-06-sparkling-water": {
+"kk": "[ˋspɑrklɪŋ] [ˋwɑtɚ]",
+"src": "book"
+},
+"9-5-07-concentrated-juice": {
+"kk": "[ˋkɑnsənˏtretəd] [dʒus]",
+"src": "book"
+},
+"9-5-08-soda": {
+"kk": "[ˋsodə]",
+"src": "book"
+},
+"9-5-09-sweet-chili-sauce": {
+"kk": "[swit] [ˋtʃɪli] [sɔs]",
+"src": "book"
+},
+"9-5-10-condiments": {
+"kk": "[ˋkɑndəmənts]",
+"src": "book"
+},
+"9-5-11-swiss-roll": {
+"kk": "[swɪs] [rol]",
+"src": "book"
+},
+"9-5-12-flan": {
+"kk": "[flæn]",
+"src": "book"
+},
+"9-5-13-frozen-pizza": {
+"kk": "[ˋfrozn̩] [ˋpitsə]",
+"src": "book"
+},
+"9-5-14-ice-maker": {
+"kk": "[aɪs] [ˋmekɚ]",
+"src": "book"
+},
+"9-5-15-egg-tray-egg-holder": {
+"kk": "[ɛg] [tre] [ˋholdɚ]",
+"src": "book"
+},
+"9-5-16-crisper-drawer": {
+"kk": "[ˋkrɪspɚ] [ˋdrɔɚ]",
+"src": "book"
+},
+"9-5-17-freezer": {
+"kk": "[ˋfrizɚ]",
+"src": "book"
+},
+"9-5-18-ice-pack": {
+"kk": "[aɪs] [pæk]",
+"src": "book"
+},
+"9-5-19-ice-tray": {
+"kk": "[aɪs] [tre]",
+"src": "book"
+},
+"9-5-20-popsicle-mold": {
+"kk": "[ˋpɑpˏsɪkəl] [mold]",
+"src": "book"
+},
+"9-5-21-ziplock-bag": {
+"kk": "[ˋzɪpˏlɑk] [bæg]",
+"src": "book"
+},
+"9-5-22-frozen-vegetables": {
+"kk": "[ˋfrozn̩] [ˋvɛdʒtəbəlz]",
+"src": "book"
+},
+"9-5-23-frozen-fish-fillets": {
+"kk": "[ˋfrozn̩] [fɪʃ] [fɪˋlez]",
+"src": "book"
+},
+"9-5-24-frozen-french-fries": {
+"kk": "[ˋfrozn̩] [frɛntʃ] [fraɪz]",
+"src": "book"
+},
+"9-5-25-ground-meat": {
+"kk": "[graʊnd] [mit]",
+"src": "book"
+},
+"9-5-26-plant-based-burgers-veggie-burgers": {
+"kk": "[ˋplæntˏbest] [ˋvɛdʒi] [ˋbɝgɚz]",
+"src": "book"
+},
+"9-6-01-garlic-press": {
+"kk": "[ˋgɑrlɪk] [prɛs]",
+"src": "book"
+},
+"9-6-02-saucepan": {
+"kk": "[ˋsɔsˏpæn]",
+"src": "book"
+},
+"9-6-03-vegetable-peeler": {
+"kk": "[ˋvɛdʒtəbəl] [ˋpilɚ]",
+"src": "book"
+},
+"9-6-04-can-opener": {
+"kk": "[kæn] [ˋopənɚ]",
+"src": "book"
+},
+"9-6-05-pan": {
+"kk": "[pæn]",
+"src": "book"
+},
+"9-6-06-skillet": {
+"kk": "[ˋskɪlət]",
+"src": "book"
+},
+"9-6-07-grater": {
+"kk": "[ˋgretɚ]",
+"src": "book"
+},
+"9-6-08-potato-masher": {
+"kk": "[pəˋteto] [ˋmæʃɚ]",
+"src": "book"
+},
+"9-6-09-spatula": {
+"kk": "[ˋspætʃələ]",
+"src": "book"
+},
+"9-6-10-wooden-spoon": {
+"kk": "[ˋwʊdn̩] [spun]",
+"src": "book"
+},
+"9-6-11-ramekin": {
+"kk": "[ˋræmkən]",
+"src": "book"
+},
+"9-6-12-colander": {
+"kk": "[ˋkɑləndɚ]",
+"src": "book"
+},
+"9-6-13-cutting-board": {
+"kk": "[ˋkʌtɪŋ] [bɔrd]",
+"src": "book"
+},
+"9-6-14-carving-knife": {
+"kk": "[ˋkɑrvɪŋ] [naɪf]",
+"src": "book"
+},
+"9-6-15-cleaver": {
+"kk": "[ˋklivɚ]",
+"src": "book"
+},
+"9-6-16-chef-s-knife": {
+"kk": "[ʃɛfs]",
+"src": "book"
+},
+"9-6-17-bread-knife": {
+"kk": "[brɛd]",
+"src": "book"
+},
+"9-6-18-boning-knife": {
+"kk": "[ˋbonɪŋ]",
+"src": "book"
+},
+"9-6-19-paring-knife": {
+"kk": "[ˋpɛrɪŋ]",
+"src": "book"
+},
+"9-6-20-steak-knife": {
+"kk": "[stek]",
+"src": "book"
+},
+"9-6-21-honing-steel": {
+"kk": "[ˋhonɪŋ] [stil]",
+"src": "book"
+},
+"9-6-22-kitchen-shears": {
+"kk": "[ˋkɪtʃən] [ʃɪrz]",
+"src": "book"
+},
+"9-6-23-dutch-oven": {
+"kk": "[dʌtʃ] [ˋʌvən]",
+"src": "book"
+},
+"9-6-24-strainer": {
+"kk": "[ˋstrenɚ]",
+"src": "book"
+},
+"9-6-25-stockpot": {
+"kk": "[ˋstɑkˏpɑt]",
+"src": "book"
+},
+"9-6-26-handheld-blender": {
+"kk": "[ˋhændˏhɛld] [ˋblɛndɚ]",
+"src": "book"
+},
+"9-6-27-wine-key": {
+"kk": "[waɪn] [ki]",
+"src": "book"
+},
+"9-6-28-corkscrew": {
+"kk": "[ˋkɔrkˏskru]",
+"src": "book"
+},
+"9-6-29-spaghetti-ladle": {
+"kk": "[spəˋgɛti] [ˋledḷ]",
+"src": "book"
+},
+"9-6-30-pressure-cooker": {
+"kk": "[ˋprɛʃɚ] [ˋkʊkɚ]",
+"src": "book"
+},
+"9-7-01-duster": {
+"kk": "[ˋdʌstɚ]",
+"src": "book"
+},
+"9-7-02-dust-the-cabinet": {
+"kk": "[dʌst] [ˋkæbnɪt]",
+"src": "book"
+},
+"9-7-03-sweep-the-floor": {
+"kk": "[swip]",
+"src": "book"
+},
+"9-7-04-vacuum-the-floor": {
+"kk": "[ˋvækjum]",
+"src": "book"
+},
+"9-7-05-mop-the-floor": {
+"kk": "[mɑp]",
+"src": "book"
+},
+"9-7-06-broom": {
+"kk": "[brum]",
+"src": "book"
+},
+"9-7-07-dustpan": {
+"kk": "[ˋdʌstˏpæn]",
+"src": "book"
+},
+"9-7-08-sponge": {
+"kk": "[spʌndʒ]",
+"src": "book"
+},
+"9-7-09-toilet-brush": {
+"kk": "[ˋtɔɪlət] [brʌʃ]",
+"src": "book"
+},
+"9-7-10-scrub-the-toilet": {
+"kk": "[skrʌb] [ˋtɔɪlət]",
+"src": "book"
+},
+"9-7-11-clean-the-window": {
+"kk": "[klin] [ˋwɪndo]",
+"src": "book"
+},
+"9-7-12-hang-clothes": {
+"kk": "[hæŋ] [kloz]",
+"src": "book"
+},
+"9-7-13-organize-clothes": {
+"kk": "[ˋɔrgəˏnaɪz] [kloz]",
+"src": "book"
+},
+"9-7-14-fold-clothes": {
+"kk": "[fold] [kloz]",
+"src": "book"
+},
+"9-7-15-do-the-laundry": {
+"kk": "[du] [ˋlɔndri]",
+"src": "book"
+},
+"9-7-16-make-the-bed": {
+"kk": "[mek] [bɛd]",
+"src": "book"
+},
+"9-7-17-clothes-hanger": {
+"kk": "[kloz] [ˋhæŋɚ]",
+"src": "book"
+},
+"9-7-18-laundry-basket": {
+"kk": "[ˋlɔndri] [ˋbæskɪt]",
+"src": "book"
+},
+"9-7-19-iron-clothes": {
+"kk": "[ˋaɪɚn] [kloz]",
+"src": "book"
+},
+"9-7-20-ironing-board": {
+"kk": "[ˋaɪɚnɪŋ] [bɔrd]",
+"src": "book"
+},
+"9-7-21-take-out-the-garbage": {
+"kk": "[ˋgɑrbɪdʒ]",
+"src": "book"
+},
+"9-7-22-recycle": {
+"kk": "[riˋsaɪkəl]",
+"src": "book"
+},
+"9-7-23-water-the-plants": {
+"kk": "[ˋwɑtɚ] [plænts]",
+"src": "book"
+},
+"9-8-01-toolbox": {
+"kk": "[ˋtulˏbɑks]",
+"src": "book"
+},
+"9-8-02-drill-bit": {
+"kk": "[drɪl] [bɪt]",
+"src": "book"
+},
+"9-8-03-bearing": {
+"kk": "[ˋbɛrɪŋ]",
+"src": "book"
+},
+"9-8-04-electric-drill": {
+"kk": "[ɪˋlɛktrɪk] [drɪl]",
+"src": "book"
+},
+"9-8-05-glue-gun": {
+"kk": "[glu] [gʌn]",
+"src": "book"
+},
+"9-8-06-glue-stick": {
+"kk": "[glu] [stɪk]",
+"src": "book"
+},
+"9-8-07-clamp": {
+"kk": "[klæmp]",
+"src": "book"
+},
+"9-8-08-electric-nail-gun": {
+"kk": "[ɪˋlɛktrɪk] [nel] [gʌn]",
+"src": "book"
+},
+"9-8-09-tape-measure": {
+"kk": "[tep] [ˋmɛʒɚ]",
+"src": "book"
+},
+"9-8-10-lubricating-oil": {
+"kk": "[ˋlubrəˏketɪŋ] [ɔɪl]",
+"src": "book"
+},
+"9-8-11-hammer": {
+"kk": "[ˋhæmɚ]",
+"src": "book"
+},
+"9-8-12-wrench": {
+"kk": "[rɛntʃ]",
+"src": "book"
+},
+"9-8-13-flat-head-screwdriver": {
+"kk": "[ˋflætˏhɛd] [ˋskruˏdraɪvɚ]",
+"src": "book"
+},
+"9-8-14-phillips-screwdriver": {
+"kk": "[ˋfɪləps] [ˋskruˏdraɪvɚ]",
+"src": "book"
+},
+"9-8-15-needle-nose-pliers": {
+"kk": "[ˋnidḷˏnoz] [ˋplaɪɚz]",
+"src": "book"
+},
+"9-8-16-spackle-knife-putty-knife": {
+"kk": "[ˋspækəl] [ˋpʌti] [naɪf]",
+"src": "book"
+},
+"9-8-17-paint-roller": {
+"kk": "[pent] [ˋrolɚ]",
+"src": "book"
+},
+"9-8-18-paintbrush": {
+"kk": "[ˋpentˏbrʌʃ]",
+"src": "book"
+},
+"9-8-19-paint-tray": {
+"kk": "[pent] [tre]",
+"src": "book"
+},
+"9-8-20-electrical-tape": {
+"kk": "[ɪˋlɛktrɪkəl] [tep]",
+"src": "book"
+},
+"9-8-21-hacksaw": {
+"kk": "[ˋhækˏsɔ]",
+"src": "book"
+},
+"9-8-22-ax": {
+"kk": "[æks]",
+"src": "book"
+},
+"9-8-23-handsaw": {
+"kk": "[ˋhændˏsɔ]",
+"src": "book"
+},
+"9-8-24-work-gloves": {
+"kk": "[wɝk] [glʌvz]",
+"src": "book"
+},
+"9-8-25-rag": {
+"kk": "[ræg]",
+"src": "book"
+},
+"9-8-26-scrubbing-brush": {
+"kk": "[ˋskrʌbɪŋ] [brʌʃ]",
+"src": "book"
+},
+"9-8-27-ladder": {
+"kk": "[ˋlædɚ]",
+"src": "book"
+},
+"9-8-28-nut": {
+"kk": "[nʌt]",
+"src": "book"
+},
+"9-8-29-bolt": {
+"kk": "[bolt]",
+"src": "book"
+},
+"9-8-30-screw": {
+"kk": "[skru]",
+"src": "book"
+},
+"9-8-31-nail": {
+"kk": "[nel]",
+"src": "book"
+},
+"9-9-01-white": {
+"kk": "[waɪt]",
+"src": "book"
+},
+"9-9-02-gray-grey": {
+"kk": "[gre]",
+"src": "book"
+},
+"9-9-03-ivory": {
+"kk": "[ˋaɪvəri]",
+"src": "book"
+},
+"9-9-04-brown": {
+"kk": "[braʊn]",
+"src": "book"
+},
+"9-9-05-purple": {
+"kk": "[ˋpɝpəl]",
+"src": "book"
+},
+"9-9-06-black": {
+"kk": "[blæk]",
+"src": "book"
+},
+"9-9-07-crimson": {
+"kk": "[ˋkrɪmzən]",
+"src": "book"
+},
+"9-9-08-wine": {
+"kk": "[waɪn]",
+"src": "book"
+},
+"9-9-09-cherry": {
+"kk": "[ˋtʃɛri]",
+"src": "book"
+},
+"9-9-10-mahogany": {
+"kk": "[məˋhɑgəni]",
+"src": "book"
+},
+"9-9-11-magenta": {
+"kk": "[məˋdʒɛntə]",
+"src": "book"
+},
+"9-9-12-brick": {
+"kk": "[brɪk]",
+"src": "book"
+},
+"9-9-13-salmon": {
+"kk": "[ˋsæmən]",
+"src": "book"
+},
+"9-9-14-apricot": {
+"kk": "[ˋæprəˏkɑt]",
+"src": "book"
+},
+"9-9-15-amber": {
+"kk": "[ˋæmbɚ]",
+"src": "book"
+},
+"9-9-16-pumpkin": {
+"kk": "[ˋpʌmpkən]",
+"src": "book"
+},
+"9-9-17-bronze": {
+"kk": "[brɑnz]",
+"src": "book"
+},
+"9-9-18-bisque": {
+"kk": "[bɪsk]",
+"src": "book"
+},
+"9-9-19-mustard": {
+"kk": "[ˋmʌstɚd]",
+"src": "book"
+},
+"9-9-20-gold": {
+"kk": "[gold]",
+"src": "book"
+},
+"9-9-21-lemon": {
+"kk": "[ˋlɛmən]",
+"src": "book"
+},
+"9-9-22-olive": {
+"kk": "[ˋɑlɪv]",
+"src": "book"
+},
+"9-9-23-emerald": {
+"kk": "[ˋɛmrəld]",
+"src": "book"
+},
+"9-9-24-apple-green": {
+"kk": "[ˋæpəl]",
+"src": "book"
+},
+"9-9-25-mint": {
+"kk": "[mɪnt]",
+"src": "book"
+},
+"9-9-26-chartreuse": {
+"kk": "[ʃɑrˋtruz]",
+"src": "book"
+},
+"9-9-27-heather": {
+"kk": "[ˋhɛðɚ]",
+"src": "book"
+},
+"9-9-28-orchid": {
+"kk": "[ˋɔrkɚd]",
+"src": "book"
+},
+"9-9-29-mauve": {
+"kk": "[mɔv]",
+"src": "book"
+},
+"9-9-30-baby-blue": {
+"kk": "[ˋbebi]",
+"src": "book"
+},
+"9-9-31-azure": {
+"kk": "[ˋæʒɚ]",
+"src": "book"
+},
+"9-9-32-prussian-blue": {
+"kk": "[ˋprʌʃən]",
+"src": "book"
+},
+"9-9-33-cobalt": {
+"kk": "[ˋkoˏbɔlt]",
+"src": "book"
+},
+"9-9-34-indigo": {
+"kk": "[ˋɪndɪˏgo]",
+"src": "book"
+},
+"9-9-35-beige": {
+"kk": "[beʒ]",
+"src": "book"
+},
+"9-9-36-chocolate": {
+"kk": "[ˋtʃɑklət]",
+"src": "book"
+},
+"9-9-37-mocha": {
+"kk": "[ˋmokə]",
+"src": "book"
+},
+"d-102-overwhelming": {
+"kk": "[ˏovɚˋwɛlmɪŋ]",
+"src": "book"
+},
+"d-103-versatile": {
+"kk": "[ˋvɝsətḷ]",
+"src": "book"
+},
+"d-104-clash": {
+"kk": "[klæʃ]",
+"src": "book"
+},
+"d-105-pop": {
+"kk": "[pɑp]",
+"src": "book"
+},
+"d-106-bold": {
+"kk": "[bold]",
+"src": "book"
 }
 }

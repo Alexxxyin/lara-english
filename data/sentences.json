@@ -5950,6 +5950,1029 @@
   "d-101-capable": {
    "en": "Don't worry about your new hairstyle, you're in capable hands.",
    "zh": "別擔心妳的新髮型，交給我就對了。"
+  },
+  "9-1-01-fire-hydrant": {
+   "en": "You can't park in front of a fire hydrant.",
+   "zh": "消防栓前面不能停車。"
+  },
+  "9-1-02-metro-station": {
+   "en": "My apartment is a five-minute walk from the metro station.",
+   "zh": "我家走路到捷運站五分鐘。"
+  },
+  "9-1-03-intersection": {
+   "en": "Turn left at the next intersection and you'll see the bakery.",
+   "zh": "下個十字路口左轉就會看到那家麵包店。"
+  },
+  "9-1-04-yard-sale": {
+   "en": "I found this lovely old lamp at a yard sale for only five dollars.",
+   "zh": "這盞漂亮的舊檯燈是我在庭院拍賣找到的，只要五塊美金。"
+  },
+  "9-1-05-bike-path": {
+   "en": "On Sundays we ride along the bike path by the river.",
+   "zh": "星期天我們會沿著河邊的自行車道騎車。"
+  },
+  "9-1-06-bike-rack": {
+   "en": "There was no space left at the bike rack outside the library.",
+   "zh": "圖書館外面的自行車停放架已經沒有位子了。"
+  },
+  "9-1-07-drugstore": {
+   "en": "I need to stop by the drugstore to pick up some cold medicine.",
+   "zh": "我要順路去藥局買點感冒藥。"
+  },
+  "9-1-08-wheelchair-ramp": {
+   "en": "The new wheelchair ramp makes it easier for Grandma to get into the building.",
+   "zh": "有了新的無障礙坡道，奶奶進大樓就方便多了。"
+  },
+  "9-1-09-community-center": {
+   "en": "My mom takes a dance class at the community center twice a week.",
+   "zh": "我媽一個星期去社區活動中心上兩次舞蹈課。"
+  },
+  "9-1-10-lawn": {
+   "en": "The kids are playing with the dog on the lawn.",
+   "zh": "孩子們在草坪上跟狗玩。"
+  },
+  "9-1-11-lawn-mower": {
+   "en": "Our neighbor's lawn mower wakes me up every Saturday morning.",
+   "zh": "鄰居的割草機每個星期六早上都把我吵醒。"
+  },
+  "9-1-12-shrub-bush": {
+   "en": "The cat is hiding behind the bush again.",
+   "zh": "那隻貓又躲在灌木後面了。",
+   "key": "bush"
+  },
+  "9-1-13-chimney": {
+   "en": "Smoke was coming out of the chimney of the old house.",
+   "zh": "那棟老房子的煙囪正冒著煙。"
+  },
+  "9-1-14-attic": {
+   "en": "We keep our Christmas decorations in the attic.",
+   "zh": "我們把聖誕裝飾收在閣樓。"
+  },
+  "9-1-15-sprinkler": {
+   "en": "The sprinkler turns on at six every morning.",
+   "zh": "灑水器每天早上六點會自動打開。"
+  },
+  "9-1-16-cottage": {
+   "en": "They rented a little cottage in the countryside for the weekend.",
+   "zh": "他們週末在鄉下租了一間小屋。"
+  },
+  "9-1-17-town-house": {
+   "en": "My sister just bought a three-story town house.",
+   "zh": "我姊姊剛買了一棟三層樓的連棟房屋。"
+  },
+  "9-1-18-apartment-building": {
+   "en": "There are forty families living in our apartment building.",
+   "zh": "我們這棟公寓大樓住了四十戶。"
+  },
+  "9-1-19-swing-on-the-swing": {
+   "en": "My niece could swing on the swing all afternoon.",
+   "zh": "我姪女可以盪鞦韆盪一整個下午。"
+  },
+  "9-1-20-ride-the-seesaw": {
+   "en": "You need two people to ride the seesaw.",
+   "zh": "玩蹺蹺板要兩個人才行。"
+  },
+  "9-1-21-slide-down-the-slide": {
+   "en": "He was too scared to slide down the slide by himself.",
+   "zh": "他太害怕了，不敢自己溜滑梯。"
+  },
+  "9-1-22-climb-on-the-jungle-gym": {
+   "en": "Be careful when you climb on the jungle gym.",
+   "zh": "爬攀登架的時候要小心。"
+  },
+  "9-1-23-ride-the-spring-rider": {
+   "en": "My little nephew loves to ride the spring rider at the park.",
+   "zh": "我的小姪子很愛在公園騎搖搖馬。"
+  },
+  "9-1-24-hang-on-the-chin-up-bar": {
+   "en": "I can only hang on the chin-up bar for ten seconds.",
+   "zh": "我吊單槓只能撐十秒。"
+  },
+  "9-2-01-furnished-apartment": {
+   "en": "A furnished apartment is great if you don't want to buy a bed and a sofa.",
+   "zh": "如果不想買床和沙發，附家具公寓很適合。"
+  },
+  "9-2-02-doorbell": {
+   "en": "Someone rang the doorbell while I was in the shower.",
+   "zh": "我洗澡的時候有人按門鈴。"
+  },
+  "9-2-03-landlord": {
+   "en": "Our landlord hasn't raised the rent in three years.",
+   "zh": "我們房東三年沒漲房租了。"
+  },
+  "9-2-04-intercom": {
+   "en": "The delivery guy is calling on the intercom.",
+   "zh": "送貨員在按對講機了。"
+  },
+  "9-2-05-unfurnished-apartment": {
+   "en": "We chose an unfurnished apartment because we already had our own furniture.",
+   "zh": "我們選了不附家具公寓，因為本來就有自己的家具。"
+  },
+  "9-2-06-superintendent": {
+   "en": "The superintendent came up to fix our leaking pipe.",
+   "zh": "大樓管理人上來修我們漏水的水管。"
+  },
+  "9-2-07-radiator": {
+   "en": "I dry my wet socks on the radiator in the winter.",
+   "zh": "冬天我會把濕襪子放在暖氣上烘乾。"
+  },
+  "9-2-08-tenant": {
+   "en": "The new tenant upstairs is very quiet.",
+   "zh": "樓上新來的房客很安靜。"
+  },
+  "9-2-09-studio-apartment": {
+   "en": "Lara lived in a tiny studio apartment when she first started working.",
+   "zh": "Lara 剛開始工作的時候住在一間很小的套房。"
+  },
+  "9-2-10-one-bedroom-apartment": {
+   "en": "They're looking for a one-bedroom apartment near the office.",
+   "zh": "他們在找辦公室附近一房一廳的公寓。"
+  },
+  "9-2-11-workout-room": {
+   "en": "There's a workout room on the second floor, but I never use it.",
+   "zh": "二樓有健身室，可是我從來沒用過。"
+  },
+  "9-2-12-laundry-room": {
+   "en": "The laundry room is always busy on Sunday nights.",
+   "zh": "星期天晚上洗衣間總是很多人。"
+  },
+  "9-2-13-garage": {
+   "en": "Dad is fixing his motorcycle in the garage.",
+   "zh": "爸爸在車庫修他的機車。"
+  },
+  "9-2-14-building-janitor": {
+   "en": "The building janitor cleans the stairs every morning.",
+   "zh": "大樓管理員每天早上都會打掃樓梯。"
+  },
+  "9-2-15-garbage-bin": {
+   "en": "Please put the bags in the garbage bin, not next to it.",
+   "zh": "請把垃圾袋放進垃圾桶，不要放在旁邊。"
+  },
+  "9-2-16-basement": {
+   "en": "Our basement floods whenever there's a typhoon.",
+   "zh": "只要有颱風，我們的地下室就會淹水。"
+  },
+  "9-2-17-water-heater": {
+   "en": "The water heater is broken, so I had to take a cold shower.",
+   "zh": "熱水器壞了，我只好洗冷水澡。"
+  },
+  "9-2-18-boiler": {
+   "en": "The old boiler in the basement makes a strange noise at night.",
+   "zh": "地下室的舊鍋爐晚上會發出奇怪的聲音。"
+  },
+  "9-3-01-recessed-light": {
+   "en": "We put a recessed light over the kitchen sink.",
+   "zh": "我們在廚房水槽上面裝了一盞嵌燈。"
+  },
+  "9-3-02-ceiling-lamp": {
+   "en": "The ceiling lamp in the dining room is too bright.",
+   "zh": "餐廳那盞吊燈太亮了。"
+  },
+  "9-3-03-curtain": {
+   "en": "Could you close the curtain? The sun is in my eyes.",
+   "zh": "可以把窗簾拉上嗎？太陽照到我眼睛了。"
+  },
+  "9-3-04-floor-lamp": {
+   "en": "I like reading next to the floor lamp at night.",
+   "zh": "我晚上喜歡在立燈旁邊看書。"
+  },
+  "9-3-05-sofa-couch": {
+   "en": "My dad fell asleep on the sofa again.",
+   "zh": "我爸又在沙發上睡著了。"
+  },
+  "9-3-06-throw-pillow": {
+   "en": "A colorful throw pillow can make an old sofa look new.",
+   "zh": "一個顏色鮮豔的抱枕就能讓舊沙發煥然一新。"
+  },
+  "9-3-07-coffee-table": {
+   "en": "Don't put your feet on the coffee table.",
+   "zh": "不要把腳放在茶几上。"
+  },
+  "9-3-08-rug": {
+   "en": "The cat loves to sleep on the rug in front of the TV.",
+   "zh": "貓咪很愛睡在電視前面的小地毯上。"
+  },
+  "9-3-09-ottoman": {
+   "en": "After work, I put my feet up on the ottoman and relax.",
+   "zh": "下班後，我會把腳翹在椅凳上放鬆一下。"
+  },
+  "9-3-10-shower-curtain-rod": {
+   "en": "The shower curtain rod fell down in the middle of the night.",
+   "zh": "浴簾桿半夜掉了下來。"
+  },
+  "9-3-11-showerhead": {
+   "en": "We changed the showerhead, and now the water feels great.",
+   "zh": "我們換了蓮蓬頭，現在水沖起來好舒服。"
+  },
+  "9-3-12-shower-curtain": {
+   "en": "Please close the shower curtain so the floor doesn't get wet.",
+   "zh": "請把浴簾拉上，地板才不會濕。"
+  },
+  "9-3-13-towel-rack": {
+   "en": "Your clean towel is on the towel rack.",
+   "zh": "你的乾淨毛巾在毛巾架上。"
+  },
+  "9-3-14-faucet": {
+   "en": "The faucet has been dripping all night.",
+   "zh": "水龍頭滴水滴了一整晚。"
+  },
+  "9-3-15-washbasin": {
+   "en": "She left her ring next to the washbasin.",
+   "zh": "她把戒指留在洗臉盆旁邊。"
+  },
+  "9-3-16-bathtub": {
+   "en": "All I want now is a long soak in the bathtub.",
+   "zh": "我現在只想在浴缸裡好好泡個澡。"
+  },
+  "9-3-17-toilet": {
+   "en": "Don't flush paper towels down the toilet.",
+   "zh": "不要把擦手紙丟進馬桶沖掉。"
+  },
+  "9-3-18-toilet-tank": {
+   "en": "The toilet tank keeps running, so the water bill was high this month.",
+   "zh": "馬桶水箱一直漏水，所以這個月的水費很貴。"
+  },
+  "9-3-19-cabinet-cupboard": {
+   "en": "The cups are in the cabinet above the sink.",
+   "zh": "杯子在水槽上面的櫥櫃裡。"
+  },
+  "9-3-20-counter": {
+   "en": "Just leave the groceries on the counter.",
+   "zh": "買回來的菜放在流理臺上就好。"
+  },
+  "9-3-21-dishwasher": {
+   "en": "The dishwasher is the best thing we've ever bought.",
+   "zh": "洗碗機是我們買過最棒的東西。"
+  },
+  "9-3-22-sink": {
+   "en": "There's a pile of dirty dishes in the sink.",
+   "zh": "水槽裡有一堆髒碗盤。"
+  },
+  "9-3-23-kitchen-island": {
+   "en": "We usually eat breakfast at the kitchen island.",
+   "zh": "我們通常在廚房中島吃早餐。"
+  },
+  "9-3-24-gas-stove": {
+   "en": "Did you remember to turn off the gas stove?",
+   "zh": "你有記得關瓦斯爐嗎？"
+  },
+  "9-3-25-burner": {
+   "en": "Put the soup on the back burner and keep it warm.",
+   "zh": "把湯放在後面的爐口保溫。"
+  },
+  "9-3-26-extractor-fan-extractor-hood": {
+   "en": "Turn on the extractor fan before you fry the fish.",
+   "zh": "煎魚之前先打開抽油煙機。"
+  },
+  "9-3-27-armchair": {
+   "en": "Grandpa always sits in the same armchair to watch TV.",
+   "zh": "爺爺看電視總是坐同一張扶手椅。"
+  },
+  "9-3-28-headboard": {
+   "en": "I leaned against the headboard and read for an hour.",
+   "zh": "我靠著床頭板看了一個小時的書。"
+  },
+  "9-3-29-pillow": {
+   "en": "This pillow is too high for my neck.",
+   "zh": "這個枕頭對我的脖子來說太高了。"
+  },
+  "9-3-30-comforter": {
+   "en": "It's getting cold, so it's time to take out the thick comforter.",
+   "zh": "天氣變冷了，該把厚被子拿出來了。"
+  },
+  "9-3-31-mattress": {
+   "en": "We bought a new mattress, and my back feels much better.",
+   "zh": "我們買了新床墊，我的背舒服多了。"
+  },
+  "9-3-32-drawer": {
+   "en": "My passport is in the top drawer.",
+   "zh": "我的護照在最上面的抽屜。"
+  },
+  "9-3-33-bed-frame": {
+   "en": "The bed frame is so heavy that it took three people to move it.",
+   "zh": "床架好重，要三個人才搬得動。"
+  },
+  "9-3-34-dresser": {
+   "en": "I keep my T-shirts in the dresser.",
+   "zh": "我把 T 恤收在有抽屜的衣櫃裡。"
+  },
+  "9-4-01-toaster": {
+   "en": "The bread got stuck in the toaster.",
+   "zh": "麵包卡在烤麵包機裡了。"
+  },
+  "9-4-02-rice-cooker": {
+   "en": "In Taiwan, almost every family has a rice cooker.",
+   "zh": "在台灣，幾乎家家戶戶都有電鍋。"
+  },
+  "9-4-03-toaster-oven": {
+   "en": "I heated up the leftover pizza in the toaster oven.",
+   "zh": "我用小烤箱把剩下的披薩加熱。"
+  },
+  "9-4-04-sandwich-maker": {
+   "en": "Lara made a ham and cheese sandwich with her sandwich maker.",
+   "zh": "Lara 用熱壓三明治機做了火腿起司三明治。"
+  },
+  "9-4-05-waffle-maker-waffle-iron": {
+   "en": "We only use the waffle maker on weekends.",
+   "zh": "我們只有週末才會用鬆餅機。"
+  },
+  "9-4-06-electric-oven": {
+   "en": "Preheat the electric oven to 180 degrees.",
+   "zh": "先把電烤箱預熱到 180 度。"
+  },
+  "9-4-07-air-fryer": {
+   "en": "Chicken wings come out really crispy in the air fryer.",
+   "zh": "用氣炸鍋做的雞翅超脆。"
+  },
+  "9-4-08-coffee-maker": {
+   "en": "The first thing I do every morning is turn on the coffee maker.",
+   "zh": "我每天早上第一件事就是打開咖啡機。"
+  },
+  "9-4-09-blender": {
+   "en": "Put the banana and milk in the blender and mix for a minute.",
+   "zh": "把香蕉和牛奶放進果汁機打一分鐘。"
+  },
+  "9-4-10-food-processor": {
+   "en": "A food processor can chop onions without making you cry.",
+   "zh": "食物調理機切洋蔥不會害你流眼淚。"
+  },
+  "9-4-11-iron": {
+   "en": "Be careful! The iron is still hot.",
+   "zh": "小心！熨斗還很燙。"
+  },
+  "9-4-12-handheld-garment-steamer": {
+   "en": "I always pack a handheld garment steamer for business trips.",
+   "zh": "出差的時候我一定會帶手持掛燙機。"
+  },
+  "9-4-13-electric-razor": {
+   "en": "I gave my dad an electric razor for Father's Day.",
+   "zh": "父親節我送我爸一支電動刮鬍刀。"
+  },
+  "9-4-14-electric-toothbrush": {
+   "en": "My dentist told me to use an electric toothbrush.",
+   "zh": "我的牙醫叫我用電動牙刷。"
+  },
+  "9-4-15-electric-fan": {
+   "en": "It's not that hot today, so the electric fan is enough.",
+   "zh": "今天沒那麼熱，開電風扇就夠了。"
+  },
+  "9-4-16-refrigerator": {
+   "en": "There's nothing in the refrigerator except eggs and beer.",
+   "zh": "冰箱裡除了雞蛋和啤酒，什麼都沒有。"
+  },
+  "9-4-17-energy-efficiency-rating-label": {
+   "en": "Check the energy efficiency rating label before you buy an air conditioner.",
+   "zh": "買冷氣之前先看一下能效等級標籤。"
+  },
+  "9-4-18-use-most-energy": {
+   "en": "Appliances rated level five use most energy, so they cost more to run.",
+   "zh": "五級的家電使用最多能源，所以電費比較貴。"
+  },
+  "9-4-19-use-least-energy": {
+   "en": "Appliances rated level one use least energy and save you money.",
+   "zh": "一級的家電使用最少能源，可以幫你省錢。"
+  },
+  "9-4-20-front-loading-washing-machine": {
+   "en": "A front-loading washing machine uses less water.",
+   "zh": "滾筒式洗衣機比較省水。"
+  },
+  "9-4-21-top-loading-washing-machine": {
+   "en": "My parents still prefer their old top-loading washing machine.",
+   "zh": "我爸媽還是比較喜歡他們那台舊的直立式洗衣機。"
+  },
+  "9-4-22-clothes-dryer-tumble-dryer": {
+   "en": "It rains so much here that we finally bought a clothes dryer.",
+   "zh": "這裡太常下雨，我們終於買了乾衣機。"
+  },
+  "9-4-23-split-type-air-conditioner": {
+   "en": "The split-type air conditioner in my room is very quiet.",
+   "zh": "我房間的分離式冷氣很安靜。"
+  },
+  "9-4-24-dehumidifier": {
+   "en": "We run the dehumidifier every day during the rainy season.",
+   "zh": "梅雨季節我們每天都開除濕機。"
+  },
+  "9-4-25-air-purifier": {
+   "en": "Since we got an air purifier, I don't sneeze as much.",
+   "zh": "買了空氣清淨機之後，我比較不會打噴嚏了。"
+  },
+  "9-4-26-robot-vacuum-robotic-vacuum": {
+   "en": "My cat likes to ride on the robot vacuum.",
+   "zh": "我家的貓喜歡坐在掃地機器人上面。"
+  },
+  "9-4-27-vacuum-cleaner": {
+   "en": "The dog runs away every time I turn on the vacuum cleaner.",
+   "zh": "我每次打開吸塵器，狗就會跑掉。"
+  },
+  "9-5-01-sports-drink": {
+   "en": "I bought a sports drink after my run.",
+   "zh": "我跑完步買了一瓶運動飲料。"
+  },
+  "9-5-02-chocolate-syrup": {
+   "en": "Kids love chocolate syrup on their ice cream.",
+   "zh": "小孩都喜歡在冰淇淋上淋巧克力糖漿。"
+  },
+  "9-5-03-hot-sauce": {
+   "en": "He puts hot sauce on everything, even fried eggs.",
+   "zh": "他什麼都要加辣椒醬，連荷包蛋也加。"
+  },
+  "9-5-04-ice-cream-tub": {
+   "en": "She ate a whole ice cream tub while watching a movie.",
+   "zh": "她邊看電影邊吃掉一整桶冰淇淋。"
+  },
+  "9-5-05-meat": {
+   "en": "I'm trying to eat less meat and more vegetables.",
+   "zh": "我想少吃肉、多吃蔬菜。"
+  },
+  "9-5-06-sparkling-water": {
+   "en": "Can I have sparkling water with a slice of lemon?",
+   "zh": "可以給我加一片檸檬的氣泡水嗎？"
+  },
+  "9-5-07-concentrated-juice": {
+   "en": "You have to add water to concentrated juice before you drink it.",
+   "zh": "濃縮果汁要加水才能喝。"
+  },
+  "9-5-08-soda": {
+   "en": "I only drink soda when I eat fried chicken.",
+   "zh": "我只有吃炸雞的時候才喝汽水。"
+  },
+  "9-5-09-sweet-chili-sauce": {
+   "en": "These spring rolls taste better with sweet chili sauce.",
+   "zh": "這些春捲沾甜辣醬更好吃。"
+  },
+  "9-5-10-condiments": {
+   "en": "The condiments are on the door of the refrigerator.",
+   "zh": "調味品放在冰箱門上。"
+  },
+  "9-5-11-swiss-roll": {
+   "en": "My coworkers shared a strawberry Swiss roll this afternoon.",
+   "zh": "今天下午同事們分了一條草莓瑞士捲。"
+  },
+  "9-5-12-flan": {
+   "en": "The flan at that Spanish restaurant is amazing.",
+   "zh": "那家西班牙餐廳的焦糖布丁超好吃。"
+  },
+  "9-5-13-frozen-pizza": {
+   "en": "We were too tired to cook, so we baked a frozen pizza.",
+   "zh": "我們累到不想煮飯，就烤了冷凍披薩。"
+  },
+  "9-5-14-ice-maker": {
+   "en": "The ice maker in our refrigerator has stopped working.",
+   "zh": "我們冰箱的製冰機壞掉了。"
+  },
+  "9-5-15-egg-tray-egg-holder": {
+   "en": "The egg tray is empty, so we need to buy more eggs.",
+   "zh": "雞蛋架空了，我們得再買蛋。"
+  },
+  "9-5-16-crisper-drawer": {
+   "en": "Keep the lettuce in the crisper drawer so it stays fresh.",
+   "zh": "把生菜放在蔬果保鮮箱，才會保持新鮮。"
+  },
+  "9-5-17-freezer": {
+   "en": "There's some ice cream in the freezer if you want it.",
+   "zh": "冷凍庫裡有冰淇淋，想吃就拿。"
+  },
+  "9-5-18-ice-pack": {
+   "en": "Put an ice pack on your ankle for twenty minutes.",
+   "zh": "用冰敷袋敷腳踝二十分鐘。"
+  },
+  "9-5-19-ice-tray": {
+   "en": "Someone put the ice tray back without filling it.",
+   "zh": "有人沒裝水就把製冰盒放回去了。"
+  },
+  "9-5-20-popsicle-mold": {
+   "en": "I filled the Popsicle mold with mango juice for the kids.",
+   "zh": "我把芒果汁倒進冰棒盒，做給孩子們吃。"
+  },
+  "9-5-21-ziplock-bag": {
+   "en": "Put the rest of the cookies in a ziplock bag.",
+   "zh": "把剩下的餅乾放進保鮮密封袋。"
+  },
+  "9-5-22-frozen-vegetables": {
+   "en": "Frozen vegetables are cheap and easy to cook.",
+   "zh": "冷凍蔬菜便宜又好煮。"
+  },
+  "9-5-23-frozen-fish-fillets": {
+   "en": "I always keep some frozen fish fillets for busy days.",
+   "zh": "我都會備一些冷凍魚片，忙的時候可以用。"
+  },
+  "9-5-24-frozen-french-fries": {
+   "en": "We cooked the frozen french fries in the air fryer.",
+   "zh": "我們用氣炸鍋做冷凍薯條。"
+  },
+  "9-5-25-ground-meat": {
+   "en": "You need half a kilo of ground meat for this recipe.",
+   "zh": "這道食譜需要半公斤的絞肉。"
+  },
+  "9-5-26-plant-based-burgers-veggie-burgers": {
+   "en": "These veggie burgers taste almost like real beef.",
+   "zh": "這些植物肉漢堡排吃起來幾乎跟真的牛肉一樣。",
+   "key": "veggie burgers"
+  },
+  "9-6-01-garlic-press": {
+   "en": "With a garlic press, your hands won't smell.",
+   "zh": "用搗蒜器的話，手就不會有味道。"
+  },
+  "9-6-02-saucepan": {
+   "en": "Heat the milk slowly in a small saucepan.",
+   "zh": "用小的長柄深鍋慢慢加熱牛奶。"
+  },
+  "9-6-03-vegetable-peeler": {
+   "en": "Use a vegetable peeler for the carrots.",
+   "zh": "紅蘿蔔用削皮器削。"
+  },
+  "9-6-04-can-opener": {
+   "en": "We had canned tuna but no can opener.",
+   "zh": "我們有鮪魚罐頭，可是沒有開罐器。"
+  },
+  "9-6-05-pan": {
+   "en": "Put a little oil in the pan first.",
+   "zh": "先在平底鍋裡放一點油。"
+  },
+  "9-6-06-skillet": {
+   "en": "She cooked the steak in a hot skillet.",
+   "zh": "她用很燙的長柄平底煎鍋煎牛排。"
+  },
+  "9-6-07-grater": {
+   "en": "Watch your fingers when you use the grater.",
+   "zh": "用刨絲器的時候小心手指。"
+  },
+  "9-6-08-potato-masher": {
+   "en": "If you don't have a potato masher, a fork works too.",
+   "zh": "沒有馬鈴薯壓泥器的話，用叉子也可以。"
+  },
+  "9-6-09-spatula": {
+   "en": "Flip the pancake with a spatula.",
+   "zh": "用鍋鏟把鬆餅翻面。"
+  },
+  "9-6-10-wooden-spoon": {
+   "en": "My grandmother stirs her soup with an old wooden spoon.",
+   "zh": "我奶奶用一支舊木勺攪湯。"
+  },
+  "9-6-11-ramekin": {
+   "en": "Pour the pudding into each ramekin and bake for thirty minutes.",
+   "zh": "把布丁液倒進每個小烤盤，烤三十分鐘。"
+  },
+  "9-6-12-colander": {
+   "en": "Drain the pasta in a colander.",
+   "zh": "用濾盆把義大利麵瀝乾。"
+  },
+  "9-6-13-cutting-board": {
+   "en": "Use a different cutting board for raw meat.",
+   "zh": "切生肉要用另一塊砧板。"
+  },
+  "9-6-14-carving-knife": {
+   "en": "Dad cut the roast turkey with a carving knife.",
+   "zh": "爸爸用切片刀切烤火雞。"
+  },
+  "9-6-15-cleaver": {
+   "en": "The butcher chopped the ribs with a cleaver.",
+   "zh": "肉販用剁肉刀剁排骨。"
+  },
+  "9-6-16-chef-s-knife": {
+   "en": "A good chef's knife is worth the money.",
+   "zh": "一把好的主廚刀很值得買。"
+  },
+  "9-6-17-bread-knife": {
+   "en": "Use the bread knife, or you'll crush the toast.",
+   "zh": "用麵包刀切，不然會把吐司壓扁。"
+  },
+  "9-6-18-boning-knife": {
+   "en": "The chef took the bones out of the fish with a boning knife.",
+   "zh": "主廚用剔骨刀把魚骨頭去掉。"
+  },
+  "9-6-19-paring-knife": {
+   "en": "A paring knife is perfect for peeling apples.",
+   "zh": "削皮刀很適合削蘋果。"
+  },
+  "9-6-20-steak-knife": {
+   "en": "Excuse me, could I get a steak knife?",
+   "zh": "不好意思，可以給我一把牛排刀嗎？"
+  },
+  "9-6-21-honing-steel": {
+   "en": "He sharpens his knife on a honing steel before cooking.",
+   "zh": "他做菜前會先用磨刀棒磨刀。"
+  },
+  "9-6-22-kitchen-shears": {
+   "en": "In Korea, people cut meat with kitchen shears.",
+   "zh": "在韓國，大家會用廚房剪刀剪肉。"
+  },
+  "9-6-23-dutch-oven": {
+   "en": "This beef stew was cooked in a Dutch oven for three hours.",
+   "zh": "這鍋燉牛肉用鑄鐵鍋煮了三個小時。"
+  },
+  "9-6-24-strainer": {
+   "en": "Pour the tea through a strainer.",
+   "zh": "用濾網把茶過濾一下。"
+  },
+  "9-6-25-stockpot": {
+   "en": "Mom made chicken soup for ten people in a big stockpot.",
+   "zh": "媽媽用大湯鍋煮了十人份的雞湯。"
+  },
+  "9-6-26-handheld-blender": {
+   "en": "You can use a handheld blender right in the pot.",
+   "zh": "手持攪拌器可以直接放進鍋子裡用。"
+  },
+  "9-6-27-wine-key": {
+   "en": "The waiter took out a wine key and opened the bottle.",
+   "zh": "服務生拿出酒刀把酒打開。"
+  },
+  "9-6-28-corkscrew": {
+   "en": "We brought wine to the picnic but forgot the corkscrew.",
+   "zh": "我們帶了酒去野餐，卻忘了帶開瓶器。"
+  },
+  "9-6-29-spaghetti-ladle": {
+   "en": "Serve the noodles with a spaghetti ladle.",
+   "zh": "用義大利麵勺把麵盛出來。"
+  },
+  "9-6-30-pressure-cooker": {
+   "en": "The beef gets soft in only twenty minutes in a pressure cooker.",
+   "zh": "用壓力鍋只要二十分鐘牛肉就會變軟。"
+  },
+  "9-7-01-duster": {
+   "en": "The duster is hanging behind the door.",
+   "zh": "除塵撢子掛在門後面。"
+  },
+  "9-7-02-dust-the-cabinet": {
+   "en": "I need to stand on a chair to dust the cabinet.",
+   "zh": "我得站在椅子上才能清櫥櫃的灰塵。"
+  },
+  "9-7-03-sweep-the-floor": {
+   "en": "Can you sweep the floor while I wash the dishes?",
+   "zh": "我洗碗的時候，你可以掃地嗎？"
+  },
+  "9-7-04-vacuum-the-floor": {
+   "en": "I vacuum the floor every day because my cat sheds a lot.",
+   "zh": "我家的貓很會掉毛，所以我每天都用吸塵器吸地板。"
+  },
+  "9-7-05-mop-the-floor": {
+   "en": "Don't walk in there. I just mopped, and I don't want to mop the floor again.",
+   "zh": "不要走進去。我才剛拖過，不想再拖一次地。"
+  },
+  "9-7-06-broom": {
+   "en": "She grabbed a broom and cleaned up the broken glass.",
+   "zh": "她拿了掃帚把碎玻璃掃乾淨。"
+  },
+  "9-7-07-dustpan": {
+   "en": "Hold the dustpan for me, please.",
+   "zh": "請幫我拿著畚箕。"
+  },
+  "9-7-08-sponge": {
+   "en": "You should change your kitchen sponge every two weeks.",
+   "zh": "廚房的海綿應該每兩個星期換一次。"
+  },
+  "9-7-09-toilet-brush": {
+   "en": "The toilet brush is in the corner of the bathroom.",
+   "zh": "馬桶刷在浴室的角落。"
+  },
+  "9-7-10-scrub-the-toilet": {
+   "en": "Nobody in my family likes to scrub the toilet.",
+   "zh": "我們家沒有人喜歡刷馬桶。"
+  },
+  "9-7-11-clean-the-window": {
+   "en": "We clean the window together before Chinese New Year.",
+   "zh": "過年前我們會一起擦窗戶。"
+  },
+  "9-7-12-hang-clothes": {
+   "en": "It's sunny today, so let's hang clothes on the balcony.",
+   "zh": "今天出太陽，我們把衣服晾在陽台吧。"
+  },
+  "9-7-13-organize-clothes": {
+   "en": "I like to organize clothes by color.",
+   "zh": "我喜歡照顏色整理衣服。"
+  },
+  "9-7-14-fold-clothes": {
+   "en": "I usually fold clothes while watching TV.",
+   "zh": "我通常邊看電視邊摺衣服。"
+  },
+  "9-7-15-do-the-laundry": {
+   "en": "I do the laundry twice a week.",
+   "zh": "我一個星期洗兩次衣服。"
+  },
+  "9-7-16-make-the-bed": {
+   "en": "My mom always told me to make the bed before school.",
+   "zh": "我媽以前總是叫我上學前要先整理床鋪。"
+  },
+  "9-7-17-clothes-hanger": {
+   "en": "Do you have an extra clothes hanger for my coat?",
+   "zh": "你有多的衣架可以掛我的大衣嗎？"
+  },
+  "9-7-18-laundry-basket": {
+   "en": "Please put your dirty socks in the laundry basket.",
+   "zh": "請把髒襪子放進洗衣籃。"
+  },
+  "9-7-19-iron-clothes": {
+   "en": "I hate to iron clothes in the summer.",
+   "zh": "我最討厭夏天熨衣服。"
+  },
+  "9-7-20-ironing-board": {
+   "en": "The ironing board is too big for our small apartment.",
+   "zh": "燙衣板對我們的小公寓來說太大了。"
+  },
+  "9-7-21-take-out-the-garbage": {
+   "en": "It's your turn to take out the garbage.",
+   "zh": "輪到你倒垃圾了。"
+  },
+  "9-7-22-recycle": {
+   "en": "We recycle bottles, cans, and paper.",
+   "zh": "我們會回收瓶子、罐子和紙類。"
+  },
+  "9-7-23-water-the-plants": {
+   "en": "Could you water the plants while I'm away?",
+   "zh": "我不在的時候，可以幫我澆花嗎？"
+  },
+  "9-8-01-toolbox": {
+   "en": "There's a toolbox under the stairs.",
+   "zh": "樓梯下面有一個工具箱。"
+  },
+  "9-8-02-drill-bit": {
+   "en": "You need a bigger drill bit for this screw.",
+   "zh": "這顆螺絲要用大一點的鑽頭。"
+  },
+  "9-8-03-bearing": {
+   "en": "The wheel makes noise because the bearing is worn out.",
+   "zh": "輪子有聲音是因為軸承磨損了。"
+  },
+  "9-8-04-electric-drill": {
+   "en": "I borrowed my neighbor's electric drill to put up some shelves.",
+   "zh": "我跟鄰居借了電鑽來裝層架。"
+  },
+  "9-8-05-glue-gun": {
+   "en": "She fixed the broken toy with a glue gun.",
+   "zh": "她用熱熔膠槍把壞掉的玩具修好了。"
+  },
+  "9-8-06-glue-stick": {
+   "en": "Put a new glue stick in the back of the gun.",
+   "zh": "從槍的後面裝一條新的熱熔膠棒。"
+  },
+  "9-8-07-clamp": {
+   "en": "Use a clamp to hold the wood while the glue dries.",
+   "zh": "等膠乾的時候，用 C 型夾把木頭固定住。"
+  },
+  "9-8-08-electric-nail-gun": {
+   "en": "The workers finished the floor quickly with an electric nail gun.",
+   "zh": "工人用電動釘槍很快就把地板鋪好了。"
+  },
+  "9-8-09-tape-measure": {
+   "en": "Bring a tape measure when we go to look at sofas.",
+   "zh": "我們去看沙發的時候要帶捲尺。"
+  },
+  "9-8-10-lubricating-oil": {
+   "en": "A little lubricating oil will stop the door from squeaking.",
+   "zh": "加一點潤滑油，門就不會嘎吱叫了。"
+  },
+  "9-8-11-hammer": {
+   "en": "He hit his thumb with the hammer.",
+   "zh": "他被鐵鎚敲到大拇指。"
+  },
+  "9-8-12-wrench": {
+   "en": "I need a wrench to tighten this pipe.",
+   "zh": "我需要扳手把這根水管鎖緊。"
+  },
+  "9-8-13-flat-head-screwdriver": {
+   "en": "You can open the paint can with a flat-head screwdriver.",
+   "zh": "你可以用一字螺絲起子把油漆罐撬開。"
+  },
+  "9-8-14-phillips-screwdriver": {
+   "en": "This shelf comes with a small Phillips screwdriver.",
+   "zh": "這個層架有附一支小的十字螺絲起子。"
+  },
+  "9-8-15-needle-nose-pliers": {
+   "en": "Use needle-nose pliers to pull out the small wire.",
+   "zh": "用尖嘴鉗把那條細電線拉出來。"
+  },
+  "9-8-16-spackle-knife-putty-knife": {
+   "en": "Scrape off the old paint with a putty knife.",
+   "zh": "用刮刀把舊油漆刮掉。",
+   "key": "putty knife"
+  },
+  "9-8-17-paint-roller": {
+   "en": "A paint roller is much faster than a brush.",
+   "zh": "油漆滾筒刷比刷子快多了。"
+  },
+  "9-8-18-paintbrush": {
+   "en": "Use a small paintbrush for the corners.",
+   "zh": "角落要用小的油漆刷。"
+  },
+  "9-8-19-paint-tray": {
+   "en": "Pour some paint into the paint tray first.",
+   "zh": "先倒一些油漆到油漆盤裡。"
+  },
+  "9-8-20-electrical-tape": {
+   "en": "Wrap the wire with electrical tape.",
+   "zh": "用絕緣膠帶把電線包起來。"
+  },
+  "9-8-21-hacksaw": {
+   "en": "You can cut a metal pipe with a hacksaw.",
+   "zh": "你可以用鋼鋸鋸斷金屬管。"
+  },
+  "9-8-22-ax": {
+   "en": "My grandfather used an ax to cut firewood.",
+   "zh": "我爺爺以前用斧頭劈柴。"
+  },
+  "9-8-23-handsaw": {
+   "en": "He cut the board in half with a handsaw.",
+   "zh": "他用手鋸把木板鋸成兩半。"
+  },
+  "9-8-24-work-gloves": {
+   "en": "Wear work gloves so you don't hurt your hands.",
+   "zh": "戴上工作手套，手才不會受傷。"
+  },
+  "9-8-25-rag": {
+   "en": "Wipe up the paint with an old rag.",
+   "zh": "用舊抹布把油漆擦掉。"
+  },
+  "9-8-26-scrubbing-brush": {
+   "en": "The stain came off when I used a scrubbing brush.",
+   "zh": "我用刷子刷，污漬就掉了。"
+  },
+  "9-8-27-ladder": {
+   "en": "Can you hold the ladder while I change the light?",
+   "zh": "我換燈泡的時候，你可以幫我扶梯子嗎？"
+  },
+  "9-8-28-nut": {
+   "en": "I dropped the nut, and it rolled under the sofa.",
+   "zh": "我把螺帽弄掉了，它滾到沙發底下。"
+  },
+  "9-8-29-bolt": {
+   "en": "This bolt is too loose, so the chair keeps shaking.",
+   "zh": "這顆螺栓太鬆了，所以椅子一直晃。"
+  },
+  "9-8-30-screw": {
+   "en": "There's one screw left over after I built the desk.",
+   "zh": "我組好書桌之後還多出一顆螺絲。"
+  },
+  "9-8-31-nail": {
+   "en": "Hang the picture on that nail.",
+   "zh": "把畫掛在那根釘子上。"
+  },
+  "9-9-01-white": {
+   "en": "We painted the ceiling white to make the room look bigger.",
+   "zh": "我們把天花板漆成白色，讓房間看起來比較大。"
+  },
+  "9-9-02-gray-grey": {
+   "en": "Gray walls look modern, but a little cold.",
+   "zh": "灰色的牆看起來很有現代感，但有點冷。"
+  },
+  "9-9-03-ivory": {
+   "en": "Ivory is softer than pure white.",
+   "zh": "象牙白比純白色柔和。"
+  },
+  "9-9-04-brown": {
+   "en": "The front door is dark brown.",
+   "zh": "大門是深棕色的。"
+  },
+  "9-9-05-purple": {
+   "en": "My niece wants to paint her whole room purple.",
+   "zh": "我姪女想把整個房間都漆成紫色。"
+  },
+  "9-9-06-black": {
+   "en": "A black wall makes the photos stand out.",
+   "zh": "黑色的牆可以讓照片更顯眼。"
+  },
+  "9-9-07-crimson": {
+   "en": "The theater curtains are crimson.",
+   "zh": "劇院的布幕是深紅色的。"
+  },
+  "9-9-08-wine": {
+   "en": "I chose wine for the dining room because it feels warm.",
+   "zh": "我餐廳選了酒紅色，因為感覺很溫暖。"
+  },
+  "9-9-09-cherry": {
+   "en": "They painted the old chairs cherry red.",
+   "zh": "他們把舊椅子漆成櫻桃紅。"
+  },
+  "9-9-10-mahogany": {
+   "en": "The bookshelf is mahogany, so it matches the desk.",
+   "zh": "書架是桃花心木色的，跟書桌很搭。"
+  },
+  "9-9-11-magenta": {
+   "en": "Magenta is too bright for a bedroom, don't you think?",
+   "zh": "洋紅色用在臥室太亮了，你不覺得嗎？"
+  },
+  "9-9-12-brick": {
+   "en": "The café has brick red walls and wooden tables.",
+   "zh": "那家咖啡廳有磚紅色的牆和木頭桌子。"
+  },
+  "9-9-13-salmon": {
+   "en": "Salmon is a soft pink that looks nice in a bathroom.",
+   "zh": "鮭魚紅是一種柔和的粉色，用在浴室很好看。"
+  },
+  "9-9-14-apricot": {
+   "en": "The baby's room is painted a light apricot.",
+   "zh": "寶寶的房間漆成淡淡的杏黃色。"
+  },
+  "9-9-15-amber": {
+   "en": "The lamp gives the room a warm amber glow.",
+   "zh": "那盞燈讓房間有溫暖的琥珀色光。"
+  },
+  "9-9-16-pumpkin": {
+   "en": "I'd never paint a whole wall pumpkin, but a small shelf is fun.",
+   "zh": "我絕對不會把整面牆漆成南瓜色，不過小層架倒是很有趣。"
+  },
+  "9-9-17-bronze": {
+   "en": "We chose bronze handles for the kitchen cabinets.",
+   "zh": "我們廚房櫥櫃選了古銅色的把手。"
+  },
+  "9-9-18-bisque": {
+   "en": "Bisque is a good color if white feels too cold.",
+   "zh": "如果覺得白色太冷，陶坯黃是不錯的選擇。"
+  },
+  "9-9-19-mustard": {
+   "en": "A mustard sofa would look great against that gray wall.",
+   "zh": "芥末黃的沙發配那面灰牆一定很好看。"
+  },
+  "9-9-20-gold": {
+   "en": "She painted the picture frame gold.",
+   "zh": "她把畫框漆成金黃色。"
+  },
+  "9-9-21-lemon": {
+   "en": "The kitchen walls are lemon, so it always feels sunny.",
+   "zh": "廚房的牆是檸檬黃，所以總是感覺陽光普照。"
+  },
+  "9-9-22-olive": {
+   "en": "Olive goes well with wooden furniture.",
+   "zh": "橄欖綠跟木頭家具很搭。"
+  },
+  "9-9-23-emerald": {
+   "en": "The emerald door is easy to spot from across the street.",
+   "zh": "那扇翠綠色的門，從對街就很容易看到。"
+  },
+  "9-9-24-apple-green": {
+   "en": "The kids picked apple green for their playroom.",
+   "zh": "孩子們幫遊戲室選了蘋果綠。"
+  },
+  "9-9-25-mint": {
+   "en": "Mint makes a small bathroom feel fresh and clean.",
+   "zh": "薄荷綠讓小浴室感覺清新又乾淨。"
+  },
+  "9-9-26-chartreuse": {
+   "en": "Chartreuse is hard to match with other colors.",
+   "zh": "黃綠色很難跟其他顏色搭配。"
+  },
+  "9-9-27-heather": {
+   "en": "The heather walls make her bedroom feel calm.",
+   "zh": "石南紫的牆讓她的臥室感覺很平靜。"
+  },
+  "9-9-28-orchid": {
+   "en": "Orchid is a little pinker than lavender.",
+   "zh": "蘭花紫比薰衣草色再粉一點。"
+  },
+  "9-9-29-mauve": {
+   "en": "My aunt's living room is all mauve and cream.",
+   "zh": "我阿姨的客廳全是淡紫色和奶油色。"
+  },
+  "9-9-30-baby-blue": {
+   "en": "Baby blue is a lovely color for a nursery.",
+   "zh": "淺藍色很適合嬰兒房。"
+  },
+  "9-9-31-azure": {
+   "en": "The swimming pool tiles are azure.",
+   "zh": "游泳池的磁磚是天藍色的。"
+  },
+  "9-9-32-prussian-blue": {
+   "en": "Prussian blue looks almost black at night.",
+   "zh": "普魯士藍在晚上看起來幾乎是黑的。"
+  },
+  "9-9-33-cobalt": {
+   "en": "She bought a cobalt vase to go on the white shelf.",
+   "zh": "她買了一個鈷藍色花瓶放在白色層架上。"
+  },
+  "9-9-34-indigo": {
+   "en": "The sky turned indigo after the sun went down.",
+   "zh": "太陽下山後，天空變成了靛藍色。"
+  },
+  "9-9-35-beige": {
+   "en": "Our landlord painted everything beige.",
+   "zh": "我們房東把所有東西都漆成米色。"
+  },
+  "9-9-36-chocolate": {
+   "en": "The chocolate sofa hides stains really well.",
+   "zh": "可可色的沙發很耐髒。"
+  },
+  "9-9-37-mocha": {
+   "en": "Mocha walls make the room feel cozy in winter.",
+   "zh": "摩卡棕的牆讓房間冬天感覺很溫馨。"
+  },
+  "d-102-overwhelming": {
+   "en": "Planning a wedding can be overwhelming.",
+   "zh": "籌備婚禮有時候會讓人不知所措。"
+  },
+  "d-103-versatile": {
+   "en": "Eggs are so versatile that you can use them in almost any meal.",
+   "zh": "雞蛋用途很多，幾乎每一餐都用得上。"
+  },
+  "d-104-clash": {
+   "en": "Do these red shoes clash with my pink dress?",
+   "zh": "這雙紅鞋跟我的粉紅洋裝會不會很不搭？"
+  },
+  "d-105-pop": {
+   "en": "Ads pop up every time I open this website.",
+   "zh": "我每次打開這個網站都會跳出廣告。"
+  },
+  "d-106-bold": {
+   "en": "She always wears bold colors like red and yellow.",
+   "zh": "她總是穿紅色、黃色這種醒目的顏色。"
   }
  },
  "dialogues": [
@@ -8588,6 +9611,159 @@
      "hit": "Hang on",
      "ex": "Did you have a color in mind? Hang on, let me get the color chart. (Shows Tony a hair color chart)",
      "exZh": "你有想要哪個顏色嗎？等一下，讓我去拿色卡來。（拿色卡給東尼看）"
+    }
+   ]
+  },
+  {
+   "unit": "d17",
+   "title": "Selecting a Color",
+   "titleZh": "挑選顏色",
+   "lines": [
+    {
+     "narr": true,
+     "en": "Max and Lara arrive at the home supply store and go to the paint section.",
+     "zh": "麥克斯和 Lara 抵達家居用品店的油漆區。",
+     "blank": null
+    },
+    {
+     "en": "Look at how many choices these color swatch books have!",
+     "zh": "你看這些色卡有好多選擇！",
+     "who": "Lara",
+     "blank": [
+      {
+       "t": "color swatch books",
+       "k": "p",
+       "id": "ph-d17-1"
+      }
+     ]
+    },
+    {
+     "en": "It is a little overwhelming, isn't it?",
+     "zh": "有點讓人不知所措，對吧？",
+     "who": "Max",
+     "blank": [
+      {
+       "t": "overwhelming",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Why don't we ask an employee for advice?",
+     "zh": "我們何不找個店員詢問他的意見？",
+     "who": "Lara",
+     "blank": null
+    },
+    {
+     "en": "Let's ask him. (To the employee) Excuse me. Can you help us with something?",
+     "zh": "我們來問他。（對店員說）不好意思。你可以幫我們嗎？",
+     "who": "Max",
+     "blank": null
+    },
+    {
+     "en": "Sure. What can I do for you?",
+     "zh": "當然可以。有什麼我可以為你們服務的嗎？",
+     "who": "Employee",
+     "blank": null
+    },
+    {
+     "en": "We're looking for a paint color that will help our living room look less cold and boring. Do you have any recommendations? Here, I brought some pictures.",
+     "zh": "我們在找能讓我們客廳看起來比較不會冷冰冰和無聊的油漆顏色。你有任何推薦的嗎？請看，我有帶一些照片。",
+     "who": "Lara",
+     "blank": [
+      {
+       "t": "recommendations",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Well, the good news is that your furniture is a pretty versatile color, so not many colors will clash with it.",
+     "zh": "嗯，好消息是你們家具的顏色很好搭，所以不會和太多顏色衝突。",
+     "who": "Employee",
+     "blank": [
+      {
+       "t": "versatile",
+       "k": "w"
+      },
+      {
+       "t": "clash",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "We want something bright and cheerful.",
+     "zh": "我們想找亮一點、讓人愉快的顏色。",
+     "who": "Max",
+     "blank": null
+    },
+    {
+     "en": "You could go with a light green—one that reminds you of spring.",
+     "zh": "你們可以考慮淺綠色，會讓你想起春天的顏色。",
+     "who": "Employee",
+     "blank": null
+    },
+    {
+     "en": "I was thinking something warmer, something that really pops.",
+     "zh": "我在想比較溫暖的顏色，能讓人眼睛為之一亮的顏色。",
+     "who": "Max",
+     "blank": [
+      {
+       "t": "pops",
+       "k": "w"
+      }
+     ]
+    },
+    {
+     "en": "Then I'd recommend a rich orange. How about this one? If you think it's too bold, you can just paint an accent wall.",
+     "zh": "那我會推薦深橘色。這個如何？如果你們覺得太醒目，可以只塗一面主題牆就好。",
+     "who": "Employee",
+     "blank": [
+      {
+       "t": "bold",
+       "k": "w"
+      },
+      {
+       "t": "accent wall",
+       "k": "p",
+       "id": "ph-d17-2"
+      }
+     ]
+    },
+    {
+     "en": "I like it. Should we be bold?",
+     "zh": "我喜歡。我們該大膽一點嗎？",
+     "who": "Lara",
+     "blank": null
+    },
+    {
+     "en": "Let's go for it!",
+     "zh": "就這麼做吧！",
+     "who": "Max",
+     "blank": null
+    }
+   ],
+   "phrases": [
+    {
+     "id": "ph-d17-1",
+     "en": "color swatch book",
+     "say": "color swatch book",
+     "zh": "色卡本、色樣本",
+     "note": "",
+     "hit": "color swatch books",
+     "ex": "Look at how many choices these color swatch books have!",
+     "exZh": "你看這些色卡有好多選擇！"
+    },
+    {
+     "id": "ph-d17-2",
+     "en": "accent wall",
+     "say": "accent wall",
+     "zh": "主題牆",
+     "note": "accent wall 為室內設計用語，表示一面和其他牆壁明顯不同的「主題牆」，可以透過油漆顏色、牆面材質或裝飾來展現。",
+     "hit": "accent wall",
+     "ex": "Then I'd recommend a rich orange. How about this one? If you think it's too bold, you can just paint an accent wall.",
+     "exZh": "那我會推薦深橘色。這個如何？如果你們覺得太醒目，可以只塗一面主題牆就好。"
     }
    ]
   }

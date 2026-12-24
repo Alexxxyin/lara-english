@@ -5588,7 +5588,7 @@
    {
     "f": "6-7-15-tablet",
     "en": "tablet",
-    "zh": "錠劑（跟 6-6 平板同字不同意思，收）",
+    "zh": "錠劑（也可當作「平板」）",
     "pos": "n. 名詞"
    },
    {
@@ -8198,7 +8198,7 @@
    {
     "f": "8-4-05-orange",
     "en": "orange",
-    "zh": "橘色",
+    "zh": "橘色（也可當作「柳橙」）",
     "pos": "n. 名詞"
    },
    {
@@ -8246,7 +8246,7 @@
    {
     "f": "8-4-13-violet",
     "en": "violet",
-    "zh": "紫羅蘭色",
+    "zh": "紫羅蘭色（也可當作「紫羅蘭」）",
     "pos": "n. 名詞"
    },
    {
@@ -8300,7 +8300,7 @@
    {
     "f": "8-4-22-lavender",
     "en": "lavender",
-    "zh": "薰衣草色、淡紫色",
+    "zh": "薰衣草色、淡紫色（也可當作「薰衣草」）",
     "pos": "n. 名詞"
    },
    {
@@ -8312,7 +8312,7 @@
    {
     "f": "8-4-24-lilac",
     "en": "lilac",
-    "zh": "丁香紫色、淡紫色",
+    "zh": "丁香紫色、淡紫色（也可當作「紫丁香」）",
     "pos": "n. 名詞"
    },
    {
@@ -9273,6 +9273,1616 @@
     "f": "d-101-capable",
     "en": "capable",
     "zh": "有能力的、能幹的（in sb's capable hands 指「由某人來處理」）",
+    "pos": "adj. 形容詞"
+   }
+  ]
+ },
+ {
+  "id": "9-1",
+  "zh": "住家周邊",
+  "en": "Around the Neighborhood",
+  "ch": 9,
+  "words": [
+   {
+    "f": "9-1-01-fire-hydrant",
+    "en": "fire hydrant",
+    "zh": "消防栓",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-1-02-metro-station",
+    "en": "metro station",
+    "zh": "捷運站",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-1-03-intersection",
+    "en": "intersection",
+    "zh": "十字路口",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-1-04-yard-sale",
+    "en": "yard sale",
+    "zh": "庭院拍賣（居家二手物拍賣）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-1-05-bike-path",
+    "en": "bike path",
+    "zh": "自行車道",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-1-06-bike-rack",
+    "en": "bike rack",
+    "zh": "自行車停放架",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-1-07-drugstore",
+    "en": "drugstore",
+    "zh": "藥局",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-1-08-wheelchair-ramp",
+    "en": "wheelchair ramp",
+    "zh": "無障礙坡道",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-1-09-community-center",
+    "en": "community center",
+    "zh": "社區活動中心",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-1-10-lawn",
+    "en": "lawn",
+    "zh": "草坪、草地",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-1-11-lawn-mower",
+    "en": "lawn mower",
+    "zh": "割草機",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-1-12-shrub-bush",
+    "en": "shrub/bush",
+    "zh": "灌木",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-1-13-chimney",
+    "en": "chimney",
+    "zh": "煙囪",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-1-14-attic",
+    "en": "attic",
+    "zh": "閣樓",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-1-15-sprinkler",
+    "en": "sprinkler",
+    "zh": "灑水器",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-1-16-cottage",
+    "en": "cottage",
+    "zh": "鄉村小屋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-1-17-town-house",
+    "en": "town house",
+    "zh": "排屋、連棟房屋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-1-18-apartment-building",
+    "en": "apartment building",
+    "zh": "公寓大樓",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-1-19-swing-on-the-swing",
+    "en": "swing on the swing",
+    "zh": "盪鞦韆",
+    "pos": "v. 動詞片語"
+   },
+   {
+    "f": "9-1-20-ride-the-seesaw",
+    "en": "ride the seesaw",
+    "zh": "玩蹺蹺板",
+    "pos": "v. 動詞片語"
+   },
+   {
+    "f": "9-1-21-slide-down-the-slide",
+    "en": "slide down the slide",
+    "zh": "溜滑梯",
+    "pos": "v. 動詞片語"
+   },
+   {
+    "f": "9-1-22-climb-on-the-jungle-gym",
+    "en": "climb on the jungle gym",
+    "zh": "爬攀登架",
+    "pos": "v. 動詞片語"
+   },
+   {
+    "f": "9-1-23-ride-the-spring-rider",
+    "en": "ride the spring rider",
+    "zh": "騎搖搖馬",
+    "pos": "v. 動詞片語"
+   },
+   {
+    "f": "9-1-24-hang-on-the-chin-up-bar",
+    "en": "hang on the chin-up bar",
+    "zh": "吊單槓",
+    "pos": "v. 動詞片語"
+   }
+  ]
+ },
+ {
+  "id": "9-2",
+  "zh": "公寓內外",
+  "en": "Inside and Outside an Apartment",
+  "ch": 9,
+  "words": [
+   {
+    "f": "9-2-01-furnished-apartment",
+    "en": "furnished apartment",
+    "zh": "附家具公寓",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-2-02-doorbell",
+    "en": "doorbell",
+    "zh": "門鈴",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-2-03-landlord",
+    "en": "landlord",
+    "zh": "房東（「女房東」可稱作 landlady）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-2-04-intercom",
+    "en": "intercom",
+    "zh": "對講機",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-2-05-unfurnished-apartment",
+    "en": "unfurnished apartment",
+    "zh": "不附家具公寓",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-2-06-superintendent",
+    "en": "superintendent",
+    "zh": "大樓管理人",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-2-07-radiator",
+    "en": "radiator",
+    "zh": "暖氣裝置",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-2-08-tenant",
+    "en": "tenant",
+    "zh": "房客",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-2-09-studio-apartment",
+    "en": "studio apartment",
+    "zh": "套房（studio 也可當作「工作室」）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-2-10-one-bedroom-apartment",
+    "en": "one-bedroom apartment",
+    "zh": "一房一廳的公寓",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-2-11-workout-room",
+    "en": "workout room",
+    "zh": "健身室（亦稱為 gym）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-2-12-laundry-room",
+    "en": "laundry room",
+    "zh": "洗衣間",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-2-13-garage",
+    "en": "garage",
+    "zh": "車庫",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-2-14-building-janitor",
+    "en": "building janitor",
+    "zh": "大樓管理員（負責清潔和維護建物）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-2-15-garbage-bin",
+    "en": "garbage bin",
+    "zh": "垃圾桶",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-2-16-basement",
+    "en": "basement",
+    "zh": "地下室",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-2-17-water-heater",
+    "en": "water heater",
+    "zh": "熱水器；熱水爐",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-2-18-boiler",
+    "en": "boiler",
+    "zh": "暖氣爐；鍋爐",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "9-3",
+  "zh": "居家室內裝潢",
+  "en": "Home Interiors",
+  "ch": 9,
+  "words": [
+   {
+    "f": "9-3-01-recessed-light",
+    "en": "recessed light",
+    "zh": "嵌燈",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-02-ceiling-lamp",
+    "en": "ceiling lamp",
+    "zh": "吊燈",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-03-curtain",
+    "en": "curtain",
+    "zh": "窗簾",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-04-floor-lamp",
+    "en": "floor lamp",
+    "zh": "立燈",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-05-sofa-couch",
+    "en": "sofa/couch",
+    "zh": "沙發；長椅",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-06-throw-pillow",
+    "en": "throw pillow",
+    "zh": "抱枕",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-07-coffee-table",
+    "en": "coffee table",
+    "zh": "茶几",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-08-rug",
+    "en": "rug",
+    "zh": "小地毯（「（覆蓋整個地板）的地毯」則稱為 carpet）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-09-ottoman",
+    "en": "ottoman",
+    "zh": "椅凳",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-10-shower-curtain-rod",
+    "en": "shower curtain rod",
+    "zh": "浴簾桿",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-11-showerhead",
+    "en": "showerhead",
+    "zh": "蓮蓬頭",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-12-shower-curtain",
+    "en": "shower curtain",
+    "zh": "浴簾",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-13-towel-rack",
+    "en": "towel rack",
+    "zh": "毛巾架",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-14-faucet",
+    "en": "faucet",
+    "zh": "水龍頭",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-15-washbasin",
+    "en": "washbasin",
+    "zh": "洗臉盆",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-16-bathtub",
+    "en": "bathtub",
+    "zh": "浴缸",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-17-toilet",
+    "en": "toilet",
+    "zh": "馬桶",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-18-toilet-tank",
+    "en": "toilet tank",
+    "zh": "馬桶水箱",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-19-cabinet-cupboard",
+    "en": "cabinet/cupboard",
+    "zh": "碗櫃；櫥櫃",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-20-counter",
+    "en": "counter",
+    "zh": "流理臺",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-21-dishwasher",
+    "en": "dishwasher",
+    "zh": "洗碗機",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-22-sink",
+    "en": "sink",
+    "zh": "水槽",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-23-kitchen-island",
+    "en": "kitchen island",
+    "zh": "廚房中島",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-24-gas-stove",
+    "en": "gas stove",
+    "zh": "瓦斯爐",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-25-burner",
+    "en": "burner",
+    "zh": "爐口",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-26-extractor-fan-extractor-hood",
+    "en": "extractor fan/extractor hood",
+    "zh": "抽油煙機（亦稱為 range hood）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-27-armchair",
+    "en": "armchair",
+    "zh": "扶手椅",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-28-headboard",
+    "en": "headboard",
+    "zh": "床頭板",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-29-pillow",
+    "en": "pillow",
+    "zh": "枕頭",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-30-comforter",
+    "en": "comforter",
+    "zh": "被子（常指「羽絨被」）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-31-mattress",
+    "en": "mattress",
+    "zh": "床墊",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-32-drawer",
+    "en": "drawer",
+    "zh": "抽屜",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-33-bed-frame",
+    "en": "bed frame",
+    "zh": "床架",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-3-34-dresser",
+    "en": "dresser",
+    "zh": "有抽屜的衣櫃",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "9-4",
+  "zh": "家電用品",
+  "en": "Household Appliances",
+  "ch": 9,
+  "words": [
+   {
+    "f": "9-4-01-toaster",
+    "en": "toaster",
+    "zh": "烤麵包機",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-4-02-rice-cooker",
+    "en": "rice cooker",
+    "zh": "電鍋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-4-03-toaster-oven",
+    "en": "toaster oven",
+    "zh": "小烤箱",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-4-04-sandwich-maker",
+    "en": "sandwich maker",
+    "zh": "熱壓三明治機",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-4-05-waffle-maker-waffle-iron",
+    "en": "waffle maker/waffle iron",
+    "zh": "鬆餅機",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-4-06-electric-oven",
+    "en": "electric oven",
+    "zh": "電烤箱",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-4-07-air-fryer",
+    "en": "air fryer",
+    "zh": "氣炸鍋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-4-08-coffee-maker",
+    "en": "coffee maker",
+    "zh": "咖啡機",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-4-09-blender",
+    "en": "blender",
+    "zh": "蔬果調理果汁機",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-4-10-food-processor",
+    "en": "food processor",
+    "zh": "食物調理機",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-4-11-iron",
+    "en": "iron",
+    "zh": "熨斗",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-4-12-handheld-garment-steamer",
+    "en": "handheld garment steamer",
+    "zh": "手持掛燙機",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-4-13-electric-razor",
+    "en": "electric razor",
+    "zh": "電動刮鬍刀",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-4-14-electric-toothbrush",
+    "en": "electric toothbrush",
+    "zh": "電動牙刷",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-4-15-electric-fan",
+    "en": "electric fan",
+    "zh": "電風扇",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-4-16-refrigerator",
+    "en": "refrigerator",
+    "zh": "冰箱（亦稱為 fridge）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-4-17-energy-efficiency-rating-label",
+    "en": "energy efficiency rating label",
+    "zh": "能效等級標籤",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-4-18-use-most-energy",
+    "en": "use most energy",
+    "zh": "使用最多能源",
+    "pos": "v. 動詞片語"
+   },
+   {
+    "f": "9-4-19-use-least-energy",
+    "en": "use least energy",
+    "zh": "使用最少能源",
+    "pos": "v. 動詞片語"
+   },
+   {
+    "f": "9-4-20-front-loading-washing-machine",
+    "en": "front-loading washing machine",
+    "zh": "滾筒式洗衣機（「洗衣機」亦稱為 washer）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-4-21-top-loading-washing-machine",
+    "en": "top-loading washing machine",
+    "zh": "直立式洗衣機",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-4-22-clothes-dryer-tumble-dryer",
+    "en": "clothes dryer/tumble dryer",
+    "zh": "乾衣機",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-4-23-split-type-air-conditioner",
+    "en": "split-type air conditioner",
+    "zh": "分離式冷氣機、空調",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-4-24-dehumidifier",
+    "en": "dehumidifier",
+    "zh": "除濕機",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-4-25-air-purifier",
+    "en": "air purifier",
+    "zh": "空氣清淨機",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-4-26-robot-vacuum-robotic-vacuum",
+    "en": "robot vacuum/robotic vacuum",
+    "zh": "掃地機器人",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-4-27-vacuum-cleaner",
+    "en": "vacuum cleaner",
+    "zh": "吸塵器",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "9-5",
+  "zh": "冰箱內部",
+  "en": "Inside a Refrigerator",
+  "ch": 9,
+  "words": [
+   {
+    "f": "9-5-01-sports-drink",
+    "en": "sports drink",
+    "zh": "運動飲料",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-5-02-chocolate-syrup",
+    "en": "chocolate syrup",
+    "zh": "巧克力糖漿",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-5-03-hot-sauce",
+    "en": "hot sauce",
+    "zh": "辣椒醬",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-5-04-ice-cream-tub",
+    "en": "ice cream tub",
+    "zh": "桶裝冰淇淋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-5-05-meat",
+    "en": "meat",
+    "zh": "肉類",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-5-06-sparkling-water",
+    "en": "sparkling water",
+    "zh": "氣泡水",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-5-07-concentrated-juice",
+    "en": "concentrated juice",
+    "zh": "濃縮果汁",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-5-08-soda",
+    "en": "soda",
+    "zh": "汽水",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-5-09-sweet-chili-sauce",
+    "en": "sweet chili sauce",
+    "zh": "甜辣醬",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-5-10-condiments",
+    "en": "condiments",
+    "zh": "調味品",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-5-11-swiss-roll",
+    "en": "Swiss roll",
+    "zh": "瑞士捲（亦稱為 roll cake）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-5-12-flan",
+    "en": "flan",
+    "zh": "焦糖布丁（亦稱為 caramel pudding）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-5-13-frozen-pizza",
+    "en": "frozen pizza",
+    "zh": "冷凍披薩",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-5-14-ice-maker",
+    "en": "ice maker",
+    "zh": "製冰機",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-5-15-egg-tray-egg-holder",
+    "en": "egg tray/egg holder",
+    "zh": "雞蛋架",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-5-16-crisper-drawer",
+    "en": "crisper drawer",
+    "zh": "蔬果保鮮箱",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-5-17-freezer",
+    "en": "freezer",
+    "zh": "冷凍庫",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-5-18-ice-pack",
+    "en": "ice pack",
+    "zh": "冰敷袋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-5-19-ice-tray",
+    "en": "ice tray",
+    "zh": "製冰盒",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-5-20-popsicle-mold",
+    "en": "Popsicle mold",
+    "zh": "冰棒盒（Popsicle 源自商標名）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-5-21-ziplock-bag",
+    "en": "ziplock bag",
+    "zh": "保鮮密封袋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-5-22-frozen-vegetables",
+    "en": "frozen vegetables",
+    "zh": "冷凍蔬菜",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-5-23-frozen-fish-fillets",
+    "en": "frozen fish fillets",
+    "zh": "冷凍魚片",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-5-24-frozen-french-fries",
+    "en": "frozen french fries",
+    "zh": "冷凍薯條",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-5-25-ground-meat",
+    "en": "ground meat",
+    "zh": "絞肉",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-5-26-plant-based-burgers-veggie-burgers",
+    "en": "plant-based burgers/veggie burgers",
+    "zh": "植物肉漢堡排",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "9-6",
+  "zh": "烹飪用具",
+  "en": "Cooking Utensils",
+  "ch": 9,
+  "words": [
+   {
+    "f": "9-6-01-garlic-press",
+    "en": "garlic press",
+    "zh": "搗蒜器",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-6-02-saucepan",
+    "en": "saucepan",
+    "zh": "（長柄）平底深鍋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-6-03-vegetable-peeler",
+    "en": "vegetable peeler",
+    "zh": "削皮器",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-6-04-can-opener",
+    "en": "can opener",
+    "zh": "開罐器",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-6-05-pan",
+    "en": "pan",
+    "zh": "平底鍋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-6-06-skillet",
+    "en": "skillet",
+    "zh": "長柄平底煎鍋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-6-07-grater",
+    "en": "grater",
+    "zh": "刨絲器",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-6-08-potato-masher",
+    "en": "potato masher",
+    "zh": "馬鈴薯壓泥器",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-6-09-spatula",
+    "en": "spatula",
+    "zh": "鍋鏟",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-6-10-wooden-spoon",
+    "en": "wooden spoon",
+    "zh": "木勺",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-6-11-ramekin",
+    "en": "ramekin",
+    "zh": "（個人份的）小烤盤",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-6-12-colander",
+    "en": "colander",
+    "zh": "濾盆",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-6-13-cutting-board",
+    "en": "cutting board",
+    "zh": "砧板",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-6-14-carving-knife",
+    "en": "carving knife",
+    "zh": "切片刀",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-6-15-cleaver",
+    "en": "cleaver",
+    "zh": "大菜刀；剁肉刀",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-6-16-chef-s-knife",
+    "en": "chef's knife",
+    "zh": "主廚刀",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-6-17-bread-knife",
+    "en": "bread knife",
+    "zh": "麵包刀",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-6-18-boning-knife",
+    "en": "boning knife",
+    "zh": "剔骨刀",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-6-19-paring-knife",
+    "en": "paring knife",
+    "zh": "削皮刀",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-6-20-steak-knife",
+    "en": "steak knife",
+    "zh": "牛排刀",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-6-21-honing-steel",
+    "en": "honing steel",
+    "zh": "磨刀棒、磨刀器",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-6-22-kitchen-shears",
+    "en": "kitchen shears",
+    "zh": "廚房剪刀",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-6-23-dutch-oven",
+    "en": "Dutch oven",
+    "zh": "荷蘭鍋、鑄鐵鍋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-6-24-strainer",
+    "en": "strainer",
+    "zh": "濾網",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-6-25-stockpot",
+    "en": "stockpot",
+    "zh": "湯鍋",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-6-26-handheld-blender",
+    "en": "handheld blender",
+    "zh": "手持攪拌器",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-6-27-wine-key",
+    "en": "wine key",
+    "zh": "酒刀（暱稱為 waiter's friend）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-6-28-corkscrew",
+    "en": "corkscrew",
+    "zh": "軟木塞開瓶器",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-6-29-spaghetti-ladle",
+    "en": "spaghetti ladle",
+    "zh": "義大利麵勺",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-6-30-pressure-cooker",
+    "en": "pressure cooker",
+    "zh": "壓力鍋",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "9-7",
+  "zh": "家事",
+  "en": "Household Chores",
+  "ch": 9,
+  "words": [
+   {
+    "f": "9-7-01-duster",
+    "en": "duster",
+    "zh": "除塵撢子",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-7-02-dust-the-cabinet",
+    "en": "dust the cabinet",
+    "zh": "清除櫥櫃的灰塵",
+    "pos": "v. 動詞片語"
+   },
+   {
+    "f": "9-7-03-sweep-the-floor",
+    "en": "sweep the floor",
+    "zh": "掃地",
+    "pos": "v. 動詞片語"
+   },
+   {
+    "f": "9-7-04-vacuum-the-floor",
+    "en": "vacuum the floor",
+    "zh": "用吸塵器吸地板",
+    "pos": "v. 動詞片語"
+   },
+   {
+    "f": "9-7-05-mop-the-floor",
+    "en": "mop the floor",
+    "zh": "拖地",
+    "pos": "v. 動詞片語"
+   },
+   {
+    "f": "9-7-06-broom",
+    "en": "broom",
+    "zh": "掃帚",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-7-07-dustpan",
+    "en": "dustpan",
+    "zh": "畚箕",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-7-08-sponge",
+    "en": "sponge",
+    "zh": "海綿",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-7-09-toilet-brush",
+    "en": "toilet brush",
+    "zh": "馬桶刷",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-7-10-scrub-the-toilet",
+    "en": "scrub the toilet",
+    "zh": "刷馬桶",
+    "pos": "v. 動詞片語"
+   },
+   {
+    "f": "9-7-11-clean-the-window",
+    "en": "clean the window",
+    "zh": "清潔窗戶",
+    "pos": "v. 動詞片語"
+   },
+   {
+    "f": "9-7-12-hang-clothes",
+    "en": "hang clothes",
+    "zh": "晾衣服",
+    "pos": "v. 動詞片語"
+   },
+   {
+    "f": "9-7-13-organize-clothes",
+    "en": "organize clothes",
+    "zh": "整理衣服",
+    "pos": "v. 動詞片語"
+   },
+   {
+    "f": "9-7-14-fold-clothes",
+    "en": "fold clothes",
+    "zh": "摺衣服",
+    "pos": "v. 動詞片語"
+   },
+   {
+    "f": "9-7-15-do-the-laundry",
+    "en": "do the laundry",
+    "zh": "洗衣服",
+    "pos": "v. 動詞片語"
+   },
+   {
+    "f": "9-7-16-make-the-bed",
+    "en": "make the bed",
+    "zh": "整理床鋪",
+    "pos": "v. 動詞片語"
+   },
+   {
+    "f": "9-7-17-clothes-hanger",
+    "en": "clothes hanger",
+    "zh": "衣架",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-7-18-laundry-basket",
+    "en": "laundry basket",
+    "zh": "洗衣籃",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-7-19-iron-clothes",
+    "en": "iron clothes",
+    "zh": "熨衣服",
+    "pos": "v. 動詞片語"
+   },
+   {
+    "f": "9-7-20-ironing-board",
+    "en": "ironing board",
+    "zh": "燙衣板",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-7-21-take-out-the-garbage",
+    "en": "take out the garbage",
+    "zh": "倒垃圾",
+    "pos": "v. 動詞片語"
+   },
+   {
+    "f": "9-7-22-recycle",
+    "en": "recycle",
+    "zh": "資源回收",
+    "pos": "v. 動詞"
+   },
+   {
+    "f": "9-7-23-water-the-plants",
+    "en": "water the plants",
+    "zh": "替植物澆水",
+    "pos": "v. 動詞片語"
+   }
+  ]
+ },
+ {
+  "id": "9-8",
+  "zh": "居家修繕工具",
+  "en": "Home Repair Tools",
+  "ch": 9,
+  "words": [
+   {
+    "f": "9-8-01-toolbox",
+    "en": "toolbox",
+    "zh": "工具箱",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-8-02-drill-bit",
+    "en": "drill bit",
+    "zh": "鑽頭",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-8-03-bearing",
+    "en": "bearing",
+    "zh": "軸承",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-8-04-electric-drill",
+    "en": "electric drill",
+    "zh": "電鑽",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-8-05-glue-gun",
+    "en": "glue gun",
+    "zh": "熱熔膠槍",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-8-06-glue-stick",
+    "en": "glue stick",
+    "zh": "熱熔膠棒、條",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-8-07-clamp",
+    "en": "clamp",
+    "zh": "C 型夾",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-8-08-electric-nail-gun",
+    "en": "electric nail gun",
+    "zh": "電動釘槍",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-8-09-tape-measure",
+    "en": "tape measure",
+    "zh": "捲尺；量尺",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-8-10-lubricating-oil",
+    "en": "lubricating oil",
+    "zh": "潤滑油",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-8-11-hammer",
+    "en": "hammer",
+    "zh": "鐵鎚",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-8-12-wrench",
+    "en": "wrench",
+    "zh": "扳手",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-8-13-flat-head-screwdriver",
+    "en": "flat-head screwdriver",
+    "zh": "一字螺絲起子",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-8-14-phillips-screwdriver",
+    "en": "Phillips screwdriver",
+    "zh": "十字螺絲起子",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-8-15-needle-nose-pliers",
+    "en": "needle-nose pliers",
+    "zh": "尖嘴鉗",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-8-16-spackle-knife-putty-knife",
+    "en": "spackle knife/putty knife",
+    "zh": "刮刀；灰泥刀",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-8-17-paint-roller",
+    "en": "paint roller",
+    "zh": "油漆滾筒刷",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-8-18-paintbrush",
+    "en": "paintbrush",
+    "zh": "油漆刷",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-8-19-paint-tray",
+    "en": "paint tray",
+    "zh": "油漆盤",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-8-20-electrical-tape",
+    "en": "electrical tape",
+    "zh": "絕緣膠帶；電火布",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-8-21-hacksaw",
+    "en": "hacksaw",
+    "zh": "（切割金屬的）鋼鋸",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-8-22-ax",
+    "en": "ax",
+    "zh": "斧頭",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-8-23-handsaw",
+    "en": "handsaw",
+    "zh": "手鋸；板鋸",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-8-24-work-gloves",
+    "en": "work gloves",
+    "zh": "工作手套",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-8-25-rag",
+    "en": "rag",
+    "zh": "抹布",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-8-26-scrubbing-brush",
+    "en": "scrubbing brush",
+    "zh": "刷子",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-8-27-ladder",
+    "en": "ladder",
+    "zh": "梯子",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-8-28-nut",
+    "en": "nut",
+    "zh": "螺帽",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-8-29-bolt",
+    "en": "bolt",
+    "zh": "螺栓",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-8-30-screw",
+    "en": "screw",
+    "zh": "螺絲（釘）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-8-31-nail",
+    "en": "nail",
+    "zh": "釘子",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "9-9",
+  "zh": "油漆顏色",
+  "en": "An Array of Colors",
+  "ch": 9,
+  "words": [
+   {
+    "f": "9-9-01-white",
+    "en": "white",
+    "zh": "白色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-02-gray-grey",
+    "en": "gray/grey",
+    "zh": "灰色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-03-ivory",
+    "en": "ivory",
+    "zh": "象牙白",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-04-brown",
+    "en": "brown",
+    "zh": "棕色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-05-purple",
+    "en": "purple",
+    "zh": "紫色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-06-black",
+    "en": "black",
+    "zh": "黑色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-07-crimson",
+    "en": "crimson",
+    "zh": "深紅色、暗紅色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-08-wine",
+    "en": "wine",
+    "zh": "酒紅色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-09-cherry",
+    "en": "cherry",
+    "zh": "櫻桃色（也可當作「櫻桃」）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-10-mahogany",
+    "en": "mahogany",
+    "zh": "桃花心木色、紅木色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-11-magenta",
+    "en": "magenta",
+    "zh": "洋紅色、紫紅色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-12-brick",
+    "en": "brick",
+    "zh": "磚紅色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-13-salmon",
+    "en": "salmon",
+    "zh": "鮭魚紅（也可當作「鮭魚」）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-14-apricot",
+    "en": "apricot",
+    "zh": "杏黃色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-15-amber",
+    "en": "amber",
+    "zh": "琥珀色、橙黃色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-16-pumpkin",
+    "en": "pumpkin",
+    "zh": "南瓜色（也可當作「南瓜」）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-17-bronze",
+    "en": "bronze",
+    "zh": "古銅色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-18-bisque",
+    "en": "bisque",
+    "zh": "陶坯黃、淡黃色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-19-mustard",
+    "en": "mustard",
+    "zh": "芥末黃（也可當作「芥末醬」）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-20-gold",
+    "en": "gold",
+    "zh": "金黃色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-21-lemon",
+    "en": "lemon",
+    "zh": "檸檬黃（也可當作「檸檬」）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-22-olive",
+    "en": "olive",
+    "zh": "橄欖綠",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-23-emerald",
+    "en": "emerald",
+    "zh": "翡翠色、翠綠色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-24-apple-green",
+    "en": "apple green",
+    "zh": "蘋果綠",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-25-mint",
+    "en": "mint",
+    "zh": "薄荷綠",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-26-chartreuse",
+    "en": "chartreuse",
+    "zh": "黃綠色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-27-heather",
+    "en": "heather",
+    "zh": "石南紫",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-28-orchid",
+    "en": "orchid",
+    "zh": "蘭花紫（也可當作「蘭花」）",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-29-mauve",
+    "en": "mauve",
+    "zh": "木槿紫、淡紫色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-30-baby-blue",
+    "en": "baby blue",
+    "zh": "淺藍色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-31-azure",
+    "en": "azure",
+    "zh": "天藍色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-32-prussian-blue",
+    "en": "Prussian blue",
+    "zh": "普魯士藍",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-33-cobalt",
+    "en": "cobalt",
+    "zh": "鈷藍色、深藍色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-34-indigo",
+    "en": "indigo",
+    "zh": "靛藍色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-35-beige",
+    "en": "beige",
+    "zh": "米色、淺棕色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-36-chocolate",
+    "en": "chocolate",
+    "zh": "可可色、深棕色",
+    "pos": "n. 名詞"
+   },
+   {
+    "f": "9-9-37-mocha",
+    "en": "mocha",
+    "zh": "摩卡棕",
+    "pos": "n. 名詞"
+   }
+  ]
+ },
+ {
+  "id": "d17",
+  "zh": "挑選顏色",
+  "en": "Selecting a Color",
+  "ch": 9,
+  "words": [
+   {
+    "f": "d-102-overwhelming",
+    "en": "overwhelming",
+    "zh": "令人不知所措的；難以承受的",
+    "pos": "adj. 形容詞"
+   },
+   {
+    "f": "d-103-versatile",
+    "en": "versatile",
+    "zh": "萬用的、多功能的；多才多藝的",
+    "pos": "adj. 形容詞"
+   },
+   {
+    "f": "d-104-clash",
+    "en": "clash",
+    "zh": "（顏色、意見等）不相容、相抵觸；發生衝突",
+    "pos": "v. 動詞"
+   },
+   {
+    "f": "d-105-pop",
+    "en": "pop",
+    "zh": "（意外地；突然地）出現；迸出",
+    "pos": "v. 動詞"
+   },
+   {
+    "f": "d-106-bold",
+    "en": "bold",
+    "zh": "（色彩、圖案）明亮的、醒目的；大膽的",
     "pos": "adj. 形容詞"
    }
   ]
